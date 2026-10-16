@@ -1,18 +1,50 @@
-# Shroudly Wiki
+# Shroudly
 
-**Shroudly** is a free, open-source app that gets you past internet censorship (DPI) on Windows, macOS and Linux. It runs a small proxy on your own computer and reshapes the first packet of each connection so filters cannot read which site you open. Your traffic still goes straight to the real site; Shroudly is not a VPN and never changes your address.
+**Open blocked websites and apps, without a VPN.**
 
-**Shroudly**, internet sansürünü (DPI) Windows, macOS ve Linux'ta aşmanı sağlayan ücretsiz ve açık kaynaklı bir uygulama. Kendi bilgisayarında küçük bir proxy çalıştırır ve her bağlantının ilk paketini, filtreler hangi siteye girdiğini okuyamayacak şekilde değiştirir. Trafiğin yine doğrudan gerçek siteye gider; Shroudly bir VPN değildir ve IP adresini değiştirmez.
+Shroudly is a free, open-source desktop app for **Windows, macOS and Linux** that gets you past internet censorship. It runs on your own computer, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your computer is left exactly as it was.
 
-| | English | Türkçe |
-|---|---|---|
-| Download and install | [[Installation]] | [[Kurulum]] |
-| Something does not open | [[Troubleshooting]] | [[Sorun Giderme|Sorun-Giderme]] |
-| Common questions | [[FAQ]] | [[SSS]] |
-| Reporting a problem | [[Reporting a Problem|Reporting-a-Problem]] | [[Sorun Bildirme|Sorun-Bildirme]] |
+## Choose your language
 
-- Latest release: <https://github.com/umutxyp/Shroudly/releases/latest>
-- Full documentation (how it works, modes, privacy): <https://github.com/umutxyp/Shroudly#readme>
-- Security issues: please report them privately, see [SECURITY.md](https://github.com/umutxyp/Shroudly/security/policy).
+| | | | |
+|---|---|---|---|
+| [English](Guide-en) | [Türkçe](Guide-tr) |  |  |
 
-> This wiki is edited by the maintainer only. Downloads come only from the links on this page and the official Releases page; Shroudly is never distributed anywhere else.
+Each guide covers installing, the first start, every setting, what to do when something does not open, what the app's messages mean, privacy, and how to report a problem. The app itself is available in 31 languages.
+
+## Why Shroudly
+
+- **Not a VPN.** Your traffic goes straight to the real site. Nothing passes through someone else's server, so no extra party handles your traffic and nothing slows you down.
+- **Finds the way by itself.** For each blocked site it tries its techniques one after another, keeps the one that works on your network and remembers it for next time.
+- **Encrypted DNS built in.** False answers that filters give to name lookups no longer reach you.
+- **Brings apps along, not only browsers.** The Discord app, Roblox and other programs that ignore the usual proxy setting get dedicated modes, and Advanced mode works on the packets themselves for networks that filter more deeply.
+- **Leaves nothing behind.** Everything it changes is put back when you stop it, quit, log out, or even if it crashes.
+- **Light.** It runs quietly in the background with a small footprint and updates itself.
+
+## Quick start
+
+1. Download it: [Windows](https://shroudly.codeshare.me/dl/windows-x64) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
+2. Install and open it.
+3. Press **Start protection**.
+
+That is all. Details for your system are in the guide for your language.
+
+## Open, transparent, safe
+
+- **Open source** under the MIT license: every line is public at <https://github.com/umutxyp/Shroudly>.
+- **Built in the open:** every release is built from that source by GitHub Actions, and every package is installed and started on its own system before it is published.
+- **Official sources only:** Shroudly is published on the [Releases page](https://github.com/umutxyp/Shroudly/releases) and at <https://shroudly.codeshare.me>, nowhere else. Nobody from the project will ever ask you for a password, a token, or to run a file they send you.
+- **Security problems** can be reported privately: <https://github.com/umutxyp/Shroudly/security/advisories/new>.
+- **Code signing** of the Windows installers is being set up through SignPath Foundation; see the [code signing policy](https://github.com/umutxyp/Shroudly#code-signing-policy).
+
+## Codeshare and the developer
+
+Shroudly is a **[Codeshare](https://codeshare.me)** product (Codeshare Technology Ltd). Codeshare builds software for online communities, from Discord bots and community platforms to AI tools and desktop apps, and keeps the core of it free for the people who need it.
+
+Shroudly is developed by **[Umut Bayraktar](https://github.com/umutxyp)**, a full-stack developer and AI systems researcher who builds products for large online communities. Its engine, `shroudly-core`, is written from scratch in C; its techniques draw on the public research behind GoodbyeDPI and zapret, reimplemented independently, and it recognises censors' block pages from [OONI](https://ooni.org/)'s open data.
+
+- Project page: <https://codeshare.me/projects/shroudly>
+- Source code and releases: <https://github.com/umutxyp/Shroudly>
+- Questions and problems: <https://github.com/umutxyp/Shroudly/issues>
+
+*Shroudly — Unseen. Unstoppable.*

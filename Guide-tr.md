@@ -1,0 +1,120 @@
+# Shroudly: kullanım rehberi
+
+**Shroudly**, internet sansürüyle engellenen siteleri ve uygulamaları açan, Windows, macOS ve Linux için ücretsiz ve açık kaynaklı bir masaüstü uygulamasıdır. Bir VPN değildir: arada bir sunucu yoktur, hesap açmak ya da bir şey ayarlamak gerekmez. Kapattığında bilgisayarın tam bıraktığın gibi kalır.
+
+## Shroudly ne yapar
+
+İnternet filtrelerinin çoğu neyi engelleyeceğine her bağlantının ilk paketine bakarak karar verir. Bu paket, açtığın sitenin adını taşır (TLS "SNI" ya da HTTP "Host"). Shroudly kendi bilgisayarında küçük bir proxy çalıştırır ve bu ilk paketi filtrenin okuyamayacağı bir biçimde gönderir; gerçek site ise onu değişmeden alır. Pek çok filtre ayrıca alan adı sorgularına (DNS) sahte adreslerle cevap verir; Shroudly adları şifreli DNS ile sorgular, böylece bu sahte cevaplar sana ulaşmaz.
+
+- **Trafiğin yine doğrudan gerçek siteye gider.** Hiçbir şey başkasının sunucusundan geçmez, hızın değişmez.
+- **Neyin işe yaradığını kendisi bulur.** Engelli her site için tekniklerini sırayla dener, işe yarayanı kullanır ve hatırlar.
+- **Engelli olmayan bağlantılara dokunmadan geçirir.**
+- **Kalıcı hiçbir değişiklik yapmaz.** Koruma açıkken Shroudly sistem proxy'sini kendine yönlendirir; durdurduğunda, kapattığında, oturumu kapattığında, hatta çökse bile önceki ayar geri gelir.
+
+## Neleri yapamaz
+
+- **IP adresini gizlemez.** Shroudly bir VPN değildir. Kendi kuralları ya da yaptırımlar yüzünden ülkendeki kullanıcıları kendisi reddeden bir servis seni yine reddeder. Bir site seni kendisi geri çevirdiğinde Shroudly bunu söyler, boşuna denemeye devam etmezsin.
+- **Doğrudan adresi engellenmiş bir siteye ulaşamaz.** Ağ, sitenin adını değil IP adresinin kendisini engelliyorsa, yalnızca bir VPN ya da benzeri bir tünel geçer.
+
+## İndirme ve kurulum
+
+Bu bağlantılar her zaman en yeni sürümü indirir:
+
+| Sistem | Intel / AMD (x64) | ARM |
+|----|----|----|
+| **Windows 10 ve üstü** | [Kurulum (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Kurulum (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **macOS 12 ve üstü** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
+| **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Her Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+
+- **Windows:** kurulum dosyasını çalıştır. Windows uygulamanın bilinmeyen bir yayıncıdan geldiği uyarısını verirse **Ek bilgi → Yine de çalıştır**'ı seç.
+- **macOS:** `.dmg` dosyasını aç ve Shroudly'yi Uygulamalar klasörüne sürükle. macOS açmazsa bir kez dene, sonra **Sistem Ayarları → Gizlilik ve Güvenlik**'e gidip **Yine de Aç**'ı seç.
+- **Debian / Ubuntu:** `sudo apt install ./Shroudly-*-Linux-amd64.deb`
+- **Arch:** `sudo pacman -U Shroudly-*-Linux-x64.pacman`
+- **Fedora / RHEL:** `sudo dnf install ./Shroudly-*-Linux-x86_64.rpm`
+- **openSUSE:** `sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
+- **AppImage:** `chmod +x Shroudly-*.AppImage`, sonra çalıştır.
+
+Linux için glibc 2.28 ve üstü gerekir (Debian 10, Ubuntu 18.04, Fedora 29 ve sonrası). Gelişmiş mod dışında yönetici izni gerekmez.
+
+**Güncellemeler kendiliğinden kurulur.** Shroudly açılışta ve yarım saatte bir yeni sürüm olup olmadığına bakar, arka planda indirir ve bir sonraki yeniden başlatmada kurar. Shroudly üzerinden bir oyun ya da Discord görüşmesi sürüyorsa, onlar kapanana kadar bekler.
+
+## İlk açılış
+
+1. Shroudly'yi aç ve **Korumayı başlat**'a bas.
+2. Engelli olan siteyi aç. İlk seferde Shroudly'nin ağının istediği tekniği bulması bir an sürebilir; sonrasında site hemen açılır.
+3. Durdurmak için **Korumayı durdur**'a bas. Her şey eski haline döner.
+
+Pencereyi kapattığında Shroudly arka planda çalışmaya devam eder; simgesi bildirim alanında (macOS'ta menü çubuğunda) durur. Korumayı açık bırakıp bırakmadığını hatırlar; bilgisayar yeniden başladığında aynı şekilde geri gelir. **Oturum açılınca başlat** onu bilgisayarınla birlikte başlatır.
+
+## Ayarlar
+
+- **Dil:** uygulama sistem dilini kullanır, buradan değiştirilebilir.
+- **Otomatik mod:** engelli her site için işe yarayan tekniği kendisi bulur. Açık bırak. **Atlatma stratejisi** ilk denenecek tekniktir; değiştirmen nadiren gerekir.
+- **DNS zehirlenme koruması:** adları şifreli DNS ile sorgular; ağının verdiği sahte cevaplar sana ulaşmaz. Açık bırak.
+- **Yönlendirme:** **Tüm siteler (önerilen)** her siteyi Shroudly'den geçirir, böylece engelli bir site önceden adını yazmana gerek kalmadan açılır; engelli olmayan sitelere dokunulmaz. **Yalnızca listedeki siteler** yalnızca bir listedeki siteleri Shroudly'den geçirir; liste kendiliğinden güncel tutulur, istersen kendi listeni yazabilirsin.
+- **Discord uygulaması** (Windows, macOS): Discord uygulaması açılmadan önce güncelleme olup olmadığına bakar ve bu kontrol sistem proxy'sini yok sayar; bu yüzden filtreli bir ağda Discord "Güncellemeler denetleniyor"da kalabilir. Bu ayar, Discord'un ayar dosyasına tek bir satır ekleyerek onu Shroudly'den geçirir; kapatınca satır silinir. Açtıktan sonra Discord'u yeniden başlat.
+- **Oyunlar ve uygulamalar (Roblox)** (Windows, macOS): bazı programlar sistem proxy'sini yok sayar ama `HTTPS_PROXY` ayarına uyar; Roblox ve kurulum programı bunlardan. Bu ayar onları Shroudly'den geçirir. Zaten açık olan programların yeniden başlatılması gerekir. **Roblox'u aç** Roblox'u Shroudly üzerinden başlatır; Windows'ta **Roblox'u kur**, Roblox'un kendi kurulum programını Shroudly üzerinden indirir, Roblox tarafından imzalandığını kontrol eder ve çalıştırır.
+- **Gelişmiş mod** (Windows x64, Linux): bağlantıların yalnızca başına değil tamamına bakan ağlar için. Doğrudan paketler üzerinde çalışır, bu yüzden hiçbir proxy ayarına uymayan programlara da ulaşır. Açarken yönetici izni ister; kapattığında ya da çıktığında yaptığı her şeyi geri alır.
+- **Site testi:** bir sitenin adresini yaz; Shroudly bütün teknikleri dener ve onu neyin engellediğini, hangi tekniğin işe yaradığını ya da sitenin seni kendisinin reddettiğini söyler.
+- **Güncellemeleri otomatik kur**, **Bildirimleri göster**, **Canlı sayıma beni de kat** (çalışan kopyaların anonim sayımı; Gizlilik bölümüne bak), **Sistem tepsisine küçült** ve **Bildirim alanında simge göster**: simge gizliyken pencereyi açmak için Shroudly'yi yeniden başlat.
+- **Shroudly'den çık:** korumayı durdurur ve bütün ayarları geri koyar.
+
+## Bir şey açılmıyorsa
+
+Sırayla dene; sorunların çoğu bunlardan birinde çözülür.
+
+1. **Güncelle.** **Hakkında** sayfasındaki sürümü en son sürümle karşılaştır.
+2. **Aynı anda tek araç kullan.** Başka atlatma araçları ve VPN'ler (GoodbyeDPI, zapret, SplitWire, WARP, VPN uygulamaları) aynı bağlantıları ya da sistem proxy'sini değiştirir. Shroudly birini gördüğünde **Kayıtlar**'a yazar. Diğerlerini kapat, sonra **Korumayı başlat**'a yeniden bas.
+3. **Korumayı açık bırak.** Her durdurup başlatma, bağlı uygulamaların bağlantısını koparır.
+4. **Discord uygulaması "Güncellemeler denetleniyor"da kalıyor:** **Discord uygulaması** ayarını aç, sonra Discord'u yeniden başlat.
+5. **Bir oyun ya da program bağlanamıyor:** **Oyunlar ve uygulamalar (Roblox)** ayarını aç ve programı yeniden başlat.
+6. **Bir program hiçbir proxy ayarına uymuyor:** **Gelişmiş mod**'u aç (Windows x64, Linux). Programın adları DNS'te de engelliyse, sisteminin DNS'ini şifreli bir DNS'e çevir; örneğin `1.1.1.1`, HTTPS üzerinden DNS açık.
+7. **Hâlâ olmuyorsa:** **Site testi**'ni kullan. Verdiği cevap sorunun ne olduğunu söyler.
+
+## Mesajlar ne demek
+
+| Mesaj | Anlamı |
+|----|----|
+| *burada engelli, … ile açıldı* | Site ağında engelli ve Shroudly onu açan tekniği buldu. Yapacak bir şey yok. |
+| *hiçbir yöntemle açılmadı* | Bütün teknikler reddedildi. Bu kadar derinden filtreleyen ağlarda **Gelişmiş mod** genelde işe yarar. |
+| *bağlanıyor, sonra ağ bağlantıyı kesiyor* | Ağ bağlantının başlamasına izin verip sonra kesiyor. **Gelişmiş mod** yardımcı olabilir. Sitenin adresi engelliyse yalnızca VPN geçer. |
+| *cevap vermiyor ama sitenin geri kalanı Shroudly üzerinden çalışıyor* | Çalışan bir sitenin bir adresi (bir API, bir izleyici) cevap vermiyor. Engel değil, yapacak bir şey yok. |
+| *bağlantıyı sunucunun kendisi reddetti* | Bağlantıyı ağ değil, sitenin kendisi reddetti. Engel değil. |
+| *Ayrıca çalışıyor: …* | Aynı anda başka bir atlatma aracı ya da VPN çalışıyor. Birini kapat. |
+| *Başka bir program sistem proxy'sini değiştirdi* | Bir VPN ya da başka bir araç sistem proxy'sini devraldı. Onu kapat ya da Shroudly'yi yeniden ayarlayan düğmeye bas. |
+| *Şifreli DNS bu ağda engelleniyor* | Shroudly kendiliğinden başka yollar denemeye devam eder; biri geçene kadar bazı siteler yavaş açılabilir. |
+
+## Gizlilik
+
+Shroudly kişisel veri toplamaz, hesap da yoktur. İletişim kurduğu yerler yalnızca şunlardır:
+
+- **Canlı sayım:** yalnızca **Canlı sayıma beni de kat** açıksa ve yalnızca koruma açıkken; uygulama her açıldığında değişen rastgele bir sayı. Adres ya da başka bir bilgi saklanmaz.
+- **GitHub:** güncellemeler ve engelli siteler listesi için.
+- **Şifreli DNS sunucuları** (Cloudflare, Google, Quad9 gibi): **DNS zehirlenme koruması** açıkken adları sorgulamak için.
+- **Discord'un güncelleme sunucuları:** yalnızca **Discord uygulaması** açıksa; Discord'un kendisinin soracağı şeyin aynısını sorar.
+- **Sitenin kendisi:** **Site testi**'ni kullandığında ya da bir site sürekli kesildiğinde bir kez; sitenin seni kendisinin geri çevirip çevirmediğini görmek için ön sayfasına sıradan bir istek.
+
+Hangi engelli sitenin hangi teknikle açıldığı yalnızca senin bilgisayarında, sınırlı bir süre hatırlanır ve hiçbir yere gönderilmez. Her servisin gizlilik politikasının bağlantılarıyla birlikte tam açıklama [README](https://github.com/umutxyp/Shroudly#privacy)'de.
+
+## Sorun bildirme
+
+1. En yeni sürümde olduğundan ve başka bir atlatma aracının ya da VPN'in çalışmadığından emin ol.
+2. Sorunu oluştur, sonra **Kayıtlar**'ı aç ve oturumun başından sorunun sonrasına kadar her şeyi kopyala.
+3. <https://github.com/umutxyp/Shroudly/issues/new> adresinden bir issue aç. Hangi site ya da programın çalışmadığını, işletim sistemini ve internet sağlayıcını yaz, kayıtları yapıştır. Kayıtlarda açtığın sitelerin adları geçer; paylaşmak istemediklerini sil.
+
+**Güvenlik sorunlarını** (kullanıcılara zarar verebilecek her şeyi) herkese açık bildirme. <https://github.com/umutxyp/Shroudly/security/advisories/new> adresinden gizli olarak bildir.
+
+## Güvenlik ve resmi kaynaklar
+
+Shroudly yalnızca bu projenin [Sürümler sayfasında](https://github.com/umutxyp/Shroudly/releases) ve <https://shroudly.codeshare.me> adresinde yayınlanır. Her sürüm, herkese açık kaynak koddan GitHub Actions ile derlenir ve her paket yayınlanmadan önce kendi sisteminde kurulup çalıştırılarak denenir. Shroudly'yi asla başka bir yerden indirme. Projeden hiç kimse senden şifre, token ya da gönderdiği bir dosyayı çalıştırmanı istemez.
+
+## Hakkında
+
+Shroudly, çevrimiçi topluluklar için yazılım geliştiren ve bunların özünü ücretsiz tutan **[Codeshare](https://codeshare.me)** (Codeshare Technology Ltd) tarafından yapılır. Geliştiricisi **[Umut Bayraktar](https://github.com/umutxyp)**'dır. Kaynak kodu MIT lisansıyla açıktır.
+
+Motoru `shroudly-core`, C dilinde sıfırdan yazılmıştır. Teknikleri GoodbyeDPI ve zapret'in arkasındaki açık araştırmalardan yararlanır ve bağımsız olarak yeniden yazılmıştır; sansür kurumlarının engelleme sayfalarını [OONI](https://ooni.org/)'nin açık verileriyle tanır. Proje sayfası: <https://codeshare.me/projects/shroudly>.
+
+*Shroudly — Görünmez. Durdurulamaz.*

@@ -1,17 +1,6 @@
-**Shroudly**
+**[Shroudly](Home)**
 
-- [[Home]]
+- [English](Guide-en)
+- [Türkçe](Guide-tr)
 
-**English**
-- [[Installation]]
-- [[Troubleshooting]]
-- [[FAQ]]
-- [[Reporting a Problem|Reporting-a-Problem]]
-
-**Türkçe**
-- [[Kurulum]]
-- [[Sorun Giderme|Sorun-Giderme]]
-- [[SSS]]
-- [[Sorun Bildirme|Sorun-Bildirme]]
-
-[Releases](https://github.com/umutxyp/Shroudly/releases/latest) · [README](https://github.com/umutxyp/Shroudly#readme)
+[Download](https://github.com/umutxyp/Shroudly/releases/latest) · [Source](https://github.com/umutxyp/Shroudly) · [Codeshare](https://codeshare.me)
