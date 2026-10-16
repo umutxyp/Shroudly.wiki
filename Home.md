@@ -8,7 +8,8 @@ Shroudly is a free, open-source desktop app for **Windows, macOS and Linux** tha
 
 | | | | |
 |---|---|---|---|
-| [English](Guide-en) | [Türkçe](Guide-tr) |  |  |
+| [English](Guide-en) | [Türkçe](Guide-tr) | [Deutsch](Guide-de) | [Français](Guide-fr) |
+| [Español](Guide-es) |  |  |  |
 
 Each guide covers installing, the first start, every setting, what to do when something does not open, what the app's messages mean, privacy, and how to report a problem. The app itself is available in 31 languages.
 
