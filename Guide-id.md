@@ -9,7 +9,7 @@ Sebagian besar filter internet menentukan apa yang diblokir dengan membaca paket
 - **Lalu lintas Anda tetap langsung menuju situs aslinya.** Tidak ada yang melewati server milik orang lain, jadi kecepatannya tetap sama.
 - **Shroudly menemukan sendiri cara yang berhasil.** Untuk setiap situs yang diblokir, Shroudly mencoba tekniknya satu per satu, memakai yang berhasil, dan mengingatnya.
 - **Koneksi yang tidak diblokir diteruskan tanpa diubah sedikit pun.**
-- **Tidak ada yang diubah secara permanen.** Selama perlindungan aktif, Shroudly mengarahkan proxy sistem ke dirinya sendiri; saat Anda menghentikannya, keluar dari aplikasi, keluar dari akun komputer, atau bahkan jika Shroudly mogok, pengaturan sebelumnya dikembalikan.
+- **Tidak ada yang diubah secara permanen.** Selama perlindungan aktif, Shroudly mengarahkan proxy sistem ke dirinya sendiri; saat Anda menghentikannya, keluar dari aplikasi, log out, atau bahkan jika Shroudly mogok, pengaturan sebelumnya dikembalikan.
 
 ## Apa yang tidak bisa dilakukan
 
@@ -55,7 +55,7 @@ Shroudly tetap berjalan di latar belakang saat Anda menutup jendelanya, dengan i
 - **Mode otomatis:** menemukan sendiri teknik yang berhasil untuk setiap situs yang diblokir. Biarkan aktif. **Strategi penembusan** adalah teknik yang dicoba pertama kali; Anda jarang perlu mengubahnya.
 - **Antiperacunan DNS:** mencari nama domain melalui DNS terenkripsi, sehingga jawaban palsu dari jaringan Anda tidak sampai ke Anda. Biarkan aktif.
 - **Perutean:** **Semua situs (disarankan)** mengirim setiap situs lewat Shroudly, sehingga situs yang diblokir bisa langsung dibuka tanpa perlu Anda sebutkan terlebih dulu; situs yang tidak diblokir diteruskan tanpa diubah. **Hanya situs dalam daftar** hanya mengirim situs yang ada di daftar lewat Shroudly; daftar itu diperbarui secara otomatis, dan Anda juga bisa menulis daftar sendiri.
-- **Aplikasi Discord** (Windows, macOS): aplikasi Discord memeriksa pembaruan sebelum terbuka, dan pemeriksaan itu mengabaikan proxy sistem, sehingga di jaringan yang difilter Discord bisa tertahan di "Memeriksa pembaruan". Pengaturan ini membuat Discord lewat Shroudly dengan menambahkan satu baris ke file pengaturan Discord; menonaktifkannya akan menghapus baris itu. Mulai ulang Discord setelah mengaktifkannya.
+- **Aplikasi Discord** (Windows, macOS): aplikasi Discord memeriksa pembaruan sebelum terbuka, dan pemeriksaan itu mengabaikan proxy sistem, sehingga di jaringan yang difilter Discord bisa tertahan di "Memeriksa pembaruan". Pengaturan ini membuat Discord terhubung lewat Shroudly dengan menambahkan satu baris ke file pengaturan Discord; menonaktifkannya akan menghapus baris itu. Mulai ulang Discord setelah mengaktifkannya.
 - **Game dan aplikasi (Roblox)** (Windows, macOS): beberapa program mengabaikan proxy sistem tetapi mengikuti pengaturan `HTTPS_PROXY`, termasuk Roblox dan penginstalnya. Pengaturan ini mengirim program-program itu lewat Shroudly. Program yang sudah terbuka harus dimulai ulang. **Buka Roblox** menjalankan Roblox lewat Shroudly; di Windows, **Instal Roblox** mengunduh penginstal milik Roblox sendiri lewat Shroudly, memeriksa bahwa penginstal itu ditandatangani oleh Roblox, lalu menjalankannya.
 - **Mode Lanjutan** (Windows x64, Linux): untuk jaringan yang mengawasi seluruh koneksi, bukan hanya cara koneksi dimulai. Mode ini bekerja langsung pada paket-paketnya, sehingga juga menjangkau program yang mengabaikan semua pengaturan proxy. Mode ini meminta izin administrator saat Anda mengaktifkannya, dan membatalkan semua perubahannya saat Anda menonaktifkannya atau keluar dari aplikasi.
 - **Uji situs:** masukkan alamat situs; Shroudly mencoba setiap teknik pada situs itu lalu memberi tahu Anda apa yang memblokirnya, teknik mana yang berhasil, atau bahwa situs itu sendiri yang menolak Anda.
@@ -94,10 +94,10 @@ Shroudly tidak mengumpulkan data pribadi dan tidak memakai akun. Satu-satunya ya
 - **Penghitung langsung**, hanya jika **Hitung saya dalam total langsung** aktif dan hanya selama perlindungan aktif: sebuah angka acak yang berubah setiap kali aplikasi dijalankan. Tidak ada alamat atau detail lain yang disimpan.
 - **GitHub**, untuk pembaruan dan untuk daftar situs yang diblokir.
 - **Server DNS terenkripsi** (seperti Cloudflare, Google, dan Quad9) untuk mencari nama domain, selama **Antiperacunan DNS** aktif.
-- **Server pembaruan Discord**, hanya jika **Aplikasi Discord** aktif, dengan pertanyaan yang persis sama dengan yang akan diajukan Discord sendiri.
+- **Server pembaruan Discord**, hanya jika **Aplikasi Discord** aktif, dengan permintaan yang persis sama dengan yang akan dikirim Discord sendiri.
 - **Situs itu sendiri**, satu kali, saat Anda menggunakan **Uji situs** atau saat sebuah situs terus-menerus diputus: satu permintaan biasa ke halaman depannya, untuk melihat apakah situs itu sendiri yang menolak Anda.
 
-Teknik mana yang membuka situs terblokir yang mana hanya diingat di komputer Anda, untuk waktu yang terbatas, dan tidak pernah dikirim ke mana pun. Penjelasan lengkapnya, beserta tautan ke kebijakan privasi setiap layanan, ada di [README](https://github.com/umutxyp/Shroudly#privacy).
+Teknik yang berhasil membuka tiap situs terblokir hanya diingat di komputer Anda, untuk waktu yang terbatas, dan tidak pernah dikirim ke mana pun. Penjelasan lengkapnya, beserta tautan ke kebijakan privasi setiap layanan, ada di [README](https://github.com/umutxyp/Shroudly#privacy).
 
 ## Melaporkan masalah
 

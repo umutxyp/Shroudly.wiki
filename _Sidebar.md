@@ -8,8 +8,13 @@
 - [Português](Guide-pt)
 - [Русский](Guide-ru)
 - [Українська](Guide-uk)
+- [Беларуская](Guide-be)
+- [हिन्दी](Guide-hi)
+- [বাংলা](Guide-bn)
 - [中文](Guide-zh)
 - [日本語](Guide-ja)
 - [Bahasa Indonesia](Guide-id)
+- [Bahasa Melayu](Guide-ms)
+- [Tiếng Việt](Guide-vi)
 
 [Download](https://github.com/umutxyp/Shroudly/releases/latest) · [Source](https://github.com/umutxyp/Shroudly) · [Codeshare](https://codeshare.me)
