@@ -1,0 +1,120 @@
+# Shroudly: ulanyjy gollanmasy
+
+**Shroudly** — internet senzurasy sebäpli petiklenen saýtlary we programmalary açýan, Windows, macOS we Linux üçin mugt we açyk çeşmeli kompýuter programmasy. Ol VPN däl: arada hiç hili serwer ýok, hasap açmak hem, bir zady sazlamak hem gerek däl. Ony ýapanyňyzda kompýuteriňiz edil öňki ýagdaýynda galýar.
+
+## Shroudly näme edýär
+
+Internet süzgüçleriniň köpüsi nämäni petiklemelidigini her birikmäniň ilkinji paketini okap kesgitleýär. Bu paketde siziň açýan saýtyňyzyň ady bolýar (TLS "SNI" ýa-da HTTP "Host"). Shroudly siziň öz kompýuteriňizde kiçi proksi işledýär we şol ilkinji paketi süzgüjiň okap bilmejek görnüşinde iberýär, hakyky saýt bolsa ony üýtgewsiz alýar. Köp süzgüçler mundan başga-da at soraglaryna (DNS) ýalan salgylar bilen jogap berýär; Shroudly atlary şifrlenen DNS arkaly soraýar, şonuň üçin şol ýalan jogaplar indi size ýetmeýär.
+
+- **Trafigiňiz öňküsi ýaly göni hakyky saýta gidýär.** Hiç zat başga biriniň serweri arkaly geçmeýär, şonuň üçin tizlik üýtgemeýär.
+- **Näme işleýändigini özi tapýar.** Petiklenen her saýt üçin Shroudly usullaryny birin-birin synap görýär, işleýänini ulanýar we ony ýatda saklaýar.
+- **Petiklenmedik birikmeler hiç üýtgedilmän geçirilýär.**
+- **Hiç zady hemişelik üýtgetmeýär.** Gorag açyk wagty Shroudly ulgam proksisini özüne gönükdirýär; ony togtadanyňyzda, programmadan çykanyňyzda, ulgamdan çykanyňyzda, hatda Shroudly duýdansyz ýapylsa-da, öňki sazlama yzyna gaýtarylýar.
+
+## Näme edip bilmeýär
+
+- **IP salgyňyzy gizlemeýär.** Shroudly VPN däl. Siziň ýurduňyzdaky ulanyjylary özi (öz düzgünleri ýa-da sanksiýalar sebäpli) kabul etmeýän hyzmat sizi hem barybir kabul etmeýär. Saýt sizi özi ret edende Shroudly muny size aýdýar, şeýlelikde siz biderek synanyşmagy dowam etdirmeýärsiňiz.
+- **Doly petiklenen salga ýetip bilmeýär.** Eger tor saýtyň adyny däl-de, IP salgysynyň özüni petikleýän bolsa, diňe VPN ýa-da şoňa meňzeş tunel geçip bilýär.
+
+## Ýükläp almak we gurnamak
+
+Bu salgylanmalar elmydama iň täze wersiýany ýükleýär:
+
+| Ulgam | Intel / AMD (x64) | ARM |
+|----|----|----|
+| **Windows 10 ýa-da täzesi** | [Gurnama faýly (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Gurnama faýly (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **macOS 12 ýa-da täzesi** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
+| **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Islendik Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+
+- **Windows:** gurnama faýlyny işlediň. Eger Windows programmanyň näbelli neşir edijiden gelendigi barada duýduryş berse, yzly-yzyna **Goşmaça maglumat (More info) → Barybir işlet (Run anyway)** düwmelerine basyň.
+- **macOS:** `.dmg` faýlyny açyň we Shroudly-ni Applications bukjasyna süýşüriň. Eger macOS ony açmasa, bir gezek açyp görüň, soňra **Ulgam sazlamalary (System Settings) → Gizlinlik we howpsuzlyk (Privacy & Security)** bölümine geçiň we **Barybir aç (Open Anyway)** düwmesine basyň.
+- **Debian / Ubuntu:** `sudo apt install ./Shroudly-*-Linux-amd64.deb`
+- **Arch:** `sudo pacman -U Shroudly-*-Linux-x64.pacman`
+- **Fedora / RHEL:** `sudo dnf install ./Shroudly-*-Linux-x86_64.rpm`
+- **openSUSE:** `sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
+- **AppImage:** `chmod +x Shroudly-*.AppImage`, soňra faýly işlediň.
+
+Linux üçin glibc 2.28 ýa-da ondan täzesi gerek (Debian 10, Ubuntu 18.04, Fedora 29 ýa-da ondan soňkylar). Administrator hukuklary diňe Giňişleýin tertip üçin gerek.
+
+**Täzelenmeler özbaşdak gurnalýar.** Shroudly açylanda we her ýarym sagatdan täze wersiýanyň bardygyny barlaýar, ony fonda ýükläp alýar we indiki gezek täzeden açylanda gurnaýar. Eger Shroudly arkaly oýun ýa-da Discord jaňy dowam edýän bolsa, olar ýapylýança garaşýar.
+
+## Ilkinji gezek işletmek
+
+1. Shroudly-ni açyň we **Goragy işlediň** düwmesine basyň.
+2. Petiklenen saýty açyň. Ilkinji gezek Shroudly toruňyza gerek bolan usuly tapýança birneme wagt geçip biler; şondan soň saýt derrew açylýar.
+3. Togtatmak üçin **Goragy togtadyň** düwmesine basyň. Hemme zat öňki ýagdaýyna gaýdyp gelýär.
+
+Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany bolsa habarnama meýdançasynda (macOS-da menýu setirinde) durýar. Goragy açyk goýandygyňyzy ýa-da goýmandygyňyzy ýatda saklaýar, şonuň üçin täzeden açylandan soň hem şol ýagdaýda gaýdyp gelýär. **Ulgama girende işletmek** ony kompýuteriňiz bilen bilelikde işledýär.
+
+## Sazlamalar
+
+- **Dil:** programma ulgamyňyzyň dilini ulanýar, ony şu ýerde üýtgedip bolýar.
+- **Awtomatik tertip:** petiklenen her saýt üçin işleýän usuly özi tapýar. Açyk goýuň. **Aýlanyp geçiş strategiýasy** ilki synalýan usuldyr; ony üýtgetmek seýrek gerek bolýar.
+- **DNS zäherlenmesine garşy gorag:** atlary şifrlenen DNS arkaly soraýar, şonuň üçin toruňyzyň berýän ýalan jogaplary size ýetmeýär. Açyk goýuň.
+- **Ugrukdyrma:** **Ähli saýtlar (maslahat berilýär)** her saýty Shroudly arkaly geçirýär, şonuň üçin petiklenen saýt onuň adyny öňünden ýazmasaňyz-da işleýär; petiklenmedik saýtlar üýtgedilmän geçirilýär. **Diňe sanawdaky saýtlar** diňe sanawdaky saýtlary Shroudly arkaly geçirýär; sanaw awtomatik täzelenip durýar, öz sanawyňyzy hem ýazyp bilersiňiz.
+- **Discord programmasy** (Windows, macOS): Discord programmasy açylmazdan öň täzelenmeleri barlaýar we bu barlag ulgam proksisini hasaba almaýar, şonuň üçin süzgüçli torda Discord "Checking for updates" (täzelenmeler barlanýar) ýagdaýynda galyp biler. Bu sazlama Discord-yň sazlamalar faýlyna bir setir goşup, ony Shroudly arkaly geçirýär; sazlama öçürilende şol setir aýrylýar. Sazlamany açandan soň Discord-y täzeden işlediň.
+- **Oýunlar we programmalar (Roblox)** (Windows, macOS): käbir programmalar ulgam proksisini hasaba almaýar, emma `HTTPS_PROXY` sazlamasyna eýerýär; Roblox we onuň gurnaýjysy hem şolaryň hatarynda. Bu sazlama olary Shroudly arkaly geçirýär. Öň açyk duran programmalary täzeden işletmeli. **Roblox-y açyň** düwmesi Roblox-y Shroudly arkaly işledýär; Windows-da **Roblox-y gurnaň** düwmesi Roblox-yň öz gurnaýjysyny Shroudly arkaly ýükläp alýar, onuň Roblox tarapyndan gol çekilendigini barlaýar we ony işledýär.
+- **Giňişleýin tertip** (Windows x64, Linux): birikmeleriň diňe nähili başlanýandygyny däl-de, olary başdan-aýak yzarlaýan torlar üçin. Ol gönüden-göni paketleriň özi bilen işleýär, şonuň üçin hiç bir proksi sazlamasyna eýermeýän programmalara hem täsir edýär. Açylanda administrator rugsadyny soraýar, öçürilende ýa-da programmadan çykylanda eden zatlarynyň hemmesini yzyna gaýtarýar.
+- **Saýt barlagy:** saýtyň salgysyny giriziň; Shroudly onda ähli usullary synap görýär we saýty näme petikleýändigini, haýsy usulyň işleýändigini ýa-da saýtyň sizi özüniň ret edýändigini aýdýar.
+- **Täzelenmeleri awtomatik gurnamak**, **Bildirişleri görkezmek**, **Meni onlaýn sana goşmak** (işläp duran nusgalaryň anonim sanagy; Gizlinlik bölümine serediň), **Bildiriş meýdançasyna kiçeltmek** we **Habarnama meýdançasynda nyşany görkez**: nyşan gizlenen bolsa, penjiräni açmak üçin Shroudly-ni gaýtadan işlediň.
+- **Shroudly-den çykyň:** goragy togtadýar we ähli sazlamalary öňki ýagdaýyna gaýtarýar.
+
+## Bir zat açylmasa
+
+Şulary yzygiderlikde barlaň; meseleleriň köpüsi olaryň birinde çözülýär.
+
+1. **Täzeläň.** **Maglumat** sahypasyndaky wersiýany iň soňky çykan wersiýa bilen deňeşdiriň.
+2. **Bir wagtda diňe bir gural ulanyň.** Beýleki aýlanyp geçiş gurallary we VPN-ler (GoodbyeDPI, zapret, SplitWire, WARP, VPN programmalary) şol bir birikmeleri ýa-da ulgam proksisini üýtgedýär. Shroudly olaryň birini görse, bu barada **Ýazgylar** bölümine ýazýar. Beýlekilerini ýapyň, soňra **Goragy işlediň** düwmesine ýene basyň.
+3. **Goragy açyk goýuň.** Her gezek togtadyp-işletmek birikdirilen programmalaryň işini bölýär.
+4. **Discord programmasy "Checking for updates" ýagdaýynda saklanyp galýar:** **Discord programmasy** sazlamasyny açyň, soňra Discord-y täzeden işlediň.
+5. **Oýun ýa-da programma birigip bilmeýär:** **Oýunlar we programmalar (Roblox)** sazlamasyny açyň we programmany täzeden işlediň.
+6. **Programma hiç bir proksi sazlamasyna eýermeýär:** **Giňişleýin tertip** sazlamasyny açyň (Windows x64, Linux). Eger programmanyň atlary DNS-de hem petikli bolsa, ulgamyňyzyň DNS-ini şifrlenen DNS bilen çalşyň, mysal üçin, HTTPS arkaly DNS açyk bolan `1.1.1.1`.
+7. **Henizem netije bolmasa:** **Saýt barlagy** funksiýasyny ulanyň. Onuň jogaby meseläniň nämedigini aýdýar.
+
+## Habarlar näme aňladýar
+
+| Habar | Manysy |
+|----|----|
+| *bu ýerde petikli, … bilen açyldy* | Saýt siziň toruňyzda petikli we Shroudly ony açýan usuly tapdy. Hiç zat etmek gerek däl. |
+| *hiç bir usul bilen açylmady* | Ähli usullar ret edildi. Şeýle çuňňur süzýän torlarda adatça **Giňişleýin tertip** kömek edýär. |
+| *birikýär, soňra tor ony kesýär* | Tor birikmäniň başlanmagyna rugsat berýär, soňra ony kesýär. **Giňişleýin tertip** kömek edip biler. Eger saýtyň salgysynyň özi petikli bolsa, diňe VPN geçip bilýär. |
+| *jogap bermeýär, saýtyň galan bölegi bolsa Shroudly arkaly işleýär* | Galan ýerleri işleýän saýtyň bir salgysy (API, yzarlaýjy) jogap bermeýär. Bu petikleme däl; hiç zat etmek gerek däl. |
+| *birikmäni serweriň özi ret etdi* | Birikmäni tor däl-de, saýtyň özi ret etdi. Bu petikleme däl. |
+| *Şeýle hem işleýär: …* | Şol bir wagtda başga bir aýlanyp geçiş guraly ýa-da VPN işleýär. Olaryň birini ýapyň. |
+| *Başga bir programma ulgam proksisini üýtgetdi* | VPN ýa-da başga bir gural ulgam proksisini eýeledi. Ony ýapyň ýa-da Shroudly-ni gaýtadan ulgam proksisi edip belleýän düwmä basyň. |
+| *Bu torda şifrlenen DNS petikli* | Shroudly özbaşdak başga ýollary synamagy dowam etdirýär; olaryň biri geçýänçä käbir saýtlar haýal açylyp biler. |
+
+## Gizlinlik
+
+Shroudly şahsy maglumatlary ýygnamaýar we onda hasap ýok. Onuň baglanyşýan ýerleri diňe şulardyr:
+
+- **Onlaýn san**, diňe **Meni onlaýn sana goşmak** açyk bolsa we diňe gorag açyk wagty: programma her gezek açylanda üýtgeýän tötänleýin san. Hiç hili salgy ýa-da başga maglumat saklanmaýar.
+- **GitHub**, täzelenmeler we petiklenen saýtlaryň sanawy üçin.
+- **Şifrlenen DNS serwerleri** (meselem, Cloudflare, Google we Quad9), **DNS zäherlenmesine garşy gorag** açyk wagty atlary soramak üçin.
+- **Discord-yň täzelenme serwerleri**, diňe **Discord programmasy** açyk bolsa; Discord-yň özüniň soraýan zadynyň edil özüni soraýar.
+- **Saýtyň özi**, **Saýt barlagy** ulanylanda ýa-da saýt yzygiderli kesilende bir gezek: saýtyň sizi özüniň yzyna gaýtarýandygyny ýa-da gaýtarmaýandygyny bilmek üçin onuň baş sahypasyna bir adaty haýyş.
+
+Haýsy petiklenen saýtyň haýsy usul bilen açylandygy diňe siziň kompýuteriňizde, belli bir wagtlyk ýatda saklanýar we hiç ýere iberilmeýär. Her hyzmatyň gizlinlik syýasatyna salgylanmalar bilen doly düşündiriş [README](https://github.com/umutxyp/Shroudly#privacy) faýlynda berlendir.
+
+## Mesele barada habar bermek
+
+1. Iň täze wersiýany ulanýandygyňyza we başga hiç bir aýlanyp geçiş guralynyň ýa-da VPN-iň işlemeýändigine göz ýetiriň.
+2. Meseläni gaýtadan dörediň, soňra **Ýazgylar** bölümini açyň we sessiýanyň başyndan başlap mesele ýüze çykandan soňky pursada çenli ähli zady göçüriň.
+3. <https://github.com/umutxyp/Shroudly/issues/new> salgysynda täze issue açyň. Haýsy saýtyň ýa-da programmanyň işlemeýändigini, operasiýa ulgamyňyzy we internet üpjünçiňizi ýazyň we ýazgylary goýuň. Ýazgylarda açan saýtlaryňyzyň atlary bolýar; paýlaşmak islemeýänleriňizi pozuň.
+
+**Howpsuzlyk meseleleri** (ulanyjylara zyýan ýetirip biljek islendik zat) barada açyk habar berilmeli däl. Olar barada <https://github.com/umutxyp/Shroudly/security/advisories/new> salgysynda gizlin habar beriň.
+
+## Howpsuzlyk we resmi çeşmeler
+
+Shroudly diňe şu taslamanyň [Wersiýalar sahypasynda](https://github.com/umutxyp/Shroudly/releases) we <https://shroudly.codeshare.me> salgysynda neşir edilýär. Her wersiýa açyk çeşme kodundan GitHub Actions arkaly ýygnalýar we her paket neşir edilmezden öň öz ulgamynda gurnalyp, işledilip görülýär. Shroudly-ni hiç haçan başga ýerden ýükläp almaň. Taslamadan hiç kim sizden hiç haçan parol, token soramaz ýa-da iberen faýlyny işletmegiňizi talap etmez.
+
+## Taslama barada
+
+Shroudly onlaýn jemgyýetler üçin programma üpjünçiligini döredýän we onuň esasy bölegini mugt saklaýan **[Codeshare](https://codeshare.me)** (Codeshare Technology Ltd) tarapyndan döredilýär. Ony **[Umut Bayraktar](https://github.com/umutxyp)** işläp düzýär. Çeşme kody MIT ygtyýarnamasy boýunça elýeterlidir.
+
+Onuň ýadrosy `shroudly-core` C dilinde noldan ýazylan. Usullary GoodbyeDPI we zapret taslamalarynyň esasynda duran açyk barlaglara daýanýar, ýöne garaşsyz ýagdaýda täzeden ýazylan; senzura edaralarynyň petikleme sahypalaryny bolsa [OONI](https://ooni.org/) taslamasynyň açyk maglumatlary esasynda tanaýar. Taslama sahypasy: <https://codeshare.me/projects/shroudly>.
+
+*Shroudly — Görünmez. Saklanmaz.*
