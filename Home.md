@@ -12,10 +12,10 @@ Shroudly is a free, open-source desktop app for **Windows, macOS and Linux** tha
 | [Español](Guide-es) | [Português](Guide-pt) | [Русский](Guide-ru) | [Українська](Guide-uk) |
 | [Беларуская](Guide-be) | [Қазақша](Guide-kk) | [Кыргызча](Guide-ky) | [Тоҷикӣ](Guide-tg) |
 | [Oʻzbekcha](Guide-uz) | [Türkmençe](Guide-tk) | [Azərbaycanca](Guide-az) | [Kurdî](Guide-ku) |
-| [العربية](Guide-ar) | [فارسی](Guide-fa) | [اردو](Guide-ur) | [हिन्दी](Guide-hi) |
-| [বাংলা](Guide-bn) | [မြန်မာ](Guide-my) | [ไทย](Guide-th) | [አማርኛ](Guide-am) |
-| [中文](Guide-zh) | [日本語](Guide-ja) | [Bahasa Indonesia](Guide-id) | [Bahasa Melayu](Guide-ms) |
-| [Tiếng Việt](Guide-vi) |  |  |  |
+| [العربية](Guide-ar) | [فارسی](Guide-fa) | [اردو](Guide-ur) | [پښتو](Guide-ps) |
+| [עברית](Guide-he) | [हिन्दी](Guide-hi) | [বাংলা](Guide-bn) | [မြန်မာ](Guide-my) |
+| [ไทย](Guide-th) | [አማርኛ](Guide-am) | [中文](Guide-zh) | [日本語](Guide-ja) |
+| [Bahasa Indonesia](Guide-id) | [Bahasa Melayu](Guide-ms) | [Tiếng Việt](Guide-vi) |  |
 
 Each guide covers installing, the first start, every setting, what to do when something does not open, what the app's messages mean, privacy, and how to report a problem. The app itself is available in 31 languages.
 

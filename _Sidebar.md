@@ -19,6 +19,8 @@
 - [العربية](Guide-ar)
 - [فارسی](Guide-fa)
 - [اردو](Guide-ur)
+- [پښتو](Guide-ps)
+- [עברית](Guide-he)
 - [हिन्दी](Guide-hi)
 - [বাংলা](Guide-bn)
 - [မြန်မာ](Guide-my)
