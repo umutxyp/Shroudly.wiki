@@ -4,12 +4,12 @@
 
 ## Shroudly nima qiladi
 
-Aksariyat internet filtrlari nimani bloklashni har bir ulanishning birinchi paketini oʻqib hal qiladi. Bu paketda siz ochayotgan saytning nomi boʻladi (TLS "SNI" yoki HTTP "Host"). Shroudly kompyuteringizning oʻzida kichik proksi ishga tushiradi va bu birinchi paketni filtr oʻqiy olmaydigan shaklda yuboradi, haqiqiy sayt esa uni oʻzgarishsiz qabul qiladi. Koʻplab filtrlar nom soʻrovlariga (DNS) ham soxta manzillar bilan javob beradi; Shroudly nomlarni shifrlangan DNS orqali soʻraydi, shuning uchun bu soxta javoblar endi sizga yetib kelmaydi.
+Aksariyat internet filtrlari nimani bloklashni har bir ulanishning birinchi paketini oʻqib hal qiladi. Bu paketda siz ochayotgan saytning nomi boʻladi (TLS "SNI" yoki HTTP "Host"). Shroudly kompyuteringizning oʻzida kichik proksi ishga tushiradi va bu birinchi paketni filtr oʻqiy olmaydigan shaklda yuboradi, haqiqiy sayt esa uni oʻzgarishsiz qabul qiladi. Koʻplab filtrlar nom soʻrovlariga (DNS) ham soxta manzillar bilan javob beradi; Shroudly nom soʻrovlarini shifrlangan DNS orqali yuboradi, shuning uchun bu soxta javoblar endi sizga yetib kelmaydi.
 
 - **Trafigingiz avvalgidek toʻgʻridan-toʻgʻri haqiqiy saytga boradi.** Hech narsa boshqa birovning serveri orqali oʻtmaydi, shuning uchun tezlik oʻzgarmaydi.
 - **Nima ishlashini oʻzi topadi.** Har bir bloklangan sayt uchun Shroudly oʻz usullarini birin-ketin sinab koʻradi, ishlaganini qoʻllaydi va uni eslab qoladi.
 - **Bloklanmagan ulanishlar hech qanday oʻzgarishsiz oʻtkaziladi.**
-- **Hech narsani doimiy oʻzgartirmaydi.** Himoya yoqilganda Shroudly tizim proksisini oʻziga yoʻnaltiradi; uni toʻxtatganingizda, dasturdan chiqqaningizda, tizimdan chiqqaningizda va hatto Shroudly kutilmaganda yopilib qolsa ham, avvalgi sozlama qayta tiklanadi.
+- **Hech narsani doimiy oʻzgartirmaydi.** Himoya yoqilganda Shroudly tizim proksisini oʻziga yoʻnaltiradi; uni toʻxtatganingizda, ilovadan chiqqaningizda, tizimdan chiqqaningizda va hatto Shroudly kutilmaganda yopilib qolsa ham, avvalgi sozlama qayta tiklanadi.
 
 ## Nimalarni qila olmaydi
 
@@ -44,7 +44,7 @@ Linux uchun glibc 2.28 yoki undan yangisi kerak (Debian 10, Ubuntu 18.04, Fedora
 ## Birinchi ishga tushirish
 
 1. Shroudlyni oching va **Himoyani yoqish** tugmasini bosing.
-2. Bloklangan saytni oching. Birinchi safar Shroudlyga tarmogʻingizga kerakli usulni topish uchun biroz vaqt kerak boʻlishi mumkin; keyin esa sayt darhol ochiladi.
+2. Bloklangan saytni oching. Birinchi safar Shroudly tarmogʻingiz talab qiladigan usulni topishi uchun biroz vaqt ketishi mumkin; keyin esa sayt darhol ochiladi.
 3. Toʻxtatish uchun **Himoyani oʻchirish** tugmasini bosing. Hammasi avvalgi holiga qaytadi.
 
 Oynasini yopganingizda Shroudly fonda ishlashda davom etadi, uning belgisi esa bildirishnomalar sohasida (macOSda menyu satrida) turadi. Himoyani yoqilgan holda qoldirgan-qoldirmaganingizni eslab qoladi, shuning uchun qayta ishga tushgandan keyin ham xuddi shu holatda qaytadi. **Tizimga kirishda ishga tushirish** uni kompyuteringiz bilan birga ishga tushiradi.
@@ -53,11 +53,11 @@ Oynasini yopganingizda Shroudly fonda ishlashda davom etadi, uning belgisi esa b
 
 - **Til:** ilova tizimingiz tiliga moslashadi, tilni shu yerda oʻzgartirish mumkin.
 - **Avto rejim:** har bir bloklangan sayt uchun ishlaydigan usulni oʻzi topadi. Yoqilgan holda qoldiring. **Chetlab oʻtish strategiyasi** — birinchi sinab koʻriladigan usul; uni oʻzgartirishga kamdan-kam ehtiyoj boʻladi.
-- **DNS soxtalashtirishdan himoya:** nomlarni shifrlangan DNS orqali soʻraydi, shuning uchun tarmogʻingizdan keladigan soxta javoblar sizga yetib kelmaydi. Yoqilgan holda qoldiring.
+- **DNS soxtalashtirishdan himoya:** nom soʻrovlarini shifrlangan DNS orqali yuboradi, shuning uchun tarmogʻingizdan keladigan soxta javoblar sizga yetib kelmaydi. Yoqilgan holda qoldiring.
 - **Yoʻnaltirish:** **Barcha saytlar (tavsiya etiladi)** har bir saytni Shroudly orqali oʻtkazadi, shuning uchun bloklangan sayt uni oldindan koʻrsatib qoʻymasangiz ham ishlaydi; bloklanmagan saytlar oʻzgarishsiz oʻtkaziladi. **Faqat roʻyxatdagi saytlar** faqat roʻyxatdagi saytlarni Shroudly orqali oʻtkazadi; roʻyxat avtomatik yangilanib turadi, oʻz roʻyxatingizni ham yozishingiz mumkin.
-- **Discord ilovasi** (Windows, macOS): Discord ilovasi ochilishdan oldin yangilanishlarni tekshiradi va bu tekshiruv tizim proksisini eʼtiborga olmaydi, shuning uchun filtrlanadigan tarmoqda Discord "Checking for updates" (yangilanishlar tekshirilmoqda) holatida qotib qolishi mumkin. Bu sozlama Discord sozlamalar fayliga bitta qator qoʻshib, uni Shroudly orqali oʻtkazadi; sozlama oʻchirilganda bu qator olib tashlanadi. Sozlamani yoqqandan keyin Discordni qayta ishga tushiring.
+- **Discord ilovasi** (Windows, macOS): Discord ilovasi ochilishdan oldin yangilanishlarni tekshiradi va bu tekshiruv tizim proksisini eʼtiborga olmaydi, shuning uchun filtrlanadigan tarmoqda Discord "Checking for updates" (yangilanishlar tekshirilmoqda) holatida qotib qolishi mumkin. Bu sozlama Discordning sozlamalar fayliga bitta qator qoʻshib, uni Shroudly orqali oʻtkazadi; sozlama oʻchirilganda bu qator olib tashlanadi. Sozlamani yoqqandan keyin Discordni qayta ishga tushiring.
 - **Oʻyinlar va ilovalar (Roblox)** (Windows, macOS): baʼzi dasturlar tizim proksisini eʼtiborga olmaydi, lekin `HTTPS_PROXY` sozlamasiga amal qiladi; Roblox va uning oʻrnatuvchisi ham shular jumlasidan. Bu sozlama ularni Shroudly orqali oʻtkazadi. Allaqachon ochiq boʻlgan dasturlarni qayta ishga tushirish kerak. **Robloxni ochish** tugmasi Robloxni Shroudly orqali ishga tushiradi; Windowsda **Robloxni oʻrnatish** tugmasi Robloxning oʻz oʻrnatuvchisini Shroudly orqali yuklab oladi, uning Roblox tomonidan imzolanganini tekshiradi va ishga tushiradi.
-- **Kengaytirilgan rejim** (Windows x64, Linux): ulanishlarning faqat boshlanishini emas, balki butun jarayonini kuzatadigan tarmoqlar uchun. U bevosita paketlarning oʻzi bilan ishlaydi, shuning uchun hech qanday proksi sozlamasiga amal qilmaydigan dasturlarni ham qamrab oladi. Yoqilayotganda administrator ruxsatini soʻraydi, oʻchirilganda yoki dasturdan chiqilganda qilgan barcha oʻzgarishlarini bekor qiladi.
+- **Kengaytirilgan rejim** (Windows x64, Linux): ulanishlarning faqat boshlanishini emas, balki butun jarayonini kuzatadigan tarmoqlar uchun. U bevosita paketlarning oʻzi bilan ishlaydi, shuning uchun hech qanday proksi sozlamasiga amal qilmaydigan dasturlarni ham qamrab oladi. Yoqilayotganda administrator ruxsatini soʻraydi, oʻchirilganda yoki ilovadan chiqilganda qilgan barcha oʻzgarishlarini bekor qiladi.
 - **Saytni tekshirish:** sayt manzilini kiriting; Shroudly unda barcha usullarni sinab koʻradi va saytni nima bloklayotganini, qaysi usul ishlashini yoki sayt sizni oʻzi rad etayotganini aytadi.
 - **Yangilanishlarni avtomatik oʻrnatish**, **Bildirishnomalarni koʻrsatish**, **Meni jonli hisobga qoʻshish** (ishlab turgan nusxalarning anonim soni; Maxfiylik boʻlimiga qarang), **Treyga yigʻish** va **Bildirishnomalar sohasida belgini ko'rsatish**: belgi yashirilgan boʻlsa, oynani ochish uchun Shroudlyni qaytadan ishga tushiring.
 - **Shroudlydan chiqish:** himoyani toʻxtatadi va barcha sozlamalarni avvalgi holiga qaytaradi.
@@ -81,7 +81,7 @@ Quyidagilarni tartib bilan bajaring; aksariyat muammolar ulardan birida hal boʻ
 | *bu yerda bloklangan, … bilan ochildi* | Sayt tarmogʻingizda bloklangan va Shroudly uni ochadigan usulni topdi. Hech narsa qilish shart emas. |
 | *hech qanday usul bilan ochilmadi* | Barcha usullar rad etildi. Bunday chuqur filtrlaydigan tarmoqlarda odatda **Kengaytirilgan rejim** yordam beradi. |
 | *ulanadi, keyin tarmoq uni uzib qoʻyadi* | Tarmoq ulanishning boshlanishiga ruxsat beradi, soʻng uni toʻxtatadi. **Kengaytirilgan rejim** yordam berishi mumkin. Agar sayt manzilining oʻzi bloklangan boʻlsa, faqat VPN orqali oʻtish mumkin. |
-| *javob bermayapti, saytning qolgan qismi esa Shroudly orqali ishlayapti* | Umuman ishlayotgan saytning bitta manzili (API, treker) javob bermayapti. Bu bloklash emas; hech narsa qilish shart emas. |
+| *javob bermayapti, saytning qolgan qismi esa Shroudly orqali ishlayapti* | Qolgan qismi ishlayotgan saytning bitta manzili (API, treker) javob bermayapti. Bu bloklash emas; hech narsa qilish shart emas. |
 | *ulanishni serverning o'zi rad etdi* | Ulanishni tarmoq emas, saytning oʻzi rad etdi. Bu bloklash emas. |
 | *Shuningdek ishlamoqda: …* | Bir vaqtning oʻzida boshqa chetlab oʻtish vositasi yoki VPN ishlayapti. Ulardan birini yoping. |
 | *Boshqa dastur tizim proksisini oʻzgartirdi* | VPN yoki boshqa vosita tizim proksisini egallab oldi. Uni yoping yoki Shroudlyni qaytadan tizim proksisi qilib qoʻyadigan tugmani bosing. |
@@ -93,9 +93,9 @@ Shroudly shaxsiy maʼlumotlarni toʻplamaydi va unda hisob yoʻq. U faqat quyida
 
 - **Jonli hisob** — faqat **Meni jonli hisobga qoʻshish** yoqilgan boʻlsa va faqat himoya yoqilgan paytda: ilova har safar ishga tushganda oʻzgaradigan tasodifiy raqam. Hech qanday manzil yoki boshqa maʼlumot saqlanmaydi.
 - **GitHub** — yangilanishlar va bloklangan saytlar roʻyxati uchun.
-- **Shifrlangan DNS serverlari** (masalan, Cloudflare, Google va Quad9) — **DNS soxtalashtirishdan himoya** yoqilgan paytda nomlarni soʻrash uchun.
+- **Shifrlangan DNS serverlari** (masalan, Cloudflare, Google va Quad9) — **DNS soxtalashtirishdan himoya** yoqilgan paytda nom soʻrovlari uchun.
 - **Discordning yangilanish serverlari** — faqat **Discord ilovasi** yoqilgan boʻlsa; Discordning oʻzi soʻraydigan narsaning aynan oʻzini soʻraydi.
-- **Saytning oʻzi** — **Saytni tekshirish** funksiyasidan foydalanganingizda yoki sayt qayta-qayta uzilib qolganda, bir marta: sayt sizni oʻzi rad etayotganini bilish uchun uning bosh sahifasiga bitta oddiy soʻrov.
+- **Saytning oʻzi** — **Saytni tekshirish** funksiyasidan foydalanganingizda yoki sayt qayta-qayta uzilib qolganda, bir marta: sayt sizni oʻzi rad etayotgan-etmayotganini bilish uchun uning bosh sahifasiga bitta oddiy soʻrov.
 
 Qaysi bloklangan sayt qaysi usul bilan ochilgani faqat kompyuteringizda, cheklangan muddat davomida eslab qolinadi va hech qayerga yuborilmaydi. Har bir xizmatning maxfiylik siyosatiga havolalar bilan toʻliq tavsif [README](https://github.com/umutxyp/Shroudly#privacy) faylida keltirilgan.
 
@@ -115,6 +115,6 @@ Shroudly faqat ushbu loyihaning [Relizlar sahifasida](https://github.com/umutxyp
 
 Shroudlyni onlayn hamjamiyatlar uchun dasturiy taʼminot yaratadigan va uning asosiy qismini bepul saqlaydigan **[Codeshare](https://codeshare.me)** (Codeshare Technology Ltd) kompaniyasi yaratgan. Uni **[Umut Bayraktar](https://github.com/umutxyp)** ishlab chiqadi. Manba kodi MIT litsenziyasi ostida tarqatiladi.
 
-Uning dvigateli `shroudly-core` C tilida noldan yozilgan. Usullari GoodbyeDPI va zapret ortidagi ochiq tadqiqotlarga asoslanadi va mustaqil ravishda qayta amalga oshirilgan; senzura idoralarining bloklash sahifalarini esa [OONI](https://ooni.org/) ochiq maʼlumotlari asosida taniydi. Loyiha sahifasi: <https://codeshare.me/projects/shroudly>.
+Uning dvigateli `shroudly-core` C tilida noldan yozilgan. Usullari GoodbyeDPI va zapret ortidagi ochiq tadqiqotlarga asoslangan, biroq mustaqil ravishda qayta yozilgan; senzura idoralarining bloklash sahifalarini esa [OONI](https://ooni.org/)ning ochiq maʼlumotlari asosida taniydi. Loyiha sahifasi: <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Koʻrinmas. Toʻxtatib boʻlmas.*

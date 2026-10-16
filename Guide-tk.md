@@ -9,7 +9,7 @@ Internet süzgüçleriniň köpüsi nämäni petiklemelidigini her birikmäniň 
 - **Trafigiňiz öňküsi ýaly göni hakyky saýta gidýär.** Hiç zat başga biriniň serweri arkaly geçmeýär, şonuň üçin tizlik üýtgemeýär.
 - **Näme işleýändigini özi tapýar.** Petiklenen her saýt üçin Shroudly usullaryny birin-birin synap görýär, işleýänini ulanýar we ony ýatda saklaýar.
 - **Petiklenmedik birikmeler hiç üýtgedilmän geçirilýär.**
-- **Hiç zady hemişelik üýtgetmeýär.** Gorag açyk wagty Shroudly ulgam proksisini özüne gönükdirýär; ony togtadanyňyzda, programmadan çykanyňyzda, ulgamdan çykanyňyzda, hatda Shroudly duýdansyz ýapylsa-da, öňki sazlama yzyna gaýtarylýar.
+- **Hiç zady hemişelik üýtgetmeýär.** Gorag açyk wagty Shroudly ulgam proksisini özüne gönükdirýär; ony togtadanyňyzda, Shroudly-den çykanyňyzda, ulgamdan çykanyňyzda, hatda Shroudly duýdansyz ýapylsa-da, öňki sazlama yzyna gaýtarylýar.
 
 ## Näme edip bilmeýär
 
@@ -39,7 +39,7 @@ Bu salgylanmalar elmydama iň täze wersiýany ýükleýär:
 
 Linux üçin glibc 2.28 ýa-da ondan täzesi gerek (Debian 10, Ubuntu 18.04, Fedora 29 ýa-da ondan soňkylar). Administrator hukuklary diňe Giňişleýin tertip üçin gerek.
 
-**Täzelenmeler özbaşdak gurnalýar.** Shroudly açylanda we her ýarym sagatdan täze wersiýanyň bardygyny barlaýar, ony fonda ýükläp alýar we indiki gezek täzeden açylanda gurnaýar. Eger Shroudly arkaly oýun ýa-da Discord jaňy dowam edýän bolsa, olar ýapylýança garaşýar.
+**Täzelenmeler özbaşdak gurnalýar.** Shroudly açylanda we her ýarym sagatda täze wersiýanyň bardygyny barlaýar, ony fonda ýükläp alýar we indiki gezek täzeden açylanda gurnaýar. Eger Shroudly arkaly oýun ýa-da Discord jaňy dowam edýän bolsa, olar ýapylýança garaşýar.
 
 ## Ilkinji gezek işletmek
 
@@ -51,14 +51,14 @@ Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany b
 
 ## Sazlamalar
 
-- **Dil:** programma ulgamyňyzyň dilini ulanýar, ony şu ýerde üýtgedip bolýar.
+- **Dil:** programma ulgamyňyzyň dilini ulanýar, dili şu ýerde üýtgedip bolýar.
 - **Awtomatik tertip:** petiklenen her saýt üçin işleýän usuly özi tapýar. Açyk goýuň. **Aýlanyp geçiş strategiýasy** ilki synalýan usuldyr; ony üýtgetmek seýrek gerek bolýar.
 - **DNS zäherlenmesine garşy gorag:** atlary şifrlenen DNS arkaly soraýar, şonuň üçin toruňyzyň berýän ýalan jogaplary size ýetmeýär. Açyk goýuň.
 - **Ugrukdyrma:** **Ähli saýtlar (maslahat berilýär)** her saýty Shroudly arkaly geçirýär, şonuň üçin petiklenen saýt onuň adyny öňünden ýazmasaňyz-da işleýär; petiklenmedik saýtlar üýtgedilmän geçirilýär. **Diňe sanawdaky saýtlar** diňe sanawdaky saýtlary Shroudly arkaly geçirýär; sanaw awtomatik täzelenip durýar, öz sanawyňyzy hem ýazyp bilersiňiz.
-- **Discord programmasy** (Windows, macOS): Discord programmasy açylmazdan öň täzelenmeleri barlaýar we bu barlag ulgam proksisini hasaba almaýar, şonuň üçin süzgüçli torda Discord "Checking for updates" (täzelenmeler barlanýar) ýagdaýynda galyp biler. Bu sazlama Discord-yň sazlamalar faýlyna bir setir goşup, ony Shroudly arkaly geçirýär; sazlama öçürilende şol setir aýrylýar. Sazlamany açandan soň Discord-y täzeden işlediň.
+- **Discord programmasy** (Windows, macOS): Discord programmasy açylmazdan öň täzelenmeleri barlaýar we bu barlag ulgam proksisini hasaba almaýar, şonuň üçin süzgüçli torda Discord "Checking for updates" (täzelenmeler barlanýar) ýagdaýynda galyp biler. Bu sazlama Discord-yň sazlamalar faýlyna bir setir goşup, Discord-y Shroudly arkaly geçirýär; sazlama öçürilende şol setir aýrylýar. Sazlamany açandan soň Discord-y täzeden işlediň.
 - **Oýunlar we programmalar (Roblox)** (Windows, macOS): käbir programmalar ulgam proksisini hasaba almaýar, emma `HTTPS_PROXY` sazlamasyna eýerýär; Roblox we onuň gurnaýjysy hem şolaryň hatarynda. Bu sazlama olary Shroudly arkaly geçirýär. Öň açyk duran programmalary täzeden işletmeli. **Roblox-y açyň** düwmesi Roblox-y Shroudly arkaly işledýär; Windows-da **Roblox-y gurnaň** düwmesi Roblox-yň öz gurnaýjysyny Shroudly arkaly ýükläp alýar, onuň Roblox tarapyndan gol çekilendigini barlaýar we ony işledýär.
-- **Giňişleýin tertip** (Windows x64, Linux): birikmeleriň diňe nähili başlanýandygyny däl-de, olary başdan-aýak yzarlaýan torlar üçin. Ol gönüden-göni paketleriň özi bilen işleýär, şonuň üçin hiç bir proksi sazlamasyna eýermeýän programmalara hem täsir edýär. Açylanda administrator rugsadyny soraýar, öçürilende ýa-da programmadan çykylanda eden zatlarynyň hemmesini yzyna gaýtarýar.
-- **Saýt barlagy:** saýtyň salgysyny giriziň; Shroudly onda ähli usullary synap görýär we saýty näme petikleýändigini, haýsy usulyň işleýändigini ýa-da saýtyň sizi özüniň ret edýändigini aýdýar.
+- **Giňişleýin tertip** (Windows x64, Linux): birikmeleriň diňe nähili başlanýandygyny däl-de, olary başdan-aýak yzarlaýan torlar üçin. Ol gönüden-göni paketleriň özi bilen işleýär, şonuň üçin hiç bir proksi sazlamasyna eýermeýän programmalara hem täsir edýär. Açylanda administrator rugsadyny soraýar, öçürilende ýa-da Shroudly-den çykylanda eden zatlarynyň hemmesini yzyna gaýtarýar.
+- **Saýt barlagy:** saýtyň salgysyny giriziň; Shroudly onda ähli usullary synap görýär we saýty nämäniň petikleýändigini, haýsy usulyň işleýändigini ýa-da saýtyň sizi özüniň ret edýändigini aýdýar.
 - **Täzelenmeleri awtomatik gurnamak**, **Bildirişleri görkezmek**, **Meni onlaýn sana goşmak** (işläp duran nusgalaryň anonim sanagy; Gizlinlik bölümine serediň), **Bildiriş meýdançasyna kiçeltmek** we **Habarnama meýdançasynda nyşany görkez**: nyşan gizlenen bolsa, penjiräni açmak üçin Shroudly-ni gaýtadan işlediň.
 - **Shroudly-den çykyň:** goragy togtadýar we ähli sazlamalary öňki ýagdaýyna gaýtarýar.
 
@@ -70,7 +70,7 @@ Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany b
 2. **Bir wagtda diňe bir gural ulanyň.** Beýleki aýlanyp geçiş gurallary we VPN-ler (GoodbyeDPI, zapret, SplitWire, WARP, VPN programmalary) şol bir birikmeleri ýa-da ulgam proksisini üýtgedýär. Shroudly olaryň birini görse, bu barada **Ýazgylar** bölümine ýazýar. Beýlekilerini ýapyň, soňra **Goragy işlediň** düwmesine ýene basyň.
 3. **Goragy açyk goýuň.** Her gezek togtadyp-işletmek birikdirilen programmalaryň işini bölýär.
 4. **Discord programmasy "Checking for updates" ýagdaýynda saklanyp galýar:** **Discord programmasy** sazlamasyny açyň, soňra Discord-y täzeden işlediň.
-5. **Oýun ýa-da programma birigip bilmeýär:** **Oýunlar we programmalar (Roblox)** sazlamasyny açyň we programmany täzeden işlediň.
+5. **Oýun ýa-da programma birikip bilmeýär:** **Oýunlar we programmalar (Roblox)** sazlamasyny açyň we programmany täzeden işlediň.
 6. **Programma hiç bir proksi sazlamasyna eýermeýär:** **Giňişleýin tertip** sazlamasyny açyň (Windows x64, Linux). Eger programmanyň atlary DNS-de hem petikli bolsa, ulgamyňyzyň DNS-ini şifrlenen DNS bilen çalşyň, mysal üçin, HTTPS arkaly DNS açyk bolan `1.1.1.1`.
 7. **Henizem netije bolmasa:** **Saýt barlagy** funksiýasyny ulanyň. Onuň jogaby meseläniň nämedigini aýdýar.
 
@@ -103,7 +103,7 @@ Haýsy petiklenen saýtyň haýsy usul bilen açylandygy diňe siziň kompýuter
 
 1. Iň täze wersiýany ulanýandygyňyza we başga hiç bir aýlanyp geçiş guralynyň ýa-da VPN-iň işlemeýändigine göz ýetiriň.
 2. Meseläni gaýtadan dörediň, soňra **Ýazgylar** bölümini açyň we sessiýanyň başyndan başlap mesele ýüze çykandan soňky pursada çenli ähli zady göçüriň.
-3. <https://github.com/umutxyp/Shroudly/issues/new> salgysynda täze issue açyň. Haýsy saýtyň ýa-da programmanyň işlemeýändigini, operasiýa ulgamyňyzy we internet üpjünçiňizi ýazyň we ýazgylary goýuň. Ýazgylarda açan saýtlaryňyzyň atlary bolýar; paýlaşmak islemeýänleriňizi pozuň.
+3. <https://github.com/umutxyp/Shroudly/issues/new> salgysynda täze mesele (issue) açyň. Haýsy saýtyň ýa-da programmanyň işlemeýändigini, operasiýa ulgamyňyzy we internet üpjünçiňizi ýazyň we ýazgylary goýuň. Ýazgylarda açan saýtlaryňyzyň atlary bolýar; paýlaşmak islemeýänleriňizi pozuň.
 
 **Howpsuzlyk meseleleri** (ulanyjylara zyýan ýetirip biljek islendik zat) barada açyk habar berilmeli däl. Olar barada <https://github.com/umutxyp/Shroudly/security/advisories/new> salgysynda gizlin habar beriň.
 

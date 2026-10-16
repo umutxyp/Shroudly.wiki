@@ -7,9 +7,9 @@
 İnternet filtrlərinin çoxu nəyi bloklayacağına hər bağlantının ilk paketini oxuyaraq qərar verir. Bu paket açdığın saytın adını daşıyır (TLS "SNI" və ya HTTP "Host"). Shroudly sənin öz kompüterində kiçik bir proksi işə salır və həmin ilk paketi filtrin oxuya bilməyəcəyi formada göndərir, real sayt isə onu dəyişməmiş şəkildə alır. Bir çox filtr həm də ad sorğularına (DNS) saxta ünvanlarla cavab verir; Shroudly adları şifrələnmiş DNS vasitəsilə sorğulayır, buna görə də həmin saxta cavablar artıq sənə çatmır.
 
 - **Trafikin yenə də birbaşa real sayta gedir.** Heç nə başqasının serverindən keçmir, buna görə də sürət dəyişmir.
-- **Nəyin işlədiyini özü tapır.** Bloklanan hər sayt üçün Shroudly üsullarını bir-bir sınayır, işləyəni istifadə edir və yadda saxlayır.
+- **Nəyin işlədiyini özü tapır.** Bloklanan hər sayt üçün Shroudly üsullarını bir-bir sınayır, işləyən üsuldan istifadə edir və onu yadda saxlayır.
 - **Bloklanmayan bağlantılar toxunulmadan ötürülür.**
-- **Heç nəyi birdəfəlik dəyişmir.** Qoruma açıq olanda Shroudly sistem proksisini özünə yönləndirir; onu dayandıranda, tətbiqdən çıxanda, istifadəçi hesabından çıxanda, hətta Shroudly qəzaya uğrasa belə, əvvəlki ayar geri qaytarılır.
+- **Heç nəyi birdəfəlik dəyişmir.** Qoruma açıq olanda Shroudly sistem proksisini özünə yönləndirir; qorumanı dayandıranda, tətbiqdən çıxanda, istifadəçi hesabından çıxanda, hətta Shroudly çöksə belə, əvvəlki ayar geri qaytarılır.
 
 ## Nələri edə bilmir
 
@@ -39,7 +39,7 @@ Bu keçidlər həmişə ən yeni versiyanı yükləyir:
 
 Linux üçün glibc 2.28 və ya daha yeni versiya lazımdır (Debian 10, Ubuntu 18.04, Fedora 29 və ya sonrakılar). Təkmil rejim istisna olmaqla, administrator hüquqları lazım deyil.
 
-**Yeniləmələr özü quraşdırılır.** Shroudly açılanda və hər yarım saatdan bir yeni versiyanın olub-olmadığını yoxlayır, onu arxa planda yükləyir və növbəti dəfə yenidən başladılanda quraşdırır. Shroudly üzərindən oyun və ya Discord zəngi gedirsə, onlar bağlanana qədər gözləyir.
+**Yeniləmələr avtomatik quraşdırılır.** Shroudly açılanda və hər yarım saatdan bir yeni versiyanın olub-olmadığını yoxlayır, onu arxa planda yükləyir və növbəti dəfə yenidən başladılanda quraşdırır. Shroudly üzərindən oyun və ya Discord zəngi gedirsə, onlar bağlanana qədər gözləyir.
 
 ## İlk işə salma
 
@@ -51,7 +51,7 @@ Pəncərəsini bağlayanda Shroudly arxa planda işləməyə davam edir, nişan�
 
 ## Ayarlar
 
-- **Dil:** tətbiq sistemin dilini izləyir, dili burada dəyişmək olar.
+- **Dil:** tətbiq sistemin dilindən istifadə edir, dili burada dəyişmək olar.
 - **Avtomatik rejim:** bloklanan hər sayt üçün işləyən üsulu özü tapır. Açıq saxla. **Yan keçmə strategiyası** ilk sınanan üsuldur; onu dəyişmək nadir hallarda lazım olur.
 - **DNS zəhərlənməsindən qoruma:** adları şifrələnmiş DNS vasitəsilə sorğulayır, beləliklə şəbəkənin verdiyi saxta cavablar sənə çatmır. Açıq saxla.
 - **Marşrutlaşdırma:** **Bütün saytlar (tövsiyə olunur)** hər saytı Shroudly üzərindən keçirir, beləliklə bloklanmış sayt onun adını əvvəlcədən yazmasan da işləyir; bloklanmayan saytlar toxunulmadan ötürülür. **Yalnız siyahıdakı saytlar** yalnız siyahıdakı saytları Shroudly üzərindən keçirir; siyahı avtomatik olaraq yenilənir, öz siyahını da yaza bilərsən.
@@ -71,7 +71,7 @@ Bunları ardıcıllıqla yoxla; problemlərin çoxu onlardan birində həll olun
 3. **Qorumanı açıq saxla.** Hər dəfə dayandırıb yenidən başlatmaq qoşulu tətbiqlərin bağlantısını kəsir.
 4. **Discord tətbiqi "Checking for updates" ekranında ilişib qalır:** **Discord tətbiqi** ayarını aktiv et, sonra Discord-u yenidən başlat.
 5. **Oyun və ya proqram qoşula bilmir:** **Oyunlar və tətbiqlər (Roblox)** ayarını aktiv et və proqramı yenidən başlat.
-6. **Proqram heç bir proksi ayarına əməl etmir:** **Təkmil rejim** ayarını aktiv et (Windows x64, Linux). Proqramın adları DNS-də də bloklanıbsa, sisteminin DNS-ini şifrələnmiş DNS-ə dəyiş, məsələn, HTTPS üzərindən DNS aktiv olmaqla `1.1.1.1`.
+6. **Proqram heç bir proksi ayarına əməl etmir:** **Təkmil rejim** ayarını aktiv et (Windows x64, Linux). Proqramın adları DNS-də də bloklanıbsa, sisteminin DNS-ini şifrələnmiş DNS-ə dəyiş, məsələn, HTTPS üzərindən DNS aktiv edilmiş `1.1.1.1`.
 7. **Yenə də alınmırsa:** **Sayt testi** funksiyasından istifadə et. Onun cavabı problemin nə olduğunu deyir.
 
 ## Mesajlar nə deməkdir
@@ -84,7 +84,7 @@ Bunları ardıcıllıqla yoxla; problemlərin çoxu onlardan birində həll olun
 | *cavab vermir, saytın qalan hissəsi isə Shroudly vasitəsilə işləyir* | Qalan hissəsi işləyən saytın bir ünvanı (API, izləyici) cavab vermir. Bu bloklama deyil; heç nə etməyə ehtiyac yoxdur. |
 | *bağlantını serverin özü rədd etdi* | Bağlantını şəbəkə deyil, saytın özü rədd etdi. Bu bloklama deyil. |
 | *Həmçinin işləyir: …* | Eyni vaxtda başqa yan keçmə aləti və ya VPN işləyir. Onlardan birini bağla. |
-| *Başqa proqram sistem proksisini dəyişdi* | VPN və ya başqa alət sistem proksisini ələ keçirib. Onu bağla və ya Shroudly-ni yenidən təyin edən düyməni bas. |
+| *Başqa proqram sistem proksisini dəyişdi* | VPN və ya başqa alət sistem proksisini ələ keçirib. Onu bağla və ya Shroudly-ni yenidən sistem proksisi kimi təyin edən düyməni bas. |
 | *Bu şəbəkədə şifrələnmiş DNS bloklanıb* | Shroudly özü başqa yolları sınamağa davam edir; onlardan biri keçənə qədər bəzi saytlar yavaş açıla bilər. |
 
 ## Məxfilik
@@ -95,7 +95,7 @@ Shroudly şəxsi məlumat toplamır, hesab da yoxdur. Onun əlaqə saxladığı 
 - **GitHub**, yeniləmələr və bloklanmış saytların siyahısı üçün.
 - **Şifrələnmiş DNS serverləri** (məsələn, Cloudflare, Google və Quad9), **DNS zəhərlənməsindən qoruma** açıq olarkən adları sorğulamaq üçün.
 - **Discord-un yeniləmə serverləri**, yalnız **Discord tətbiqi** açıq olduqda; Discord-un özünün soruşacağı şeyin eynisini soruşur.
-- **Saytın özü**, **Sayt testi** funksiyasından istifadə edəndə və ya sayt dəfələrlə kəsiləndə bir dəfə: saytın səni özünün geri çevirib-çevirmədiyini görmək üçün onun ana səhifəsinə adi bir sorğu.
+- **Saytın özü**, **Sayt testi** funksiyasından istifadə edəndə və ya saytla bağlantı dəfələrlə kəsiləndə bir dəfə: saytın səni özünün geri çevirib-çevirmədiyini görmək üçün onun ana səhifəsinə adi bir sorğu.
 
 Hansı bloklanmış saytın hansı üsulla açıldığı yalnız sənin kompüterində, məhdud müddət ərzində yadda saxlanılır və heç yerə göndərilmir. Hər xidmətin məxfilik siyasətinə keçidlərlə birlikdə tam təsvir [README](https://github.com/umutxyp/Shroudly#privacy) faylındadır.
 
@@ -103,9 +103,9 @@ Hansı bloklanmış saytın hansı üsulla açıldığı yalnız sənin kompüte
 
 1. Ən yeni versiyanın quraşdırıldığından və başqa yan keçmə alətinin və ya VPN-in işləmədiyindən əmin ol.
 2. Problemi təkrarla, sonra **Qeydlər** bölməsini aç və sessiyanın əvvəlindən problemdən sonrakı ana qədər hər şeyi kopyala.
-3. <https://github.com/umutxyp/Shroudly/issues/new> ünvanında yeni issue yarat. Hansı saytın və ya proqramın işləmədiyini, əməliyyat sistemini və internet provayderini yaz, qeydləri yapışdır. Qeydlərdə açdığın saytların adları olur; paylaşmaq istəmədiklərini sil.
+3. <https://github.com/umutxyp/Shroudly/issues/new> ünvanında yeni müraciət (issue) yarat. Hansı saytın və ya proqramın işləmədiyini, əməliyyat sistemini və internet provayderini yaz, qeydləri yapışdır. Qeydlərdə açdığın saytların adları olur; paylaşmaq istəmədiklərini sil.
 
-**Təhlükəsizlik problemləri** (istifadəçilərə zərər verə biləcək hər şey) barədə açıq şəkildə məlumat verilməməlidir. Onları <https://github.com/umutxyp/Shroudly/security/advisories/new> ünvanında gizli şəkildə bildir.
+**Təhlükəsizlik problemləri** (istifadəçilərə zərər verə biləcək hər şey) barədə hamının görə biləcəyi yerdə məlumat verilməməlidir. Onları <https://github.com/umutxyp/Shroudly/security/advisories/new> ünvanında məxfi şəkildə bildir.
 
 ## Təhlükəsizlik və rəsmi mənbələr
 

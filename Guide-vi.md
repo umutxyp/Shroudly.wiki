@@ -14,7 +14,7 @@ Hầu hết các bộ lọc internet quyết định chặn cái gì bằng các
 ## Những điều Shroudly không làm được
 
 - **Không ẩn địa chỉ IP của bạn.** Shroudly không phải là VPN. Một dịch vụ tự từ chối người dùng từ quốc gia của bạn (do quy định riêng của họ hoặc do lệnh trừng phạt) vẫn sẽ từ chối bạn. Shroudly sẽ cho bạn biết khi chính trang đó từ chối bạn, để bạn không phải thử mãi.
-- **Không thể truy cập địa chỉ bị chặn hoàn toàn.** Nếu mạng chặn chính địa chỉ IP của trang chứ không phải tên của nó, chỉ VPN hoặc một đường hầm tương tự mới vượt qua được.
+- **Không thể truy cập địa chỉ đã bị chặn hẳn.** Nếu mạng chặn chính địa chỉ IP của trang chứ không phải tên của nó, chỉ VPN hoặc một đường hầm tương tự mới vượt qua được.
 
 ## Tải về và cài đặt
 
@@ -39,7 +39,7 @@ Các liên kết sau luôn tải về phiên bản mới nhất:
 
 Linux cần glibc 2.28 trở lên (Debian 10, Ubuntu 18.04, Fedora 29 hoặc mới hơn). Không cần quyền quản trị, trừ khi dùng Chế độ nâng cao.
 
-**Bản cập nhật tự cài đặt.** Shroudly kiểm tra phiên bản mới khi khởi động và cứ mỗi nửa giờ một lần, tải về ở chế độ nền và cài đặt vào lần khởi động lại tiếp theo. Nếu đang có trò chơi hoặc cuộc gọi Discord chạy qua Shroudly, ứng dụng sẽ đợi đến khi chúng được đóng.
+**Bản cập nhật tự cài đặt.** Shroudly kiểm tra phiên bản mới khi khởi động và cứ mỗi nửa giờ một lần, tải về ở chế độ nền và cài đặt vào lần khởi động lại tiếp theo. Nếu đang có trò chơi hoặc cuộc gọi Discord chạy qua Shroudly, ứng dụng sẽ đợi đến khi trò chơi được đóng hoặc cuộc gọi kết thúc.
 
 ## Lần đầu sử dụng
 
@@ -51,25 +51,25 @@ Shroudly vẫn tiếp tục chạy nền khi bạn đóng cửa sổ, với mộ
 
 ## Cài đặt
 
-- **Ngôn ngữ:** ứng dụng dùng theo ngôn ngữ của hệ thống và có thể thay đổi tại đây.
+- **Ngôn ngữ:** ứng dụng hiển thị theo ngôn ngữ của hệ thống; bạn có thể đổi ngôn ngữ tại đây.
 - **Chế độ tự động:** tự tìm kỹ thuật hiệu quả cho từng trang bị chặn. Hãy để bật. **Chiến lược vượt chặn** là kỹ thuật được thử đầu tiên; bạn hiếm khi cần thay đổi nó.
 - **Chống đầu độc DNS:** tra cứu tên miền qua DNS mã hóa, để các câu trả lời giả từ mạng của bạn không đến được với bạn. Hãy để bật.
 - **Định tuyến:** **Tất cả các trang (khuyên dùng)** cho mọi trang đi qua Shroudly, nên một trang bị chặn vẫn mở được mà bạn không cần khai báo trước; các trang không bị chặn được cho đi qua nguyên vẹn. **Chỉ các trang trong danh sách** chỉ cho các trang có trong danh sách đi qua Shroudly; danh sách được tự động cập nhật, và bạn cũng có thể tự viết danh sách của mình.
-- **Ứng dụng Discord** (Windows, macOS): ứng dụng Discord kiểm tra bản cập nhật trước khi mở, và bước kiểm tra này bỏ qua proxy hệ thống, nên trên mạng bị lọc, Discord có thể bị kẹt ở "Đang kiểm tra cập nhật". Cài đặt này đưa Discord đi qua Shroudly bằng cách thêm một dòng vào tệp cài đặt của Discord; tắt cài đặt này sẽ xóa dòng đó. Hãy khởi động lại Discord sau khi bật.
-- **Trò chơi và ứng dụng (Roblox)** (Windows, macOS): một số chương trình bỏ qua proxy hệ thống nhưng tuân theo thiết lập `HTTPS_PROXY`, trong đó có Roblox và trình cài đặt của nó. Cài đặt này đưa các chương trình đó đi qua Shroudly. Những chương trình đã mở từ trước phải được khởi động lại. **Mở Roblox** khởi động Roblox qua Shroudly; trên Windows, **Cài đặt Roblox** tải trình cài đặt của chính Roblox qua Shroudly, kiểm tra xem nó có chữ ký của Roblox hay không rồi chạy nó.
+- **Ứng dụng Discord** (Windows, macOS): ứng dụng Discord kiểm tra bản cập nhật trước khi mở, và bước kiểm tra này bỏ qua proxy hệ thống, nên trên mạng bị lọc, Discord có thể bị kẹt ở bước kiểm tra cập nhật ("Checking for updates"). Cài đặt này đưa Discord đi qua Shroudly bằng cách thêm một dòng vào tệp cấu hình của Discord; tắt cài đặt này sẽ xóa dòng đó. Hãy khởi động lại Discord sau khi bật.
+- **Trò chơi và ứng dụng (Roblox)** (Windows, macOS): một số chương trình bỏ qua proxy hệ thống nhưng tuân theo thiết lập `HTTPS_PROXY`, trong đó có Roblox và trình cài đặt của nó. Cài đặt này đưa các chương trình đó đi qua Shroudly. Những chương trình đã mở từ trước phải được khởi động lại. **Mở Roblox** khởi động Roblox qua Shroudly; trên Windows, **Cài đặt Roblox** tải trình cài đặt của chính Roblox qua Shroudly, xác minh rằng nó có chữ ký số của Roblox rồi chạy nó.
 - **Chế độ nâng cao** (Windows x64, Linux): dành cho các mạng theo dõi toàn bộ kết nối chứ không chỉ cách kết nối bắt đầu. Chế độ này tác động trực tiếp lên các gói tin, nên cũng áp dụng được cho các chương trình bỏ qua mọi thiết lập proxy. Chế độ này sẽ yêu cầu quyền quản trị khi bạn bật, và hoàn tác mọi thay đổi khi bạn tắt nó hoặc thoát ứng dụng.
 - **Kiểm tra trang:** nhập địa chỉ của một trang; Shroudly sẽ thử mọi kỹ thuật trên trang đó và cho bạn biết cái gì đang chặn nó, kỹ thuật nào hiệu quả, hoặc chính trang đó đang từ chối bạn.
-- **Tự động cài đặt bản cập nhật**, **Hiện thông báo**, **Tính tôi vào tổng số trực tuyến** (đếm ẩn danh số Shroudly đang chạy; xem phần Quyền riêng tư), **Thu nhỏ xuống khay** và **Hiện biểu tượng ở vùng thông báo**: khi biểu tượng bị ẩn, hãy mở Shroudly thêm một lần nữa để hiện cửa sổ của nó.
-- **Thoát Shroudly:** tắt bảo vệ và khôi phục mọi cài đặt.
+- **Tự động cài đặt bản cập nhật**, **Hiện thông báo**, **Tính tôi vào tổng số trực tuyến** (đếm ẩn danh số bản Shroudly đang chạy; xem phần Quyền riêng tư), **Thu nhỏ xuống khay** và **Hiện biểu tượng ở vùng thông báo**: khi biểu tượng bị ẩn, hãy mở Shroudly thêm một lần nữa để hiện cửa sổ của nó.
+- **Thoát Shroudly:** tắt bảo vệ và khôi phục mọi cài đặt như cũ.
 
 ## Khi có thứ không mở được
 
 Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ được giải quyết ở một trong các bước này.
 
 1. **Cập nhật.** So sánh phiên bản trên trang **Giới thiệu** với bản phát hành mới nhất.
-2. **Mỗi lúc chỉ dùng một công cụ.** Các công cụ vượt chặn và VPN khác (GoodbyeDPI, zapret, SplitWire, WARP, ứng dụng VPN) thay đổi cùng các kết nối hoặc proxy hệ thống. Shroudly sẽ ghi vào **Nhật ký** khi phát hiện một công cụ như vậy. Hãy đóng các công cụ kia, rồi nhấn **Bật bảo vệ** lại.
+2. **Mỗi lúc chỉ dùng một công cụ.** Các công cụ vượt chặn và VPN khác (GoodbyeDPI, zapret, SplitWire, WARP, ứng dụng VPN) thay đổi chính những kết nối mà Shroudly xử lý, hoặc proxy hệ thống. Shroudly sẽ ghi vào **Nhật ký** khi phát hiện một công cụ như vậy. Hãy đóng các công cụ kia, rồi nhấn **Bật bảo vệ** lại.
 3. **Hãy để bảo vệ luôn bật.** Mỗi lần tắt rồi bật lại đều làm gián đoạn các ứng dụng đang kết nối.
-4. **Ứng dụng Discord bị kẹt ở "Đang kiểm tra cập nhật":** bật **Ứng dụng Discord**, rồi khởi động lại Discord.
+4. **Ứng dụng Discord bị kẹt ở bước kiểm tra cập nhật ("Checking for updates"):** bật **Ứng dụng Discord**, rồi khởi động lại Discord.
 5. **Một trò chơi hoặc chương trình không kết nối được:** bật **Trò chơi và ứng dụng (Roblox)** và khởi động lại chương trình đó.
 6. **Một chương trình bỏ qua mọi thiết lập proxy:** bật **Chế độ nâng cao** (Windows x64, Linux). Nếu các tên miền mà chương trình dùng cũng bị chặn ở DNS, hãy đặt DNS của hệ thống sang một DNS mã hóa, ví dụ `1.1.1.1` với DNS over HTTPS được bật.
 7. **Vẫn không được:** dùng **Kiểm tra trang**. Kết quả sẽ cho biết vấn đề là gì.
@@ -81,35 +81,35 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 | *bị chặn ở đây, đã mở bằng …* | Trang này bị chặn trên mạng của bạn và Shroudly đã tìm ra kỹ thuật để mở nó. Bạn không cần làm gì. |
 | *Không thể mở … bằng bất kỳ cách nào* | Mọi kỹ thuật đều bị từ chối. **Chế độ nâng cao** thường có ích trên những mạng lọc sâu đến mức này. |
 | *kết nối được, rồi bị mạng cắt* | Mạng để kết nối bắt đầu rồi chặn nó lại. **Chế độ nâng cao** có thể giúp ích. Nếu chính địa chỉ của trang bị chặn, chỉ VPN mới vượt qua được. |
-| *không phản hồi, trong khi phần còn lại của trang vẫn chạy qua Shroudly* | Một địa chỉ của một trang vốn vẫn hoạt động bình thường (một API, một trình theo dõi) không phản hồi. Đây không phải bị chặn; bạn không cần làm gì. |
-| *chính máy chủ đã từ chối kết nối* | Chính trang web, chứ không phải mạng, đã từ chối kết nối. Đây không phải bị chặn. |
+| *không phản hồi, trong khi phần còn lại của trang vẫn chạy qua Shroudly* | Một địa chỉ của một trang vốn vẫn hoạt động bình thường (một API, một trình theo dõi) không phản hồi. Đây không phải do bị chặn; bạn không cần làm gì. |
+| *chính máy chủ đã từ chối kết nối* | Chính trang web, chứ không phải mạng, đã từ chối kết nối. Đây không phải do bị chặn. |
 | *Cũng đang chạy: …* | Một công cụ vượt chặn khác hoặc VPN đang chạy cùng lúc. Hãy đóng một trong hai. |
-| *Một chương trình khác đã thay đổi proxy hệ thống* | Một VPN hoặc công cụ khác đã chiếm quyền proxy hệ thống. Hãy đóng nó, hoặc nhấn nút đặt lại Shroudly làm proxy hệ thống. |
+| *Một chương trình khác đã thay đổi proxy hệ thống* | Một VPN hoặc công cụ khác đã chiếm quyền proxy hệ thống. Hãy đóng nó, hoặc nhấn nút để đặt Shroudly làm proxy hệ thống trở lại. |
 | *DNS mã hóa bị chặn trên mạng này* | Shroudly tự động tiếp tục thử các đường khác; cho đến khi có một đường đi qua được, một số trang có thể chậm. |
 
 ## Quyền riêng tư
 
-Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Những nơi duy nhất ứng dụng liên lạc là:
+Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Những nơi duy nhất ứng dụng kết nối tới là:
 
 - **Bộ đếm trực tuyến**, chỉ khi **Tính tôi vào tổng số trực tuyến** được bật và chỉ trong lúc bảo vệ đang bật: một số ngẫu nhiên thay đổi mỗi lần ứng dụng khởi động. Không lưu địa chỉ hay bất kỳ thông tin nào khác.
 - **GitHub**, để cập nhật và lấy danh sách các trang bị chặn.
 - **Máy chủ DNS mã hóa** (như Cloudflare, Google và Quad9) để tra cứu tên miền, khi **Chống đầu độc DNS** đang bật.
-- **Máy chủ cập nhật của Discord**, chỉ khi bật **Ứng dụng Discord**, với đúng những gì chính Discord sẽ hỏi.
-- **Chính trang web đó**, một lần, khi bạn dùng **Kiểm tra trang** hoặc khi một trang liên tục bị cắt: một yêu cầu thông thường tới trang chủ của nó, để xem có phải chính trang đó từ chối bạn hay không.
+- **Máy chủ cập nhật của Discord**, chỉ khi bật **Ứng dụng Discord**; Shroudly gửi đúng những yêu cầu mà chính Discord vẫn gửi.
+- **Chính trang web đó**, một lần, khi bạn dùng **Kiểm tra trang** hoặc khi một trang liên tục bị cắt kết nối: một yêu cầu thông thường tới trang chủ của nó, để xem có phải chính trang đó từ chối bạn hay không.
 
 Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nhớ trên máy tính của bạn, trong một thời gian có hạn, và không bao giờ được gửi đi đâu. Mô tả đầy đủ, kèm liên kết tới chính sách quyền riêng tư của từng dịch vụ, có trong [README](https://github.com/umutxyp/Shroudly#privacy).
 
 ## Báo cáo sự cố
 
 1. Đảm bảo bạn đang dùng phiên bản mới nhất và không có công cụ vượt chặn hay VPN nào khác đang chạy.
-2. Làm cho sự cố xảy ra, rồi mở **Nhật ký** và sao chép toàn bộ nội dung từ đầu phiên cho đến sau khi sự cố xảy ra.
+2. Tái hiện sự cố, rồi mở **Nhật ký** và sao chép toàn bộ nội dung từ đầu phiên cho đến sau khi sự cố xảy ra.
 3. Mở một issue tại <https://github.com/umutxyp/Shroudly/issues/new>. Ghi rõ trang hoặc chương trình nào bị lỗi, hệ điều hành và nhà cung cấp internet của bạn, rồi dán nhật ký vào. Nhật ký có chứa tên các trang bạn đã mở; hãy xóa những trang bạn không muốn chia sẻ.
 
 **Sự cố bảo mật** (bất cứ điều gì có thể gây hại cho người dùng) không nên được báo cáo công khai. Hãy báo cáo riêng tư tại <https://github.com/umutxyp/Shroudly/security/advisories/new>.
 
 ## An toàn và nguồn chính thức
 
-Shroudly chỉ được phát hành trên [trang Releases](https://github.com/umutxyp/Shroudly/releases) của dự án này và tại <https://shroudly.codeshare.me>. Mọi bản phát hành đều được GitHub Actions xây dựng từ mã nguồn công khai, và mọi gói đều được cài đặt và khởi chạy thử trên chính hệ điều hành của nó trước khi phát hành. Đừng bao giờ tải Shroudly từ bất kỳ nơi nào khác. Không ai trong dự án sẽ yêu cầu bạn cung cấp mật khẩu, token, hay chạy một tệp do họ gửi.
+Shroudly chỉ được phát hành trên [trang Releases](https://github.com/umutxyp/Shroudly/releases) của dự án này và tại <https://shroudly.codeshare.me>. Mọi bản phát hành đều được GitHub Actions xây dựng từ mã nguồn công khai, và mọi gói đều được cài đặt và khởi chạy thử trên chính hệ điều hành của nó trước khi phát hành. Đừng bao giờ tải Shroudly từ bất kỳ nơi nào khác. Người của dự án sẽ không bao giờ yêu cầu bạn cung cấp mật khẩu, token, hay chạy một tệp do họ gửi.
 
 ## Giới thiệu
 

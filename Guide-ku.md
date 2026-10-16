@@ -9,7 +9,7 @@ Piraniya fîltreyên înternetê bi xwendina pakêta yekem a her girêdanê biry
 - **Trafîka te hîn jî rasterast diçe malpera rastîn.** Tiştek di ser serverê kesekî din re derbas nabe, ji ber vê yekê lez wekî xwe dimîne.
 - **Tiştê ku dixebite bi xwe dibîne.** Ji bo her malpereke astengkirî, Shroudly rêbazên xwe yek bi yek diceribîne, ya ku dixebite bikar tîne û wê di bîra xwe de digire.
 - **Girêdanên ku ne astengkirî ne, bê destwerdan derbas dibin.**
-- **Tiştekî bi awayekî mayînde naguherîne.** Dema parastin vekirî be, Shroudly proksiya pergalê ber bi xwe ve rê dike; gava tu wê rawestînî, jê derkevî, ji hesabê xwe derkevî, an jî heke Shroudly ji nişkê ve têk biçe jî, mîhenga berê tê vegerandin.
+- **Tiştekî bi awayekî mayînde naguherîne.** Dema parastin vekirî be, Shroudly xwe dike proksiya pergalê; gava tu wê rawestînî, ji Shroudly derkevî, ji hesabê xwe derkevî, an jî heke Shroudly ji nişkê ve têk biçe jî, mîhenga berê tê vegerandin.
 
 ## Çi nikare bike
 
@@ -37,9 +37,9 @@ Ev lînk her tim guhertoya herî nû dadixînin:
 - **openSUSE:** `sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
 - **AppImage:** `chmod +x Shroudly-*.AppImage`, paşê wê bixebitîne.
 
-Linux glibc 2.28 an nûtir hewce dike (Debian 10, Ubuntu 18.04, Fedora 29 an jî paşê). Mafên rêveberiyê tenê ji bo Moda pêşketî hewce ne.
+Linux glibc 2.28 an nûtir hewce dike (Debian 10, Ubuntu 18.04, Fedora 29 an nûtir). Mafên rêveberiyê tenê ji bo Moda pêşketî hewce ne.
 
-**Nûvekirin bi xwe saz dibin.** Shroudly dema dest pê dike û her nîv saetê li guhertoyeke nû digere, wê di paşxanê de dadixîne û cara din ku ji nû ve dest pê bike saz dike. Heke lîstikek an banga Discordê di ser Shroudly re diçe, ew li bendê dimîne heta ku ew werin girtin.
+**Nûvekirin bi xwe saz dibin.** Shroudly dema dest pê dike û her nîv saetê li guhertoyeke nû digere, wê di paşxanê de dadixîne û cara din ku ji nû ve dest pê bike saz dike. Heke lîstikek an banga Discordê di ser Shroudly re diçe, Shroudly li bendê dimîne heta ku ew werin girtin.
 
 ## Destpêka yekem
 
@@ -47,19 +47,19 @@ Linux glibc 2.28 an nûtir hewce dike (Debian 10, Ubuntu 18.04, Fedora 29 an jî
 2. Malpera ku astengkirî bû veke. Cara yekem dibe ku Shroudly hinekî dem bixwaze da ku rêbaza ku tora te hewce dike bibîne; piştî wê malper yekser vedibe.
 3. Ji bo rawestandinê li ser **Parastinê rawestîne** bitikîne. Her tişt vedigere rewşa xwe ya berê.
 
-Gava tu pencereya wê bigirî, Shroudly di paşxanê de dixebite û îkona wê li qada agahdariyan (li ser macOS-ê di barika menuyê de) dimîne. Ew ji bîr nake ka te parastin vekirî hiştibû an na, ji ber vê yekê piştî ji nû ve destpêkirinê bi heman awayî vedigere. **Bi têketinê re veke** wê digel komputera te dide destpêkirin.
+Gava tu pencereya wê bigirî, Shroudly di paşxanê de dixebite û îkona wê li qada agahdariyan (li ser macOS-ê di darikê menuyê de) dimîne. Ew ji bîr nake ka te parastin vekirî hiştibû an na, ji ber vê yekê piştî ji nû ve destpêkirinê bi heman awayî vedigere. **Bi têketinê re veke** wê digel komputera te dide destpêkirin.
 
 ## Mîheng
 
-- **Ziman:** sepan zimanê pergala te dişopîne û tu dikarî wê li vir biguherînî.
+- **Ziman:** sepan zimanê pergala te dişopîne û tu dikarî zimên li vir biguherînî.
 - **Moda xweber:** ji bo her malpereke astengkirî bi xwe rêbazeke ku dixebite dibîne. Vekirî bihêle. **Stratejiya derbaskirinê** ew rêbaz e ku pêşî tê ceribandin; kêm caran hewce dike ku tu wê biguherînî.
 - **Dijî jehrkirina DNS:** navan bi DNS-a şîfrekirî dipirse, da ku bersivên sexte yên tora te negihîjin te. Vekirî bihêle.
 - **Rêkirin:** **Hemû malper (tê pêşniyarkirin)** her malperê di ser Shroudly re dişîne, ji ber vê yekê malpereke astengkirî bêyî ku tu pêşî navê wê binivîsî dixebite; malperên ku ne astengkirî ne bê destwerdan derbas dibin. **Tenê malperên di lîsteyê de** tenê malperên ku di lîsteyekê de ne di ser Shroudly re dişîne; lîste bi xweber tê nûkirin, û tu dikarî lîsteya xwe jî binivîsî.
-- **Sepana Discord** (Windows, macOS): sepana Discord berî ku vebe li nûvekirinan digere, û ev kontrol proksiya pergalê paşguh dike, ji ber vê yekê li ser toreke fîltrekirî Discord dikare li ser "Checking for updates" (li nûvekirinan tê gerîn) asê bimîne. Ev mîheng bi zêdekirina rêzekê li pelê mîhengên Discordê, wê di ser Shroudly re dişîne; gava tu wê neçalak bikî, ew rêz tê jêbirin. Piştî ku te ew çalak kir, Discordê ji nû ve bide destpêkirin.
+- **Sepana Discord** (Windows, macOS): sepana Discord berî ku vebe li nûvekirinan digere, û ev kontrol proksiya pergalê paşguh dike, ji ber vê yekê li ser toreke fîltrekirî Discord dikare li ser "Checking for updates" (nûvekirin têne kontrolkirin) asê bimîne. Ev mîheng bi zêdekirina rêzekê li pelê mîhengên Discordê, wê di ser Shroudly re dişîne; gava tu wê neçalak bikî, ew rêz tê jêbirin. Piştî ku te ew çalak kir, Discordê ji nû ve bide destpêkirin.
 - **Lîstik û sepan (Roblox)** (Windows, macOS): hin bername proksiya pergalê paşguh dikin lê mîhenga `HTTPS_PROXY` dişopînin; Roblox û sazkera wê jî ji wan in. Ev mîheng wan di ser Shroudly re dişîne. Bernameyên ku jixwe vekirî bûn divê ji nû ve bên destpêkirin. **Robloxê veke** Robloxê di ser Shroudly re dide destpêkirin; li ser Windowsê, **Robloxê saz bike** sazkera ku Roblox bi xwe pêşkêş dike di ser Shroudly re dadixîne, kontrol dike ku ew ji aliyê Robloxê ve hatiye îmzekirin û wê dixebitîne.
-- **Moda pêşketî** (Windows x64, Linux): ji bo toran e ku ne tenê destpêka girêdanan, lê girêdanan bi tevahî dişopînin. Ew rasterast li ser pakêtan bi xwe dixebite, ji ber vê yekê digihîje bernameyên ku her mîhengeke proksiyê paşguh dikin jî. Dema tu wê çalak bikî destûra rêveberiyê dixwaze, û dema tu wê neçalak bikî an jê derkevî, her tiştê ku kiriye betal dike.
+- **Moda pêşketî** (Windows x64, Linux): ji bo toran e ku ne tenê destpêka girêdanan, lê girêdanan bi tevahî dişopînin. Ew rasterast li ser pakêtan bi xwe dixebite, ji ber vê yekê digihîje bernameyên ku her mîhengeke proksiyê paşguh dikin jî. Dema tu wê çalak bikî destûra rêveberiyê dixwaze, û dema tu wê neçalak bikî an ji Shroudly derkevî, her tiştê ku kiriye betal dike.
 - **Malperekê biceribîne:** navnîşana malperekê binivîse; Shroudly hemû rêbazan li ser wê diceribîne û ji te re dibêje ka çi wê asteng dike, kîjan rêbaz dixebite, an jî ku malper bi xwe te red dike.
-- **Nûvekirinan bi xweber saz bike**, **Agahdariyan nîşan bide**, **Min jî têxe hejmara zindî** (hejmartineke nenas a kopiyên ku dixebitin; li beşa Nepenîtiyê binêre), **Biçûk bike nav sîniyê** û **Îkonê li qada agahdariyan nîşan bide**: dema îkon veşartî be, ji bo vekirina pencereyê Shroudly dîsa bide destpêkirin.
+- **Nûvekirinan bi xweber saz bike**, **Agahdariyan nîşan bide**, **Min jî têxe hejmara zindî** (hejmartineke bênav a kopiyên ku dixebitin; li beşa Nepenîtiyê binêre), **Biçûk bike nav sîniyê** û **Îkonê li qada agahdariyan nîşan bide**: dema îkon veşartî be, ji bo vekirina pencereyê Shroudly dîsa bide destpêkirin.
 - **Ji Shroudly derkeve:** parastinê radiwestîne û hemû mîhengan vedigerîne rewşa berê.
 
 ## Gava tiştek venebe
@@ -71,8 +71,8 @@ Van gavan bi rêzê biceribîne; piraniya pirsgirêkan bi yek ji wan çareser di
 3. **Parastinê vekirî bihêle.** Her rawestandin û destpêkirineke nû girêdana sepanên girêdayî qut dike.
 4. **Sepana Discord li ser "Checking for updates" asê dimîne:** **Sepana Discord** çalak bike, paşê Discordê ji nû ve bide destpêkirin.
 5. **Lîstikek an bernameyek nikare girê bide:** **Lîstik û sepan (Roblox)** çalak bike û bernameyê ji nû ve bide destpêkirin.
-6. **Bernameyek her mîhengeke proksiyê paşguh dike:** **Moda pêşketî** çalak bike (Windows x64, Linux). Heke navên bernameyê di DNS-ê de jî astengkirî bin, DNS-a pergala xwe bike DNS-eke şîfrekirî, wek mînak `1.1.1.1` bi DNS di ser HTTPS re çalakkirî.
-7. **Hîn jî tiştek nebe:** **Malperekê biceribîne** bikar bîne. Bersiva wê dibêje ka pirsgirêk çi ye.
+6. **Bernameyek her mîhengeke proksiyê paşguh dike:** **Moda pêşketî** çalak bike (Windows x64, Linux). Heke navên bernameyê di DNS-ê de jî astengkirî bin, DNS-a pergala xwe bike DNS-eke şîfrekirî, wek mînak `1.1.1.1`, û DNS di ser HTTPS re (DNS over HTTPS) çalak bike.
+7. **Heke hîn jî tiştek neguhere:** **Malperekê biceribîne** bikar bîne. Bersiva wê dibêje ka pirsgirêk çi ye.
 
 ## Wateya peyaman
 
@@ -81,7 +81,7 @@ Van gavan bi rêzê biceribîne; piraniya pirsgirêkan bi yek ji wan çareser di
 | *li vir astengkirî ye, bi … vebû* | Malper li ser tora te astengkirî ye û Shroudly rêbaza ku wê vedike dît. Ne hewce ye tu tiştekî bikî. |
 | *bi tu rêbazê venebû* | Hemû rêbaz hatin redkirin. Li ser torên ku ewqas kûr fîltre dikin, **Moda pêşketî** bi gelemperî dibe alîkar. |
 | *girê dide, paşê tor wê qut dike* | Tor destûrê dide ku girêdan dest pê bike û paşê wê radiwestîne. **Moda pêşketî** dikare bibe alîkar. Heke navnîşana malperê bi xwe astengkirî be, tenê VPN derbas dibe. |
-| *bersiv nade, lê beşa mayî ya malperê bi Shroudly dixebite* | Navnîşanek ji malpereke ku wekî din dixebite (API, şopîner) bersiv nade. Ev ne astengkirin e; ne hewce ye tu tiştekî bikî. |
+| *bersiv nade, lê beşa mayî ya malperê bi Shroudly dixebite* | Malper bi giştî dixebite, lê navnîşanek wê (API, şopîner) bersiv nade. Ev ne astengkirin e; ne hewce ye tu tiştekî bikî. |
 | *serverê bi xwe girêdan red kir* | Ne tor, lê malper bi xwe girêdan red kir. Ev ne astengkirin e. |
 | *Ev jî dixebitin: …* | Di heman demê de amûreke din a derbaskirinê an VPN dixebite. Yekê ji wan bigire. |
 | *Bernameyeke din proksiya pergalê guhert* | VPN an amûreke din proksiya pergalê xist destê xwe. Wê bigire, an jî li ser bişkoka ku Shroudly dîsa dike proksiya pergalê bitikîne. |
