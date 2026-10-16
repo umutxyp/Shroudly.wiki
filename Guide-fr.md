@@ -39,7 +39,7 @@ Ces liens téléchargent toujours la version la plus récente :
 
 Linux nécessite glibc 2.28 ou une version plus récente (Debian 10, Ubuntu 18.04, Fedora 29 ou ultérieur). Aucun droit d'administrateur n'est nécessaire, sauf pour le mode Avancé.
 
-**Les mises à jour s'installent toutes seules.** Shroudly vérifie s'il existe une nouvelle version au démarrage puis toutes les demi-heures, la télécharge en arrière-plan et l'installe à son prochain redémarrage. Si un jeu ou un appel Discord passe par Shroudly, Shroudly attend qu'ils soient terminés.
+**Les mises à jour s'installent toutes seules.** Shroudly vérifie s'il existe une nouvelle version au démarrage puis toutes les demi-heures, la télécharge en arrière-plan et l'installe à son prochain redémarrage. Si un jeu ou un appel Discord passe par Shroudly, la mise à jour attend qu'ils soient terminés.
 
 ## Premier démarrage
 
@@ -67,7 +67,7 @@ Shroudly continue de fonctionner en arrière-plan quand vous fermez sa fenêtre,
 Suivez ces étapes dans l'ordre ; la plupart des problèmes se règlent à l'une d'elles.
 
 1. **Mettez à jour.** Comparez la version affichée sur la page **À propos** avec la dernière version publiée.
-2. **Un seul outil à la fois.** Les autres outils de contournement et les VPN (GoodbyeDPI, zapret, SplitWire, WARP, applications VPN) modifient les mêmes connexions ou le proxy système. Shroudly le signale dans le **Journal** lorsqu'il en détecte un. Fermez les autres, puis cliquez de nouveau sur **Activer la protection**.
+2. **Un seul outil à la fois.** Les autres outils de contournement et les VPN (GoodbyeDPI, zapret, SplitWire, WARP, applications VPN) modifient les mêmes connexions ou le proxy système. Lorsque Shroudly en détecte un, il l'indique dans le **Journal**. Fermez les autres, puis cliquez de nouveau sur **Activer la protection**.
 3. **Laissez la protection activée.** Chaque arrêt et redémarrage interrompt les applications connectées.
 4. **L'application Discord reste bloquée sur la recherche de mises à jour (« Checking for updates ») :** activez **App Discord**, puis redémarrez Discord.
 5. **Un jeu ou un programme n'arrive pas à se connecter :** activez **Jeux et applis (Roblox)** et redémarrez le programme.
@@ -95,7 +95,7 @@ Shroudly ne collecte aucune donnée personnelle et n'utilise aucun compte. Les s
 - **GitHub**, pour les mises à jour et pour la liste des sites bloqués.
 - **Des résolveurs DNS chiffrés** (comme Cloudflare, Google et Quad9), pour résoudre les noms, tant que l'**Anti-empoisonnement DNS** est activé.
 - **Les serveurs de mise à jour de Discord**, uniquement si **App Discord** est activé, en demandant exactement ce que Discord lui-même demanderait.
-- **Le site lui-même**, une seule fois, quand vous utilisez **Tester un site** ou quand un site est coupé à répétition : une simple requête vers sa page d'accueil, pour voir si c'est le site lui-même qui vous rejette.
+- **Le site lui-même**, une seule fois, quand vous utilisez **Tester un site** ou quand la connexion à un site est coupée à répétition : une simple requête vers sa page d'accueil, pour voir si c'est le site lui-même qui vous rejette.
 
 La technique qui a permis d'ouvrir chaque site bloqué est mémorisée uniquement sur votre ordinateur, pour une durée limitée, et n'est jamais envoyée nulle part. La description complète, avec les liens vers la politique de confidentialité de chaque service, se trouve dans le [README](https://github.com/umutxyp/Shroudly#privacy).
 

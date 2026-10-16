@@ -45,7 +45,7 @@ Linux necesita glibc 2.28 o posterior (Debian 10, Ubuntu 18.04, Fedora 29 o vers
 
 1. Abre Shroudly y pulsa **Iniciar protección**.
 2. Abre el sitio que estaba bloqueado. La primera vez, Shroudly puede tardar un momento en encontrar la técnica que necesita tu red; después, el sitio se abre al instante.
-3. Para detenerla, pulsa **Detener protección**. Todo vuelve a quedar como estaba.
+3. Para detener la protección, pulsa **Detener protección**. Todo vuelve a quedar como estaba.
 
 Shroudly sigue funcionando en segundo plano cuando cierras su ventana, con un icono en el área de notificación (la barra de menús en macOS). Recuerda si dejaste la protección activada, así que vuelve en el mismo estado tras un reinicio. **Abrir al iniciar sesión** hace que se inicie junto con tu equipo.
 
@@ -82,7 +82,7 @@ Sigue estos pasos en orden; la mayoría de los problemas se resuelven en alguno 
 | *no se abrió con ningún método* | Todas las técnicas fueron rechazadas. En redes que filtran tan a fondo, el **Modo Avanzado** suele ayudar. |
 | *conecta y luego la red corta la conexión* | La red deja que la conexión empiece y luego la corta. El **Modo Avanzado** puede ayudar. Si está bloqueada la propia dirección del sitio, solo una VPN consigue pasar. |
 | *no responde, mientras el resto del sitio funciona a través de Shroudly* | Una dirección de un sitio que por lo demás funciona (una API, un rastreador) no responde. No es un bloqueo; no tienes que hacer nada. |
-| *el propio servidor rechazó la conexión* | Fue el sitio, y no la red, quien rechazó la conexión. No es un bloqueo. |
+| *el propio servidor rechazó la conexión* | Fue el sitio, y no la red, el que rechazó la conexión. No es un bloqueo. |
 | *También en ejecución: …* | Otra herramienta de evasión o una VPN se está ejecutando al mismo tiempo. Cierra una de las dos. |
 | *Otro programa cambió el proxy del sistema* | Una VPN u otra herramienta tomó el control del proxy del sistema. Ciérrala o pulsa el botón que vuelve a configurar Shroudly. |
 | *El DNS cifrado está bloqueado en esta red* | Shroudly sigue probando otras rutas por su cuenta; hasta que una funcione, algunos sitios pueden ir lentos. |
@@ -95,7 +95,7 @@ Shroudly no recopila datos personales y no usa cuentas. Solo se comunica con:
 - **GitHub**, para las actualizaciones y para la lista de sitios bloqueados.
 - **Resolutores de DNS cifrado** (como Cloudflare, Google y Quad9), para resolver nombres, mientras **DNS antienvenenamiento** está activado.
 - **Los servidores de actualización de Discord**, solo con **App de Discord** activado, para preguntar exactamente lo mismo que preguntaría el propio Discord.
-- **El propio sitio**, una sola vez, cuando usas **Probar un sitio** o cuando un sitio se corta una y otra vez: una petición normal a su página principal, para ver si es el propio sitio el que te rechaza.
+- **El propio sitio**, una sola vez, cuando usas **Probar un sitio** o cuando la conexión con un sitio se corta una y otra vez: una petición normal a su página principal, para ver si es el propio sitio el que te rechaza.
 
 Qué técnica abrió cada sitio bloqueado se recuerda solo en tu equipo, durante un tiempo limitado, y nunca se envía a ninguna parte. La descripción completa, con enlaces a la política de privacidad de cada servicio, está en el [README](https://github.com/umutxyp/Shroudly#privacy).
 
