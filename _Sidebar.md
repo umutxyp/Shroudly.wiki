@@ -11,6 +11,7 @@
 - [Беларуская](Guide-be)
 - [हिन्दी](Guide-hi)
 - [বাংলা](Guide-bn)
+- [ไทย](Guide-th)
 - [中文](Guide-zh)
 - [日本語](Guide-ja)
 - [Bahasa Indonesia](Guide-id)

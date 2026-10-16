@@ -59,7 +59,7 @@ Shroudly vẫn tiếp tục chạy nền khi bạn đóng cửa sổ, với mộ
 - **Trò chơi và ứng dụng (Roblox)** (Windows, macOS): một số chương trình bỏ qua proxy hệ thống nhưng tuân theo thiết lập `HTTPS_PROXY`, trong đó có Roblox và trình cài đặt của nó. Cài đặt này đưa các chương trình đó đi qua Shroudly. Những chương trình đã mở từ trước phải được khởi động lại. **Mở Roblox** khởi động Roblox qua Shroudly; trên Windows, **Cài đặt Roblox** tải trình cài đặt của chính Roblox qua Shroudly, kiểm tra xem nó có chữ ký của Roblox hay không rồi chạy nó.
 - **Chế độ nâng cao** (Windows x64, Linux): dành cho các mạng theo dõi toàn bộ kết nối chứ không chỉ cách kết nối bắt đầu. Chế độ này tác động trực tiếp lên các gói tin, nên cũng áp dụng được cho các chương trình bỏ qua mọi thiết lập proxy. Chế độ này sẽ yêu cầu quyền quản trị khi bạn bật, và hoàn tác mọi thay đổi khi bạn tắt nó hoặc thoát ứng dụng.
 - **Kiểm tra trang:** nhập địa chỉ của một trang; Shroudly sẽ thử mọi kỹ thuật trên trang đó và cho bạn biết cái gì đang chặn nó, kỹ thuật nào hiệu quả, hoặc chính trang đó đang từ chối bạn.
-- **Tự động cài đặt bản cập nhật**, **Hiện thông báo**, **Tính tôi vào tổng số trực tuyến** (đếm ẩn danh số bản sao đang chạy; xem phần Quyền riêng tư), **Thu nhỏ xuống khay** và **Hiện biểu tượng ở vùng thông báo**: khi biểu tượng bị ẩn, hãy mở Shroudly thêm một lần nữa để hiện cửa sổ của nó.
+- **Tự động cài đặt bản cập nhật**, **Hiện thông báo**, **Tính tôi vào tổng số trực tuyến** (đếm ẩn danh số Shroudly đang chạy; xem phần Quyền riêng tư), **Thu nhỏ xuống khay** và **Hiện biểu tượng ở vùng thông báo**: khi biểu tượng bị ẩn, hãy mở Shroudly thêm một lần nữa để hiện cửa sổ của nó.
 - **Thoát Shroudly:** tắt bảo vệ và khôi phục mọi cài đặt.
 
 ## Khi có thứ không mở được

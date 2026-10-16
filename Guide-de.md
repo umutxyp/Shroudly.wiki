@@ -13,7 +13,7 @@ Die meisten Internetfilter entscheiden anhand des ersten Pakets jeder Verbindung
 
 ## Was Shroudly nicht kann
 
-- **Es verbirgt deine Adresse nicht.** Shroudly ist kein VPN. Ein Dienst, der Nutzer aus deinem Land von sich aus ablehnt (wegen eigener Regeln oder wegen Sanktionen), lehnt dich weiterhin ab. Shroudly sagt dir, wenn eine Seite dich selbst abweist, damit du es nicht weiter versuchst.
+- **Es verbirgt deine Adresse nicht.** Shroudly ist kein VPN. Ein Dienst, der Nutzer aus deinem Land von sich aus ablehnt (wegen eigener Regeln oder wegen Sanktionen), lehnt dich weiterhin ab. Shroudly sagt dir, wenn eine Seite dich von sich aus abweist, damit du es nicht weiter versuchst.
 - **Eine komplett gesperrte Adresse erreicht es nicht.** Wenn das Netz nicht den Namen der Seite, sondern ihre IP-Adresse selbst sperrt, kommt nur ein VPN oder ein ähnlicher Tunnel durch.
 
 ## Download und Installation
@@ -58,7 +58,7 @@ Wenn du das Fenster schließt, läuft Shroudly im Hintergrund weiter, mit einem 
 - **Discord-App** (Windows, macOS): Die Discord-App sucht vor dem Öffnen nach Updates, und diese Prüfung ignoriert den System-Proxy. In einem gefilterten Netz kann Discord deshalb bei der Update-Suche („Checking for updates“) hängen bleiben. Diese Option leitet Discord über Shroudly, indem sie eine Zeile in die Einstellungsdatei von Discord einfügt; beim Ausschalten wird die Zeile wieder entfernt. Starte Discord nach dem Einschalten neu.
 - **Spiele und Apps (Roblox)** (Windows, macOS): Manche Programme ignorieren den System-Proxy, richten sich aber nach der Einstellung `HTTPS_PROXY`, darunter Roblox und sein Installer. Diese Option leitet sie über Shroudly. Programme, die bereits geöffnet waren, müssen neu gestartet werden. **Roblox öffnen** startet Roblox über Shroudly; unter Windows lädt **Roblox installieren** den Installer von Roblox selbst über Shroudly herunter, prüft, ob er von Roblox signiert ist, und führt ihn aus.
 - **Erweiterter Modus** (Windows x64, Linux): für Netze, die ganze Verbindungen verfolgen und nicht nur deren Aufbau. Er arbeitet direkt mit den Paketen und erreicht deshalb auch Programme, die jede Proxy-Einstellung ignorieren. Beim Einschalten fragt er nach Administratorrechten; wenn du ihn ausschaltest oder Shroudly beendest, macht er alles wieder rückgängig.
-- **Website testen:** Gib die Adresse einer Seite ein; Shroudly probiert alle Techniken daran aus und sagt dir, was sie sperrt, welche Technik funktioniert oder ob die Seite dich selbst ablehnt.
+- **Website testen:** Gib die Adresse einer Seite ein; Shroudly probiert alle Techniken daran aus und sagt dir, was sie sperrt, welche Technik funktioniert oder ob die Seite dich von sich aus ablehnt.
 - **Updates automatisch installieren**, **Benachrichtigungen anzeigen**, **Mich in die Live-Zahl mitzählen** (eine anonyme Zählung der laufenden Kopien; siehe Datenschutz), **In den Infobereich minimieren** und **Symbol im Infobereich anzeigen**: Ist das Symbol ausgeblendet, starte Shroudly erneut, um sein Fenster zu öffnen.
 - **Shroudly beenden:** beendet den Schutz und stellt alle Einstellungen wieder her.
 
@@ -95,7 +95,7 @@ Shroudly sammelt keine personenbezogenen Daten, und es gibt kein Konto. Die einz
 - **GitHub**, für Updates und für die Liste der gesperrten Seiten.
 - **Verschlüsselte DNS-Resolver** (etwa Cloudflare, Google und Quad9), um Namen abzufragen, solange **Schutz vor DNS-Vergiftung** eingeschaltet ist.
 - **Die Update-Server von Discord**, nur wenn **Discord-App** eingeschaltet ist; dabei wird genau das abgefragt, was Discord selbst abfragen würde.
-- **Die Seite selbst**, einmalig, wenn du **Website testen** verwendest oder wenn die Verbindung zu einer Seite immer wieder getrennt wird: eine gewöhnliche Anfrage nach ihrer Startseite, um zu sehen, ob die Seite dich selbst abweist.
+- **Die Seite selbst**, einmalig, wenn du **Website testen** verwendest oder wenn die Verbindung zu einer Seite immer wieder getrennt wird: eine gewöhnliche Anfrage nach ihrer Startseite, um zu sehen, ob die Seite dich von sich aus abweist.
 
 Welche Technik welche gesperrte Seite geöffnet hat, wird nur auf deinem Computer und nur für begrenzte Zeit gespeichert und nie irgendwohin gesendet. Die vollständige Beschreibung mit Links zu den Datenschutzerklärungen der einzelnen Dienste steht im [README](https://github.com/umutxyp/Shroudly#privacy).
 
@@ -113,7 +113,7 @@ Shroudly wird ausschließlich auf der [Releases-Seite](https://github.com/umutxy
 
 ## Über Shroudly
 
-Shroudly stammt von **[Codeshare](https://codeshare.me)** (Codeshare Technology Ltd), einem Unternehmen, das Software für Online-Communities baut und deren Kern kostenlos hält. Entwickelt wird es von **[Umut Bayraktar](https://github.com/umutxyp)**. Der Quellcode steht unter der MIT-Lizenz.
+Shroudly stammt von **[Codeshare](https://codeshare.me)** (Codeshare Technology Ltd), einem Unternehmen, das Software für Online-Communities baut und den Kern dieser Software kostenlos hält. Entwickelt wird es von **[Umut Bayraktar](https://github.com/umutxyp)**. Der Quellcode steht unter der MIT-Lizenz.
 
 Die Engine, `shroudly-core`, ist von Grund auf in C geschrieben. Ihre Techniken stützen sich auf die öffentliche Forschung hinter GoodbyeDPI und zapret, wurden aber unabhängig neu implementiert; die Sperrseiten von Zensoren erkennt sie anhand der offenen Daten von [OONI](https://ooni.org/). Die Projektseite findest du unter <https://codeshare.me/projects/shroudly>.
 

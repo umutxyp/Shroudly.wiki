@@ -83,8 +83,8 @@ Siga estes passos na ordem; a maioria dos problemas se resolve em um deles.
 | *conecta e depois a rede corta* | A rede deixa a conexão começar e depois a interrompe. O **Modo Avançado** pode ajudar. Se o próprio endereço do site estiver bloqueado, só uma VPN consegue passar. |
 | *não responde, enquanto o resto do site funciona através do Shroudly* | Um endereço de um site que, fora isso, funciona (uma API, um rastreador) não responde. Não é um bloqueio; não é preciso fazer nada. |
 | *o próprio servidor recusou a ligação* | Foi o site, e não a rede, que recusou a conexão. Não é um bloqueio. |
-| *Também em execução: …* | Outra ferramenta de contorno ou VPN está rodando ao mesmo tempo. Feche um dos dois. |
-| *Outro programa alterou o proxy do sistema* | Uma VPN ou outra ferramenta assumiu o proxy do sistema. Feche-a ou clique no botão que configura o Shroudly de novo. |
+| *Também em execução: …* | Outra ferramenta de contorno ou VPN está rodando ao mesmo tempo. Feche uma das duas. |
+| *Outro programa alterou o proxy do sistema* | Uma VPN ou outra ferramenta assumiu o proxy do sistema. Feche-a ou clique no botão que coloca o Shroudly de volta como proxy do sistema. |
 | *O DNS criptografado está bloqueado nesta rede* | O Shroudly continua tentando outros caminhos por conta própria; até que algum funcione, alguns sites podem ficar lentos. |
 
 ## Privacidade

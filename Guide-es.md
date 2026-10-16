@@ -9,7 +9,7 @@ La mayoría de los filtros de internet deciden qué bloquear leyendo el primer p
 - **Tu tráfico sigue yendo directamente al sitio real.** Nada pasa por servidores ajenos, así que la velocidad no cambia.
 - **Shroudly encuentra por sí solo lo que funciona.** Para cada sitio bloqueado, prueba sus técnicas una tras otra, usa la que funciona y la recuerda.
 - **Las conexiones que no están bloqueadas pasan intactas.**
-- **No cambia nada de forma permanente.** Mientras la protección está activa, Shroudly hace que el proxy del sistema apunte a sí mismo; cuando la detienes, sales de Shroudly, cierras sesión o incluso si se cierra por un fallo, se restablece la configuración anterior.
+- **No cambia nada de forma permanente.** Mientras la protección está activa, Shroudly se configura como proxy del sistema; cuando la detienes, sales de Shroudly, cierras sesión o incluso si se cierra por un fallo, se restablece la configuración anterior.
 
 ## Qué no puede hacer
 
@@ -84,7 +84,7 @@ Sigue estos pasos en orden; la mayoría de los problemas se resuelven en alguno 
 | *no responde, mientras el resto del sitio funciona a través de Shroudly* | Una dirección de un sitio que por lo demás funciona (una API, un rastreador) no responde. No es un bloqueo; no tienes que hacer nada. |
 | *el propio servidor rechazó la conexión* | Fue el sitio, y no la red, el que rechazó la conexión. No es un bloqueo. |
 | *También en ejecución: …* | Otra herramienta de evasión o una VPN se está ejecutando al mismo tiempo. Cierra una de las dos. |
-| *Otro programa cambió el proxy del sistema* | Una VPN u otra herramienta tomó el control del proxy del sistema. Ciérrala o pulsa el botón que vuelve a configurar Shroudly. |
+| *Otro programa cambió el proxy del sistema* | Una VPN u otra herramienta tomó el control del proxy del sistema. Ciérrala o pulsa el botón que vuelve a poner Shroudly como proxy del sistema. |
 | *El DNS cifrado está bloqueado en esta red* | Shroudly sigue probando otras rutas por su cuenta; hasta que una funcione, algunos sitios pueden ir lentos. |
 
 ## Privacidad
