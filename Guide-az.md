@@ -9,7 +9,7 @@
 - **Trafikin yenə də birbaşa real sayta gedir.** Heç nə başqasının serverindən keçmir, buna görə də sürət dəyişmir.
 - **Nəyin işlədiyini özü tapır.** Bloklanan hər sayt üçün Shroudly üsullarını bir-bir sınayır, işləyəni istifadə edir və yadda saxlayır.
 - **Bloklanmayan bağlantılar toxunulmadan ötürülür.**
-- **Heç nəyi birdəfəlik dəyişmir.** Qoruma açıq olanda Shroudly sistem proksisini özünə yönləndirir; onu dayandıranda, proqramdan çıxanda, istifadəçi hesabından çıxanda, hətta Shroudly qəzaya uğrasa belə, əvvəlki ayar geri qaytarılır.
+- **Heç nəyi birdəfəlik dəyişmir.** Qoruma açıq olanda Shroudly sistem proksisini özünə yönləndirir; onu dayandıranda, tətbiqdən çıxanda, istifadəçi hesabından çıxanda, hətta Shroudly qəzaya uğrasa belə, əvvəlki ayar geri qaytarılır.
 
 ## Nələri edə bilmir
 
@@ -51,7 +51,7 @@ Pəncərəsini bağlayanda Shroudly arxa planda işləməyə davam edir, nişan�
 
 ## Ayarlar
 
-- **Dil:** tətbiq sistemin dilini izləyir, onu burada dəyişmək olar.
+- **Dil:** tətbiq sistemin dilini izləyir, dili burada dəyişmək olar.
 - **Avtomatik rejim:** bloklanan hər sayt üçün işləyən üsulu özü tapır. Açıq saxla. **Yan keçmə strategiyası** ilk sınanan üsuldur; onu dəyişmək nadir hallarda lazım olur.
 - **DNS zəhərlənməsindən qoruma:** adları şifrələnmiş DNS vasitəsilə sorğulayır, beləliklə şəbəkənin verdiyi saxta cavablar sənə çatmır. Açıq saxla.
 - **Marşrutlaşdırma:** **Bütün saytlar (tövsiyə olunur)** hər saytı Shroudly üzərindən keçirir, beləliklə bloklanmış sayt onun adını əvvəlcədən yazmasan da işləyir; bloklanmayan saytlar toxunulmadan ötürülür. **Yalnız siyahıdakı saytlar** yalnız siyahıdakı saytları Shroudly üzərindən keçirir; siyahı avtomatik olaraq yenilənir, öz siyahını da yaza bilərsən.
@@ -68,7 +68,7 @@ Bunları ardıcıllıqla yoxla; problemlərin çoxu onlardan birində həll olun
 
 1. **Yenilə.** **Haqqında** səhifəsindəki versiyanı ən son buraxılışla müqayisə et.
 2. **Eyni anda yalnız bir alətdən istifadə et.** Digər yan keçmə alətləri və VPN-lər (GoodbyeDPI, zapret, SplitWire, WARP, VPN tətbiqləri) eyni bağlantıları və ya sistem proksisini dəyişir. Shroudly onlardan birini görəndə bunu **Qeydlər** bölməsinə yazır. Digərlərini bağla, sonra **Qorumanı başlat** düyməsini yenidən bas.
-3. **Qorumanı açıq saxla.** Hər dayandırıb-başlatma qoşulu tətbiqlərin bağlantısını kəsir.
+3. **Qorumanı açıq saxla.** Hər dəfə dayandırıb yenidən başlatmaq qoşulu tətbiqlərin bağlantısını kəsir.
 4. **Discord tətbiqi "Checking for updates" ekranında ilişib qalır:** **Discord tətbiqi** ayarını aktiv et, sonra Discord-u yenidən başlat.
 5. **Oyun və ya proqram qoşula bilmir:** **Oyunlar və tətbiqlər (Roblox)** ayarını aktiv et və proqramı yenidən başlat.
 6. **Proqram heç bir proksi ayarına əməl etmir:** **Təkmil rejim** ayarını aktiv et (Windows x64, Linux). Proqramın adları DNS-də də bloklanıbsa, sisteminin DNS-ini şifrələnmiş DNS-ə dəyiş, məsələn, HTTPS üzərindən DNS aktiv olmaqla `1.1.1.1`.
@@ -85,7 +85,7 @@ Bunları ardıcıllıqla yoxla; problemlərin çoxu onlardan birində həll olun
 | *bağlantını serverin özü rədd etdi* | Bağlantını şəbəkə deyil, saytın özü rədd etdi. Bu bloklama deyil. |
 | *Həmçinin işləyir: …* | Eyni vaxtda başqa yan keçmə aləti və ya VPN işləyir. Onlardan birini bağla. |
 | *Başqa proqram sistem proksisini dəyişdi* | VPN və ya başqa alət sistem proksisini ələ keçirib. Onu bağla və ya Shroudly-ni yenidən təyin edən düyməni bas. |
-| *Bu şəbəkədə şifrələnmiş DNS bloklanıb* | Shroudly özü başqa yolları sınamağa davam edir; onlardan biri keçənə qədər bəzi saytlar yavaş aça bilər. |
+| *Bu şəbəkədə şifrələnmiş DNS bloklanıb* | Shroudly özü başqa yolları sınamağa davam edir; onlardan biri keçənə qədər bəzi saytlar yavaş açıla bilər. |
 
 ## Məxfilik
 
