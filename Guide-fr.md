@@ -8,6 +8,7 @@ La plupart des filtres Internet décident de ce qu'ils bloquent en lisant le pre
 
 - **Votre trafic va toujours directement au vrai site.** Rien ne passe par le serveur de quelqu'un d'autre, la vitesse reste donc la même.
 - **Shroudly trouve tout seul ce qui fonctionne.** Pour chaque site bloqué, il essaie ses techniques l'une après l'autre, utilise celle qui fonctionne et la retient.
+- **Shroudly corrige tout seul ce qu'il peut.** Quand Shroudly voit ce qui gêne (Discord ou Roblox bloqué sur votre réseau, un programme ouvert sans passer par lui et resté coincé, un site qui a besoin du mode Avancé), il active ce qu'il faut et vous le dit en une ligne. Vous n'avez rien à chercher dans les réglages.
 - **Les connexions qui ne sont pas bloquées passent sans être modifiées.**
 - **Shroudly ne modifie rien de façon permanente.** Tant que la protection est active, il fait pointer le proxy système vers lui-même ; quand vous désactivez la protection, quittez Shroudly, fermez votre session, ou même s'il plante, le réglage précédent est rétabli.
 
@@ -45,7 +46,8 @@ Linux nécessite glibc 2.28 ou une version plus récente (Debian 10, Ubuntu 18.0
 
 1. Ouvrez Shroudly et cliquez sur **Activer la protection**.
 2. Ouvrez le site qui était bloqué. La première fois, Shroudly peut avoir besoin d'un instant pour trouver la technique qu'exige votre réseau ; ensuite, le site s'ouvre immédiatement.
-3. Pour arrêter, cliquez sur **Désactiver la protection**. Tout redevient comme avant.
+3. Si Shroudly affiche une courte ligne sur quelque chose qu'il a activé ou redémarré, c'était la solution : vous n'avez rien d'autre à faire.
+4. Pour arrêter, cliquez sur **Désactiver la protection**. Tout redevient comme avant.
 
 Shroudly continue de fonctionner en arrière-plan quand vous fermez sa fenêtre, avec une icône dans la zone de notification (la barre des menus sur macOS). Il se souvient si vous avez laissé la protection activée et revient donc dans le même état après un redémarrage. **Lancer à l’ouverture de session** le démarre en même temps que votre ordinateur.
 
@@ -55,9 +57,10 @@ Shroudly continue de fonctionner en arrière-plan quand vous fermez sa fenêtre,
 - **Mode auto :** trouve tout seul une technique qui fonctionne pour chaque site bloqué. Laissez-le activé. **Stratégie de contournement** désigne la technique par laquelle il commence ; vous aurez rarement besoin de la changer.
 - **Anti-empoisonnement DNS :** résout les noms via un DNS chiffré, pour que les fausses réponses de votre réseau ne vous parviennent pas. Laissez-le activé.
 - **Routage :** **Tous les sites (recommandé)** fait passer tous les sites par Shroudly, si bien qu'un site bloqué fonctionne sans que vous ayez à l'indiquer au préalable ; les sites qui ne sont pas bloqués passent sans être modifiés. **Uniquement les sites listés** ne fait passer par Shroudly que les sites d'une liste ; cette liste est tenue à jour automatiquement, et vous pouvez écrire la vôtre.
-- **App Discord** (Windows, macOS) : l'application Discord recherche des mises à jour avant de s'ouvrir, et cette vérification ignore le proxy système ; sur un réseau filtré, Discord peut donc rester bloqué sur la recherche de mises à jour (« Checking for updates »). Ce réglage fait passer Discord par Shroudly en ajoutant une ligne au fichier de paramètres de Discord ; le désactiver supprime cette ligne. Redémarrez Discord après l'avoir activé.
-- **Jeux et applis (Roblox)** (Windows, macOS) : certains programmes ignorent le proxy système mais respectent le paramètre `HTTPS_PROXY`, dont Roblox et son programme d'installation. Ce réglage les fait passer par Shroudly. Les programmes déjà ouverts doivent être redémarrés. **Ouvrir Roblox** lance Roblox via Shroudly ; sous Windows, **Installer Roblox** télécharge via Shroudly le programme d'installation fourni par Roblox, vérifie qu'il est bien signé par Roblox et l'exécute.
-- **Mode Avancé** (Windows x64, Linux) : pour les réseaux qui surveillent les connexions dans leur intégralité, et pas seulement leur début. Il agit directement sur les paquets, ce qui lui permet d'atteindre aussi les programmes qui ignorent tout réglage de proxy. Il demande les droits d'administrateur quand vous l'activez, et annule tout quand vous le désactivez ou quittez Shroudly.
+- **App Discord** (Windows, macOS) : l'application Discord recherche des mises à jour avant de s'ouvrir, et cette vérification ignore le proxy système ; sur un réseau filtré, Discord peut donc rester bloqué sur la recherche de mises à jour (« Checking for updates »). Ce réglage fait passer Discord par Shroudly en ajoutant une ligne au fichier de paramètres de Discord ; le désactiver supprime cette ligne. Shroudly l'active tout seul quand Discord est bloqué sur votre réseau, et redémarre un Discord resté coincé ; un Discord qui fonctionne déjà n'est pas touché.
+- **Jeux et applis (Roblox)** (Windows, macOS) : certains programmes ignorent le proxy système mais respectent le paramètre `HTTPS_PROXY`, dont Roblox, Roblox Studio et leurs programmes d'installation. Ce réglage les fait passer par Shroudly. Shroudly l'active tout seul quand Roblox est bloqué sur votre réseau ; si Roblox Player ou son programme d'installation a été ouvert sans passer par lui, il le relance en le faisant passer par lui. Shroudly ne ferme jamais Roblox Studio, car il peut contenir du travail non enregistré : si Shroudly vous le demande, enregistrez votre travail, fermez Studio et rouvrez-le.
+- **Mode Avancé** (Windows x64, Linux) : pour les réseaux qui surveillent les connexions dans leur intégralité, et pas seulement leur début. Il agit directement sur les paquets, ce qui lui permet d'atteindre aussi les programmes qui ignorent tout réglage de proxy. Shroudly l'active tout seul quand un site en a besoin, en vous expliquant d'abord pourquoi ; autorisez-le quand votre ordinateur demande les droits d'administrateur. Il annule tout quand il est désactivé ou que vous quittez Shroudly.
+- Un réglage que vous désactivez vous-même reste désactivé pendant deux semaines ; ensuite, Shroudly peut le réactiver si le même problème revient.
 - **Tester un site :** saisissez l'adresse d'un site ; Shroudly essaie toutes les techniques sur ce site et vous dit ce qui le bloque, quelle technique fonctionne, ou bien que le site vous refuse lui-même.
 - **Installer les mises à jour automatiquement**, **Afficher les notifications**, **Me compter dans le total en direct** (un décompte anonyme des copies en cours d'exécution ; voir Confidentialité), **Réduire dans la barre système** et **Afficher l'icône dans la zone de notification** : quand l'icône est masquée, relancez Shroudly pour ouvrir sa fenêtre.
 - **Quitter Shroudly :** désactive la protection et rétablit tous les réglages.
@@ -69,16 +72,19 @@ Suivez ces étapes dans l'ordre ; la plupart des problèmes se règlent à l'une
 1. **Mettez à jour.** Comparez la version affichée sur la page **À propos** avec la dernière version publiée.
 2. **Un seul outil à la fois.** Les autres outils de contournement et les VPN (GoodbyeDPI, zapret, SplitWire, WARP, applications VPN) modifient les mêmes connexions ou le proxy système. Lorsque Shroudly en détecte un, il l'indique dans le **Journal**. Fermez les autres, puis cliquez de nouveau sur **Activer la protection**.
 3. **Laissez la protection activée.** Chaque arrêt et redémarrage interrompt les applications connectées.
-4. **L'application Discord reste bloquée sur la recherche de mises à jour (« Checking for updates ») :** activez **App Discord**, puis redémarrez Discord.
-5. **Un jeu ou un programme n'arrive pas à se connecter :** activez **Jeux et applis (Roblox)** et redémarrez le programme.
-6. **Un programme ignore tout réglage de proxy :** activez le **Mode Avancé** (Windows x64, Linux). Si les noms utilisés par le programme sont aussi bloqués au niveau du DNS, configurez un DNS chiffré sur votre système, par exemple `1.1.1.1` avec le DNS sur HTTPS activé.
-7. **Toujours rien :** utilisez **Tester un site**. Sa réponse vous dit d'où vient le problème.
+4. **Laissez Shroudly terminer.** Il active tout seul ce qu'il faut, y compris pour Discord, Roblox et Roblox Studio, et vous le dit en une ligne. Si votre ordinateur demande une autorisation pour le **Mode Avancé**, accordez-la. Si Shroudly vous demande de rouvrir Roblox Studio, enregistrez d'abord votre travail.
+5. **Un programme ignore tout réglage de proxy :** activez le **Mode Avancé** (Windows x64, Linux). Si les noms utilisés par le programme sont aussi bloqués au niveau du DNS, configurez un DNS chiffré sur votre système, par exemple `1.1.1.1` avec le DNS sur HTTPS activé.
+6. **Toujours rien :** utilisez **Tester un site**. Sa réponse vous dit d'où vient le problème.
 
 ## Ce que signifient les messages
 
 | Message | Signification |
 |----|----|
 | *bloqué ici, ouvert avec …* | Le site est bloqué sur votre réseau et Shroudly a trouvé la technique qui l'ouvre. Rien à faire. |
+| *Discord est bloqué sur ce réseau …* / *Roblox est bloqué sur ce réseau …* | Shroudly a activé tout seul ce dont cette application a besoin. Rien à faire. |
+| *Roblox ne passait pas …* | Shroudly a redémarré Roblox en le faisant passer par lui. Rejoignez à nouveau votre partie. |
+| *Roblox Studio a été ouvert avant que Shroudly puisse le faire passer par lui …* | Enregistrez votre travail, fermez Roblox Studio et rouvrez-le. |
+| *… a besoin du mode Avancé sur ce réseau …* | Autorisez-le quand votre ordinateur vous le demande. |
 | *ne s’est ouvert par aucune méthode* | Toutes les techniques ont été refusées. Sur les réseaux qui filtrent aussi profondément, le **Mode Avancé** aide généralement. |
 | *se connecte, puis le réseau coupe la connexion* | Le réseau laisse la connexion commencer, puis l'interrompt. Le **Mode Avancé** peut aider. Si l'adresse du site elle-même est bloquée, seul un VPN permet de passer. |
 | *ne répond pas, alors que le reste du site fonctionne via Shroudly* | Une adresse d'un site qui fonctionne par ailleurs (une API, un traceur) ne répond pas. Ce n'est pas un blocage ; rien à faire. |
@@ -96,6 +102,7 @@ Shroudly ne collecte aucune donnée personnelle et n'utilise aucun compte. Les s
 - **Des résolveurs DNS chiffrés** (comme Cloudflare, Google et Quad9), pour résoudre les noms, tant que l'**Anti-empoisonnement DNS** est activé.
 - **Les serveurs de mise à jour de Discord**, uniquement si **App Discord** est activé, en demandant exactement ce que Discord lui-même demanderait.
 - **Le site lui-même**, une seule fois, quand vous utilisez **Tester un site** ou quand la connexion à un site est coupée à répétition : une simple requête vers sa page d'accueil, pour voir si c'est le site lui-même qui vous rejette.
+- **Discord ou Roblox**, uniquement tant que la protection est active et seulement si l'application est installée, au plus une fois toutes les six heures : une requête de nom et une connexion à leur serveur, les mêmes que celles que fait l'application elle-même, pour savoir si votre réseau les bloque. Rien vous concernant n'est envoyé.
 
 La technique qui a permis d'ouvrir chaque site bloqué est mémorisée uniquement sur votre ordinateur, pour une durée limitée, et n'est jamais envoyée nulle part. La description complète, avec les liens vers la politique de confidentialité de chaque service, se trouve dans le [README](https://github.com/umutxyp/Shroudly#privacy).
 

@@ -24,7 +24,8 @@ Each guide covers installing, the first start, every setting, what to do when so
 - **Not a VPN.** Your traffic goes straight to the real site. Nothing passes through someone else's server, so no extra party handles your traffic and nothing slows you down.
 - **Finds the way by itself.** For each blocked site it tries its techniques one after another, keeps the one that works on your network and remembers it for next time.
 - **Encrypted DNS built in.** False answers that filters give to name lookups no longer reach you.
-- **Brings apps along, not only browsers.** The Discord app, Roblox and other programs that ignore the usual proxy setting get dedicated modes, and Advanced mode works on the packets themselves for networks that filter more deeply.
+- **Brings apps along, not only browsers.** The Discord app, Roblox, Roblox Studio and other programs that ignore the usual proxy setting get dedicated modes, and Advanced mode works on the packets themselves for networks that filter more deeply.
+- **Fixes what it can by itself.** When Shroudly sees what is in the way, such as Discord or Roblox blocked on your network or a program stuck around it, it turns on what is needed and tells you in one line. Nobody has to dig through settings.
 - **Leaves nothing behind.** Everything it changes is put back when you stop it, quit, log out, or even if it crashes.
 - **Light.** It runs quietly in the background with a small footprint and updates itself.
 

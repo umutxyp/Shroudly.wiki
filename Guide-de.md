@@ -8,6 +8,7 @@ Die meisten Internetfilter entscheiden anhand des ersten Pakets jeder Verbindung
 
 - **Dein Datenverkehr geht weiterhin direkt zur echten Seite.** Nichts läuft über fremde Server, deshalb bleibt die Geschwindigkeit gleich.
 - **Shroudly findet selbst heraus, was funktioniert.** Für jede gesperrte Seite probiert es seine Techniken der Reihe nach aus, verwendet die, die funktioniert, und merkt sie sich.
+- **Shroudly behebt selbst, was es beheben kann.** Wenn Shroudly sieht, was im Weg ist (Discord oder Roblox in deinem Netz gesperrt, ein Programm, das an Shroudly vorbei geöffnet wurde und hängt, eine Seite, die den Erweiterten Modus braucht), schaltet es das Nötige ein und sagt es dir in einer Zeile. Du musst in den Optionen nichts suchen.
 - **Verbindungen, die nicht gesperrt sind, werden unverändert durchgereicht.**
 - **Shroudly ändert nichts dauerhaft.** Solange der Schutz läuft, stellt Shroudly den System-Proxy auf sich selbst um; wenn du den Schutz beendest, Shroudly beendest oder dich abmeldest, und sogar nach einem Absturz, wird die vorherige Einstellung wiederhergestellt.
 
@@ -45,7 +46,8 @@ Linux benötigt glibc 2.28 oder neuer (Debian 10, Ubuntu 18.04, Fedora 29 oder n
 
 1. Öffne Shroudly und klicke auf **Schutz starten**.
 2. Öffne die Seite, die gesperrt war. Beim ersten Mal braucht Shroudly eventuell einen Moment, um die Technik zu finden, die dein Netz erfordert; danach öffnet sich die Seite sofort.
-3. Zum Beenden klickst du auf **Schutz beenden**. Alles wird wieder so, wie es war.
+3. Wenn Shroudly eine kurze Zeile zu etwas zeigt, das es eingeschaltet oder neu gestartet hat, war das die Lösung: Du musst nichts weiter tun.
+4. Zum Beenden klickst du auf **Schutz beenden**. Alles wird wieder so, wie es war.
 
 Wenn du das Fenster schließt, läuft Shroudly im Hintergrund weiter, mit einem Symbol im Infobereich (unter macOS in der Menüleiste). Shroudly merkt sich, ob du den Schutz eingeschaltet gelassen hast, und kommt nach einem Neustart im selben Zustand wieder. Mit **Bei Anmeldung starten** startet es zusammen mit deinem Computer.
 
@@ -55,11 +57,12 @@ Wenn du das Fenster schließt, läuft Shroudly im Hintergrund weiter, mit einem 
 - **Automatikmodus:** findet für jede gesperrte Seite selbst eine funktionierende Technik. Lass ihn eingeschaltet. **Umgehungsstrategie** ist die Technik, mit der begonnen wird; ändern musst du sie nur selten.
 - **Schutz vor DNS-Vergiftung:** fragt Namen über verschlüsseltes DNS ab, damit falsche Antworten aus deinem Netz dich nicht erreichen. Lass ihn eingeschaltet.
 - **Routing:** **Alle Seiten (empfohlen)** leitet jede Seite über Shroudly, sodass eine gesperrte Seite funktioniert, ohne dass du sie vorher angeben musst; Seiten, die nicht gesperrt sind, werden unverändert durchgereicht. **Nur gelistete Seiten** leitet nur die Seiten einer Liste über Shroudly; die Liste wird automatisch aktuell gehalten, und du kannst auch deine eigene schreiben.
-- **Discord-App** (Windows, macOS): Die Discord-App sucht vor dem Öffnen nach Updates, und diese Prüfung ignoriert den System-Proxy. In einem gefilterten Netz kann Discord deshalb bei der Update-Suche („Checking for updates“) hängen bleiben. Diese Option leitet Discord über Shroudly, indem sie eine Zeile in die Einstellungsdatei von Discord einfügt; beim Ausschalten wird die Zeile wieder entfernt. Starte Discord nach dem Einschalten neu.
-- **Spiele und Apps (Roblox)** (Windows, macOS): Manche Programme ignorieren den System-Proxy, richten sich aber nach der Einstellung `HTTPS_PROXY`, darunter Roblox und sein Installer. Diese Option leitet sie über Shroudly. Programme, die bereits geöffnet waren, müssen neu gestartet werden. **Roblox öffnen** startet Roblox über Shroudly; unter Windows lädt **Roblox installieren** den Installer von Roblox selbst über Shroudly herunter, prüft, ob er von Roblox signiert ist, und führt ihn aus.
-- **Erweiterter Modus** (Windows x64, Linux): für Netze, die ganze Verbindungen verfolgen und nicht nur deren Aufbau. Er arbeitet direkt mit den Paketen und erreicht deshalb auch Programme, die jede Proxy-Einstellung ignorieren. Beim Einschalten fragt er nach Administratorrechten; wenn du ihn ausschaltest oder Shroudly beendest, macht er alles wieder rückgängig.
+- **Discord-App** (Windows, macOS): Die Discord-App sucht vor dem Öffnen nach Updates, und diese Prüfung ignoriert den System-Proxy. In einem gefilterten Netz kann Discord deshalb bei der Update-Suche („Checking for updates“) hängen bleiben. Diese Option leitet Discord über Shroudly, indem sie eine Zeile in die Einstellungsdatei von Discord einfügt; beim Ausschalten wird die Zeile wieder entfernt. Shroudly schaltet sie von selbst ein, wenn Discord in deinem Netz gesperrt ist, und startet ein hängendes Discord neu; ein Discord, das schon funktioniert, bleibt unberührt.
+- **Spiele und Apps (Roblox)** (Windows, macOS): Manche Programme ignorieren den System-Proxy, richten sich aber nach der Einstellung `HTTPS_PROXY`, darunter Roblox, Roblox Studio und ihre Installer. Diese Option leitet sie über Shroudly. Shroudly schaltet sie von selbst ein, wenn Roblox in deinem Netz gesperrt ist, und startet den Roblox Player oder den Installer erneut über sich, wenn einer davon an Shroudly vorbei geöffnet wurde. Shroudly schließt Roblox Studio nie, weil darin ungespeicherte Arbeit stecken kann: Wenn Shroudly dich darum bittet, speichere deine Arbeit, schließe Studio und öffne es neu.
+- **Erweiterter Modus** (Windows x64, Linux): für Netze, die ganze Verbindungen verfolgen und nicht nur deren Aufbau. Er arbeitet direkt mit den Paketen und erreicht deshalb auch Programme, die jede Proxy-Einstellung ignorieren. Shroudly schaltet ihn von selbst ein, wenn eine Seite ihn braucht, und sagt dir vorher, warum; erlaube es, wenn dein Computer nach Administratorrechten fragt. Wenn er ausgeschaltet wird oder du Shroudly beendest, macht er alles wieder rückgängig.
+- Eine Option, die du selbst ausschaltest, bleibt zwei Wochen lang aus; danach kann Shroudly sie wieder einschalten, wenn dasselbe Problem zurückkommt.
 - **Website testen:** Gib die Adresse einer Seite ein; Shroudly probiert alle Techniken daran aus und sagt dir, was sie sperrt, welche Technik funktioniert oder ob die Seite dich von sich aus ablehnt.
-- **Updates automatisch installieren**, **Benachrichtigungen anzeigen**, **Mich in die Live-Zahl mitzählen** (eine anonyme Zählung der laufenden Kopien; siehe Datenschutz), **In den Infobereich minimieren** und **Symbol im Infobereich anzeigen**: Ist das Symbol ausgeblendet, starte Shroudly erneut, um sein Fenster zu öffnen.
+- **Updates automatisch installieren**, **Benachrichtigungen anzeigen**, **Mich bei der Live-Zahl mitzählen** (eine anonyme Zählung der laufenden Kopien; siehe Datenschutz), **In den Infobereich minimieren** und **Symbol im Infobereich anzeigen**: Ist das Symbol ausgeblendet, starte Shroudly erneut, um sein Fenster zu öffnen.
 - **Shroudly beenden:** beendet den Schutz und stellt alle Einstellungen wieder her.
 
 ## Wenn sich etwas nicht öffnet
@@ -69,16 +72,19 @@ Geh diese Punkte der Reihe nach durch; die meisten Probleme sind bei einem davon
 1. **Aktualisieren.** Vergleiche die Version auf der Seite **Info** mit der neuesten veröffentlichten Version.
 2. **Immer nur ein Tool verwenden.** Andere Umgehungs-Tools und VPNs (GoodbyeDPI, zapret, SplitWire, WARP, VPN-Apps) verändern dieselben Verbindungen oder den System-Proxy. Wenn Shroudly eines davon bemerkt, steht das im **Protokoll**. Schließe die anderen und klicke dann erneut auf **Schutz starten**.
 3. **Schutz eingeschaltet lassen.** Jedes Beenden und Neustarten unterbricht die verbundenen Apps.
-4. **Die Discord-App hängt bei der Update-Suche („Checking for updates“):** Schalte die Option **Discord-App** ein und starte Discord dann neu.
-5. **Ein Spiel oder Programm kann keine Verbindung herstellen:** Schalte die Option **Spiele und Apps (Roblox)** ein und starte das Programm neu.
-6. **Ein Programm ignoriert jede Proxy-Einstellung:** Schalte die Option **Erweiterter Modus** ein (Windows x64, Linux). Wenn die Namen des Programms auch per DNS gesperrt sind, stelle das DNS deines Systems auf ein verschlüsseltes um, zum Beispiel `1.1.1.1` mit eingeschaltetem DNS über HTTPS.
-7. **Immer noch nichts:** Nutze **Website testen**. Die Antwort sagt dir, wo das Problem liegt.
+4. **Lass Shroudly fertig werden.** Es schaltet das Nötige von selbst ein, auch für Discord, Roblox und Roblox Studio, und sagt es dir in einer Zeile. Wenn dein Computer für die Option **Erweiterter Modus** um Erlaubnis fragt, erlaube es. Wenn Shroudly dich bittet, Roblox Studio neu zu öffnen, speichere vorher deine Arbeit.
+5. **Ein Programm ignoriert jede Proxy-Einstellung:** Schalte die Option **Erweiterter Modus** ein (Windows x64, Linux). Wenn die Namen des Programms auch per DNS gesperrt sind, stelle das DNS deines Systems auf ein verschlüsseltes um, zum Beispiel `1.1.1.1` mit eingeschaltetem DNS über HTTPS.
+6. **Immer noch nichts:** Nutze **Website testen**. Die Antwort sagt dir, wo das Problem liegt.
 
 ## Was die Meldungen bedeuten
 
 | Meldung | Bedeutung |
 |----|----|
 | *hier gesperrt, mit … geöffnet* | Die Seite ist in deinem Netz gesperrt, und Shroudly hat die Technik gefunden, die sie öffnet. Du musst nichts tun. |
+| *Discord ist in diesem Netz gesperrt …* / *Roblox ist in diesem Netz gesperrt …* | Shroudly hat von selbst eingeschaltet, was diese App braucht. Du musst nichts tun. |
+| *Roblox kam nicht durch …* | Shroudly hat Roblox über sich neu gestartet. Tritt deinem Spiel erneut bei. |
+| *Roblox Studio wurde geöffnet, bevor Shroudly es über sich leiten konnte …* | Speichere deine Arbeit, schließe Roblox Studio und öffne es neu. |
+| *… braucht in diesem Netz den erweiterten Modus …* | Erlaube ihn, wenn dein Computer um Erlaubnis fragt. |
 | *ließ sich mit keiner Methode öffnen* | Alle Techniken wurden abgewiesen. In Netzen, die so tief filtern, hilft meist die Option **Erweiterter Modus**. |
 | *verbindet sich, dann trennt das Netz die Verbindung* | Das Netz lässt den Verbindungsaufbau zu und bricht die Verbindung dann ab. Die Option **Erweiterter Modus** kann helfen. Wenn die Adresse der Seite selbst gesperrt ist, kommt nur ein VPN durch. |
 | *antwortet nicht, während der Rest der Seite über Shroudly funktioniert* | Eine einzelne Adresse einer Seite, die ansonsten funktioniert (eine API, ein Tracker), antwortet nicht. Keine Sperre; du musst nichts tun. |
@@ -91,11 +97,12 @@ Geh diese Punkte der Reihe nach durch; die meisten Probleme sind bei einem davon
 
 Shroudly sammelt keine personenbezogenen Daten, und es gibt kein Konto. Die einzigen Stellen, mit denen Shroudly Verbindung aufnimmt, sind:
 
-- **Die Live-Zahl**, nur wenn **Mich in die Live-Zahl mitzählen** eingeschaltet ist und nur, solange der Schutz läuft: eine Zufallszahl, die sich bei jedem Start der App ändert. Weder eine Adresse noch andere Angaben werden gespeichert.
+- **Die Live-Zahl**, nur wenn **Mich bei der Live-Zahl mitzählen** eingeschaltet ist und nur, solange der Schutz läuft: eine Zufallszahl, die sich bei jedem Start der App ändert. Weder eine Adresse noch andere Angaben werden gespeichert.
 - **GitHub**, für Updates und für die Liste der gesperrten Seiten.
 - **Verschlüsselte DNS-Resolver** (etwa Cloudflare, Google und Quad9), um Namen abzufragen, solange **Schutz vor DNS-Vergiftung** eingeschaltet ist.
 - **Die Update-Server von Discord**, nur wenn **Discord-App** eingeschaltet ist; dabei wird genau das abgefragt, was Discord selbst abfragen würde.
 - **Die Seite selbst**, einmalig, wenn du **Website testen** verwendest oder wenn die Verbindung zu einer Seite immer wieder getrennt wird: eine gewöhnliche Anfrage nach ihrer Startseite, um zu sehen, ob die Seite dich von sich aus abweist.
+- **Discord oder Roblox**, nur solange der Schutz läuft und nur, wenn die jeweilige App installiert ist, höchstens alle sechs Stunden, um festzustellen, ob dein Netz sie sperrt: eine Namensabfrage und eine Verbindung zu ihrem Server, also genau das, was die App selbst auch tut. Dabei wird nichts über dich gesendet.
 
 Welche Technik welche gesperrte Seite geöffnet hat, wird nur auf deinem Computer und nur für begrenzte Zeit gespeichert und nie irgendwohin gesendet. Die vollständige Beschreibung mit Links zu den Datenschutzerklärungen der einzelnen Dienste steht im [README](https://github.com/umutxyp/Shroudly#privacy).
 

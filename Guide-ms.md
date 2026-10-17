@@ -8,6 +8,7 @@ Kebanyakan penapis internet menentukan apa yang hendak disekat dengan membaca pa
 
 - **Trafik anda tetap dihantar terus ke laman sebenar.** Tiada apa-apa yang melalui pelayan orang lain, jadi kelajuan kekal sama.
 - **Ia mencari sendiri cara yang berkesan.** Bagi setiap laman yang disekat, Shroudly mencuba tekniknya satu demi satu, menggunakan teknik yang berjaya dan mengingatinya.
+- **Ia membetulkan sendiri apa yang boleh dibetulkannya.** Apabila Shroudly nampak apa yang menghalang (Discord atau Roblox disekat pada rangkaian anda, program yang tersekat kerana dibuka tanpa melalui Shroudly, laman yang memerlukan Mod Lanjutan), ia menghidupkan apa yang diperlukan dan memberitahu anda dalam satu baris. Anda tidak perlu mencari apa-apa dalam tetapan.
 - **Sambungan yang tidak disekat dibiarkan lalu tanpa diusik.**
 - **Ia tidak mengubah apa-apa secara kekal.** Semasa perlindungan dihidupkan, Shroudly menghalakan proksi sistem kepada dirinya sendiri; apabila anda menghentikannya, keluar daripada aplikasi, log keluar, malah jika ia ranap sekalipun, tetapan sebelumnya akan dipulihkan.
 
@@ -45,7 +46,8 @@ Linux memerlukan glibc 2.28 atau lebih baharu (Debian 10, Ubuntu 18.04, Fedora 2
 
 1. Buka Shroudly dan tekan **Mulakan perlindungan**.
 2. Buka laman yang disekat tadi. Pada kali pertama, Shroudly mungkin memerlukan sedikit masa untuk mencari teknik yang diperlukan oleh rangkaian anda; selepas itu, laman itu terbuka serta-merta.
-3. Untuk berhenti, tekan **Hentikan perlindungan**. Semuanya dikembalikan seperti asal.
+3. Jika Shroudly menunjukkan satu baris ringkas tentang sesuatu yang dihidupkan atau dimulakan semula olehnya, itulah penyelesaiannya: tiada apa-apa lagi yang perlu dilakukan.
+4. Untuk berhenti, tekan **Hentikan perlindungan**. Semuanya dikembalikan seperti asal.
 
 Shroudly terus berjalan di latar belakang apabila anda menutup tetingkapnya, dengan ikon di kawasan pemberitahuan (bar menu pada macOS). Ia mengingati sama ada anda membiarkan perlindungan dihidupkan, jadi ia kembali dalam keadaan yang sama selepas dimulakan semula. **Mulakan semasa log masuk** memulakannya bersama-sama komputer anda.
 
@@ -55,11 +57,12 @@ Shroudly terus berjalan di latar belakang apabila anda menutup tetingkapnya, den
 - **Mod auto:** mencari sendiri teknik yang berkesan bagi setiap laman yang disekat. Biarkan dihidupkan. **Strategi pintasan** ialah teknik yang dicuba dahulu; anda jarang perlu mengubahnya.
 - **Anti-keracunan DNS:** mencari nama domain melalui DNS tersulit, supaya jawapan palsu daripada rangkaian anda tidak sampai kepada anda. Biarkan dihidupkan.
 - **Penghalaan:** **Semua laman (disyorkan)** menghantar setiap laman melalui Shroudly, jadi laman yang disekat dapat dibuka tanpa anda perlu menamakannya terlebih dahulu; laman yang tidak disekat dibiarkan lalu tanpa diusik. **Hanya laman tersenarai** menghantar hanya laman dalam senarai melalui Shroudly; senarai itu dikemas kini secara automatik, dan anda juga boleh menulis senarai anda sendiri.
-- **Aplikasi Discord** (Windows, macOS): aplikasi Discord menyemak kemas kini sebelum dibuka, dan semakan itu mengabaikan proksi sistem, jadi pada rangkaian yang ditapis, Discord boleh tersekat pada "Menyemak kemas kini" ("Checking for updates"). Tetapan ini menyalurkan Discord melalui Shroudly dengan menambah satu baris pada fail tetapan Discord; mematikannya akan membuang baris itu. Mulakan semula Discord selepas menghidupkannya.
-- **Permainan dan aplikasi (Roblox)** (Windows, macOS): sesetengah program mengabaikan proksi sistem tetapi mengikut tetapan `HTTPS_PROXY`, termasuk Roblox dan pemasangnya. Tetapan ini menghantar program tersebut melalui Shroudly. Program yang sudah dibuka perlu dimulakan semula. **Buka Roblox** memulakan Roblox melalui Shroudly; pada Windows, **Pasang Roblox** memuat turun pemasang Roblox sendiri melalui Shroudly, mengesahkan bahawa ia ditandatangani oleh Roblox, lalu menjalankannya.
-- **Mod Lanjutan** (Windows x64, Linux): untuk rangkaian yang memantau keseluruhan sambungan, bukan sekadar cara ia bermula. Mod ini beroperasi terus pada paket itu sendiri, jadi ia turut meliputi program yang mengabaikan semua tetapan proksi. Ia meminta kebenaran pentadbir apabila anda menghidupkannya, dan membuat asal semua perubahannya apabila anda mematikannya atau keluar daripada aplikasi.
+- **Aplikasi Discord** (Windows, macOS): aplikasi Discord menyemak kemas kini sebelum dibuka, dan semakan itu mengabaikan proksi sistem, jadi pada rangkaian yang ditapis, Discord boleh tersekat pada "Menyemak kemas kini" ("Checking for updates"). Tetapan ini menyalurkan Discord melalui Shroudly dengan menambah satu baris pada fail tetapan Discord; mematikannya akan membuang baris itu. Shroudly menghidupkannya sendiri apabila Discord disekat pada rangkaian anda, dan memulakan semula Discord yang tersekat; Discord yang sudah berfungsi dibiarkan tanpa diusik.
+- **Permainan dan aplikasi (Roblox)** (Windows, macOS): sesetengah program mengabaikan proksi sistem tetapi mengikut tetapan `HTTPS_PROXY`, termasuk Roblox, Roblox Studio dan pemasangnya. Tetapan ini menghantar program tersebut melalui Shroudly. Shroudly menghidupkannya sendiri apabila Roblox disekat pada rangkaian anda, dan memulakan semula aplikasi Roblox atau pemasangnya melalui dirinya jika salah satunya dibuka tanpa melalui Shroudly. Roblox Studio tidak pernah ditutup oleh Shroudly, kerana mungkin ada kerja yang belum disimpan: jika Shroudly meminta, simpan kerja anda, tutup Studio dan buka semula.
+- **Mod Lanjutan** (Windows x64, Linux): untuk rangkaian yang memantau keseluruhan sambungan, bukan sekadar cara ia bermula. Mod ini beroperasi terus pada paket itu sendiri, jadi ia turut meliputi program yang mengabaikan semua tetapan proksi. Shroudly menghidupkannya sendiri apabila sesebuah laman memerlukannya, dan memberitahu anda sebabnya terlebih dahulu; benarkan apabila komputer anda meminta kebenaran pentadbir. Ia membuat asal semua perubahannya apabila dimatikan atau apabila anda keluar daripada aplikasi.
+- Suis yang anda matikan sendiri kekal dimatikan selama dua minggu; selepas itu, Shroudly mungkin menghidupkannya semula jika masalah yang sama berulang.
 - **Uji laman:** masukkan alamat laman; Shroudly mencuba setiap teknik pada laman itu dan memberitahu anda apa yang menyekatnya, teknik mana yang berkesan, atau bahawa laman itu sendiri yang menolak anda.
-- **Pasang kemas kini secara automatik**, **Tunjukkan pemberitahuan**, **Kira saya dalam jumlah langsung** (kiraan tanpa nama bilangan Shroudly yang sedang berjalan; lihat Privasi), **Minimumkan ke dulang** dan **Tunjukkan ikon di kawasan pemberitahuan**: apabila ikon disembunyikan, mulakan Shroudly sekali lagi untuk membuka tetingkapnya.
+- **Pasang kemas kini secara automatik**, **Tunjukkan pemberitahuan**, **Kira saya dalam jumlah pengguna dalam talian** (kiraan tanpa nama bilangan Shroudly yang sedang berjalan; lihat Privasi), **Minimumkan ke dulang** dan **Tunjukkan ikon di kawasan pemberitahuan**: apabila ikon disembunyikan, mulakan Shroudly sekali lagi untuk membuka tetingkapnya.
 - **Keluar daripada Shroudly:** menghentikan perlindungan dan memulihkan semua tetapan.
 
 ## Apabila sesuatu tidak dapat dibuka
@@ -69,16 +72,19 @@ Cuba langkah-langkah ini mengikut urutan; kebanyakan masalah selesai pada salah 
 1. **Kemas kini.** Bandingkan versi pada halaman **Perihal** dengan keluaran terkini.
 2. **Gunakan satu alat pada satu masa.** Alat pintasan dan VPN lain (GoodbyeDPI, zapret, SplitWire, WARP, aplikasi VPN) mengubah sambungan yang sama atau proksi sistem. Shroudly mencatatnya dalam **Log** apabila ia mengesan alat sebegini. Tutup alat lain itu, kemudian tekan **Mulakan perlindungan** sekali lagi.
 3. **Biarkan perlindungan dihidupkan.** Setiap kali perlindungan dihentikan dan dimulakan, aplikasi yang sedang bersambung akan terganggu.
-4. **Aplikasi Discord tersekat pada "Menyemak kemas kini" ("Checking for updates"):** hidupkan **Aplikasi Discord**, kemudian mulakan semula Discord.
-5. **Permainan atau program tidak dapat bersambung:** hidupkan **Permainan dan aplikasi (Roblox)** dan mulakan semula program itu.
-6. **Program mengabaikan semua tetapan proksi:** hidupkan **Mod Lanjutan** (Windows x64, Linux). Jika nama domain yang digunakan oleh program itu juga disekat dalam DNS, tetapkan DNS sistem anda kepada DNS tersulit, contohnya `1.1.1.1` dengan DNS over HTTPS dihidupkan.
-7. **Masih tidak berjaya:** gunakan **Uji laman**. Jawapannya menunjukkan apa masalahnya.
+4. **Biarkan Shroudly menyelesaikannya.** Ia menghidupkan sendiri apa yang diperlukan, termasuk untuk Discord, Roblox dan Roblox Studio, dan memberitahu anda dalam satu baris. Jika komputer anda meminta kebenaran untuk **Mod Lanjutan**, benarkannya. Jika Shroudly meminta anda membuka semula Roblox Studio, simpan kerja anda terlebih dahulu.
+5. **Program mengabaikan semua tetapan proksi:** hidupkan **Mod Lanjutan** (Windows x64, Linux). Jika nama domain yang digunakan oleh program itu juga disekat dalam DNS, tetapkan DNS sistem anda kepada DNS tersulit, contohnya `1.1.1.1` dengan DNS over HTTPS dihidupkan.
+6. **Masih tidak berjaya:** gunakan **Uji laman**. Jawapannya menunjukkan apa masalahnya.
 
 ## Maksud mesej
 
 | Mesej | Maksud |
 |----|----|
 | *disekat di sini, dibuka dengan …* | Laman ini disekat pada rangkaian anda dan Shroudly telah menemui teknik yang dapat membukanya. Tiada apa-apa yang perlu dilakukan. |
+| *Discord disekat pada rangkaian ini …* / *Roblox disekat pada rangkaian ini …* | Shroudly telah menghidupkan sendiri apa yang diperlukan oleh aplikasi itu. Tiada apa-apa yang perlu dilakukan. |
+| *Roblox tidak dapat bersambung …* | Shroudly telah memulakan semula Roblox melalui dirinya. Sertai permainan anda sekali lagi. |
+| *Roblox Studio telah dibuka sebelum Shroudly sempat menghalakannya …* | Simpan kerja anda, tutup Roblox Studio dan buka semula. |
+| *… memerlukan Mod Lanjutan pada rangkaian ini …* | Benarkan apabila komputer anda meminta kebenaran. |
 | *tidak dapat dibuka dengan sebarang kaedah* | Setiap teknik ditolak. **Mod Lanjutan** biasanya membantu pada rangkaian yang menapis sedalam ini. |
 | *bersambung, kemudian rangkaian memutuskannya* | Rangkaian membenarkan sambungan bermula, kemudian menghentikannya. **Mod Lanjutan** mungkin membantu. Jika alamat laman itu sendiri disekat, hanya VPN dapat menembusinya. |
 | *tidak menjawab, sedangkan bahagian lain laman berfungsi melalui Shroudly* | Satu alamat bagi laman yang selebihnya berfungsi (contohnya API atau penjejak) tidak menjawab. Ini bukan sekatan; tiada apa-apa yang perlu dilakukan. |
@@ -91,11 +97,12 @@ Cuba langkah-langkah ini mengikut urutan; kebanyakan masalah selesai pada salah 
 
 Shroudly tidak mengumpul data peribadi dan tidak memerlukan akaun. Satu-satunya pihak yang dihubunginya ialah:
 
-- **Kiraan langsung**, hanya jika **Kira saya dalam jumlah langsung** dihidupkan dan hanya semasa perlindungan dihidupkan: nombor rawak yang berubah setiap kali aplikasi dimulakan. Tiada alamat atau butiran lain yang disimpan.
+- **Kiraan langsung**, hanya jika **Kira saya dalam jumlah pengguna dalam talian** dihidupkan dan hanya semasa perlindungan dihidupkan: nombor rawak yang berubah setiap kali aplikasi dimulakan. Tiada alamat atau butiran lain yang disimpan.
 - **GitHub**, untuk kemas kini dan untuk senarai laman yang disekat.
 - **Pelayan DNS tersulit** (seperti Cloudflare, Google dan Quad9) untuk mencari nama domain, semasa **Anti-keracunan DNS** dihidupkan.
 - **Pelayan kemas kini Discord**, hanya apabila **Aplikasi Discord** dihidupkan, dengan bertanyakan perkara yang betul-betul sama seperti yang akan ditanya oleh Discord sendiri.
 - **Laman itu sendiri**, sekali, apabila anda menggunakan **Uji laman** atau apabila sambungan ke sesebuah laman berulang kali terputus: satu permintaan biasa untuk halaman depannya, bagi melihat sama ada laman itu sendiri yang menolak anda.
+- **Discord atau Roblox**, hanya semasa perlindungan dihidupkan dan hanya jika aplikasi itu dipasang, paling kerap sekali setiap enam jam: satu carian nama domain dan satu sambungan ke pelayan mereka, sama seperti yang dibuat oleh aplikasi itu sendiri, untuk mengetahui sama ada rangkaian anda menyekatnya. Tiada apa-apa tentang anda yang dihantar.
 
 Maklumat tentang teknik yang membuka setiap laman yang disekat hanya disimpan pada komputer anda, untuk tempoh yang terhad, dan tidak pernah dihantar ke mana-mana. Penerangan penuh, berserta pautan ke dasar privasi setiap perkhidmatan, terdapat dalam [README](https://github.com/umutxyp/Shroudly#privacy).
 

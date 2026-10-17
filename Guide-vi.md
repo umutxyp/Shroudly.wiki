@@ -8,6 +8,7 @@ Hầu hết các bộ lọc internet quyết định chặn cái gì bằng các
 
 - **Lưu lượng của bạn vẫn đi thẳng đến trang thật.** Không có gì đi qua máy chủ của bất kỳ ai khác, nên tốc độ vẫn như cũ.
 - **Tự tìm ra cách hiệu quả.** Với mỗi trang bị chặn, Shroudly lần lượt thử từng kỹ thuật của mình, dùng kỹ thuật hiệu quả và ghi nhớ nó.
+- **Tự khắc phục những gì có thể.** Khi Shroudly thấy điều gì đang cản trở (Discord hoặc Roblox bị chặn trên mạng của bạn, một chương trình bị kẹt vì được mở mà không đi qua Shroudly, một trang cần Chế độ nâng cao), nó sẽ bật những gì cần thiết và báo cho bạn bằng một dòng. Bạn không cần tìm gì trong phần cài đặt.
 - **Các kết nối không bị chặn được cho đi qua nguyên vẹn.**
 - **Không thay đổi gì vĩnh viễn.** Khi bảo vệ đang bật, Shroudly trỏ proxy hệ thống về chính nó; khi bạn tắt bảo vệ, thoát ứng dụng, đăng xuất, hoặc thậm chí khi ứng dụng bị sập, cài đặt trước đó đều được khôi phục.
 
@@ -45,7 +46,8 @@ Linux cần glibc 2.28 trở lên (Debian 10, Ubuntu 18.04, Fedora 29 hoặc m�
 
 1. Mở Shroudly và nhấn **Bật bảo vệ**.
 2. Mở trang từng bị chặn. Lần đầu tiên, Shroudly có thể cần một chút thời gian để tìm ra kỹ thuật mà mạng của bạn cần; sau đó, trang sẽ mở ngay lập tức.
-3. Để dừng, nhấn **Tắt bảo vệ**. Mọi thứ sẽ trở lại như cũ.
+3. Nếu Shroudly hiện một dòng ngắn về việc nó đã bật hoặc khởi động lại thứ gì đó, thì đó chính là cách khắc phục: bạn không cần làm gì thêm.
+4. Để dừng, nhấn **Tắt bảo vệ**. Mọi thứ sẽ trở lại như cũ.
 
 Shroudly vẫn tiếp tục chạy nền khi bạn đóng cửa sổ, với một biểu tượng ở vùng thông báo (thanh menu trên macOS). Ứng dụng ghi nhớ việc bạn có để bảo vệ bật hay không, nên sau khi khởi động lại nó sẽ trở lại đúng trạng thái đó. **Mở khi đăng nhập** sẽ khởi động Shroudly cùng với máy tính của bạn.
 
@@ -55,9 +57,10 @@ Shroudly vẫn tiếp tục chạy nền khi bạn đóng cửa sổ, với mộ
 - **Chế độ tự động:** tự tìm kỹ thuật hiệu quả cho từng trang bị chặn. Hãy để bật. **Chiến lược vượt chặn** là kỹ thuật được thử đầu tiên; bạn hiếm khi cần thay đổi nó.
 - **Chống đầu độc DNS:** tra cứu tên miền qua DNS mã hóa, để các câu trả lời giả từ mạng của bạn không đến được với bạn. Hãy để bật.
 - **Định tuyến:** **Tất cả các trang (khuyên dùng)** cho mọi trang đi qua Shroudly, nên một trang bị chặn vẫn mở được mà bạn không cần khai báo trước; các trang không bị chặn được cho đi qua nguyên vẹn. **Chỉ các trang trong danh sách** chỉ cho các trang có trong danh sách đi qua Shroudly; danh sách được tự động cập nhật, và bạn cũng có thể tự viết danh sách của mình.
-- **Ứng dụng Discord** (Windows, macOS): ứng dụng Discord kiểm tra bản cập nhật trước khi mở, và bước kiểm tra này bỏ qua proxy hệ thống, nên trên mạng bị lọc, Discord có thể bị kẹt ở bước kiểm tra cập nhật ("Checking for updates"). Cài đặt này đưa Discord đi qua Shroudly bằng cách thêm một dòng vào tệp cấu hình của Discord; tắt cài đặt này sẽ xóa dòng đó. Hãy khởi động lại Discord sau khi bật.
-- **Trò chơi và ứng dụng (Roblox)** (Windows, macOS): một số chương trình bỏ qua proxy hệ thống nhưng tuân theo thiết lập `HTTPS_PROXY`, trong đó có Roblox và trình cài đặt của nó. Cài đặt này đưa các chương trình đó đi qua Shroudly. Những chương trình đã mở từ trước phải được khởi động lại. **Mở Roblox** khởi động Roblox qua Shroudly; trên Windows, **Cài đặt Roblox** tải trình cài đặt của chính Roblox qua Shroudly, xác minh rằng nó có chữ ký số của Roblox rồi chạy nó.
-- **Chế độ nâng cao** (Windows x64, Linux): dành cho các mạng theo dõi toàn bộ kết nối chứ không chỉ cách kết nối bắt đầu. Chế độ này tác động trực tiếp lên các gói tin, nên cũng áp dụng được cho các chương trình bỏ qua mọi thiết lập proxy. Chế độ này sẽ yêu cầu quyền quản trị khi bạn bật, và hoàn tác mọi thay đổi khi bạn tắt nó hoặc thoát ứng dụng.
+- **Ứng dụng Discord** (Windows, macOS): ứng dụng Discord kiểm tra bản cập nhật trước khi mở, và bước kiểm tra này bỏ qua proxy hệ thống, nên trên mạng bị lọc, Discord có thể bị kẹt ở bước kiểm tra cập nhật ("Checking for updates"). Cài đặt này đưa Discord đi qua Shroudly bằng cách thêm một dòng vào tệp cấu hình của Discord; tắt cài đặt này sẽ xóa dòng đó. Shroudly tự bật cài đặt này khi Discord bị chặn trên mạng của bạn, và khởi động lại Discord nếu nó đang bị kẹt; Discord đang hoạt động bình thường thì được giữ nguyên.
+- **Trò chơi và ứng dụng (Roblox)** (Windows, macOS): một số chương trình bỏ qua proxy hệ thống nhưng tuân theo thiết lập `HTTPS_PROXY`, trong đó có Roblox, Roblox Studio và trình cài đặt của chúng. Cài đặt này đưa các chương trình đó đi qua Shroudly. Shroudly tự bật cài đặt này khi Roblox bị chặn trên mạng của bạn, và khởi động lại ứng dụng Roblox hoặc trình cài đặt qua chính nó nếu chúng đã được mở mà không đi qua Shroudly. Shroudly không bao giờ đóng Roblox Studio, vì trong đó có thể có công việc chưa lưu: nếu Shroudly yêu cầu, hãy lưu công việc của bạn, đóng Studio rồi mở lại.
+- **Chế độ nâng cao** (Windows x64, Linux): dành cho các mạng theo dõi toàn bộ kết nối chứ không chỉ cách kết nối bắt đầu. Chế độ này tác động trực tiếp lên các gói tin, nên cũng áp dụng được cho các chương trình bỏ qua mọi thiết lập proxy. Shroudly tự bật chế độ này khi một trang cần đến nó và cho bạn biết lý do trước; hãy cho phép khi máy tính yêu cầu quyền quản trị. Chế độ này hoàn tác mọi thay đổi khi được tắt hoặc khi bạn thoát ứng dụng.
+- Một công tắc bạn tự tay tắt sẽ giữ nguyên trạng thái tắt trong hai tuần; sau đó, Shroudly có thể bật lại nếu cùng vấn đề đó quay lại.
 - **Kiểm tra trang:** nhập địa chỉ của một trang; Shroudly sẽ thử mọi kỹ thuật trên trang đó và cho bạn biết cái gì đang chặn nó, kỹ thuật nào hiệu quả, hoặc chính trang đó đang từ chối bạn.
 - **Tự động cài đặt bản cập nhật**, **Hiện thông báo**, **Tính tôi vào tổng số trực tuyến** (đếm ẩn danh số bản Shroudly đang chạy; xem phần Quyền riêng tư), **Thu nhỏ xuống khay** và **Hiện biểu tượng ở vùng thông báo**: khi biểu tượng bị ẩn, hãy mở Shroudly thêm một lần nữa để hiện cửa sổ của nó.
 - **Thoát Shroudly:** tắt bảo vệ và khôi phục mọi cài đặt như cũ.
@@ -69,16 +72,19 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 1. **Cập nhật.** So sánh phiên bản trên trang **Giới thiệu** với bản phát hành mới nhất.
 2. **Mỗi lúc chỉ dùng một công cụ.** Các công cụ vượt chặn và VPN khác (GoodbyeDPI, zapret, SplitWire, WARP, ứng dụng VPN) thay đổi chính những kết nối mà Shroudly xử lý, hoặc proxy hệ thống. Shroudly sẽ ghi vào **Nhật ký** khi phát hiện một công cụ như vậy. Hãy đóng các công cụ kia, rồi nhấn **Bật bảo vệ** lại.
 3. **Hãy để bảo vệ luôn bật.** Mỗi lần tắt rồi bật lại đều làm gián đoạn các ứng dụng đang kết nối.
-4. **Ứng dụng Discord bị kẹt ở bước kiểm tra cập nhật ("Checking for updates"):** bật **Ứng dụng Discord**, rồi khởi động lại Discord.
-5. **Một trò chơi hoặc chương trình không kết nối được:** bật **Trò chơi và ứng dụng (Roblox)** và khởi động lại chương trình đó.
-6. **Một chương trình bỏ qua mọi thiết lập proxy:** bật **Chế độ nâng cao** (Windows x64, Linux). Nếu các tên miền mà chương trình dùng cũng bị chặn ở DNS, hãy đặt DNS của hệ thống sang một DNS mã hóa, ví dụ `1.1.1.1` với DNS over HTTPS được bật.
-7. **Vẫn không được:** dùng **Kiểm tra trang**. Kết quả sẽ cho biết vấn đề là gì.
+4. **Hãy để Shroudly làm xong.** Shroudly tự bật những gì cần thiết, kể cả cho Discord, Roblox và Roblox Studio, rồi báo cho bạn bằng một dòng. Nếu máy tính hỏi quyền cho **Chế độ nâng cao**, hãy cho phép. Nếu Shroudly yêu cầu bạn mở lại Roblox Studio, hãy lưu công việc trước.
+5. **Một chương trình bỏ qua mọi thiết lập proxy:** bật **Chế độ nâng cao** (Windows x64, Linux). Nếu các tên miền mà chương trình dùng cũng bị chặn ở DNS, hãy đặt DNS của hệ thống sang một DNS mã hóa, ví dụ `1.1.1.1` với DNS over HTTPS được bật.
+6. **Vẫn không được:** dùng **Kiểm tra trang**. Kết quả sẽ cho biết vấn đề là gì.
 
 ## Ý nghĩa của các thông báo
 
 | Thông báo | Ý nghĩa |
 |----|----|
 | *bị chặn ở đây, đã mở bằng …* | Trang này bị chặn trên mạng của bạn và Shroudly đã tìm ra kỹ thuật để mở nó. Bạn không cần làm gì. |
+| *Discord bị chặn trên mạng này …* / *Roblox bị chặn trên mạng này …* | Shroudly đã tự bật những gì ứng dụng đó cần. Bạn không cần làm gì. |
+| *Roblox không kết nối được …* | Shroudly đã khởi động lại Roblox qua chính nó. Hãy vào lại trò chơi của bạn. |
+| *Roblox Studio đã mở trước khi Shroudly kịp tiếp quản kết nối của nó …* | Hãy lưu công việc của bạn, đóng Roblox Studio rồi mở lại. |
+| *… cần Chế độ nâng cao trên mạng này …* | Hãy cho phép khi máy tính hỏi quyền. |
 | *Không thể mở … bằng bất kỳ cách nào* | Mọi kỹ thuật đều bị từ chối. **Chế độ nâng cao** thường có ích trên những mạng lọc sâu đến mức này. |
 | *kết nối được, rồi bị mạng cắt* | Mạng để kết nối bắt đầu rồi chặn nó lại. **Chế độ nâng cao** có thể giúp ích. Nếu chính địa chỉ của trang bị chặn, chỉ VPN mới vượt qua được. |
 | *không phản hồi, trong khi phần còn lại của trang vẫn chạy qua Shroudly* | Một địa chỉ của một trang vốn vẫn hoạt động bình thường (một API, một trình theo dõi) không phản hồi. Đây không phải do bị chặn; bạn không cần làm gì. |
@@ -96,6 +102,7 @@ Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Nh
 - **Máy chủ DNS mã hóa** (như Cloudflare, Google và Quad9) để tra cứu tên miền, khi **Chống đầu độc DNS** đang bật.
 - **Máy chủ cập nhật của Discord**, chỉ khi bật **Ứng dụng Discord**; Shroudly gửi đúng những yêu cầu mà chính Discord vẫn gửi.
 - **Chính trang web đó**, một lần, khi bạn dùng **Kiểm tra trang** hoặc khi một trang liên tục bị cắt kết nối: một yêu cầu thông thường tới trang chủ của nó, để xem có phải chính trang đó từ chối bạn hay không.
+- **Discord hoặc Roblox**, chỉ trong lúc bảo vệ đang bật và chỉ khi ứng dụng đó đã được cài đặt, tối đa một lần mỗi sáu giờ: một lần tra cứu tên miền và một kết nối tới máy chủ của họ, giống hệt những gì chính ứng dụng đó thực hiện, để biết mạng của bạn có chặn chúng hay không. Không có thông tin nào về bạn được gửi đi.
 
 Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nhớ trên máy tính của bạn, trong một thời gian có hạn, và không bao giờ được gửi đi đâu. Mô tả đầy đủ, kèm liên kết tới chính sách quyền riêng tư của từng dịch vụ, có trong [README](https://github.com/umutxyp/Shroudly#privacy).
 

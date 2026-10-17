@@ -8,6 +8,7 @@
 
 - **Trafiğin yine doğrudan gerçek siteye gider.** Hiçbir şey başkasının sunucusundan geçmez, hızın değişmez.
 - **Neyin işe yaradığını kendisi bulur.** Engelli her site için tekniklerini sırayla dener, işe yarayanı kullanır ve hatırlar.
+- **Yapabildiğini kendisi düzeltir.** Shroudly neyin engel olduğunu gördüğünde (ağında engellenen Discord ya da Roblox, Shroudly'den geçmeden açılıp takılı kalmış bir program, Gelişmiş mod gerektiren bir site), gerekeni kendisi açar ve sana tek satırla söyler. Ayarlarda bir şey aramana gerek kalmaz.
 - **Engelli olmayan bağlantılara dokunmaz, onları olduğu gibi geçirir.**
 - **Kalıcı hiçbir değişiklik yapmaz.** Koruma açıkken Shroudly sistem proxy'sini kendine yönlendirir; durdurduğunda, Shroudly'den çıktığında, oturumu kapattığında, hatta çökse bile önceki ayar geri gelir.
 
@@ -45,7 +46,8 @@ Linux için glibc 2.28 ve üstü gerekir (Debian 10, Ubuntu 18.04, Fedora 29 ve 
 
 1. Shroudly'yi aç ve **Korumayı başlat**'a bas.
 2. Engelli olan siteyi aç. İlk seferde Shroudly'nin senin ağının gerektirdiği tekniği bulması biraz sürebilir; sonrasında site hemen açılır.
-3. Durdurmak için **Korumayı durdur**'a bas. Her şey eski haline döner.
+3. Shroudly açtığı ya da yeniden başlattığı bir şeyle ilgili kısa bir satır gösterirse, çözüm oydu: yapman gereken başka bir şey yok.
+4. Durdurmak için **Korumayı durdur**'a bas. Her şey eski haline döner.
 
 Pencereyi kapattığında Shroudly arka planda çalışmaya devam eder; simgesi bildirim alanında (macOS'ta menü çubuğunda) durur. Korumayı açık bırakıp bırakmadığını hatırlar; böylece yeniden başlatıldığında aynı durumda açılır. **Oturum açılınca başlat** onu bilgisayarınla birlikte başlatır.
 
@@ -55,9 +57,10 @@ Pencereyi kapattığında Shroudly arka planda çalışmaya devam eder; simgesi 
 - **Otomatik mod:** engelli her site için işe yarayan tekniği kendisi bulur. Açık bırak. **Atlatma stratejisi** ilk denenecek tekniktir; değiştirmen nadiren gerekir.
 - **DNS zehirlenme koruması:** adları şifreli DNS ile sorgular; ağının verdiği sahte cevaplar sana ulaşmaz. Açık bırak.
 - **Yönlendirme:** **Tüm siteler (önerilen)** her siteyi Shroudly'den geçirir, böylece engelli bir site önceden adını yazmana gerek kalmadan açılır; engelli olmayan sitelere dokunulmaz. **Yalnızca listedeki siteler** yalnızca bir listedeki siteleri Shroudly'den geçirir; liste kendiliğinden güncel tutulur, istersen kendi listeni yazabilirsin.
-- **Discord uygulaması** (Windows, macOS): Discord uygulaması açılmadan önce güncelleme olup olmadığına bakar ve bu kontrol sistem proxy'sini yok sayar; bu yüzden filtreli bir ağda Discord "Checking for updates" (güncellemeler denetleniyor) ekranında takılı kalabilir. Bu ayar, Discord'un ayar dosyasına tek bir satır ekleyerek onu Shroudly'den geçirir; kapatınca satır silinir. Açtıktan sonra Discord'u yeniden başlat.
-- **Oyunlar ve uygulamalar (Roblox)** (Windows, macOS): bazı programlar sistem proxy'sini yok sayar ama `HTTPS_PROXY` ayarına uyar; Roblox ve onun kurulum programı da bunlardandır. Bu ayar onları Shroudly'den geçirir. Zaten açık olan programların yeniden başlatılması gerekir. **Roblox'u aç** Roblox'u Shroudly üzerinden başlatır; Windows'ta **Roblox'u kur**, Roblox'un kendi kurulum programını Shroudly üzerinden indirir, Roblox tarafından imzalandığını kontrol eder ve çalıştırır.
-- **Gelişmiş mod** (Windows x64, Linux): bağlantıların yalnızca başına değil tamamına bakan ağlar için. Doğrudan paketler üzerinde çalışır, bu yüzden hiçbir proxy ayarına uymayan programlara da ulaşır. Açarken yönetici izni ister; kapattığında ya da Shroudly'den çıktığında yaptığı her şeyi geri alır.
+- **Discord uygulaması** (Windows, macOS): Discord uygulaması açılmadan önce güncelleme olup olmadığına bakar ve bu kontrol sistem proxy'sini yok sayar; bu yüzden filtreli bir ağda Discord "Checking for updates" (güncellemeler denetleniyor) ekranında takılı kalabilir. Bu ayar, Discord'un ayar dosyasına tek bir satır ekleyerek onu Shroudly'den geçirir; kapatınca satır silinir. Discord ağında engelliyse Shroudly bu ayarı kendisi açar ve takılı kalmış bir Discord'u yeniden başlatır; zaten çalışan bir Discord'a dokunmaz.
+- **Oyunlar ve uygulamalar (Roblox)** (Windows, macOS): bazı programlar sistem proxy'sini yok sayar ama `HTTPS_PROXY` ayarına uyar; Roblox, Roblox Studio ve bunların kurulum programları da bunlardandır. Bu ayar onları Shroudly'den geçirir. Roblox ağında engelliyse Shroudly bu ayarı kendisi açar; Roblox Player ya da kurulum programı Shroudly'den geçmeden açılmışsa onu kendi üzerinden yeniden başlatır. Roblox Studio'yu Shroudly asla kapatmaz, çünkü içinde kaydedilmemiş çalışman olabilir: Shroudly isterse çalışmanı kaydet, Studio'yu kapatıp yeniden aç.
+- **Gelişmiş mod** (Windows x64, Linux): bağlantıların yalnızca başına değil tamamına bakan ağlar için. Doğrudan paketler üzerinde çalışır, bu yüzden hiçbir proxy ayarına uymayan programlara da ulaşır. Bir site gerektirdiğinde Shroudly onu kendisi açar ve önce nedenini söyler; bilgisayarın yönetici izni isteyince onayla. Kapatıldığında ya da Shroudly'den çıktığında yaptığı her şeyi geri alır.
+- Kendin kapattığın bir ayar iki hafta boyunca kapalı kalır; sonrasında aynı sorun yeniden çıkarsa Shroudly onu tekrar açabilir.
 - **Site testi:** bir sitenin adresini yaz; Shroudly bütün teknikleri dener ve onu neyin engellediğini, hangi tekniğin işe yaradığını ya da seni sitenin kendisinin reddettiğini söyler.
 - **Güncellemeleri otomatik kur**, **Bildirimleri göster**, **Canlı sayıma beni de kat** (çalışan kopyaların anonim sayımı; Gizlilik bölümüne bak), **Sistem tepsisine küçült** ve **Bildirim alanında simge göster**: simge gizliyken pencereyi açmak için Shroudly'yi yeniden aç.
 - **Shroudly'den çık:** korumayı durdurur ve bütün ayarları eski haline getirir.
@@ -69,16 +72,19 @@ Sırayla dene; sorunların çoğu bunlardan birinde çözülür.
 1. **Güncelle.** **Hakkında** sayfasındaki sürümü en son sürümle karşılaştır.
 2. **Aynı anda tek araç kullan.** Başka atlatma araçları ve VPN'ler (GoodbyeDPI, zapret, SplitWire, WARP, VPN uygulamaları) aynı bağlantıları ya da sistem proxy'sini değiştirir. Shroudly birini gördüğünde **Kayıtlar**'a yazar. Diğerlerini kapat, sonra **Korumayı başlat**'a yeniden bas.
 3. **Korumayı açık bırak.** Her durdurup başlatma, bağlı uygulamaların bağlantısını koparır.
-4. **Discord uygulaması "Checking for updates" ekranında takılı kalıyor:** **Discord uygulaması** ayarını aç, sonra Discord'u yeniden başlat.
-5. **Bir oyun ya da program bağlanamıyor:** **Oyunlar ve uygulamalar (Roblox)** ayarını aç ve programı yeniden başlat.
-6. **Bir program hiçbir proxy ayarına uymuyor:** **Gelişmiş mod**'u aç (Windows x64, Linux). Programın kullandığı alan adları DNS'te de engelliyse, sisteminin DNS'ini şifreli bir DNS'e çevir; örneğin `1.1.1.1` kullan ve HTTPS üzerinden DNS'i aç.
-7. **Hâlâ olmuyorsa:** **Site testi**'ni kullan. Verdiği cevap sorunun ne olduğunu söyler.
+4. **Shroudly'nin işini bitirmesine izin ver.** Discord, Roblox ve Roblox Studio için de gerekeni kendisi açar ve bunu tek satırla söyler. Bilgisayarın **Gelişmiş mod** için izin isterse onayla. Shroudly Roblox Studio'yu yeniden açmanı isterse önce çalışmanı kaydet.
+5. **Bir program hiçbir proxy ayarına uymuyor:** **Gelişmiş mod**'u aç (Windows x64, Linux). Programın kullandığı alan adları DNS'te de engelliyse, sisteminin DNS'ini şifreli bir DNS'e çevir; örneğin `1.1.1.1` kullan ve HTTPS üzerinden DNS'i aç.
+6. **Hâlâ olmuyorsa:** **Site testi**'ni kullan. Verdiği cevap sorunun ne olduğunu söyler.
 
 ## Mesajlar ne demek
 
 | Mesaj | Anlamı |
 |----|----|
 | *burada engelli, … ile açıldı* | Site ağında engelli ve Shroudly onu açan tekniği buldu. Yapacak bir şey yok. |
+| *Discord bu ağda engelli …* / *Roblox bu ağda engelli …* | Shroudly o uygulamanın ihtiyaç duyduğunu kendisi açtı. Yapacak bir şey yok. |
+| *Roblox bağlanamıyordu …* | Shroudly, Roblox'u kendi üzerinden yeniden başlattı. Oyununa yeniden katıl. |
+| *Roblox Studio, Shroudly onu kendi üzerinden geçiremeden açılmış …* | Çalışmanı kaydet, Roblox Studio'yu kapatıp yeniden aç. |
+| *… bu ağda Gelişmiş mod gerektiriyor …* | Bilgisayarın izin isteyince onayla. |
 | *hiçbir yöntemle açılmadı* | Bütün teknikler reddedildi. Bu kadar derinden filtreleyen ağlarda **Gelişmiş mod** genelde işe yarar. |
 | *bağlanıyor, sonra ağ bağlantıyı kesiyor* | Ağ bağlantının başlamasına izin verip sonra kesiyor. **Gelişmiş mod** yardımcı olabilir. Sitenin adresinin kendisi engelliyse yalnızca bir VPN işe yarar. |
 | *cevap vermiyor ama sitenin geri kalanı Shroudly üzerinden çalışıyor* | Geri kalanı çalışan bir sitenin tek bir adresi (bir API, bir izleme servisi) cevap vermiyor. Engel değil, yapacak bir şey yok. |
@@ -96,6 +102,7 @@ Shroudly kişisel veri toplamaz, hesap da yoktur. İletişim kurduğu yerler yal
 - **Şifreli DNS sunucuları** (Cloudflare, Google, Quad9 gibi): **DNS zehirlenme koruması** açıkken adları sorgulamak için.
 - **Discord'un güncelleme sunucuları:** yalnızca **Discord uygulaması** açıksa; Discord'un kendisinin soracağı şeyin aynısını sorar.
 - **Sitenin kendisi:** **Site testi**'ni kullandığında ya da bir site sürekli kesildiğinde bir kez; seni sitenin kendisinin geri çevirip çevirmediğini görmek için ana sayfasına sıradan bir istek.
+- **Discord ya da Roblox:** yalnızca koruma açıkken ve yalnızca o uygulama yüklüyse, en fazla altı saatte bir; ağının onları engelleyip engellemediğini anlamak için bir ad sorgusu ve sunucularına bir bağlantı, uygulamanın kendisinin yaptıklarının aynısı. Seninle ilgili hiçbir şey gönderilmez.
 
 Hangi engelli sitenin hangi teknikle açıldığı yalnızca senin bilgisayarında, sınırlı bir süre hatırlanır ve hiçbir yere gönderilmez. Her servisin gizlilik politikasının bağlantılarıyla birlikte tam açıklama [README](https://github.com/umutxyp/Shroudly#privacy)'de.
 
