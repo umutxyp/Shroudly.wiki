@@ -1,6 +1,6 @@
 # Shroudly: foydalanuvchi qoʻllanmasi
 
-**Shroudly** — internet senzurasi tufayli bloklangan saytlar va ilovalarni ochib beradigan, Windows, macOS va Linux uchun bepul va ochiq kodli kompyuter ilovasi. U VPN emas: oraliqda hech qanday server yoʻq, hisob ochish ham, biror narsani sozlash ham shart emas. Uni yopganingizda kompyuteringiz aynan avvalgi holatida qoladi.
+**Shroudly** — internet senzurasi tufayli bloklangan saytlar va ilovalarni ochib beradigan, Windows, macOS, Linux va Android uchun bepul va ochiq kodli ilova. U VPN xizmati emas: hech narsa oraliqdagi server orqali oʻtmaydi, hisob ochish ham, biror narsani sozlash ham shart emas. Uni yopganingizda kompyuteringiz yoki telefoningiz aynan avvalgi holatida qoladi.
 
 ## Shroudly nima qiladi
 
@@ -11,6 +11,7 @@ Aksariyat internet filtrlari nimani bloklashni har bir ulanishning birinchi pake
 - **Qoʻlidan kelganini oʻzi tuzatadi.** Shroudly nima xalaqit berayotganini koʻrsa (tarmogʻingizda Discord yoki Roblox bloklangan, biror dastur Shroudlyni chetlab ochilib qotib qolgan, biror saytga Kengaytirilgan rejim kerak), kerakli narsani oʻzi yoqadi va bu haqda bir qatorda aytadi. Sozlamalardan hech narsa izlashingiz shart emas.
 - **Bloklanmagan ulanishlar hech qanday oʻzgarishsiz oʻtkaziladi.**
 - **Hech narsani doimiy oʻzgartirmaydi.** Himoya yoqilganda Shroudly tizim proksisini oʻziga yoʻnaltiradi; uni toʻxtatganingizda, ilovadan chiqqaningizda, tizimdan chiqqaningizda va hatto Shroudly kutilmaganda yopilib qolsa ham, avvalgi sozlama qayta tiklanadi.
+- **Androidda barcha ilovalar u orqali oʻtadi.** Telefonda Shroudly Androidning VPN imkoniyatidan foydalanadi, lekin faqat telefonning oʻzida: brauzerlar, Discord (ovozli qoʻngʻiroqlar ham), Roblox va boshqa oʻyinlar bir xil dvigatel orqali oʻtadi; yoqiladigan alohida rejim ham, oraliqda server ham yoʻq.
 
 ## Nimalarni qila olmaydi
 
@@ -29,18 +30,38 @@ Bu havolalar har doim eng soʻnggi versiyani yuklab beradi:
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Istalgan Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Android 8 yoki undan yangisi** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
-- **Windows:** oʻrnatish faylini ishga tushiring. Agar Windows ilova nomaʼlum noshirdan ekani haqida ogohlantirsa, ketma-ket **Batafsil maʼlumot (More info) → Baribir ishga tushirish (Run anyway)** tugmalarini bosing.
-- **macOS:** `.dmg` faylini oching va Shroudlyni Applications jildiga sudrab oʻtkazing. Agar macOS uni ochmasa, bir marta ochib koʻring, soʻng **Tizim sozlamalari (System Settings) → Maxfiylik va xavfsizlik (Privacy & Security)** boʻlimiga oʻting va **Baribir ochish (Open Anyway)** tugmasini bosing.
+- **Windows:** oʻrnatish faylini ishga tushiring. Birinchi marta Windows *“Windows kompyuteringizni himoya qildi”* (Windows protected your PC) deb koʻrsatsa, ketma-ket **Batafsil maʼlumot (More info) → Baribir ishga tushirish (Run anyway)** tugmalarini bosing.
+- **macOS:** `.dmg` faylini oching va Shroudlyni Applications jildiga sudrab oʻtkazing. Birinchi marta macOS uni ochmasa, bir marta ochib koʻring, soʻng **Tizim sozlamalari (System Settings) → Maxfiylik va xavfsizlik (Privacy & Security)** boʻlimiga oʻting va **Baribir ochish (Open Anyway)** tugmasini bosing.
 - **Debian / Ubuntu:** `sudo apt install ./Shroudly-*-Linux-amd64.deb`
 - **Arch:** `sudo pacman -U Shroudly-*-Linux-x64.pacman`
 - **Fedora / RHEL:** `sudo dnf install ./Shroudly-*-Linux-x86_64.rpm`
 - **openSUSE:** `sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
 - **AppImage:** `chmod +x Shroudly-*.AppImage`, soʻng faylni ishga tushiring.
+- **Android:** quyidagi “Android” boʻlimiga qarang.
+
+Windows va macOSdagi bu birinchi oʻrnatish qadamlari faqat bir marta kerak boʻladi. Relizlar qanday imzolanishi [kodni imzolash siyosatida](https://github.com/umutxyp/Shroudly#code-signing-policy) yozilgan.
 
 Linux uchun glibc 2.28 yoki undan yangisi kerak (Debian 10, Ubuntu 18.04, Fedora 29 yoki undan keyingilari). Administrator huquqlari faqat Kengaytirilgan rejim uchun kerak.
 
 **Yangilanishlar oʻz-oʻzidan oʻrnatiladi.** Shroudly ishga tushganda va har yarim soatda yangi versiya bor-yoʻqligini tekshiradi, uni fonda yuklab oladi va keyingi safar qayta ishga tushganda oʻrnatadi. Agar Shroudly orqali oʻyin yoki Discord qoʻngʻirogʻi davom etayotgan boʻlsa, ular yopilguncha kutadi.
+
+### Android
+
+Android uchun Shroudlyga Android 8 yoki undan yangisi kerak, root talab qilinmaydi. Taxminan 1 MB hajmli bitta APK istalgan telefon va planshetga mos keladi (ARM 64-bit, ARM 32-bit va x86_64). U hozircha Google Playda yoʻq: [bu havola](https://shroudly.codeshare.me/dl/android) har doim eng soʻnggi APKni beradi.
+
+1. Havolani telefoningizda oching va yuklab olingan `Shroudly-…-Android.apk` faylini oching.
+2. Birinchi marta Android shu manbadan (brauzeringizdan) oʻrnatishga ruxsat berishingizni soʻraydi. Bir marta ruxsat bering, orqaga qayting va **Oʻrnatish** tugmasini bosing.
+3. Shroudlyni oching va katta **Himoyani yoqish** tugmasini bosing.
+4. Android Shroudlyga VPN ulanishini sozlashga ruxsat berasizmi, deb soʻraydi. Ruxsat bering: Android bir ilovaga boshqa ilovalarning ulanishlarini oʻtkazishga faqat shu yoʻl bilan imkon beradi. VPN telefon ichida qoladi; hech narsa server orqali oʻtmaydi.
+
+- **Barcha ilovalar Shroudly orqali oʻtadi:** brauzerlar, Discord (ovozli qoʻngʻiroqlar ham), Roblox va boshqa oʻyinlar. Alohida rejimlar yoʻq; kompyuterdagi kabi avtomatik usullar va shifrlangan DNS ishlatiladi, ilovalarning oʻzlari yuboradigan shifrlanmagan DNS soʻrovlari ham shifrlanadi.
+- **Tezkor sozlamalar plitkasi:** ilovani ochmasdan himoyani yoqib-oʻchirish uchun ekranning yuqorisidan pastga tortiladigan panelga Shroudly plitkasini qoʻshing.
+- **Doimiy VPN:** Androidning VPN sozlamalarida Shroudlyni oching va doimiy VPNni (Always-on VPN) yoqing; shunda telefon qayta ishga tushgandan keyin himoya oʻz-oʻzidan qaytadi.
+- **Himoya toʻxtaganda xabar beradi:** boshqa VPN ilovasi yoki Android uni oʻchirsa yoki biror xato uni toʻxtatsa, bildirishnoma bu haqda aytadi, shunda ilovalaringiz toʻgʻridan-toʻgʻri ulanayotganini bilasiz.
+- **Yangilanishlar:** yangi versiya chiqqanda ilova xabar beradi. **Yangilanishni yuklab olish** tugmasini bosing, yuklab olingan faylni oching va tasdiqlang. Har bir APK loyihaning oʻz kaliti bilan imzolanadi, shuning uchun yangilanish avvalgi versiya ustidan oʻrnatiladi. Sertifikatning SHA-256 qiymati: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
+- **Androidda nima qila olmaydi:** Kengaytirilgan rejim yoʻq (buning uchun root kerak boʻlardi). Android bir vaqtda faqat bitta VPNga ruxsat beradi, shuning uchun Shroudly va boshqa VPN ilovasi birga yoqilgan boʻla olmaydi.
 
 ## Birinchi ishga tushirish
 
@@ -59,11 +80,14 @@ Oynasini yopganingizda Shroudly fonda ishlashda davom etadi, uning belgisi esa b
 - **Yoʻnaltirish:** **Barcha saytlar (tavsiya etiladi)** har bir saytni Shroudly orqali oʻtkazadi, shuning uchun bloklangan sayt uni oldindan koʻrsatib qoʻymasangiz ham ishlaydi; bloklanmagan saytlar oʻzgarishsiz oʻtkaziladi. **Faqat roʻyxatdagi saytlar** faqat roʻyxatdagi saytlarni Shroudly orqali oʻtkazadi; roʻyxat avtomatik yangilanib turadi, oʻz roʻyxatingizni ham yozishingiz mumkin.
 - **Discord ilovasi** (Windows, macOS): Discord ilovasi ochilishdan oldin yangilanishlarni tekshiradi va bu tekshiruv tizim proksisini eʼtiborga olmaydi, shuning uchun filtrlanadigan tarmoqda Discord "Checking for updates" (yangilanishlar tekshirilmoqda) holatida qotib qolishi mumkin. Bu sozlama Discordning sozlamalar fayliga bitta qator qoʻshib, uni Shroudly orqali oʻtkazadi; sozlama oʻchirilganda bu qator olib tashlanadi. Tarmogʻingizda Discord bloklangan boʻlsa, Shroudly bu sozlamani oʻzi yoqadi va qotib qolgan Discordni qayta ishga tushiradi; allaqachon ishlab turgan Discordga tegmaydi.
 - **Oʻyinlar va ilovalar (Roblox)** (Windows, macOS): baʼzi dasturlar tizim proksisini eʼtiborga olmaydi, lekin `HTTPS_PROXY` sozlamasiga amal qiladi; Roblox, Roblox Studio va ularning oʻrnatuvchilari ham shular jumlasidan. Bu sozlama ularni Shroudly orqali oʻtkazadi. Tarmogʻingizda Roblox bloklangan boʻlsa, Shroudly bu sozlamani oʻzi yoqadi, Roblox yoki uning oʻrnatuvchisi Shroudlyni chetlab ochilgan boʻlsa, uni oʻzi orqali qayta ishga tushiradi. Shroudly Roblox Studioni hech qachon yopmaydi, chunki unda saqlanmagan ish boʻlishi mumkin: Shroudly soʻrasa, ishingizni saqlang, Studioni yoping va qayta oching.
+- Windowsda Oʻyinlar va ilovalar rejimi dasturlar uchun qiladigan sozlama faqat joriy Windows seansida amal qiladi: tizimdan chiqqaningizda yoki qayta ishga tushirganingizda yoʻqoladi, shuning uchun umumiy kompyuterda (internet-kafe, sinfxona) yoki disk tasvirida hech narsa qolmaydi.
 - **Kengaytirilgan rejim** (Windows x64, Linux): ulanishlarning faqat boshlanishini emas, balki butun jarayonini kuzatadigan tarmoqlar uchun. U bevosita paketlarning oʻzi bilan ishlaydi, shuning uchun hech qanday proksi sozlamasiga amal qilmaydigan dasturlarni ham qamrab oladi. Biror saytga kerak boʻlsa, Shroudly uni oʻzi yoqadi va avval sababini aytadi; kompyuteringiz administrator ruxsatini soʻraganda ruxsat bering. Oʻchirilganda yoki ilovadan chiqilganda qilgan barcha oʻzgarishlarini bekor qiladi.
+- Kengaytirilgan rejim mahalliy tarmogʻingizga tegmaydi (router, printerlar, yaqin atrofdagi boshqa kompyuterlar). Oʻyinning firibgarlikka qarshi tizimi (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT va shunga oʻxshashlar) ishlayotganda Shroudly uni oʻzi yoqmaydi; uni baribir oʻzingiz yoqishingiz mumkin.
 - Oʻzingiz oʻchirgan sozlama ikki hafta oʻchiq qoladi; shundan keyin xuddi shu muammo yana paydo boʻlsa, Shroudly uni qayta yoqishi mumkin.
 - **Saytni tekshirish:** sayt manzilini kiriting; Shroudly unda barcha usullarni sinab koʻradi va saytni nima bloklayotganini, qaysi usul ishlashini yoki sayt sizni oʻzi rad etayotganini aytadi.
 - **Yangilanishlarni avtomatik oʻrnatish**, **Bildirishnomalarni koʻrsatish**, **Meni jonli hisobga qoʻshish** (ishlab turgan nusxalarning anonim soni; Maxfiylik boʻlimiga qarang), **Treyga yigʻish** va **Bildirishnomalar sohasida belgini koʻrsatish**: belgi yashirilgan boʻlsa, oynani ochish uchun Shroudlyni qaytadan ishga tushiring.
 - **Shroudlydan chiqish:** himoyani toʻxtatadi va barcha sozlamalarni avvalgi holiga qaytaradi.
+- **Androidda** oʻzgartiriladigan sozlama yoʻq: ilova telefonning tilidan foydalanadi (Android 13 dan boshlab tizim sozlamalarida faqat Shroudly uchun alohida til ham tanlashingiz mumkin), qolgan hamma narsa oʻz-oʻzidan ishlaydi.
 
 ## Biror narsa ochilmasa
 
@@ -74,7 +98,15 @@ Quyidagilarni tartib bilan bajaring; aksariyat muammolar ulardan birida hal boʻ
 3. **Himoyani yoqilgan holda qoldiring.** Har bir oʻchirib-yoqish ulangan ilovalarning aloqasini uzib qoʻyadi.
 4. **Shroudlyga ishini tugatishga imkon bering.** U Discord, Roblox va Roblox Studio uchun ham kerakli narsani oʻzi yoqadi va bu haqda bir qatorda aytadi. Kompyuteringiz **Kengaytirilgan rejim** uchun ruxsat soʻrasa, ruxsat bering. Shroudly Roblox Studioni qayta ochishni soʻrasa, avval ishingizni saqlang.
 5. **Dastur hech qanday proksi sozlamasiga amal qilmayapti:** **Kengaytirilgan rejim**ni yoqing (Windows x64, Linux). Agar dasturning nomlari DNSda ham bloklangan boʻlsa, tizimingizning DNS sozlamasini shifrlangan DNSga oʻzgartiring, masalan, HTTPS orqali DNS yoqilgan `1.1.1.1`.
-6. **Hali ham ishlamasa:** **Saytni tekshirish** funksiyasidan foydalaning. Uning javobi muammo nimada ekanini aytib beradi.
+6. **Sayt bir brauzerda ochiladi, boshqasida ochilmaydi:** u brauzer Shroudlyni chetlab oʻtmoqda, odatda oʻzining proksi yoki VPN sozlamasi yoxud biror kengaytma sababli. Shroudly brauzer nomini bir qatorda aytadi; oʻsha sozlama yoki kengaytmani oʻchiring yoki boshqa brauzerdan foydalaning. Agar Firefox tizim proksisidan foydalanmaydigan qilib sozlangan boʻlsa, Firefoxni yopishingiz bilan Shroudly sozlamani qaytaradi.
+7. **Hali ham ishlamasa:** **Saytni tekshirish** funksiyasidan foydalaning. Uning javobi muammo nimada ekanini aytib beradi.
+
+**Androidda:**
+
+- Boshqa VPN ilovasi yoqilmaganiga ishonch hosil qiling. Android bir vaqtda faqat bitta VPNga ruxsat beradi, boshqasini yoqish esa Shroudlyni toʻxtatadi.
+- Himoya toʻxtagan boʻlsa, bildirishnoma sababini aytadi. Shroudlyni oching va **Himoyani yoqish** tugmasini bosing. Doimiy VPN yoqilgan boʻlsa, himoya qayta ishga tushirilgandan keyin oʻz-oʻzidan qaytadi.
+- Baʼzi telefonlar batareyani tejash uchun fondagi ilovalarni yopadi. Himoya qayta-qayta toʻxtayversa, Shroudlyga fonda batareya cheklovisiz ishlashga ruxsat bering (sozlamaning nomi telefonga qarab har xil).
+- Himoyani yoqishdan oldin allaqachon ulangan ilovani yopib, qayta ochish kerak boʻlishi mumkin.
 
 ## Xabarlar nimani anglatadi
 
@@ -92,6 +124,10 @@ Quyidagilarni tartib bilan bajaring; aksariyat muammolar ulardan birida hal boʻ
 | *Shuningdek ishlamoqda: …* | Bir vaqtning oʻzida boshqa chetlab oʻtish vositasi yoki VPN ishlayapti. Ulardan birini yoping. |
 | *Boshqa dastur tizim proksisini oʻzgartirdi* | VPN yoki boshqa vosita tizim proksisini egallab oldi. Uni yoping yoki Shroudlyni qaytadan tizim proksisi qilib qoʻyadigan tugmani bosing. |
 | *Bu tarmoqda shifrlangan DNS bloklangan* | Shroudly oʻzi boshqa yoʻllarni sinab koʻrishda davom etadi; ulardan biri ishlamaguncha baʼzi saytlar sekin ochilishi mumkin. |
+| *… Shroudly orqali oʻtmayapti: uning oʻz proksi yoki VPN sozlamasi yoki kengaytma xalaqit bermoqda …* | U brauzer Shroudlyni chetlab oʻtmoqda. Uning oʻz proksi yoki VPN sozlamasini yoxud kengaytmani oʻchiring yoki boshqa brauzerdan foydalaning. |
+| *Firefox tizim proksisidan foydalanmaydigan qilib sozlangan, shuning uchun Shroudly orqali oʻtmaydi …* | Firefoxni yoping; Shroudly uni yana tizim proksisidan foydalanadigan qilib sozlaydi. Oʻzingiz kiritgan proksiga hech qachon tegilmaydi. |
+| *Himoya Android tomonidan o‘chirildi, odatda boshqa VPN ilovasi yoqilgani uchun* (Android) | Boshqa VPN ilovasini oʻchiring, soʻng Shroudlyni oching va **Himoyani yoqish** tugmasini bosing. |
+| *Himoya xato tufayli to‘xtadi, shuning uchun ilovalaringiz hozir to‘g‘ridan-to‘g‘ri ulanmoqda …* (Android) | Shroudlyni oching va **Himoyani yoqish** tugmasini qayta bosing. Ungacha ilovalaringiz toʻgʻridan-toʻgʻri ulanadi. |
 
 ## Maxfiylik
 
@@ -106,6 +142,8 @@ Shroudly shaxsiy maʼlumotlarni toʻplamaydi va unda hisob yoʻq. U faqat quyida
 
 Qaysi bloklangan sayt qaysi usul bilan ochilgani faqat kompyuteringizda, cheklangan muddat davomida eslab qolinadi va hech qayerga yuborilmaydi. Har bir xizmatning maxfiylik siyosatiga havolalar bilan toʻliq tavsif [README](https://github.com/umutxyp/Shroudly#privacy) faylida keltirilgan.
 
+**Android ilovasi** ham hech narsa toʻplamaydi va unda jonli hisob yoʻq. U faqat siz foydalanadigan saytlar va ilovalar, shifrlangan DNS serverlari bilan hamda yangi versiya chiqqan-chiqmaganini bilish uchun koʻpi bilan olti soatda bir marta GitHub bilan bogʻlanadi (APK orqali oʻrnatilgan versiyada; oʻzi hech narsa yuklab olmaydi va oʻrnatmaydi). Uning maʼlumotlarida qaysi bloklangan saytlar ochilgani ham borligi uchun ularning hech biri zaxira nusxaga tushmaydi va boshqa qurilmaga koʻchirilmaydi.
+
 ## Muammo haqida xabar berish
 
 1. Eng soʻnggi versiyadan foydalanayotganingizga va boshqa hech qanday chetlab oʻtish vositasi yoki VPN ishlamayotganiga ishonch hosil qiling.
@@ -117,6 +155,8 @@ Qaysi bloklangan sayt qaysi usul bilan ochilgani faqat kompyuteringizda, cheklan
 ## Xavfsizlik va rasmiy manbalar
 
 Shroudly faqat ushbu loyihaning [Relizlar sahifasida](https://github.com/umutxyp/Shroudly/releases) va <https://shroudly.codeshare.me> saytida eʼlon qilinadi. Har bir reliz ochiq manba kodidan GitHub Actions yordamida yigʻiladi va har bir paket eʼlon qilinishidan oldin oʻz tizimida oʻrnatilib, ishga tushirib koʻriladi. Shroudlyni hech qachon boshqa joydan yuklab olmang. Loyiha nomidan hech kim sizdan hech qachon parol, token soʻramaydi yoki oʻzi yuborgan faylni ishga tushirishingizni talab qilmaydi.
+
+Android APK fayli har doim loyihaning bitta kaliti bilan imzolanadi; uning barmoq izi yuqoridagi “Android” boʻlimida, relizlar qanday imzolanishi esa [kodni imzolash siyosatida](https://github.com/umutxyp/Shroudly#code-signing-policy) yozilgan.
 
 ## Loyiha haqida
 

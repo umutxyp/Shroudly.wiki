@@ -1,8 +1,8 @@
 # Shroudly
 
-**Open blocked websites and apps, without a VPN.**
+**Open blocked websites and apps, without a VPN service.**
 
-Shroudly is a free, open-source desktop app for **Windows, macOS and Linux** that gets you past internet censorship. It runs on your own computer, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your computer is left exactly as it was.
+Shroudly is a free, open-source app for **Windows, macOS, Linux and Android** that gets you past internet censorship. It runs on your own computer or phone, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your device is left exactly as it was.
 
 ## Choose your language
 
@@ -17,23 +17,24 @@ Shroudly is a free, open-source desktop app for **Windows, macOS and Linux** tha
 | [ไทย](Guide-th) | [አማርኛ](Guide-am) | [中文](Guide-zh) | [日本語](Guide-ja) |
 | [Bahasa Indonesia](Guide-id) | [Bahasa Melayu](Guide-ms) | [Tiếng Việt](Guide-vi) |  |
 
-Each guide covers installing, the first start, every setting, what to do when something does not open, what the app's messages mean, privacy, and how to report a problem. The app itself is available in 31 languages.
+Each guide covers installing (on Android too), the first start, every setting, what to do when something does not open, what the app's messages mean, privacy, and how to report a problem. The app itself is available in 31 languages.
 
 ## Why Shroudly
 
-- **Not a VPN.** Your traffic goes straight to the real site. Nothing passes through someone else's server, so no extra party handles your traffic and nothing slows you down.
+- **Not a VPN service.** Your traffic goes straight to the real site. Nothing passes through someone else's server, so no extra party handles your traffic and nothing slows you down.
 - **Finds the way by itself.** For each blocked site it tries its techniques one after another, keeps the one that works on your network and remembers it for next time.
 - **Encrypted DNS built in.** False answers that filters give to name lookups no longer reach you.
 - **Brings apps along, not only browsers.** The Discord app, Roblox, Roblox Studio and other programs that ignore the usual proxy setting get dedicated modes, and Advanced mode works on the packets themselves for networks that filter more deeply.
-- **Fixes what it can by itself.** When Shroudly sees what is in the way, such as Discord or Roblox blocked on your network or a program stuck around it, it turns on what is needed and tells you in one line. Nobody has to dig through settings.
+- **Fixes what it can by itself.** When Shroudly sees what is in the way, such as Discord or Roblox blocked on your network, a program stuck around it, a site that needs Advanced mode or a browser that goes around Shroudly, it turns on what is needed (or names the browser) and tells you in one line. Nobody has to dig through settings.
+- **On Android too.** One small APK for Android 8 and newer, for every phone. It uses Android's VPN function only on the phone itself, so every app, Discord voice and games included, goes through the same engine, with nothing to set up and no root.
 - **Leaves nothing behind.** Everything it changes is put back when you stop it, quit, log out, or even if it crashes.
 - **Light.** It runs quietly in the background with a small footprint and updates itself.
 
 ## Quick start
 
-1. Download it: [Windows](https://shroudly.codeshare.me/dl/windows-x64) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
+1. Download it: [Windows](https://shroudly.codeshare.me/dl/windows-x64) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [Android](https://shroudly.codeshare.me/dl/android) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
 2. Install and open it.
-3. Press **Start protection**.
+3. Press **Start protection**. On Android, also allow the VPN request.
 
 That is all. Details for your system are in the guide for your language.
 
@@ -43,7 +44,7 @@ That is all. Details for your system are in the guide for your language.
 - **Built in the open:** every release is built from that source by GitHub Actions, and every package is installed and started on its own system before it is published.
 - **Official sources only:** Shroudly is published on the [Releases page](https://github.com/umutxyp/Shroudly/releases) and at <https://shroudly.codeshare.me>, nowhere else. Nobody from the project will ever ask you for a password, a token, or to run a file they send you.
 - **Security problems** can be reported privately: <https://github.com/umutxyp/Shroudly/security/advisories/new>.
-- **Code signing** of the Windows installers is being set up through SignPath Foundation; see the [code signing policy](https://github.com/umutxyp/Shroudly#code-signing-policy).
+- **First install:** if Windows shows *"Windows protected your PC"*, choose **More info → Run anyway**; if macOS will not open Shroudly, go to **System Settings → Privacy & Security → Open Anyway**. This is needed only once. The Android APK is always signed with the project's own key. See the [code signing policy](https://github.com/umutxyp/Shroudly#code-signing-policy).
 
 ## Codeshare and the developer
 

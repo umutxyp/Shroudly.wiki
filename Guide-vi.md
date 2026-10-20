@@ -1,6 +1,6 @@
 # Shroudly: hướng dẫn sử dụng
 
-**Shroudly** là ứng dụng máy tính miễn phí, mã nguồn mở dành cho Windows, macOS và Linux, giúp mở các trang web và ứng dụng bị chặn do kiểm duyệt internet. Đây không phải là VPN: không có máy chủ trung gian, không cần tài khoản và không phải cấu hình gì. Khi bạn đóng ứng dụng, máy tính của bạn vẫn y nguyên như trước.
+**Shroudly** là ứng dụng miễn phí, mã nguồn mở dành cho Windows, macOS, Linux và Android, giúp mở các trang web và ứng dụng bị chặn do kiểm duyệt internet. Đây không phải là dịch vụ VPN: không có gì đi qua máy chủ trung gian, không cần tài khoản và không phải cấu hình gì. Khi bạn đóng ứng dụng, máy tính hoặc điện thoại của bạn vẫn y nguyên như trước.
 
 ## Shroudly làm gì
 
@@ -11,6 +11,7 @@ Hầu hết các bộ lọc internet quyết định chặn cái gì bằng các
 - **Tự khắc phục những gì có thể.** Khi Shroudly thấy điều gì đang cản trở (Discord hoặc Roblox bị chặn trên mạng của bạn, một chương trình bị kẹt vì được mở mà không đi qua Shroudly, một trang cần Chế độ nâng cao), nó sẽ bật những gì cần thiết và báo cho bạn bằng một dòng. Bạn không cần tìm gì trong phần cài đặt.
 - **Các kết nối không bị chặn được cho đi qua nguyên vẹn.**
 - **Không thay đổi gì vĩnh viễn.** Khi bảo vệ đang bật, Shroudly trỏ proxy hệ thống về chính nó; khi bạn tắt bảo vệ, thoát ứng dụng, đăng xuất, hoặc thậm chí khi ứng dụng bị sập, cài đặt trước đó đều được khôi phục.
+- **Trên Android, mọi ứng dụng đều đi qua Shroudly.** Trên điện thoại, Shroudly dùng tính năng VPN của Android, nhưng chỉ chạy ngay trong điện thoại: trình duyệt, Discord (cả cuộc gọi thoại), Roblox và các trò chơi khác đều đi qua cùng một bộ máy, không có chế độ nào phải bật và không có máy chủ trung gian.
 
 ## Những điều Shroudly không làm được
 
@@ -29,18 +30,38 @@ Các liên kết sau luôn tải về phiên bản mới nhất:
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Mọi bản Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Android 8 trở lên** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
-- **Windows:** chạy trình cài đặt. Nếu Windows cảnh báo ứng dụng đến từ nhà phát hành không xác định, hãy chọn **Thông tin thêm → Vẫn chạy** (More info → Run anyway).
-- **macOS:** mở tệp `.dmg` và kéo Shroudly vào thư mục Ứng dụng. Nếu macOS không cho mở, hãy thử mở một lần, sau đó vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật** (System Settings → Privacy & Security) và chọn **Vẫn mở** (Open Anyway).
+- **Windows:** chạy trình cài đặt. Ở lần đầu, nếu Windows hiện *"Windows đã bảo vệ PC của bạn"* (Windows protected your PC), hãy chọn **Thông tin thêm → Vẫn chạy** (More info → Run anyway).
+- **macOS:** mở tệp `.dmg` và kéo Shroudly vào thư mục Ứng dụng. Ở lần đầu, nếu macOS không cho mở, hãy thử mở một lần, sau đó vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật** (System Settings → Privacy & Security) và chọn **Vẫn mở** (Open Anyway).
 - **Debian / Ubuntu:** `sudo apt install ./Shroudly-*-Linux-amd64.deb`
 - **Arch:** `sudo pacman -U Shroudly-*-Linux-x64.pacman`
 - **Fedora / RHEL:** `sudo dnf install ./Shroudly-*-Linux-x86_64.rpm`
 - **openSUSE:** `sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
 - **AppImage:** `chmod +x Shroudly-*.AppImage`, sau đó chạy tệp.
+- **Android:** xem phần Android bên dưới.
+
+Các bước cài đặt lần đầu này trên Windows và macOS chỉ cần làm một lần. Cách các bản phát hành được ký được mô tả trong [chính sách ký mã](https://github.com/umutxyp/Shroudly#code-signing-policy).
 
 Linux cần glibc 2.28 trở lên (Debian 10, Ubuntu 18.04, Fedora 29 hoặc mới hơn). Không cần quyền quản trị, trừ khi dùng Chế độ nâng cao.
 
 **Bản cập nhật tự cài đặt.** Shroudly kiểm tra phiên bản mới khi khởi động và cứ mỗi nửa giờ một lần, tải về ở chế độ nền và cài đặt vào lần khởi động lại tiếp theo. Nếu đang có trò chơi hoặc cuộc gọi Discord chạy qua Shroudly, ứng dụng sẽ đợi đến khi trò chơi được đóng hoặc cuộc gọi kết thúc.
+
+### Android
+
+Shroudly cho Android cần Android 8 trở lên, không cần root. Một tệp APK khoảng 1 MB dùng được cho mọi điện thoại và máy tính bảng (ARM 64-bit, ARM 32-bit và x86_64). Ứng dụng chưa có trên Google Play: [liên kết này](https://shroudly.codeshare.me/dl/android) luôn cho bạn APK mới nhất.
+
+1. Mở liên kết trên điện thoại và mở tệp `Shroudly-…-Android.apk` vừa tải về.
+2. Ở lần đầu, Android sẽ yêu cầu bạn cho phép cài đặt từ nguồn này (trình duyệt của bạn). Cho phép một lần, quay lại và nhấn **Cài đặt**.
+3. Mở Shroudly và nhấn nút lớn **Bật bảo vệ**.
+4. Android hỏi có cho phép Shroudly thiết lập kết nối VPN không. Hãy cho phép: đây là cách duy nhất Android cho một ứng dụng chuyển tiếp kết nối của các ứng dụng khác. VPN này chỉ nằm trong điện thoại; không có gì đi qua máy chủ nào.
+
+- **Mọi ứng dụng đều đi qua Shroudly:** trình duyệt, Discord (cả cuộc gọi thoại), Roblox và các trò chơi khác. Không có chế độ riêng; vẫn là các kỹ thuật tự động và DNS mã hóa như trên máy tính, và các truy vấn DNS không mã hóa mà ứng dụng tự gửi đi cũng được mã hóa.
+- **Ô Cài đặt nhanh:** thêm ô Shroudly vào bảng bạn kéo xuống từ đầu màn hình để bật và tắt bảo vệ mà không cần mở ứng dụng.
+- **VPN luôn bật:** trong phần cài đặt VPN của Android, mở Shroudly và bật VPN luôn bật (Always-on VPN); khi đó bảo vệ sẽ tự bật lại sau khi điện thoại khởi động lại.
+- **Báo cho bạn khi bảo vệ dừng:** nếu một ứng dụng VPN khác hoặc Android tắt nó, hoặc một lỗi làm nó dừng, sẽ có thông báo cho bạn biết, để bạn biết các ứng dụng đang kết nối trực tiếp.
+- **Cập nhật:** ứng dụng sẽ báo khi có phiên bản mới. Nhấn **Tải bản cập nhật**, mở tệp vừa tải về và xác nhận. Mọi tệp APK đều được ký bằng khóa riêng của dự án, nên bản cập nhật được cài đè lên phiên bản trước. SHA-256 của chứng chỉ là `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
+- **Những gì không làm được trên Android:** không có Chế độ nâng cao (vì cần root). Android chỉ cho phép một VPN tại một thời điểm, nên Shroudly và một ứng dụng VPN khác không thể bật cùng lúc.
 
 ## Lần đầu sử dụng
 
@@ -59,11 +80,14 @@ Shroudly vẫn tiếp tục chạy nền khi bạn đóng cửa sổ, với mộ
 - **Định tuyến:** **Tất cả các trang (khuyên dùng)** cho mọi trang đi qua Shroudly, nên một trang bị chặn vẫn mở được mà bạn không cần khai báo trước; các trang không bị chặn được cho đi qua nguyên vẹn. **Chỉ các trang trong danh sách** chỉ cho các trang có trong danh sách đi qua Shroudly; danh sách được tự động cập nhật, và bạn cũng có thể tự viết danh sách của mình.
 - **Ứng dụng Discord** (Windows, macOS): ứng dụng Discord kiểm tra bản cập nhật trước khi mở, và bước kiểm tra này bỏ qua proxy hệ thống, nên trên mạng bị lọc, Discord có thể bị kẹt ở bước kiểm tra cập nhật ("Checking for updates"). Cài đặt này đưa Discord đi qua Shroudly bằng cách thêm một dòng vào tệp cấu hình của Discord; tắt cài đặt này sẽ xóa dòng đó. Shroudly tự bật cài đặt này khi Discord bị chặn trên mạng của bạn, và khởi động lại Discord nếu nó đang bị kẹt; Discord đang hoạt động bình thường thì được giữ nguyên.
 - **Trò chơi và ứng dụng (Roblox)** (Windows, macOS): một số chương trình bỏ qua proxy hệ thống nhưng tuân theo thiết lập `HTTPS_PROXY`, trong đó có Roblox, Roblox Studio và trình cài đặt của chúng. Cài đặt này đưa các chương trình đó đi qua Shroudly. Shroudly tự bật cài đặt này khi Roblox bị chặn trên mạng của bạn, và khởi động lại ứng dụng Roblox hoặc trình cài đặt qua chính nó nếu chúng đã được mở mà không đi qua Shroudly. Shroudly không bao giờ đóng Roblox Studio, vì trong đó có thể có công việc chưa lưu: nếu Shroudly yêu cầu, hãy lưu công việc của bạn, đóng Studio rồi mở lại.
+- Trên Windows, thiết lập mà chế độ Trò chơi và ứng dụng tạo cho các chương trình chỉ có hiệu lực trong phiên Windows hiện tại: nó biến mất khi bạn đăng xuất hoặc khởi động lại, nên không có gì sót lại trên máy dùng chung (quán net, phòng học) hay trong ảnh đĩa.
 - **Chế độ nâng cao** (Windows x64, Linux): dành cho các mạng theo dõi toàn bộ kết nối chứ không chỉ cách kết nối bắt đầu. Chế độ này tác động trực tiếp lên các gói tin, nên cũng áp dụng được cho các chương trình bỏ qua mọi thiết lập proxy. Shroudly tự bật chế độ này khi một trang cần đến nó và cho bạn biết lý do trước; hãy cho phép khi máy tính yêu cầu quyền quản trị. Chế độ này hoàn tác mọi thay đổi khi được tắt hoặc khi bạn thoát ứng dụng.
+- Chế độ nâng cao không động đến mạng nội bộ của bạn (bộ định tuyến, máy in, các máy tính khác ở gần). Shroudly không tự bật chế độ này khi phần mềm chống gian lận của trò chơi (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT và tương tự) đang chạy; bạn vẫn có thể tự bật.
 - Một công tắc bạn tự tay tắt sẽ giữ nguyên trạng thái tắt trong hai tuần; sau đó, Shroudly có thể bật lại nếu cùng vấn đề đó quay lại.
 - **Kiểm tra trang:** nhập địa chỉ của một trang; Shroudly sẽ thử mọi kỹ thuật trên trang đó và cho bạn biết cái gì đang chặn nó, kỹ thuật nào hiệu quả, hoặc chính trang đó đang từ chối bạn.
 - **Tự động cài đặt bản cập nhật**, **Hiện thông báo**, **Tính tôi vào tổng số trực tuyến** (đếm ẩn danh số bản Shroudly đang chạy; xem phần Quyền riêng tư), **Thu nhỏ xuống khay** và **Hiện biểu tượng ở vùng thông báo**: khi biểu tượng bị ẩn, hãy mở Shroudly thêm một lần nữa để hiện cửa sổ của nó.
 - **Thoát Shroudly:** tắt bảo vệ và khôi phục mọi cài đặt như cũ.
+- **Trên Android** không có cài đặt nào cần thay đổi: ứng dụng theo ngôn ngữ của điện thoại (từ Android 13, bạn cũng có thể chọn ngôn ngữ riêng chỉ cho Shroudly trong cài đặt hệ thống), mọi thứ khác đều tự hoạt động.
 
 ## Khi có thứ không mở được
 
@@ -74,7 +98,15 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 3. **Hãy để bảo vệ luôn bật.** Mỗi lần tắt rồi bật lại đều làm gián đoạn các ứng dụng đang kết nối.
 4. **Hãy để Shroudly làm xong.** Shroudly tự bật những gì cần thiết, kể cả cho Discord, Roblox và Roblox Studio, rồi báo cho bạn bằng một dòng. Nếu máy tính hỏi quyền cho **Chế độ nâng cao**, hãy cho phép. Nếu Shroudly yêu cầu bạn mở lại Roblox Studio, hãy lưu công việc trước.
 5. **Một chương trình bỏ qua mọi thiết lập proxy:** bật **Chế độ nâng cao** (Windows x64, Linux). Nếu các tên miền mà chương trình dùng cũng bị chặn ở DNS, hãy đặt DNS của hệ thống sang một DNS mã hóa, ví dụ `1.1.1.1` với DNS over HTTPS được bật.
-6. **Vẫn không được:** dùng **Kiểm tra trang**. Kết quả sẽ cho biết vấn đề là gì.
+6. **Trang mở được trên một trình duyệt nhưng không mở được trên trình duyệt khác:** trình duyệt đó đang đi vòng qua Shroudly, thường là do thiết lập proxy hoặc VPN riêng của nó, hoặc do một tiện ích mở rộng. Shroudly sẽ nêu tên trình duyệt đó bằng một dòng; hãy tắt thiết lập hoặc tiện ích đó, hoặc dùng trình duyệt khác. Nếu Firefox được đặt không dùng proxy hệ thống, Shroudly sẽ đặt lại ngay khi bạn đóng Firefox.
+7. **Vẫn không được:** dùng **Kiểm tra trang**. Kết quả sẽ cho biết vấn đề là gì.
+
+**Trên Android:**
+
+- Hãy chắc chắn không có ứng dụng VPN nào khác đang bật. Android chỉ cho phép một VPN tại một thời điểm, và bật một VPN khác sẽ làm Shroudly dừng.
+- Nếu bảo vệ đã dừng, thông báo sẽ cho biết lý do. Mở Shroudly và nhấn **Bật bảo vệ**. Khi đã bật VPN luôn bật, bảo vệ sẽ tự bật lại sau khi khởi động lại.
+- Một số điện thoại đóng ứng dụng chạy nền để tiết kiệm pin. Nếu bảo vệ cứ dừng, hãy cho phép Shroudly chạy nền mà không bị giới hạn pin (tên cài đặt này khác nhau tùy điện thoại).
+- Một ứng dụng đã kết nối từ trước khi bạn bật bảo vệ có thể cần được đóng và mở lại.
 
 ## Ý nghĩa của các thông báo
 
@@ -92,6 +124,10 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 | *Cũng đang chạy: …* | Một công cụ vượt chặn khác hoặc VPN đang chạy cùng lúc. Hãy đóng một trong hai. |
 | *Một chương trình khác đã thay đổi proxy hệ thống* | Một VPN hoặc công cụ khác đã chiếm quyền proxy hệ thống. Hãy đóng nó, hoặc nhấn nút để đặt Shroudly làm proxy hệ thống trở lại. |
 | *DNS mã hóa bị chặn trên mạng này* | Shroudly tự động tiếp tục thử các đường khác; cho đến khi có một đường đi qua được, một số trang có thể chậm. |
+| *… không đi qua Shroudly: một cài đặt proxy hoặc VPN riêng của nó, hoặc một tiện ích mở rộng, đang cản trở …* | Trình duyệt đó đang đi vòng qua Shroudly. Hãy tắt thiết lập proxy hoặc VPN riêng của nó, hoặc tiện ích mở rộng, hoặc dùng trình duyệt khác. |
+| *Firefox được đặt để không dùng proxy của hệ thống nên không đi qua Shroudly …* | Đóng Firefox; Shroudly sẽ đặt lại để nó dùng proxy hệ thống. Proxy do bạn tự nhập sẽ không bao giờ bị thay đổi. |
+| *Android đã tắt bảo vệ, thường là vì một ứng dụng VPN khác vừa được bật* (Android) | Tắt ứng dụng VPN kia, rồi mở Shroudly và nhấn **Bật bảo vệ**. |
+| *Bảo vệ đã dừng do lỗi, vì vậy các ứng dụng của bạn hiện đang kết nối trực tiếp …* (Android) | Mở Shroudly và nhấn **Bật bảo vệ** lần nữa. Cho đến lúc đó, các ứng dụng của bạn kết nối trực tiếp. |
 
 ## Quyền riêng tư
 
@@ -106,6 +142,8 @@ Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Nh
 
 Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nhớ trên máy tính của bạn, trong một thời gian có hạn, và không bao giờ được gửi đi đâu. Mô tả đầy đủ, kèm liên kết tới chính sách quyền riêng tư của từng dịch vụ, có trong [README](https://github.com/umutxyp/Shroudly#privacy).
 
+**Ứng dụng Android** cũng không thu thập gì và không có bộ đếm trực tuyến. Ứng dụng chỉ kết nối tới các trang web và ứng dụng bạn dùng, các máy chủ DNS mã hóa, và tối đa mỗi sáu giờ một lần tới GitHub để xem có phiên bản mới không (ở bản cài từ APK; ứng dụng không bao giờ tự tải về hay cài đặt gì). Không có dữ liệu nào của ứng dụng được sao lưu hay chép sang thiết bị khác, vì dữ liệu đó có cả thông tin về những trang bị chặn đã được mở.
+
 ## Báo cáo sự cố
 
 1. Đảm bảo bạn đang dùng phiên bản mới nhất và không có công cụ vượt chặn hay VPN nào khác đang chạy.
@@ -117,6 +155,8 @@ Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nh�
 ## An toàn và nguồn chính thức
 
 Shroudly chỉ được phát hành trên [trang Releases](https://github.com/umutxyp/Shroudly/releases) của dự án này và tại <https://shroudly.codeshare.me>. Mọi bản phát hành đều được GitHub Actions xây dựng từ mã nguồn công khai, và mọi gói đều được cài đặt và khởi chạy thử trên chính hệ điều hành của nó trước khi phát hành. Đừng bao giờ tải Shroudly từ bất kỳ nơi nào khác. Người của dự án sẽ không bao giờ yêu cầu bạn cung cấp mật khẩu, token, hay chạy một tệp do họ gửi.
+
+APK Android luôn được ký bằng cùng một khóa của dự án; dấu vân tay của nó nằm ở phần Android phía trên, và [chính sách ký mã](https://github.com/umutxyp/Shroudly#code-signing-policy) mô tả cách các bản phát hành được ký.
 
 ## Giới thiệu
 

@@ -1,6 +1,6 @@
 # Shroudly: panduan pengguna
 
-**Shroudly** adalah aplikasi desktop gratis dan sumber terbuka untuk Windows, macOS, dan Linux yang membuka situs dan aplikasi yang diblokir oleh sensor internet. Shroudly bukan VPN: tidak ada server perantara, tidak perlu akun, dan tidak ada yang perlu diatur. Saat Anda menutupnya, komputer Anda tetap persis seperti sebelumnya.
+**Shroudly** adalah aplikasi gratis dan sumber terbuka untuk Windows, macOS, Linux, dan Android yang membuka situs dan aplikasi yang diblokir oleh sensor internet. Shroudly bukan layanan VPN: tidak ada yang melewati server perantara, tidak perlu akun, dan tidak ada yang perlu diatur. Saat Anda menutupnya, komputer atau ponsel Anda tetap persis seperti sebelumnya.
 
 ## Apa yang dilakukan Shroudly
 
@@ -11,6 +11,7 @@ Sebagian besar filter internet menentukan apa yang diblokir dengan membaca paket
 - **Shroudly memperbaiki sendiri apa yang bisa diperbaikinya.** Saat Shroudly melihat apa yang menghalangi (Discord atau Roblox diblokir di jaringan Anda, program yang tertahan karena dibuka tanpa lewat Shroudly, situs yang memerlukan Mode Lanjutan), Shroudly mengaktifkan yang diperlukan dan memberi tahu Anda dalam satu baris. Anda tidak perlu mencari apa pun di pengaturan.
 - **Koneksi yang tidak diblokir diteruskan tanpa diubah sedikit pun.**
 - **Tidak ada yang diubah secara permanen.** Selama perlindungan aktif, Shroudly mengarahkan proxy sistem ke dirinya sendiri; saat Anda menghentikannya, keluar dari aplikasi, log out, atau bahkan jika Shroudly mogok, pengaturan sebelumnya dikembalikan.
+- **Di Android, semua aplikasi lewat Shroudly.** Di ponsel, Shroudly memakai fitur VPN Android, tetapi hanya di dalam ponsel itu sendiri: browser, Discord (termasuk panggilan suara), Roblox, dan game lainnya semuanya lewat mesin yang sama, tanpa mode yang perlu diaktifkan dan tanpa server perantara.
 
 ## Apa yang tidak bisa dilakukan
 
@@ -29,18 +30,38 @@ Tautan berikut selalu mengunduh versi terbaru:
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux apa pun** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Android 8 atau lebih baru** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
-- **Windows:** jalankan penginstalnya. Jika Windows memperingatkan bahwa aplikasi ini berasal dari penerbit yang tidak dikenal, pilih **Info selengkapnya → Tetap jalankan** (More info → Run anyway).
-- **macOS:** buka file `.dmg` lalu seret Shroudly ke folder Aplikasi. Jika macOS tidak mau membukanya, coba buka sekali, lalu buka **Pengaturan Sistem → Privasi & Keamanan** (System Settings → Privacy & Security) dan pilih **Tetap Buka** (Open Anyway).
+- **Windows:** jalankan penginstalnya. Saat pertama kali, jika Windows menampilkan *"Windows melindungi PC Anda"* (Windows protected your PC), pilih **Info selengkapnya → Tetap jalankan** (More info → Run anyway).
+- **macOS:** buka file `.dmg` lalu seret Shroudly ke folder Aplikasi. Saat pertama kali, jika macOS tidak mau membukanya, coba buka sekali, lalu buka **Pengaturan Sistem → Privasi & Keamanan** (System Settings → Privacy & Security) dan pilih **Tetap Buka** (Open Anyway).
 - **Debian / Ubuntu:** `sudo apt install ./Shroudly-*-Linux-amd64.deb`
 - **Arch:** `sudo pacman -U Shroudly-*-Linux-x64.pacman`
 - **Fedora / RHEL:** `sudo dnf install ./Shroudly-*-Linux-x86_64.rpm`
 - **openSUSE:** `sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
 - **AppImage:** `chmod +x Shroudly-*.AppImage`, lalu jalankan.
+- **Android:** lihat bagian Android di bawah.
+
+Langkah-langkah pemasangan pertama di Windows dan macOS ini hanya perlu dilakukan sekali. Cara rilis ditandatangani dijelaskan dalam [kebijakan penandatanganan kode](https://github.com/umutxyp/Shroudly#code-signing-policy).
 
 Linux memerlukan glibc 2.28 atau lebih baru (Debian 10, Ubuntu 18.04, Fedora 29, atau versi setelahnya). Hak administrator tidak diperlukan, kecuali untuk Mode Lanjutan.
 
 **Pembaruan terpasang dengan sendirinya.** Shroudly memeriksa versi baru saat dijalankan dan setiap setengah jam, mengunduhnya di latar belakang, lalu memasangnya saat Shroudly dimulai ulang berikutnya. Jika ada game atau panggilan Discord yang sedang berjalan lewat Shroudly, Shroudly menunggu sampai semuanya ditutup.
+
+### Android
+
+Shroudly untuk Android memerlukan Android 8 atau lebih baru, tanpa perlu root. Satu APK berukuran sekitar 1 MB cocok untuk semua ponsel dan tablet (ARM 64-bit, ARM 32-bit, dan x86_64). Aplikasi ini belum ada di Google Play: [tautan ini](https://shroudly.codeshare.me/dl/android) selalu memberikan APK terbaru.
+
+1. Buka tautan di ponsel Anda, lalu buka file `Shroudly-…-Android.apk` yang sudah diunduh.
+2. Saat pertama kali, Android meminta Anda mengizinkan pemasangan dari sumber ini (browser Anda). Izinkan sekali, kembali, lalu ketuk **Instal**.
+3. Buka Shroudly dan ketuk tombol besar **Mulai perlindungan**.
+4. Android bertanya apakah Shroudly boleh menyiapkan koneksi VPN. Izinkan: hanya dengan cara ini Android membolehkan satu aplikasi membawa koneksi aplikasi lain. VPN-nya tetap berada di dalam ponsel; tidak ada yang melewati server.
+
+- **Semua aplikasi lewat Shroudly:** browser, Discord (termasuk panggilan suara), Roblox, dan game lainnya. Tidak ada mode terpisah; teknik otomatis dan DNS terenkripsi yang dipakai sama dengan di komputer, dan kueri DNS tidak terenkripsi yang dikirim aplikasi sendiri juga ikut dienkripsi.
+- **Kotak Setelan Cepat:** tambahkan kotak Shroudly ke panel yang Anda tarik dari atas layar, untuk menyalakan dan mematikan perlindungan tanpa membuka aplikasi.
+- **VPN selalu aktif:** di setelan VPN Android, buka Shroudly dan aktifkan VPN selalu aktif (Always-on VPN); perlindungan pun kembali sendiri setelah ponsel dimulai ulang.
+- **Memberi tahu saat perlindungan berhenti:** jika aplikasi VPN lain atau Android mematikannya, atau sebuah kesalahan menghentikannya, notifikasi akan memberi tahu Anda, sehingga Anda tahu aplikasi Anda sedang terhubung langsung.
+- **Pembaruan:** aplikasi memberi tahu saat ada versi baru. Ketuk **Unduh pembaruan**, buka file yang diunduh, lalu konfirmasi. Setiap APK ditandatangani dengan kunci milik proyek ini, sehingga pembaruan terpasang di atas versi sebelumnya. SHA-256 sertifikatnya adalah `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
+- **Yang tidak bisa dilakukan di Android:** Mode Lanjutan tidak tersedia (karena memerlukan root). Android hanya mengizinkan satu VPN pada satu waktu, jadi Shroudly dan aplikasi VPN lain tidak bisa aktif bersamaan.
 
 ## Pertama kali memakai
 
@@ -59,11 +80,14 @@ Shroudly tetap berjalan di latar belakang saat Anda menutup jendelanya, dengan i
 - **Perutean:** **Semua situs (disarankan)** mengirim setiap situs lewat Shroudly, sehingga situs yang diblokir bisa langsung dibuka tanpa perlu Anda sebutkan terlebih dulu; situs yang tidak diblokir diteruskan tanpa diubah. **Hanya situs dalam daftar** hanya mengirim situs yang ada di daftar lewat Shroudly; daftar itu diperbarui secara otomatis, dan Anda juga bisa menulis daftar sendiri.
 - **Aplikasi Discord** (Windows, macOS): aplikasi Discord memeriksa pembaruan sebelum terbuka, dan pemeriksaan itu mengabaikan proxy sistem, sehingga di jaringan yang difilter Discord bisa tertahan di "Memeriksa pembaruan". Pengaturan ini membuat Discord terhubung lewat Shroudly dengan menambahkan satu baris ke file pengaturan Discord; menonaktifkannya akan menghapus baris itu. Shroudly mengaktifkannya sendiri saat Discord diblokir di jaringan Anda, dan memulai ulang Discord yang tertahan; Discord yang sudah berfungsi dibiarkan apa adanya.
 - **Game dan aplikasi (Roblox)** (Windows, macOS): beberapa program mengabaikan proxy sistem tetapi mengikuti pengaturan `HTTPS_PROXY`, termasuk Roblox, Roblox Studio, dan penginstalnya. Pengaturan ini mengirim program-program itu lewat Shroudly. Shroudly mengaktifkannya sendiri saat Roblox diblokir di jaringan Anda, dan menjalankan ulang aplikasi Roblox atau penginstalnya lewat Shroudly jika salah satunya dibuka tanpa lewat Shroudly. Roblox Studio tidak pernah ditutup oleh Shroudly, karena mungkin ada pekerjaan yang belum disimpan: jika Shroudly memintanya, simpan pekerjaan Anda, tutup Studio, lalu buka lagi.
+- Di Windows, pengaturan yang dibuat mode Game dan aplikasi untuk program hanya berlaku selama sesi Windows saat ini: pengaturan itu hilang saat Anda keluar atau memulai ulang, sehingga tidak ada yang tertinggal di komputer bersama (warnet, ruang kelas) atau di image disk.
 - **Mode Lanjutan** (Windows x64, Linux): untuk jaringan yang mengawasi seluruh koneksi, bukan hanya cara koneksi dimulai. Mode ini bekerja langsung pada paket-paketnya, sehingga juga menjangkau program yang mengabaikan semua pengaturan proxy. Shroudly mengaktifkannya sendiri saat sebuah situs memerlukannya, dan lebih dulu memberi tahu Anda alasannya; izinkan saat komputer Anda meminta izin administrator. Mode ini membatalkan semua perubahannya saat dinonaktifkan atau saat Anda keluar dari aplikasi.
+- Mode Lanjutan tidak menyentuh jaringan lokal Anda (router, printer, komputer lain di sekitar). Shroudly tidak mengaktifkannya sendiri selama anti-cheat sebuah game (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT, dan sejenisnya) sedang berjalan; Anda tetap bisa mengaktifkannya sendiri.
 - Sakelar yang Anda nonaktifkan sendiri tetap nonaktif selama dua minggu; setelah itu, Shroudly bisa mengaktifkannya lagi jika masalah yang sama muncul kembali.
 - **Uji situs:** masukkan alamat situs; Shroudly mencoba setiap teknik pada situs itu lalu memberi tahu Anda apa yang memblokirnya, teknik mana yang berhasil, atau bahwa situs itu sendiri yang menolak Anda.
 - **Pasang pembaruan secara otomatis**, **Tampilkan notifikasi**, **Hitung saya dalam jumlah pengguna online** (hitungan anonim jumlah Shroudly yang sedang berjalan; lihat Privasi), **Perkecil ke baki**, dan **Tampilkan ikon di area notifikasi**: jika ikonnya disembunyikan, jalankan Shroudly lagi untuk membuka jendelanya.
 - **Keluar dari Shroudly:** menghentikan perlindungan dan mengembalikan semua pengaturan.
+- **Di Android** tidak ada pengaturan yang perlu diubah: aplikasi mengikuti bahasa ponsel (mulai Android 13 Anda juga bisa memilih bahasa tersendiri khusus untuk Shroudly di setelan sistem), dan semua hal lain berjalan sendiri.
 
 ## Jika ada yang tidak terbuka
 
@@ -74,7 +98,15 @@ Coba langkah-langkah ini secara berurutan; sebagian besar masalah selesai di sal
 3. **Biarkan perlindungan tetap aktif.** Setiap kali perlindungan dihentikan lalu dimulai lagi, aplikasi yang sedang terhubung akan terputus.
 4. **Biarkan Shroudly menyelesaikannya.** Shroudly mengaktifkan sendiri yang diperlukan, termasuk untuk Discord, Roblox, dan Roblox Studio, lalu memberi tahu Anda dalam satu baris. Jika komputer Anda meminta izin untuk **Mode Lanjutan**, izinkan. Jika Shroudly meminta Anda membuka ulang Roblox Studio, simpan pekerjaan Anda terlebih dulu.
 5. **Program mengabaikan semua pengaturan proxy:** aktifkan **Mode Lanjutan** (Windows x64, Linux). Jika nama domain yang dipakai program itu juga diblokir di DNS, ubah DNS sistem Anda ke DNS terenkripsi, misalnya `1.1.1.1` dengan DNS over HTTPS diaktifkan.
-6. **Masih belum berhasil:** gunakan **Uji situs**. Jawabannya akan menunjukkan apa masalahnya.
+6. **Situs terbuka di satu browser tetapi tidak di browser lain:** browser itu memutari Shroudly, biasanya karena pengaturan proxy atau VPN miliknya sendiri, atau karena ekstensi. Shroudly menyebutkan nama browser itu dalam satu baris; nonaktifkan pengaturan atau ekstensi itu, atau gunakan browser lain. Jika Firefox diatur untuk tidak memakai proxy sistem, Shroudly mengembalikan pengaturannya begitu Anda menutup Firefox.
+7. **Masih belum berhasil:** gunakan **Uji situs**. Jawabannya akan menunjukkan apa masalahnya.
+
+**Di Android:**
+
+- Pastikan tidak ada aplikasi VPN lain yang aktif. Android hanya mengizinkan satu VPN pada satu waktu, dan menyalakan yang lain akan menghentikan Shroudly.
+- Jika perlindungan berhenti, notifikasi akan memberi tahu alasannya. Buka Shroudly dan ketuk **Mulai perlindungan**. Dengan VPN selalu aktif dinyalakan, perlindungan kembali sendiri setelah dimulai ulang.
+- Sebagian ponsel menutup aplikasi di latar belakang untuk menghemat baterai. Jika perlindungan terus berhenti, izinkan Shroudly berjalan di latar belakang tanpa batasan baterai (nama pengaturannya berbeda di tiap ponsel).
+- Aplikasi yang sudah terhubung sebelum Anda memulai perlindungan mungkin perlu ditutup lalu dibuka lagi.
 
 ## Arti pesan
 
@@ -92,6 +124,10 @@ Coba langkah-langkah ini secara berurutan; sebagian besar masalah selesai di sal
 | *Juga berjalan: …* | Alat penembus blokir atau VPN lain sedang berjalan bersamaan. Tutup salah satunya. |
 | *Program lain mengubah proxy sistem* | VPN atau alat lain mengambil alih proxy sistem. Tutup alat itu, atau tekan tombol yang memasang Shroudly kembali sebagai proxy sistem. |
 | *DNS terenkripsi diblokir di jaringan ini* | Shroudly terus mencoba jalur lain dengan sendirinya; sampai salah satunya berhasil, beberapa situs mungkin lambat. |
+| *… tidak lewat Shroudly: pengaturan proxy atau VPN miliknya sendiri, atau sebuah ekstensi, menghalangi …* | Browser itu memutari Shroudly. Nonaktifkan pengaturan proxy atau VPN miliknya sendiri, atau ekstensinya, atau gunakan browser lain. |
+| *Firefox diatur agar tidak memakai proxy sistem, jadi tidak lewat Shroudly …* | Tutup Firefox; Shroudly mengaturnya kembali untuk memakai proxy sistem. Proxy yang Anda masukkan sendiri tidak pernah diubah. |
+| *Perlindungan dimatikan oleh Android, biasanya karena aplikasi VPN lain dinyalakan* (Android) | Matikan aplikasi VPN lainnya, lalu buka Shroudly dan ketuk **Mulai perlindungan**. |
+| *Perlindungan berhenti karena terjadi kesalahan, jadi aplikasi Anda kini terhubung langsung …* (Android) | Buka Shroudly dan ketuk **Mulai perlindungan** lagi. Sampai saat itu, aplikasi Anda terhubung langsung. |
 
 ## Privasi
 
@@ -106,6 +142,8 @@ Shroudly tidak mengumpulkan data pribadi dan tidak memakai akun. Satu-satunya ya
 
 Teknik yang berhasil membuka tiap situs terblokir hanya diingat di komputer Anda, untuk waktu yang terbatas, dan tidak pernah dikirim ke mana pun. Penjelasan lengkapnya, beserta tautan ke kebijakan privasi setiap layanan, ada di [README](https://github.com/umutxyp/Shroudly#privacy).
 
+**Aplikasi Android** juga tidak mengumpulkan apa pun dan tidak memiliki penghitung langsung. Aplikasi ini hanya menghubungi situs dan aplikasi yang Anda gunakan, server DNS terenkripsi, dan paling sering sekali setiap enam jam GitHub, untuk melihat apakah ada versi baru (pada versi yang dipasang dari APK; aplikasi ini tidak pernah mengunduh atau memasang apa pun sendiri). Tidak ada datanya yang dicadangkan atau disalin ke perangkat lain, karena data itu juga mencakup situs terblokir mana saja yang pernah dibuka.
+
 ## Melaporkan masalah
 
 1. Pastikan Anda memakai versi terbaru dan tidak ada alat penembus blokir atau VPN lain yang sedang berjalan.
@@ -117,6 +155,8 @@ Teknik yang berhasil membuka tiap situs terblokir hanya diingat di komputer Anda
 ## Keamanan dan sumber resmi
 
 Shroudly hanya diterbitkan di [halaman Releases](https://github.com/umutxyp/Shroudly/releases) proyek ini dan di <https://shroudly.codeshare.me>. Setiap rilis dibangun dari kode sumber publik oleh GitHub Actions, dan setiap paket dipasang serta dijalankan di sistemnya masing-masing sebelum diterbitkan. Jangan pernah mengunduh Shroudly dari tempat lain. Tidak seorang pun dari proyek ini akan meminta kata sandi atau token Anda, atau meminta Anda menjalankan file yang mereka kirim.
+
+APK Android selalu ditandatangani dengan kunci proyek yang sama; sidik jarinya ada di bagian Android di atas, dan [kebijakan penandatanganan kode](https://github.com/umutxyp/Shroudly#code-signing-policy) menjelaskan cara rilis ditandatangani.
 
 ## Tentang
 

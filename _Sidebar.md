@@ -32,4 +32,4 @@
 - [Bahasa Melayu](Guide-ms)
 - [Tiếng Việt](Guide-vi)
 
-[Download](https://github.com/umutxyp/Shroudly/releases/latest) · [Source](https://github.com/umutxyp/Shroudly) · [Codeshare](https://codeshare.me)
+[Download](https://github.com/umutxyp/Shroudly/releases/latest) · [Android](https://shroudly.codeshare.me/dl/android) · [Source](https://github.com/umutxyp/Shroudly) · [Codeshare](https://codeshare.me)

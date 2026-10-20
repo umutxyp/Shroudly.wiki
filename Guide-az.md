@@ -1,6 +1,6 @@
 # Shroudly: istifadə bələdçisi
 
-**Shroudly** internet senzurası ilə bloklanan saytları və tətbiqləri açan, Windows, macOS və Linux üçün pulsuz və açıq mənbəli masaüstü tətbiqidir. VPN deyil: arada heç bir server yoxdur, hesab açmaq və ya nəyisə ayarlamaq lazım deyil. Onu bağlayanda kompüterin tam əvvəlki vəziyyətində qalır.
+**Shroudly** internet senzurası ilə bloklanan saytları və tətbiqləri açan, Windows, macOS, Linux və Android üçün pulsuz və açıq mənbəli tətbiqdir. VPN xidməti deyil: heç nə aradakı serverdən keçmir, hesab açmaq və ya nəyisə ayarlamaq lazım deyil. Onu bağlayanda kompüterin və ya telefonun tam əvvəlki vəziyyətində qalır.
 
 ## Shroudly nə edir
 
@@ -11,6 +11,7 @@
 - **Bacardığını özü düzəldir.** Shroudly nəyin mane olduğunu görəndə (şəbəkəndə Discord və ya Roblox bloklanıb, hansısa proqram Shroudly-dən yan keçərək açılıb ilişib qalıb, hansısa sayta Təkmil rejim lazımdır), lazım olanı özü aktiv edir və bunu bir sətirlə sənə deyir. Ayarlarda heç nə axtarmağa ehtiyac yoxdur.
 - **Bloklanmayan bağlantılar toxunulmadan ötürülür.**
 - **Heç nəyi birdəfəlik dəyişmir.** Qoruma açıq olanda Shroudly sistem proksisini özünə yönləndirir; qorumanı dayandıranda, tətbiqdən çıxanda, istifadəçi hesabından çıxanda, hətta Shroudly çöksə belə, əvvəlki ayar geri qaytarılır.
+- **Android-də bütün tətbiqlər ondan keçir.** Telefonda Shroudly Android-in VPN imkanından istifadə edir, amma yalnız telefonun özündə: brauzerlər, Discord (səsli zənglər də), Roblox və digər oyunlar eyni mühərrikdən keçir; aktiv ediləsi ayrıca rejim də, arada server də yoxdur.
 
 ## Nələri edə bilmir
 
@@ -29,18 +30,38 @@ Bu keçidlər həmişə ən yeni versiyanı yükləyir:
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **İstənilən Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Android 8 və ya daha yeni** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
-- **Windows:** quraşdırıcını işə sal. Windows tətbiqin naməlum naşirdən olduğu barədə xəbərdarlıq etsə, ardıcıl olaraq **Ətraflı məlumat (More info) → Hər halda işə sal (Run anyway)** üzərinə klik et.
-- **macOS:** `.dmg` faylını aç və Shroudly-ni Applications qovluğuna sürüklə. macOS onu açmasa, bir dəfə açmağa cəhd et, sonra **Sistem Ayarları (System Settings) → Məxfilik və Təhlükəsizlik (Privacy & Security)** bölməsinə keç və **Hər halda aç (Open Anyway)** düyməsini bas.
+- **Windows:** quraşdırıcını işə sal. İlk dəfə Windows *"Windows kompüterinizi qorudu"* (Windows protected your PC) göstərsə, ardıcıl olaraq **Ətraflı məlumat (More info) → Hər halda işə sal (Run anyway)** üzərinə klik et.
+- **macOS:** `.dmg` faylını aç və Shroudly-ni Applications qovluğuna sürüklə. İlk dəfə macOS onu açmasa, bir dəfə açmağa cəhd et, sonra **Sistem Ayarları (System Settings) → Məxfilik və Təhlükəsizlik (Privacy & Security)** bölməsinə keç və **Hər halda aç (Open Anyway)** düyməsini bas.
 - **Debian / Ubuntu:** `sudo apt install ./Shroudly-*-Linux-amd64.deb`
 - **Arch:** `sudo pacman -U Shroudly-*-Linux-x64.pacman`
 - **Fedora / RHEL:** `sudo dnf install ./Shroudly-*-Linux-x86_64.rpm`
 - **openSUSE:** `sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
 - **AppImage:** `chmod +x Shroudly-*.AppImage`, sonra faylı işə sal.
+- **Android:** aşağıdakı Android bölməsinə bax.
+
+Windows və macOS-da bu ilk quraşdırma addımları yalnız bir dəfə lazımdır. Buraxılışların necə imzalandığı [kod imzalama siyasətində](https://github.com/umutxyp/Shroudly#code-signing-policy) izah olunur.
 
 Linux üçün glibc 2.28 və ya daha yeni versiya lazımdır (Debian 10, Ubuntu 18.04, Fedora 29 və ya sonrakılar). Təkmil rejim istisna olmaqla, administrator hüquqları lazım deyil.
 
 **Yeniləmələr avtomatik quraşdırılır.** Shroudly açılanda və hər yarım saatdan bir yeni versiyanın olub-olmadığını yoxlayır, onu arxa planda yükləyir və növbəti dəfə yenidən başladılanda quraşdırır. Shroudly üzərindən oyun və ya Discord zəngi gedirsə, onlar bağlanana qədər gözləyir.
+
+### Android
+
+Android üçün Shroudly Android 8 və ya daha yeni versiya tələb edir, root lazım deyil. Təxminən 1 MB-lıq tək APK istənilən telefona və planşetə uyğundur (ARM 64 bit, ARM 32 bit və x86_64). Hələ Google Play-də yoxdur: [bu keçid](https://shroudly.codeshare.me/dl/android) həmişə ən yeni APK-nı verir.
+
+1. Keçidi telefonunda aç və yüklənmiş `Shroudly-…-Android.apk` faylını aç.
+2. İlk dəfə Android bu mənbədən (brauzerindən) quraşdırmağa icazə verməyini istəyir. Bir dəfə icazə ver, geri qayıt və **Quraşdır** düyməsinə toxun.
+3. Shroudly-ni aç və böyük **Qorumanı başlat** düyməsinə toxun.
+4. Android Shroudly-nin VPN bağlantısı qurmasına icazə verib-vermədiyini soruşur. İcazə ver: Android bir tətbiqin digər tətbiqlərin bağlantılarını daşımasına yalnız bu yolla imkan verir. VPN telefonun içində qalır; heç nə serverdən keçmir.
+
+- **Bütün tətbiqlər Shroudly-dən keçir:** brauzerlər, Discord (səsli zənglər də), Roblox və digər oyunlar. Ayrıca rejimlər yoxdur; kompüterdəki kimi avtomatik üsullar və şifrələnmiş DNS istifadə olunur, tətbiqlərin özlərinin etdiyi şifrəsiz DNS sorğuları da şifrələnir.
+- **Sürətli Ayarlar plitəsi:** tətbiqi açmadan qorumanı açıb-bağlamaq üçün ekranın yuxarısından aşağı çəkdiyin panelə Shroudly plitəsini əlavə et.
+- **Həmişə aktiv VPN:** Android-in VPN ayarlarında Shroudly-ni aç və həmişə aktiv VPN-i (Always-on VPN) yandır; beləliklə telefon yenidən başladıqdan sonra qoruma özü geri qayıdır.
+- **Qoruma dayananda xəbər verir:** başqa VPN tətbiqi və ya Android onu söndürsə, yaxud bir xəta onu dayandırsa, bildiriş bunu deyir; beləliklə tətbiqlərinin birbaşa qoşulduğunu bilirsən.
+- **Yeniləmələr:** yeni versiya çıxanda tətbiq xəbər verir. **Yeniləməni endir** düyməsinə toxun, yüklənmiş faylı aç və təsdiqlə. Hər APK layihənin öz açarı ilə imzalanır, buna görə yeniləmə əvvəlki versiyanın üzərinə quraşdırılır. Sertifikatın SHA-256 dəyəri: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
+- **Android-də edə bilmədikləri:** Təkmil rejim yoxdur (root tələb edərdi). Android eyni anda yalnız bir VPN-ə icazə verir, buna görə Shroudly və başqa VPN tətbiqi birlikdə açıq ola bilməz.
 
 ## İlk işə salma
 
@@ -59,11 +80,14 @@ Pəncərəsini bağlayanda Shroudly arxa planda işləməyə davam edir, nişan�
 - **Marşrutlaşdırma:** **Bütün saytlar (tövsiyə olunur)** hər saytı Shroudly üzərindən keçirir, beləliklə bloklanmış sayt onun adını əvvəlcədən yazmasan da işləyir; bloklanmayan saytlar toxunulmadan ötürülür. **Yalnız siyahıdakı saytlar** yalnız siyahıdakı saytları Shroudly üzərindən keçirir; siyahı avtomatik olaraq yenilənir, öz siyahını da yaza bilərsən.
 - **Discord tətbiqi** (Windows, macOS): Discord tətbiqi açılmazdan əvvəl yeniləmələri yoxlayır və bu yoxlama sistem proksisini nəzərə almır, buna görə də filtrlənən şəbəkədə Discord "Checking for updates" (yeniləmələr yoxlanılır) ekranında ilişib qala bilər. Bu ayar Discord-un ayarlar faylına bir sətir əlavə etməklə onu Shroudly üzərindən keçirir; ayarı söndürəndə həmin sətir silinir. Discord şəbəkəndə bloklananda Shroudly bu ayarı özü aktiv edir və ilişib qalmış Discord-u yenidən başladır; artıq işləyən Discord-a toxunmur.
 - **Oyunlar və tətbiqlər (Roblox)** (Windows, macOS): bəzi proqramlar sistem proksisini nəzərə almır, amma `HTTPS_PROXY` ayarına əməl edir; Roblox, Roblox Studio və onların quraşdırıcıları da bunlardandır. Bu ayar onları Shroudly üzərindən keçirir. Roblox şəbəkəndə bloklananda Shroudly bu ayarı özü aktiv edir, Roblox və ya onun quraşdırıcısı Shroudly-dən yan keçərək açılıbsa, onu öz üzərindən yenidən başladır. Shroudly Roblox Studio-nu heç vaxt bağlamır, çünki orada yadda saxlanmamış iş ola bilər: Shroudly xahiş etsə, işini yadda saxla, Studio-nu bağla və yenidən aç.
+- Windows-da Oyunlar və tətbiqlər rejiminin proqramlar üçün etdiyi ayar yalnız cari Windows seansında qüvvədədir: hesabdan çıxanda və ya yenidən başladanda silinir, beləliklə ortaq istifadə olunan kompüterdə (internet-kafe, sinif otağı) və ya disk şəklində heç nə qalmır.
 - **Təkmil rejim** (Windows x64, Linux): bağlantıların yalnız necə başladığına deyil, bütövlükdə necə getdiyinə baxan şəbəkələr üçündür. Birbaşa paketlərin özü ilə işləyir, buna görə də heç bir proksi ayarına əməl etməyən proqramlara da çatır. Hansısa sayta lazım olanda Shroudly onu özü aktiv edir və əvvəlcə səbəbini deyir; kompüterin administrator icazəsi istəyəndə icazə ver. Söndürüləndə və ya tətbiqdən çıxanda etdiyi hər şeyi geri qaytarır.
+- Təkmil rejim yerli şəbəkənə toxunmur (router, printerlər, yaxındakı digər kompüterlər). Oyunun anti-çit sistemi (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT və bənzərləri) işləyərkən Shroudly onu özü aktiv etmir; istəsən, özün aktiv edə bilərsən.
 - Özün söndürdüyün ayar iki həftə söndürülmüş qalır; bundan sonra eyni problem yenidən yaranarsa, Shroudly onu yenidən aktiv edə bilər.
 - **Sayt testi:** saytın ünvanını yaz; Shroudly bütün üsulları onun üzərində sınayır və saytı nəyin blokladığını, hansı üsulun işlədiyini və ya saytın səni özünün rədd etdiyini deyir.
 - **Yeniləmələri avtomatik quraşdır**, **Bildirişləri göstər**, **Məni də canlı saya əlavə et** (işləyən nüsxələrin anonim sayı; Məxfilik bölməsinə bax), **Treyə kiçilt** və **Bildiriş sahəsində nişanı göstər**: nişan gizli olanda pəncərəni açmaq üçün Shroudly-ni yenidən işə sal.
 - **Shroudly-dən çıx:** qorumanı dayandırır və bütün ayarları əvvəlki vəziyyətinə qaytarır.
+- **Android-də** dəyişiləsi ayar yoxdur: tətbiq telefonun dilindən istifadə edir (Android 13 və sonrakılarda sistem ayarlarından yalnız Shroudly üçün ayrıca dil də seçə bilərsən), qalan hər şey özü işləyir.
 
 ## Nəsə açılmırsa
 
@@ -74,7 +98,15 @@ Bunları ardıcıllıqla yoxla; problemlərin çoxu onlardan birində həll olun
 3. **Qorumanı açıq saxla.** Hər dəfə dayandırıb yenidən başlatmaq qoşulu tətbiqlərin bağlantısını kəsir.
 4. **Qoy Shroudly işini bitirsin.** Discord, Roblox və Roblox Studio üçün də lazım olanı özü aktiv edir və bunu bir sətirlə deyir. Kompüterin **Təkmil rejim** üçün icazə istəsə, icazə ver. Shroudly Roblox Studio-nu yenidən açmağı xahiş etsə, əvvəlcə işini yadda saxla.
 5. **Proqram heç bir proksi ayarına əməl etmir:** **Təkmil rejim** ayarını aktiv et (Windows x64, Linux). Proqramın adları DNS-də də bloklanıbsa, sisteminin DNS-ini şifrələnmiş DNS-ə dəyiş, məsələn, HTTPS üzərindən DNS aktiv edilmiş `1.1.1.1`.
-6. **Yenə də alınmırsa:** **Sayt testi** funksiyasından istifadə et. Onun cavabı problemin nə olduğunu deyir.
+6. **Sayt bir brauzerdə açılır, digərində açılmır:** o brauzer Shroudly-dən yan keçir, adətən öz proksi və ya VPN ayarı, yaxud bir əlavə səbəbindən. Shroudly brauzerin adını bir sətirlə deyir; həmin ayarı və ya əlavəni söndür, ya da başqa brauzerdən istifadə et. Firefox sistem proksisindən istifadə etməyəcək şəkildə ayarlanıbsa, Firefox-u bağlayan kimi Shroudly ayarı geri qaytarır.
+7. **Yenə də alınmırsa:** **Sayt testi** funksiyasından istifadə et. Onun cavabı problemin nə olduğunu deyir.
+
+**Android-də:**
+
+- Başqa VPN tətbiqinin açıq olmadığına əmin ol. Android eyni anda yalnız bir VPN-ə icazə verir və başqasını açmaq Shroudly-ni dayandırır.
+- Qoruma dayanıbsa, səbəbini bildiriş deyir. Shroudly-ni aç və **Qorumanı başlat** düyməsinə toxun. Həmişə aktiv VPN açıqdırsa, qoruma yenidən başladıqdan sonra özü geri qayıdır.
+- Bəzi telefonlar batareyaya qənaət üçün arxa plandakı tətbiqləri bağlayır. Qoruma tez-tez dayanırsa, Shroudly-nin arxa planda batareya məhdudiyyəti olmadan işləməsinə icazə ver (ayarın adı telefona görə dəyişir).
+- Qorumanı başlatmazdan əvvəl artıq qoşulu olan tətbiqi bağlayıb yenidən açmalı ola bilərsən.
 
 ## Mesajlar nə deməkdir
 
@@ -92,6 +124,10 @@ Bunları ardıcıllıqla yoxla; problemlərin çoxu onlardan birində həll olun
 | *Həmçinin işləyir: …* | Eyni vaxtda başqa yan keçmə aləti və ya VPN işləyir. Onlardan birini bağla. |
 | *Başqa proqram sistem proksisini dəyişdi* | VPN və ya başqa alət sistem proksisini ələ keçirib. Onu bağla və ya Shroudly-ni yenidən sistem proksisi kimi təyin edən düyməni bas. |
 | *Bu şəbəkədə şifrələnmiş DNS bloklanıb* | Shroudly özü başqa yolları sınamağa davam edir; onlardan biri keçənə qədər bəzi saytlar yavaş açıla bilər. |
+| *… Shroudly üzərindən keçmir: onun öz proksi və ya VPN ayarı ya da bir əlavə mane olur …* | O brauzer Shroudly-dən yan keçir. Onun öz proksi və ya VPN ayarını, yaxud əlavəni söndür, ya da başqa brauzerdən istifadə et. |
+| *Firefox sistem proksisindən istifadə etməyəcək şəkildə ayarlanıb, buna görə Shroudly üzərindən keçmir …* | Firefox-u bağla; Shroudly onu yenidən sistem proksisindən istifadə edəcək şəkildə ayarlayır. Özün daxil etdiyin proksiyə heç vaxt toxunulmur. |
+| *Qoruma Android tərəfindən söndürüldü; adətən başqa VPN tətbiqi açıldığı üçün* (Android) | Digər VPN tətbiqini söndür, sonra Shroudly-ni aç və **Qorumanı başlat** düyməsinə toxun. |
+| *Qoruma xəta səbəbindən dayandı, ona görə tətbiqləriniz indi birbaşa qoşulur …* (Android) | Shroudly-ni aç və yenidən **Qorumanı başlat** düyməsinə toxun. O vaxta qədər tətbiqlərin birbaşa qoşulur. |
 
 ## Məxfilik
 
@@ -106,6 +142,8 @@ Shroudly şəxsi məlumat toplamır, hesab da yoxdur. Onun əlaqə saxladığı 
 
 Hansı bloklanmış saytın hansı üsulla açıldığı yalnız sənin kompüterində, məhdud müddət ərzində yadda saxlanılır və heç yerə göndərilmir. Hər xidmətin məxfilik siyasətinə keçidlərlə birlikdə tam təsvir [README](https://github.com/umutxyp/Shroudly#privacy) faylındadır.
 
+**Android tətbiqi** də heç nə toplamır və onda canlı say yoxdur. O, yalnız istifadə etdiyin saytlar və tətbiqlər, şifrələnmiş DNS serverləri ilə və yeni versiyanın çıxıb-çıxmadığını yoxlamaq üçün ən çoxu altı saatda bir dəfə GitHub ilə əlaqə saxlayır (APK-dan quraşdırılmış versiyada; özü heç nə yükləmir və quraşdırmır). Məlumatlarında hansı bloklanmış saytların açıldığı da olduğu üçün heç biri ehtiyat nüsxəyə düşmür və başqa cihaza köçürülmür.
+
 ## Problemi bildirmək
 
 1. Ən yeni versiyanın quraşdırıldığından və başqa yan keçmə alətinin və ya VPN-in işləmədiyindən əmin ol.
@@ -117,6 +155,8 @@ Hansı bloklanmış saytın hansı üsulla açıldığı yalnız sənin kompüte
 ## Təhlükəsizlik və rəsmi mənbələr
 
 Shroudly yalnız bu layihənin [Buraxılışlar səhifəsində](https://github.com/umutxyp/Shroudly/releases) və <https://shroudly.codeshare.me> ünvanında dərc olunur. Hər buraxılış açıq mənbə kodundan GitHub Actions ilə yığılır və hər paket dərc olunmazdan əvvəl öz sistemində quraşdırılıb işə salınır. Shroudly-ni heç vaxt başqa yerdən yükləmə. Layihədən heç kim heç vaxt səndən parol, token istəməyəcək və ya göndərdiyi faylı işə salmağını xahiş etməyəcək.
+
+Android APK-sı həmişə layihənin eyni açarı ilə imzalanır; onun barmaq izi yuxarıdakı Android bölməsində, buraxılışların necə imzalandığı isə [kod imzalama siyasətində](https://github.com/umutxyp/Shroudly#code-signing-policy) izah olunur.
 
 ## Haqqında
 

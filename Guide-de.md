@@ -1,6 +1,6 @@
 # Shroudly: Benutzerhandbuch
 
-**Shroudly** ist eine kostenlose Open-Source-Desktop-App für Windows, macOS und Linux, die durch Internetzensur gesperrte Websites und Apps öffnet. Shroudly ist kein VPN: Es gibt keinen Server dazwischen, kein Konto und nichts einzurichten. Wenn du Shroudly schließt, ist dein Computer genau so wie vorher.
+**Shroudly** ist eine kostenlose Open-Source-App für Windows, macOS, Linux und Android, die durch Internetzensur gesperrte Websites und Apps öffnet. Shroudly ist kein VPN-Dienst: Nichts läuft über einen Server dazwischen, es gibt kein Konto und nichts einzurichten. Wenn du Shroudly schließt, ist dein Computer oder Handy genau so wie vorher.
 
 ## Was Shroudly macht
 
@@ -11,6 +11,7 @@ Die meisten Internetfilter entscheiden anhand des ersten Pakets jeder Verbindung
 - **Shroudly behebt selbst, was es beheben kann.** Wenn Shroudly sieht, was im Weg ist (Discord oder Roblox in deinem Netz gesperrt, ein Programm, das an Shroudly vorbei geöffnet wurde und hängt, eine Seite, die den Erweiterten Modus braucht), schaltet es das Nötige ein und sagt es dir in einer Zeile. Du musst in den Optionen nichts suchen.
 - **Verbindungen, die nicht gesperrt sind, werden unverändert durchgereicht.**
 - **Shroudly ändert nichts dauerhaft.** Solange der Schutz läuft, stellt Shroudly den System-Proxy auf sich selbst um; wenn du den Schutz beendest, Shroudly beendest oder dich abmeldest, und sogar nach einem Absturz, wird die vorherige Einstellung wiederhergestellt.
+- **Auf Android läuft jede App darüber.** Auf dem Handy nutzt Shroudly die VPN-Funktion von Android, aber nur auf dem Gerät selbst: Browser, Discord (auch Sprachanrufe), Roblox und andere Spiele laufen alle über dieselbe Engine, ohne Modi zum Einschalten und ohne Server dazwischen.
 
 ## Was Shroudly nicht kann
 
@@ -29,18 +30,38 @@ Diese Links laden immer die neueste Version herunter:
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Jede Linux-Distribution** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Android 8 oder neuer** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
-- **Windows:** Führe den Installer aus. Wenn Windows warnt, dass die App von einem unbekannten Herausgeber stammt, wähle **Weitere Informationen → Trotzdem ausführen**.
-- **macOS:** Öffne die `.dmg`-Datei und ziehe Shroudly in den Ordner „Programme“. Wenn macOS die App nicht öffnet, versuche es einmal, gehe dann zu **Systemeinstellungen → Datenschutz & Sicherheit** und wähle **Dennoch öffnen**.
+- **Windows:** Führe den Installer aus. Wenn Windows beim ersten Mal *„Der Computer wurde durch Windows geschützt“* anzeigt, wähle **Weitere Informationen → Trotzdem ausführen**.
+- **macOS:** Öffne die `.dmg`-Datei und ziehe Shroudly in den Ordner „Programme“. Wenn macOS die App beim ersten Mal nicht öffnet, versuche es einmal, gehe dann zu **Systemeinstellungen → Datenschutz & Sicherheit** und wähle **Dennoch öffnen**.
 - **Debian / Ubuntu:** `sudo apt install ./Shroudly-*-Linux-amd64.deb`
 - **Arch:** `sudo pacman -U Shroudly-*-Linux-x64.pacman`
 - **Fedora / RHEL:** `sudo dnf install ./Shroudly-*-Linux-x86_64.rpm`
 - **openSUSE:** `sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
 - **AppImage:** `chmod +x Shroudly-*.AppImage`, dann die Datei starten.
+- **Android:** siehe den Abschnitt Android weiter unten.
+
+Diese Schritte bei der ersten Installation unter Windows und macOS sind nur einmal nötig. Wie die Versionen signiert werden, steht in der [Richtlinie zur Codesignierung](https://github.com/umutxyp/Shroudly#code-signing-policy).
 
 Linux benötigt glibc 2.28 oder neuer (Debian 10, Ubuntu 18.04, Fedora 29 oder neuer). Administratorrechte sind nicht nötig, außer für den Erweiterten Modus.
 
 **Updates installieren sich von selbst.** Shroudly sucht beim Start und danach jede halbe Stunde nach einer neuen Version, lädt sie im Hintergrund herunter und installiert sie beim nächsten Neustart. Läuft gerade ein Spiel oder ein Discord-Anruf über Shroudly, wartet Shroudly damit, bis sie beendet sind.
+
+### Android
+
+Shroudly für Android braucht Android 8 oder neuer und kein Root. Eine einzige APK von etwa 1 MB passt auf jedes Handy und Tablet (ARM 64 Bit, ARM 32 Bit und x86_64). Bei Google Play gibt es die App noch nicht: [Dieser Link](https://shroudly.codeshare.me/dl/android) liefert immer die neueste APK.
+
+1. Öffne den Link auf deinem Handy und öffne die heruntergeladene Datei `Shroudly-…-Android.apk`.
+2. Beim ersten Mal bittet Android dich, Installationen aus dieser Quelle (deinem Browser) zuzulassen. Erlaube es einmal, geh zurück und tippe auf **Installieren**.
+3. Öffne Shroudly und tippe auf die große Schaltfläche **Schutz starten**.
+4. Android fragt, ob Shroudly eine VPN-Verbindung einrichten darf. Erlaube es: Nur so lässt Android eine App die Verbindungen anderer Apps übernehmen. Das VPN bleibt auf dem Handy; nichts läuft über einen Server.
+
+- **Jede App läuft über Shroudly:** Browser, Discord (auch Sprachanrufe), Roblox und andere Spiele. Es gibt keine eigenen Modi; es werden dieselben automatischen Techniken und dasselbe verschlüsselte DNS wie auf dem Computer verwendet, und auch die unverschlüsselten DNS-Anfragen, die Apps selbst stellen, werden verschlüsselt.
+- **Kachel in den Schnelleinstellungen:** Füge die Shroudly-Kachel dem Bereich hinzu, den du vom oberen Bildschirmrand herunterziehst; damit schaltest du den Schutz ein und aus, ohne die App zu öffnen.
+- **Durchgehend aktives VPN:** Öffne in den VPN-Einstellungen von Android Shroudly und schalte „Durchgehend aktives VPN“ ein; dann kommt der Schutz nach einem Neustart des Handys von selbst zurück.
+- **Shroudly sagt dir, wenn der Schutz endet:** Wenn eine andere VPN-App oder Android ihn ausschaltet oder ein Fehler ihn beendet, meldet das eine Benachrichtigung, damit du weißt, dass deine Apps sich direkt verbinden.
+- **Updates:** Die App sagt dir, wenn eine neue Version erschienen ist. Tippe auf **Update herunterladen**, öffne die heruntergeladene Datei und bestätige. Jede APK wird mit dem eigenen Schlüssel des Projekts signiert, deshalb installiert sich ein Update über die vorherige Version. Der SHA-256-Wert des Zertifikats ist `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
+- **Was auf Android nicht geht:** Den Erweiterten Modus gibt es nicht (er bräuchte Root). Android erlaubt nur ein VPN gleichzeitig, deshalb können Shroudly und eine andere VPN-App nicht zusammen eingeschaltet sein.
 
 ## Der erste Start
 
@@ -59,11 +80,14 @@ Wenn du das Fenster schließt, läuft Shroudly im Hintergrund weiter, mit einem 
 - **Routing:** **Alle Seiten (empfohlen)** leitet jede Seite über Shroudly, sodass eine gesperrte Seite funktioniert, ohne dass du sie vorher angeben musst; Seiten, die nicht gesperrt sind, werden unverändert durchgereicht. **Nur gelistete Seiten** leitet nur die Seiten einer Liste über Shroudly; die Liste wird automatisch aktuell gehalten, und du kannst auch deine eigene schreiben.
 - **Discord-App** (Windows, macOS): Die Discord-App sucht vor dem Öffnen nach Updates, und diese Prüfung ignoriert den System-Proxy. In einem gefilterten Netz kann Discord deshalb bei der Update-Suche („Checking for updates“) hängen bleiben. Diese Option leitet Discord über Shroudly, indem sie eine Zeile in die Einstellungsdatei von Discord einfügt; beim Ausschalten wird die Zeile wieder entfernt. Shroudly schaltet sie von selbst ein, wenn Discord in deinem Netz gesperrt ist, und startet ein hängendes Discord neu; ein Discord, das schon funktioniert, bleibt unberührt.
 - **Spiele und Apps (Roblox)** (Windows, macOS): Manche Programme ignorieren den System-Proxy, richten sich aber nach der Einstellung `HTTPS_PROXY`, darunter Roblox, Roblox Studio und ihre Installer. Diese Option leitet sie über Shroudly. Shroudly schaltet sie von selbst ein, wenn Roblox in deinem Netz gesperrt ist, und startet den Roblox Player oder den Installer erneut über sich, wenn einer davon an Shroudly vorbei geöffnet wurde. Shroudly schließt Roblox Studio nie, weil darin ungespeicherte Arbeit stecken kann: Wenn Shroudly dich darum bittet, speichere deine Arbeit, schließe Studio und öffne es neu.
+- Unter Windows gilt die Einstellung, die der Modus Spiele und Apps für Programme vornimmt, nur für die aktuelle Windows-Sitzung: Nach dem Abmelden oder einem Neustart ist sie weg, sodass auf einem gemeinsam genutzten Computer (Internetcafé, Klassenzimmer) oder in einem Festplatten-Image nichts zurückbleibt.
 - **Erweiterter Modus** (Windows x64, Linux): für Netze, die ganze Verbindungen verfolgen und nicht nur deren Aufbau. Er arbeitet direkt mit den Paketen und erreicht deshalb auch Programme, die jede Proxy-Einstellung ignorieren. Shroudly schaltet ihn von selbst ein, wenn eine Seite ihn braucht, und sagt dir vorher, warum; erlaube es, wenn dein Computer nach Administratorrechten fragt. Wenn er ausgeschaltet wird oder du Shroudly beendest, macht er alles wieder rückgängig.
+- Der Erweiterte Modus lässt dein lokales Netz in Ruhe (Router, Drucker, andere Computer in der Nähe). Solange der Anti-Cheat eines Spiels läuft (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT und ähnliche), schaltet Shroudly ihn nicht von selbst ein; du kannst ihn trotzdem selbst einschalten.
 - Eine Option, die du selbst ausschaltest, bleibt zwei Wochen lang aus; danach kann Shroudly sie wieder einschalten, wenn dasselbe Problem zurückkommt.
 - **Website testen:** Gib die Adresse einer Seite ein; Shroudly probiert alle Techniken daran aus und sagt dir, was sie sperrt, welche Technik funktioniert oder ob die Seite dich von sich aus ablehnt.
 - **Updates automatisch installieren**, **Benachrichtigungen anzeigen**, **Mich bei der Live-Zahl mitzählen** (eine anonyme Zählung der laufenden Kopien; siehe Datenschutz), **In den Infobereich minimieren** und **Symbol im Infobereich anzeigen**: Ist das Symbol ausgeblendet, starte Shroudly erneut, um sein Fenster zu öffnen.
 - **Shroudly beenden:** beendet den Schutz und stellt alle Einstellungen wieder her.
+- **Auf Android** gibt es nichts einzustellen: Die App folgt der Sprache des Handys (ab Android 13 kannst du in den Systemeinstellungen auch nur für Shroudly eine eigene Sprache wählen), alles andere läuft von selbst.
 
 ## Wenn sich etwas nicht öffnet
 
@@ -74,7 +98,15 @@ Geh diese Punkte der Reihe nach durch; die meisten Probleme sind bei einem davon
 3. **Schutz eingeschaltet lassen.** Jedes Beenden und Neustarten unterbricht die verbundenen Apps.
 4. **Lass Shroudly fertig werden.** Es schaltet das Nötige von selbst ein, auch für Discord, Roblox und Roblox Studio, und sagt es dir in einer Zeile. Wenn dein Computer für die Option **Erweiterter Modus** um Erlaubnis fragt, erlaube es. Wenn Shroudly dich bittet, Roblox Studio neu zu öffnen, speichere vorher deine Arbeit.
 5. **Ein Programm ignoriert jede Proxy-Einstellung:** Schalte die Option **Erweiterter Modus** ein (Windows x64, Linux). Wenn die Namen des Programms auch per DNS gesperrt sind, stelle das DNS deines Systems auf ein verschlüsseltes um, zum Beispiel `1.1.1.1` mit eingeschaltetem DNS über HTTPS.
-6. **Immer noch nichts:** Nutze **Website testen**. Die Antwort sagt dir, wo das Problem liegt.
+6. **Die Seite öffnet sich in einem Browser, im anderen nicht:** Dieser Browser geht an Shroudly vorbei, meist wegen einer eigenen Proxy- oder VPN-Einstellung oder einer Erweiterung. Shroudly nennt den Browser in einer Zeile; schalte diese Einstellung oder Erweiterung aus oder nutze einen anderen Browser. Ist Firefox so eingestellt, dass er den System-Proxy nicht nutzt, stellt Shroudly das zurück, sobald du Firefox schließt.
+7. **Immer noch nichts:** Nutze **Website testen**. Die Antwort sagt dir, wo das Problem liegt.
+
+**Auf Android:**
+
+- Achte darauf, dass keine andere VPN-App eingeschaltet ist. Android erlaubt nur ein VPN gleichzeitig, und sobald ein anderes eingeschaltet wird, endet der Schutz von Shroudly.
+- Wenn der Schutz beendet wurde, sagt dir eine Benachrichtigung, warum. Öffne Shroudly und tippe auf **Schutz starten**. Mit „Durchgehend aktives VPN“ kommt der Schutz nach einem Neustart von selbst zurück.
+- Manche Handys beenden Apps im Hintergrund, um Akku zu sparen. Wenn der Schutz immer wieder endet, erlaube Shroudly, ohne Akku-Einschränkungen im Hintergrund zu laufen (die Einstellung heißt auf jedem Handy etwas anders).
+- Eine App, die schon verbunden war, bevor du den Schutz gestartet hast, musst du eventuell schließen und neu öffnen.
 
 ## Was die Meldungen bedeuten
 
@@ -92,6 +124,10 @@ Geh diese Punkte der Reihe nach durch; die meisten Probleme sind bei einem davon
 | *Läuft ebenfalls: …* | Gleichzeitig läuft ein anderes Umgehungs-Tool oder VPN. Schließe eines davon. |
 | *Ein anderes Programm hat den System-Proxy geändert* | Ein VPN oder ein anderes Tool hat den System-Proxy übernommen. Schließe es oder klicke auf die Schaltfläche, die Shroudly wieder als System-Proxy einträgt. |
 | *Verschlüsseltes DNS ist in diesem Netz gesperrt* | Shroudly probiert von selbst weiter andere Wege aus; bis einer durchkommt, können manche Seiten langsam sein. |
+| *… läuft nicht über Shroudly: Eine eigene Proxy- oder VPN-Einstellung oder eine Erweiterung ist im Weg …* | Dieser Browser geht an Shroudly vorbei. Schalte seine eigene Proxy- oder VPN-Einstellung oder die Erweiterung aus oder nutze einen anderen Browser. |
+| *Firefox ist so eingestellt, dass er den System-Proxy nicht nutzt, und läuft deshalb nicht über Shroudly …* | Schließe Firefox; Shroudly stellt ihn wieder auf den System-Proxy um. Einen Proxy, den du selbst eingetragen hast, ändert Shroudly nie. |
+| *Android hat den Schutz beendet, meist weil eine andere VPN-App eingeschaltet wurde* (Android) | Schalte die andere VPN-App aus, öffne dann Shroudly und tippe auf **Schutz starten**. |
+| *Der Schutz wurde wegen eines Fehlers beendet, deine Apps verbinden sich jetzt direkt …* (Android) | Öffne Shroudly und tippe erneut auf **Schutz starten**. Bis dahin verbinden sich deine Apps direkt. |
 
 ## Datenschutz
 
@@ -106,6 +142,8 @@ Shroudly sammelt keine personenbezogenen Daten, und es gibt kein Konto. Die einz
 
 Welche Technik welche gesperrte Seite geöffnet hat, wird nur auf deinem Computer und nur für begrenzte Zeit gespeichert und nie irgendwohin gesendet. Die vollständige Beschreibung mit Links zu den Datenschutzerklärungen der einzelnen Dienste steht im [README](https://github.com/umutxyp/Shroudly#privacy).
 
+**Die Android-App** sammelt ebenfalls nichts und hat keine Live-Zahl. Sie nimmt nur Verbindung zu den Seiten und Apps auf, die du nutzt, zu den verschlüsselten DNS-Resolvern und höchstens alle sechs Stunden zu GitHub, um nachzusehen, ob es eine neue Version gibt (in der aus der APK installierten Version; sie lädt nie von selbst etwas herunter und installiert nichts). Nichts davon wird gesichert oder auf ein anderes Gerät kopiert, weil zu ihren Daten auch gehört, welche gesperrten Seiten geöffnet wurden.
+
 ## Ein Problem melden
 
 1. Stelle sicher, dass du die neueste Version hast und kein anderes Umgehungs-Tool oder VPN läuft.
@@ -117,6 +155,8 @@ Welche Technik welche gesperrte Seite geöffnet hat, wird nur auf deinem Compute
 ## Sicherheit und offizielle Quellen
 
 Shroudly wird ausschließlich auf der [Releases-Seite](https://github.com/umutxyp/Shroudly/releases) dieses Projekts und unter <https://shroudly.codeshare.me> veröffentlicht. Jede Version wird von GitHub Actions aus dem öffentlichen Quellcode gebaut, und jedes Paket wird vor der Veröffentlichung auf seinem jeweiligen System installiert und gestartet. Lade Shroudly niemals woanders herunter. Niemand aus dem Projekt wird dich jemals nach einem Passwort oder einem Token fragen oder dich bitten, eine Datei auszuführen, die er dir schickt.
+
+Die Android-APK wird immer mit demselben Schlüssel des Projekts signiert; ihr Fingerabdruck steht oben im Abschnitt Android, und die [Richtlinie zur Codesignierung](https://github.com/umutxyp/Shroudly#code-signing-policy) beschreibt, wie die Versionen signiert werden.
 
 ## Über Shroudly
 

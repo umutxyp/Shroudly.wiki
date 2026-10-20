@@ -1,6 +1,6 @@
 # Shroudly：使用指南
 
-**Shroudly** 是一款免费、开源的桌面应用，适用于 Windows、macOS 和 Linux，可以打开被网络审查封锁的网站和应用。它不是 VPN：中间没有服务器，不需要账号，也没有任何需要配置的东西。关闭它之后，你的电脑会和原来完全一样。
+**Shroudly** 是一款免费、开源的应用，适用于 Windows、macOS、Linux 和 Android，可以打开被网络审查封锁的网站和应用。它不是 VPN 服务：没有任何数据经过中间服务器，不需要账号，也没有任何需要配置的东西。关闭它之后，你的电脑或手机会和原来完全一样。
 
 ## Shroudly 的作用
 
@@ -11,6 +11,7 @@
 - **它会自己解决能解决的问题**。当 Shroudly 发现是什么在阻碍连接时（Discord 或 Roblox 在你的网络上被封锁、某个程序没有经过它而卡住、某个网站需要高级模式），它会开启所需的功能，并用一行文字告诉你。你不需要去设置里找任何东西。
 - **未被封锁的连接会原样放行，不做任何改动**。
 - **它不会留下任何永久性更改**。保护开启期间，Shroudly 会把系统代理指向自己；当你停止保护、退出程序、注销，甚至它意外崩溃时，原来的设置都会恢复。
+- **在 Android 上，所有应用都经过它**。在手机上，Shroudly 使用 Android 的 VPN 功能，但只在手机内部运行：浏览器、Discord（包括语音通话）、Roblox 和其他游戏都经过同一个引擎，不需要开启任何模式，中间也没有服务器。
 
 ## 它做不到什么
 
@@ -29,18 +30,38 @@
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **任何 Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Android 8 或更高版本** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
-- **Windows**：运行安装程序。如果 Windows 警告此应用来自未知发布者，请选择**更多信息 → 仍要运行**。
-- **macOS**：打开 `.dmg`，把 Shroudly 拖进“应用程序”文件夹。如果 macOS 不让打开，先尝试打开一次，然后前往**系统设置 → 隐私与安全性**，选择**仍要打开**。
+- **Windows**：运行安装程序。首次运行时，如果 Windows 显示“*Windows 已保护你的电脑*”，请选择**更多信息 → 仍要运行**。
+- **macOS**：打开 `.dmg`，把 Shroudly 拖进“应用程序”文件夹。首次打开时，如果 macOS 不让打开，先尝试打开一次，然后前往**系统设置 → 隐私与安全性**，选择**仍要打开**。
 - **Debian / Ubuntu**：`sudo apt install ./Shroudly-*-Linux-amd64.deb`
 - **Arch**：`sudo pacman -U Shroudly-*-Linux-x64.pacman`
 - **Fedora / RHEL**：`sudo dnf install ./Shroudly-*-Linux-x86_64.rpm`
 - **openSUSE**：`sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
 - **AppImage**：`chmod +x Shroudly-*.AppImage`，然后运行它。
+- **Android**：请看下面的 Android 一节。
+
+Windows 和 macOS 上的这些首次安装步骤只需要做一次。各版本如何签名，请见[代码签名政策](https://github.com/umutxyp/Shroudly#code-signing-policy)。
 
 Linux 需要 glibc 2.28 或更高版本（Debian 10、Ubuntu 18.04、Fedora 29 或更新版本）。除高级模式外，无需管理员权限。
 
 **更新会自动安装**。Shroudly 会在启动时以及每隔半小时检查一次新版本，在后台下载，并在下次重新启动时安装。如果有游戏或 Discord 通话正在经由 Shroudly 进行，它会等到它们都关闭后再安装。
+
+### Android
+
+Android 版 Shroudly 需要 Android 8 或更高版本，无需 root。一个约 1 MB 的 APK 适用于所有手机和平板（ARM 64 位、ARM 32 位和 x86_64）。它目前还没有上架 Google Play：[这个链接](https://shroudly.codeshare.me/dl/android)始终提供最新的 APK。
+
+1. 在手机上打开链接，然后打开下载好的 `Shroudly-…-Android.apk`。
+2. 首次安装时，Android 会请你允许从此来源（你的浏览器）安装应用。允许一次，返回后点击**安装**。
+3. 打开 Shroudly，点击大大的**启动保护**按钮。
+4. Android 会询问是否允许 Shroudly 设置 VPN 连接。请允许：这是 Android 允许一个应用转发其他应用连接的唯一方式。这个 VPN 只在手机内部运行，没有任何数据经过服务器。
+
+- **所有应用都经过 Shroudly**：浏览器、Discord（包括语音通话）、Roblox 和其他游戏。没有单独的模式；使用与电脑上相同的自动方法和加密 DNS，应用自己发出的未加密 DNS 查询也会被加密。
+- **快捷设置图块**：把 Shroudly 图块添加到从屏幕顶部下拉的面板中，不用打开应用就能开启和关闭保护。
+- **始终开启的 VPN**：在 Android 的 VPN 设置中打开 Shroudly，开启“始终开启的 VPN”；这样手机重启后保护会自动恢复。
+- **保护停止时会告诉你**：如果其他 VPN 应用或 Android 关闭了它，或者因错误而停止，会有通知告诉你，让你知道应用正在直接连接。
+- **更新**：有新版本时，应用会告诉你。点击**下载更新**，打开下载的文件并确认。每个 APK 都使用项目自己的密钥签名，所以更新会直接覆盖安装在旧版本上。证书的 SHA-256 为 `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`。
+- **在 Android 上做不到的事**：没有高级模式（那需要 root）。Android 同一时间只允许一个 VPN，所以 Shroudly 不能和其他 VPN 应用同时开启。
 
 ## 首次启动
 
@@ -59,11 +80,14 @@ Linux 需要 glibc 2.28 或更高版本（Debian 10、Ubuntu 18.04、Fedora 29 �
 - **路由**：选择**所有网站（推荐）**，所有网站都会经过 Shroudly，被封锁的网站无需事先指定就能打开；未被封锁的网站会原样放行。选择**仅列表中的网站**，则只有列表中的网站会经过 Shroudly；该列表会自动保持更新，你也可以自己编写列表。
 - **Discord 应用**（Windows、macOS）：Discord 应用在打开前会检查更新，而这项检查会忽略系统代理，所以在受过滤的网络上，Discord 可能会一直停在“正在检查更新”。此设置会在 Discord 的设置文件中添加一行，让 Discord 经过 Shroudly；关闭此设置会删除这一行。当 Discord 在你的网络上被封锁时，Shroudly 会自动开启此设置，并重启卡住的 Discord；已经能正常使用的 Discord 则不会被改动。
 - **游戏和应用（Roblox）**（Windows、macOS）：有些程序会忽略系统代理，但会遵循 `HTTPS_PROXY` 设置，Roblox、Roblox Studio 以及它们的安装程序就是这样。此设置会让这些程序经过 Shroudly。当 Roblox 在你的网络上被封锁时，Shroudly 会自动开启此设置；如果 Roblox 客户端或安装程序是在没有经过它的情况下打开的，它会让其经由自己重新启动。Shroudly 绝不会关闭 Roblox Studio，因为里面可能有未保存的工作：如果 Shroudly 提示你，请保存工作，关闭 Studio 后再重新打开。
+- 在 Windows 上，游戏和应用模式为程序做的设置只在当前的 Windows 会话中有效：注销或重启后就会消失，因此不会残留在共用电脑（网吧、教室）或磁盘镜像中。
 - **高级模式**（Windows x64、Linux）：适用于会跟踪整个连接、而不仅仅是查看连接开头的网络。它直接作用于数据包本身，因此也能覆盖那些忽略所有代理设置的程序。当某个网站需要它时，Shroudly 会先告诉你原因，然后自动开启它；电脑请求管理员权限时，请允许。关闭它或退出程序时，它会撤销所做的一切。
+- 高级模式不会触碰你的局域网（路由器、打印机、附近的其他电脑）。当游戏的反作弊程序（Vanguard、Easy Anti-Cheat、BattlEye、FACEIT 等）正在运行时，Shroudly 不会自动开启它；你仍然可以手动开启。
 - 你亲手关闭的开关会保持关闭两周；两周之后，如果同样的问题再次出现，Shroudly 可能会重新开启它。
 - **测试网站**：输入网站地址；Shroudly 会对它逐一尝试所有方法，并告诉你是什么在封锁它、哪种方法有效，或者是网站本身拒绝了你。
 - **自动安装更新**、**显示通知**、**将我计入在线人数**（匿名统计正在运行的 Shroudly 数量；见“隐私”一节）、**最小化到托盘**和**在通知区域显示图标**：图标隐藏时，再次启动 Shroudly 即可打开它的窗口。
 - **退出 Shroudly**：停止保护，并将所有设置恢复原样。
+- **在 Android 上**没有需要更改的设置：应用跟随手机的语言（Android 13 及以上版本还可以在系统设置中单独为 Shroudly 选择语言），其余一切都会自动完成。
 
 ## 打不开时怎么办
 
@@ -74,7 +98,15 @@ Linux 需要 glibc 2.28 或更高版本（Debian 10、Ubuntu 18.04、Fedora 29 �
 3. **保持保护开启**。每次停止再启动，都会中断已连接的应用。
 4. **让 Shroudly 完成它的工作**。它会自动开启所需的功能，对 Discord、Roblox 和 Roblox Studio 也一样，并用一行文字告诉你。如果电脑为**高级模式**请求权限，请允许。如果 Shroudly 请你重新打开 Roblox Studio，请先保存你的工作。
 5. **某个程序忽略所有代理设置**：开启**高级模式**（Windows x64、Linux）。如果该程序用到的域名在 DNS 中也被封锁，请把系统 DNS 改为加密 DNS，例如开启了 DNS over HTTPS 的 `1.1.1.1`。
-6. **还是不行**：使用**测试网站**。它给出的结果会告诉你问题出在哪里。
+6. **网站在一个浏览器里能打开，在另一个里打不开**：那个浏览器绕过了 Shroudly，通常是因为它自己的代理或 VPN 设置，或者某个扩展。Shroudly 会用一行文字说出是哪个浏览器；关闭那项设置或扩展，或者换一个浏览器。如果 Firefox 被设置为不使用系统代理，Shroudly 会在你关闭 Firefox 后把设置改回来。
+7. **还是不行**：使用**测试网站**。它给出的结果会告诉你问题出在哪里。
+
+**在 Android 上：**
+
+- 确认没有开启其他 VPN 应用。Android 同一时间只允许一个 VPN，开启另一个会让 Shroudly 停止。
+- 如果保护停止了，通知会说明原因。打开 Shroudly，点击**启动保护**。开启“始终开启的 VPN”后，重启后保护会自动恢复。
+- 有些手机为了省电会关闭后台应用。如果保护经常停止，请允许 Shroudly 在后台运行且不受电池限制（不同手机上这项设置的名称不同）。
+- 在开启保护之前就已经连接的应用，可能需要关闭后重新打开。
 
 ## 消息的含义
 
@@ -92,6 +124,10 @@ Linux 需要 glibc 2.28 或更高版本（Debian 10、Ubuntu 18.04、Fedora 29 �
 | *同时在运行：…* | 另一个绕过工具或 VPN 正在同时运行。请关闭其中一个。 |
 | *另一个程序更改了系统代理* | 某个 VPN 或其他工具接管了系统代理。请关闭它，或点击将 Shroudly 重新设为系统代理的按钮。 |
 | *此网络封锁了加密 DNS* | Shroudly 会自动继续尝试其他途径；在某条途径打通之前，部分网站可能会变慢。 |
+| *… 没有经由 Shroudly：它自己的代理或 VPN 设置，或某个扩展程序挡在中间 …* | 那个浏览器绕过了 Shroudly。关闭它自己的代理或 VPN 设置或该扩展，或者换一个浏览器。 |
+| *Firefox 被设置为不使用系统代理，因此不会经由 Shroudly …* | 关闭 Firefox；Shroudly 会把它改回使用系统代理。你自己填写的代理绝不会被更改。 |
+| *保护已被 Android 关闭，通常是因为开启了另一个 VPN 应用*（Android） | 关闭另一个 VPN 应用，然后打开 Shroudly，点击**启动保护**。 |
+| *保护因出错而停止，你的应用现在直接联网 …*（Android） | 打开 Shroudly，再次点击**启动保护**。在此之前，你的应用会直接连接。 |
 
 ## 隐私
 
@@ -106,6 +142,8 @@ Shroudly 不收集个人数据，也没有账号。它只会联系以下对象�
 
 哪个被封锁的网站是用哪种方法打开的，只会记录在你的电脑上，保存时间有限，绝不会发送到任何地方。完整说明以及各项服务隐私政策的链接，请见 [README](https://github.com/umutxyp/Shroudly#privacy)。
 
+**Android 应用**同样不收集任何数据，也没有在线人数统计。它只会联系你使用的网站和应用、加密 DNS 解析服务器，以及最多每六小时一次联系 GitHub，查看是否有新版本（仅限从 APK 安装的版本；它绝不会自行下载或安装任何东西）。它的数据不会被备份，也不会复制到其他设备，因为其中包含打开过哪些被封锁的网站。
+
 ## 报告问题
 
 1. 确认你使用的是最新版本，并且没有其他绕过工具或 VPN 在运行。
@@ -117,6 +155,8 @@ Shroudly 不收集个人数据，也没有账号。它只会联系以下对象�
 ## 安全与官方来源
 
 Shroudly 只在本项目的 [Releases 页面](https://github.com/umutxyp/Shroudly/releases)和 <https://shroudly.codeshare.me> 上发布。每个版本都由 GitHub Actions 从公开的源代码构建，每个安装包在发布前都会在对应的系统上实际安装并启动一遍。切勿从其他任何地方下载 Shroudly。项目中的任何人都绝不会向你索要密码或令牌（token），也不会让你运行他们发来的文件。
+
+Android APK 始终使用同一个项目密钥签名；它的指纹见上方的 Android 一节，各版本如何签名请见[代码签名政策](https://github.com/umutxyp/Shroudly#code-signing-policy)。
 
 ## 关于
 

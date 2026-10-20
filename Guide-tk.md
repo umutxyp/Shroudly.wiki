@@ -1,6 +1,6 @@
 # Shroudly: ulanyjy gollanmasy
 
-**Shroudly** — internet senzurasy sebäpli petiklenen saýtlary we programmalary açýan, Windows, macOS we Linux üçin mugt we açyk çeşmeli kompýuter programmasy. Ol VPN däl: arada hiç hili serwer ýok, hasap açmak hem, bir zady sazlamak hem gerek däl. Ony ýapanyňyzda kompýuteriňiz edil öňki ýagdaýynda galýar.
+**Shroudly** — internet senzurasy sebäpli petiklenen saýtlary we programmalary açýan, Windows, macOS, Linux we Android üçin mugt we açyk çeşmeli programma. Ol VPN hyzmaty däl: hiç zat aradaky serwer arkaly geçmeýär, hasap açmak hem, bir zady sazlamak hem gerek däl. Ony ýapanyňyzda kompýuteriňiz ýa-da telefonyňyz edil öňki ýagdaýynda galýar.
 
 ## Shroudly näme edýär
 
@@ -11,6 +11,7 @@ Internet süzgüçleriniň köpüsi nämäni petiklemelidigini her birikmäniň 
 - **Düzedip bilýän zadyny özi düzedýär.** Shroudly näme päsgel berýändigini görse (toruňyzda Discord ýa-da Roblox petikli, haýsydyr bir programma Shroudly-ni aýlanyp açylyp, saklanyp galypdyr, haýsydyr bir saýta Giňişleýin tertip gerek), gerek zady özi açýar we bu barada bir setirde aýdýar. Sazlamalardan hiç zat gözlemek gerek däl.
 - **Petiklenmedik birikmeler hiç üýtgedilmän geçirilýär.**
 - **Hiç zady hemişelik üýtgetmeýär.** Gorag açyk wagty Shroudly ulgam proksisini özüne gönükdirýär; ony togtadanyňyzda, Shroudly-den çykanyňyzda, ulgamdan çykanyňyzda, hatda Shroudly duýdansyz ýapylsa-da, öňki sazlama yzyna gaýtarylýar.
+- **Android-de ähli programmalar ondan geçýär.** Telefonda Shroudly Android-iň VPN mümkinçiligini ulanýar, ýöne diňe telefonyň özünde: brauzerler, Discord (sesli jaňlar hem), Roblox we beýleki oýunlar şol bir hereketlendiriji arkaly geçýär; açmaly aýratyn tertip hem, arada serwer hem ýok.
 
 ## Näme edip bilmeýär
 
@@ -29,18 +30,38 @@ Bu salgylanmalar elmydama iň täze wersiýany ýükleýär:
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Islendik Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Android 8 ýa-da ondan täzesi** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
-- **Windows:** gurnama faýlyny işlediň. Eger Windows programmanyň näbelli neşir edijiden gelendigi barada duýduryş berse, yzly-yzyna **Goşmaça maglumat (More info) → Barybir işlet (Run anyway)** düwmelerine basyň.
-- **macOS:** `.dmg` faýlyny açyň we Shroudly-ni Applications bukjasyna süýşüriň. Eger macOS ony açmasa, bir gezek açyp görüň, soňra **Ulgam sazlamalary (System Settings) → Gizlinlik we howpsuzlyk (Privacy & Security)** bölümine geçiň we **Barybir aç (Open Anyway)** düwmesine basyň.
+- **Windows:** gurnama faýlyny işlediň. Ilkinji gezek Windows *“Windows kompýuteriňizi gorady”* (Windows protected your PC) diýip görkezse, yzly-yzyna **Goşmaça maglumat (More info) → Barybir işlet (Run anyway)** düwmelerine basyň.
+- **macOS:** `.dmg` faýlyny açyň we Shroudly-ni Applications bukjasyna süýşüriň. Ilkinji gezek macOS ony açmasa, bir gezek açyp görüň, soňra **Ulgam sazlamalary (System Settings) → Gizlinlik we howpsuzlyk (Privacy & Security)** bölümine geçiň we **Barybir aç (Open Anyway)** düwmesine basyň.
 - **Debian / Ubuntu:** `sudo apt install ./Shroudly-*-Linux-amd64.deb`
 - **Arch:** `sudo pacman -U Shroudly-*-Linux-x64.pacman`
 - **Fedora / RHEL:** `sudo dnf install ./Shroudly-*-Linux-x86_64.rpm`
 - **openSUSE:** `sudo zypper install ./Shroudly-*-Linux-x86_64.rpm`
 - **AppImage:** `chmod +x Shroudly-*.AppImage`, soňra faýly işlediň.
+- **Android:** aşakdaky “Android” bölümine serediň.
+
+Windows-da we macOS-da bu ilkinji gurnama ädimleri diňe bir gezek gerek. Wersiýalaryň nähili gol çekilýändigi [kod gol çekiş syýasatynda](https://github.com/umutxyp/Shroudly#code-signing-policy) düşündirilýär.
 
 Linux üçin glibc 2.28 ýa-da ondan täzesi gerek (Debian 10, Ubuntu 18.04, Fedora 29 ýa-da ondan soňkylar). Administrator hukuklary diňe Giňişleýin tertip üçin gerek.
 
 **Täzelenmeler özbaşdak gurnalýar.** Shroudly açylanda we her ýarym sagatda täze wersiýanyň bardygyny barlaýar, ony fonda ýükläp alýar we indiki gezek täzeden açylanda gurnaýar. Eger Shroudly arkaly oýun ýa-da Discord jaňy dowam edýän bolsa, olar ýapylýança garaşýar.
+
+### Android
+
+Android üçin Shroudly-e Android 8 ýa-da ondan täzesi gerek, root talap edilmeýär. Takmynan 1 MB bolan bir APK islendik telefona we planşete gabat gelýär (ARM 64 bit, ARM 32 bit we x86_64). Ol entek Google Play-de ýok: [bu salgylanma](https://shroudly.codeshare.me/dl/android) elmydama iň täze APK-ny berýär.
+
+1. Salgylanmany telefonyňyzda açyň we ýüklenen `Shroudly-…-Android.apk` faýlyny açyň.
+2. Ilkinji gezek Android bu çeşmeden (brauzeriňizden) gurnamaga rugsat bermegiňizi soraýar. Bir gezek rugsat beriň, yza gaýdyň we **Gurnamak** düwmesine basyň.
+3. Shroudly-ni açyň we uly **Goragy işlediň** düwmesine basyň.
+4. Android Shroudly-e VPN birikmesini gurmaga rugsat berýärsiňizmi diýip soraýar. Rugsat beriň: Android bir programma beýleki programmalaryň birikmelerini geçirmäge diňe şu ýol bilen ýol berýär. VPN telefonyň içinde galýar; hiç zat serwer arkaly geçmeýär.
+
+- **Ähli programmalar Shroudly arkaly geçýär:** brauzerler, Discord (sesli jaňlar hem), Roblox we beýleki oýunlar. Aýratyn tertipler ýok; kompýuterdäki ýaly awtomatik usullar we şifrlenen DNS ulanylýar, programmalaryň özleriniň iberýän şifrlenmedik DNS soraglary hem şifrlenýär.
+- **Çalt sazlamalar plitkasy:** programmany açman goragy açyp-öçürmek üçin ekranyň ýokarsyndan aşak çekýän paneliňize Shroudly plitkasyny goşuň.
+- **Hemişe açyk VPN:** Android-iň VPN sazlamalarynda Shroudly-ni açyň we hemişe açyk VPN-i (Always-on VPN) açyň; şonda telefon täzeden açylandan soň gorag özbaşdak yzyna gelýär.
+- **Gorag duranda habar berýär:** başga bir VPN programmasy ýa-da Android ony öçürse ýa-da bir ýalňyşlyk ony togtatsa, bildiriş muny aýdýar, şeýlelikde programmalaryňyzyň göni birikýändigini bilýärsiňiz.
+- **Täzelenmeler:** täze wersiýa çykanda programma habar berýär. **Täzelenmäni ýükläň** düwmesine basyň, ýüklenen faýly açyň we tassyklaň. Her APK taslamanyň öz açary bilen gol çekilýär, şonuň üçin täzelenme öňki wersiýanyň üstünden gurnalýar. Şahadatnamanyň SHA-256 bahasy: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
+- **Android-de edip bilmeýän zatlary:** Giňişleýin tertip ýok (onuň üçin root gerek bolardy). Android bir wagtda diňe bir VPN-e rugsat berýär, şonuň üçin Shroudly we başga bir VPN programmasy bilelikde açyk bolup bilmeýär.
 
 ## Ilkinji gezek işletmek
 
@@ -59,11 +80,14 @@ Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany b
 - **Ugrukdyrma:** **Ähli saýtlar (maslahat berilýär)** her saýty Shroudly arkaly geçirýär, şonuň üçin petiklenen saýt onuň adyny öňünden ýazmasaňyz-da işleýär; petiklenmedik saýtlar üýtgedilmän geçirilýär. **Diňe sanawdaky saýtlar** diňe sanawdaky saýtlary Shroudly arkaly geçirýär; sanaw awtomatik täzelenip durýar, öz sanawyňyzy hem ýazyp bilersiňiz.
 - **Discord programmasy** (Windows, macOS): Discord programmasy açylmazdan öň täzelenmeleri barlaýar we bu barlag ulgam proksisini hasaba almaýar, şonuň üçin süzgüçli torda Discord "Checking for updates" (täzelenmeler barlanýar) ýagdaýynda galyp biler. Bu sazlama Discord-yň sazlamalar faýlyna bir setir goşup, Discord-y Shroudly arkaly geçirýär; sazlama öçürilende şol setir aýrylýar. Discord toruňyzda petikli bolsa, Shroudly bu sazlamany özi açýar we saklanyp galan Discord-y täzeden işledýär; eýýäm işläp duran Discord-a degmeýär.
 - **Oýunlar we programmalar (Roblox)** (Windows, macOS): käbir programmalar ulgam proksisini hasaba almaýar, emma `HTTPS_PROXY` sazlamasyna eýerýär; Roblox, Roblox Studio we olaryň gurnaýjylary hem şolaryň hatarynda. Bu sazlama olary Shroudly arkaly geçirýär. Roblox toruňyzda petikli bolsa, Shroudly bu sazlamany özi açýar, Roblox ýa-da onuň gurnaýjysy Shroudly-ni aýlanyp açylan bolsa, ony özi arkaly täzeden işledýär. Shroudly Roblox Studio-ny hiç haçan ýapmaýar, sebäbi onda saklanmadyk iş bolup biler: Shroudly sorasa, işiňizi saklaň, Studio-ny ýapyň we täzeden açyň.
+- Windows-da Oýunlar we programmalar tertibiniň programmalar üçin edýän sazlamasy diňe häzirki Windows sessiýasynda hereket edýär: ulgamdan çykanyňyzda ýa-da täzeden açanyňyzda aýrylýar, şonuň üçin umumy kompýuterde (internet-kafe, synp otagy) ýa-da disk şekilinde hiç zat galmaýar.
 - **Giňişleýin tertip** (Windows x64, Linux): birikmeleriň diňe nähili başlanýandygyny däl-de, olary başdan-aýak yzarlaýan torlar üçin. Ol gönüden-göni paketleriň özi bilen işleýär, şonuň üçin hiç bir proksi sazlamasyna eýermeýän programmalara hem täsir edýär. Haýsydyr bir saýta gerek bolsa, Shroudly ony özi açýar we ilki sebäbini aýdýar; kompýuteriňiz administrator rugsadyny soranda rugsat beriň. Öçürilende ýa-da Shroudly-den çykylanda eden zatlarynyň hemmesini yzyna gaýtarýar.
+- Giňişleýin tertip ýerli toruňyza degmeýär (router, printerler, golaýdaky beýleki kompýuterler). Oýnuň aldawa garşy ulgamy (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT we şuňa meňzeşler) işläp durka Shroudly ony özbaşdak açmaýar; ony barybir özüňiz açyp bilersiňiz.
 - Özüňiz öçüren sazlamaňyz iki hepde öçük galýar; şondan soň şol bir mesele ýene ýüze çyksa, Shroudly ony gaýtadan açyp biler.
 - **Saýt barlagy:** saýtyň salgysyny giriziň; Shroudly onda ähli usullary synap görýär we saýty nämäniň petikleýändigini, haýsy usulyň işleýändigini ýa-da saýtyň sizi özüniň ret edýändigini aýdýar.
 - **Täzelenmeleri awtomatik gurnamak**, **Bildirişleri görkezmek**, **Meni onlaýn sana goşmak** (işläp duran nusgalaryň anonim sanagy; Gizlinlik bölümine serediň), **Bildiriş meýdançasyna kiçeltmek** we **Bildiriş meýdançasynda nyşany görkezmek**: nyşan gizlenen bolsa, penjiräni açmak üçin Shroudly-ni gaýtadan işlediň.
 - **Shroudly-den çykyň:** goragy togtadýar we ähli sazlamalary öňki ýagdaýyna gaýtarýar.
+- **Android-de** üýtgetmeli sazlama ýok: programma telefonyň dilini ulanýar (Android 13-den başlap ulgam sazlamalarynda diňe Shroudly üçin aýratyn dil hem saýlap bilersiňiz), galan zatlaryň hemmesi özbaşdak işleýär.
 
 ## Bir zat açylmasa
 
@@ -74,7 +98,15 @@ Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany b
 3. **Goragy açyk goýuň.** Her gezek togtadyp-işletmek birikdirilen programmalaryň işini bölýär.
 4. **Goý, Shroudly işini tamamlasyn.** Ol Discord, Roblox we Roblox Studio üçin hem gerek zady özi açýar we bu barada bir setirde aýdýar. Kompýuteriňiz **Giňişleýin tertip** üçin rugsat sorasa, rugsat beriň. Shroudly Roblox Studio-ny täzeden açmagy sorasa, ilki işiňizi saklaň.
 5. **Programma hiç bir proksi sazlamasyna eýermeýär:** **Giňişleýin tertip** sazlamasyny açyň (Windows x64, Linux). Eger programmanyň atlary DNS-de hem petikli bolsa, ulgamyňyzyň DNS-ini şifrlenen DNS bilen çalşyň, mysal üçin, HTTPS arkaly DNS açyk bolan `1.1.1.1`.
-6. **Henizem netije bolmasa:** **Saýt barlagy** funksiýasyny ulanyň. Onuň jogaby meseläniň nämedigini aýdýar.
+6. **Saýt bir brauzerde açylýar, beýlekisinde açylmaýar:** ol brauzer Shroudly-ni aýlanyp geçýär, adatça özüniň proksi ýa-da VPN sazlamasy ýa-da bir giňeltme sebäpli. Shroudly brauzeriň adyny bir setirde aýdýar; şol sazlamany ýa-da giňeltmäni öçüriň ýa-da başga brauzer ulanyň. Firefox ulgam proksisini ulanmaz ýaly sazlanan bolsa, Firefox-y ýapanyňyzdan soň Shroudly sazlamany yzyna gaýtarýar.
+7. **Henizem netije bolmasa:** **Saýt barlagy** funksiýasyny ulanyň. Onuň jogaby meseläniň nämedigini aýdýar.
+
+**Android-de:**
+
+- Başga hiç bir VPN programmasynyň açyk däldigine göz ýetiriň. Android bir wagtda diňe bir VPN-e rugsat berýär we başgasyny açmak Shroudly-ni togtadýar.
+- Gorag duran bolsa, sebäbini bildiriş aýdýar. Shroudly-ni açyň we **Goragy işlediň** düwmesine basyň. Hemişe açyk VPN açyk bolsa, gorag täzeden açylandan soň özbaşdak yzyna gelýär.
+- Käbir telefonlar batareýany tygşytlamak üçin fondaky programmalary ýapýar. Gorag yzygiderli durýan bolsa, Shroudly-e fonda batareýa çäklendirmesiz işlemäge rugsat beriň (sazlamanyň ady telefona görä tapawutlanýar).
+- Goragy başlatmazdan öň eýýäm birikdirilen programmany ýapyp, täzeden açmaly bolmagyňyz mümkin.
 
 ## Habarlar näme aňladýar
 
@@ -92,6 +124,10 @@ Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany b
 | *Şeýle hem işleýär: …* | Şol bir wagtda başga bir aýlanyp geçiş guraly ýa-da VPN işleýär. Olaryň birini ýapyň. |
 | *Başga bir programma ulgam proksisini üýtgetdi* | VPN ýa-da başga bir gural ulgam proksisini eýeledi. Ony ýapyň ýa-da Shroudly-ni gaýtadan ulgam proksisi edip belleýän düwmä basyň. |
 | *Bu torda şifrlenen DNS petikli* | Shroudly özbaşdak başga ýollary synamagy dowam etdirýär; olaryň biri geçýänçä käbir saýtlar haýal açylyp biler. |
+| *… Shroudly arkaly geçmeýär: onuň öz proksi ýa-da VPN sazlamasy ýa-da giňeltme päsgel berýär …* | Ol brauzer Shroudly-ni aýlanyp geçýär. Onuň öz proksi ýa-da VPN sazlamasyny ýa-da giňeltmäni öçüriň ýa-da başga brauzer ulanyň. |
+| *Firefox ulgam proksisini ulanmaz ýaly sazlanypdyr, şonuň üçin Shroudly arkaly geçmeýär …* | Firefox-y ýapyň; Shroudly ony ýene ulgam proksisini ulanar ýaly sazlaýar. Özüňiziň giren proksiňize hiç haçan degilmeýär. |
+| *Gorag Android tarapyndan öçürildi, adatça başga VPN programmasy açylandygy sebäpli* (Android) | Beýleki VPN programmasyny öçüriň, soňra Shroudly-ni açyň we **Goragy işlediň** düwmesine basyň. |
+| *Gorag ýalňyşlyk sebäpli togtady, şonuň üçin programmalaryňyz häzir göni birikýär …* (Android) | Shroudly-ni açyň we **Goragy işlediň** düwmesine ýene basyň. Oňa çenli programmalaryňyz göni birikýär. |
 
 ## Gizlinlik
 
@@ -106,6 +142,8 @@ Shroudly şahsy maglumatlary ýygnamaýar we onda hasap ýok. Onuň baglanyşýa
 
 Haýsy petiklenen saýtyň haýsy usul bilen açylandygy diňe siziň kompýuteriňizde, belli bir wagtlyk ýatda saklanýar we hiç ýere iberilmeýär. Her hyzmatyň gizlinlik syýasatyna salgylanmalar bilen doly düşündiriş [README](https://github.com/umutxyp/Shroudly#privacy) faýlynda berlendir.
 
+**Android programmasy** hem hiç zat ýygnamaýar we onda onlaýn san ýok. Ol diňe özüňiziň ulanýan saýtlaryňyz we programmalaryňyz, şifrlenen DNS serwerleri bilen hem-de täze wersiýanyň çykandygyny bilmek üçin iň köp alty sagatda bir gezek GitHub bilen baglanyşýar (APK arkaly gurnalan wersiýada; özbaşdak hiç zat ýükläp almaýar we gurnamaýar). Onuň maglumatlarynda haýsy petiklenen saýtlaryň açylandygy hem bolany üçin, olaryň hiç biri ätiýaçlyk nusgasyna düşmeýär we başga enjama göçürilmeýär.
+
 ## Mesele barada habar bermek
 
 1. Iň täze wersiýany ulanýandygyňyza we başga hiç bir aýlanyp geçiş guralynyň ýa-da VPN-iň işlemeýändigine göz ýetiriň.
@@ -117,6 +155,8 @@ Haýsy petiklenen saýtyň haýsy usul bilen açylandygy diňe siziň kompýuter
 ## Howpsuzlyk we resmi çeşmeler
 
 Shroudly diňe şu taslamanyň [Wersiýalar sahypasynda](https://github.com/umutxyp/Shroudly/releases) we <https://shroudly.codeshare.me> salgysynda neşir edilýär. Her wersiýa açyk çeşme kodundan GitHub Actions arkaly ýygnalýar we her paket neşir edilmezden öň öz ulgamynda gurnalyp, işledilip görülýär. Shroudly-ni hiç haçan başga ýerden ýükläp almaň. Taslamadan hiç kim sizden hiç haçan parol, token soramaz ýa-da iberen faýlyny işletmegiňizi talap etmez.
+
+Android APK-sy elmydama taslamanyň şol bir açary bilen gol çekilýär; onuň barmak yzy ýokardaky “Android” bölüminde, wersiýalaryň nähili gol çekilýändigi bolsa [kod gol çekiş syýasatynda](https://github.com/umutxyp/Shroudly#code-signing-policy) düşündirilýär.
 
 ## Taslama barada
 
