@@ -142,7 +142,7 @@ Shroudly no recopila datos personales y no usa cuentas. Solo se comunica con:
 
 Qué técnica abrió cada sitio bloqueado se recuerda solo en tu equipo, durante un tiempo limitado, y nunca se envía a ninguna parte. La descripción completa, con enlaces a la política de privacidad de cada servicio, está en el [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**La app de Android** tampoco recopila nada y no tiene total en vivo. Solo se comunica con los sitios y las apps que usas, con los resolutores de DNS cifrado y, como mucho una vez cada seis horas, con GitHub, para ver si hay una versión nueva (en la versión instalada desde el APK; nunca descarga ni instala nada por sí sola). Nada de ella se copia en copias de seguridad ni pasa a otro dispositivo, porque sus datos incluyen qué sitios bloqueados se abrieron.
+**La app de Android** tampoco recopila nada y no tiene total en vivo. Solo se comunica con los sitios y las apps que usas, con los resolutores de DNS cifrado y, como mucho una vez cada seis horas, con GitHub, para ver si hay una versión nueva (en la versión instalada desde el APK; nunca descarga ni instala nada por sí sola). No se hace copia de seguridad de ninguno de sus datos ni pasan a otro dispositivo, porque sus datos incluyen qué sitios bloqueados se abrieron.
 
 ## Informar de un problema
 

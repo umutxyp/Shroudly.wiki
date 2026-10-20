@@ -60,7 +60,7 @@ Android için Shroudly, Android 8 ve üstünü ister; root gerekmez. Yaklaşık 
 - **Hızlı Ayarlar kutucuğu:** ekranın üstünden aşağı çektiğin panele Shroudly kutucuğunu ekle; korumayı uygulamayı açmadan açıp kapatabilirsin.
 - **Her zaman açık VPN:** Android'in VPN ayarlarında Shroudly'yi aç ve Her zaman açık VPN'i etkinleştir; böylece telefon yeniden başladıktan sonra koruma kendiliğinden geri gelir.
 - **Koruma durduğunda haber verir:** başka bir VPN uygulaması ya da Android onu kapatırsa veya bir hata onu durdurursa bir bildirim bunu söyler; böylece uygulamalarının doğrudan bağlandığını bilirsin.
-- **Güncellemeler:** yeni bir sürüm çıktığında uygulama söyler. **Güncellemeyi indir**'ye dokun, inen dosyayı aç ve onayla. Her APK projenin kendi anahtarıyla imzalanır, bu yüzden güncelleme önceki sürümün üzerine kurulur. Sertifikanın SHA-256 değeri: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
+- **Güncellemeler:** yeni bir sürüm çıktığında uygulama söyler. **Güncellemeyi indir**'e dokun, inen dosyayı aç ve onayla. Her APK projenin kendi anahtarıyla imzalanır, bu yüzden güncelleme önceki sürümün üzerine kurulur. Sertifikanın SHA-256 değeri: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
 - **Android'de yapamadıkları:** Gelişmiş mod yoktur (root gerektirirdi). Android aynı anda yalnızca bir VPN'e izin verir, bu yüzden Shroudly ile başka bir VPN uygulaması birlikte açık olamaz.
 
 ## İlk açılış
