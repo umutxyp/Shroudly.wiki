@@ -16,7 +16,7 @@ Die meisten Internetfilter entscheiden anhand des ersten Pakets jeder Verbindung
 ## Was Shroudly nicht kann
 
 - **Es verbirgt deine Adresse nicht.** Shroudly ist kein VPN. Ein Dienst, der Nutzer aus deinem Land von sich aus ablehnt (wegen eigener Regeln oder wegen Sanktionen), lehnt dich weiterhin ab. Shroudly sagt dir, wenn eine Seite dich von sich aus abweist, damit du es nicht weiter versuchst.
-- **Eine komplett gesperrte Adresse erreicht es nicht.** Wenn das Netz nicht den Namen der Seite, sondern ihre IP-Adresse selbst sperrt, kommt nur ein VPN oder ein ähnlicher Tunnel durch.
+- **Eine komplett gesperrte Adresse erreicht es nicht.** Wenn das Netz nicht den Namen der Seite, sondern ihre IP-Adresse selbst sperrt, kommt nur ein VPN oder ein ähnlicher Tunnel durch. Wenn ein Netz die Serveradressen einer App selbst sperrt und nicht nur ihren Datenverkehr erkennt, sagt Shroudly das in einer Zeile; dann hilft die eigene Proxy-Einstellung der App oder ein VPN, denn Shroudly ist kein VPN.
 
 ## Download und Installation
 
@@ -147,7 +147,7 @@ Welche Technik welche gesperrte Seite geöffnet hat, wird nur auf deinem Compute
 ## Ein Problem melden
 
 1. Stelle sicher, dass du die neueste Version hast und kein anderes Umgehungs-Tool oder VPN läuft.
-2. Lass das Problem auftreten, öffne dann das **Protokoll** und kopiere alles vom Beginn der Sitzung bis nach dem Problem.
+2. Lass das Problem auftreten, öffne dann das **Protokoll** und drücke **Protokoll kopieren** (das gibt es auch im Menü des Symbols im Infobereich): Das ganze Protokoll kommt mit deiner Version und deinem System in die Zwischenablage. Unter Android öffnest du **Info** und tippst auf **Protokoll teilen**. Von selbst wird nichts irgendwohin gesendet.
 3. Eröffne ein Issue unter <https://github.com/umutxyp/Shroudly/issues/new>. Gib an, welche Seite oder welches Programm nicht funktioniert, welches Betriebssystem du nutzt und wer dein Internetanbieter ist, und füge das Protokoll ein. Das Protokoll enthält die Namen der Seiten, die du geöffnet hast; entferne alle, die du nicht teilen möchtest.
 
 **Sicherheitsprobleme** (alles, was Nutzern schaden könnte) solltest du nicht öffentlich melden. Melde sie vertraulich unter <https://github.com/umutxyp/Shroudly/security/advisories/new>.

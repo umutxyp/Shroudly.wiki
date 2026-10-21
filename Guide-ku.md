@@ -16,7 +16,7 @@ Piraniya fîltreyên înternetê bi xwendina pakêta yekem a her girêdanê biry
 ## Çi nikare bike
 
 - **Navnîşana te ya IP venaşêre.** Shroudly ne VPN e. Xizmeteke ku bi xwe (ji ber qaîdeyên xwe an sanksiyonan) bikarhênerên welatê te red dike, dîsa jî te red dike. Gava malperek bi xwe te red bike, Shroudly vê yekê ji te re dibêje, da ku tu bêhûde hewl nedî.
-- **Nikare bigihîje navnîşaneke ku bi tevahî hatiye astengkirin.** Heke tor ne navê malperê, lê navnîşana IP ya wê bi xwe asteng bike, tenê VPN an tunelek mîna wê dikare derbas bibe.
+- **Nikare bigihîje navnîşaneke ku bi tevahî hatiye astengkirin.** Heke tor ne navê malperê, lê navnîşana IP ya wê bi xwe asteng bike, tenê VPN an tunelek mîna wê dikare derbas bibe. Gava tor ne tenê trafîka sepanekê nas dike, lê navnîşanên serverên wê bi xwe asteng dike, Shroudly vê di rêzekê de dibêje; wê demê rê mîhenga proksiyê ya sepanê bi xwe an VPN e, ji ber ku Shroudly ne VPN e.
 
 ## Daxistin û sazkirin
 
@@ -147,7 +147,7 @@ Kîjan rêbazê kîjan malpera astengkirî vekir, tenê li ser komputera te û j
 ## Ragihandina pirsgirêkê
 
 1. Piştrast bike ku guhertoya herî nû li ba te ye û ti amûreke din a derbaskirinê an VPN naxebite.
-2. Pirsgirêkê dubare bike, paşê **Tomar** veke û her tiştî ji destpêka danişînê heta piştî pirsgirêkê kopî bike.
+2. Pirsgirêkê dubare bike, paşê **Tomar** veke û **Tomaran kopî bike** bitikîne (ew di menuya îkona li qada agahdariyan de jî heye): hemû tomar, digel guhertoya te û pergala te, li panoyê tê kopîkirin. Li ser Android-ê **Derbarê** veke û li **Tomaran parve bike** bitikîne. Tiştek bi serê xwe naçe tu derê.
 3. Li <https://github.com/umutxyp/Shroudly/issues/new> pirsgirêkeke nû (issue) veke. Binivîse ka kîjan malper an bername naxebite, pergala xebitandinê û pêşkêşkera înternetê ya te çi ye, û tomarê bizeliqîne. Di tomarê de navên malperên ku te vekirine hene; yên ku tu naxwazî parve bikî jê bibe.
 
 **Pirsgirêkên ewlehiyê** (her tiştê ku dikare zirarê bide bikarhêneran) divê bi eşkereyî neyên ragihandin. Wan bi awayekî veşartî li <https://github.com/umutxyp/Shroudly/security/advisories/new> ragihîne.

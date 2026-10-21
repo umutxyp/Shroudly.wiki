@@ -16,7 +16,7 @@
 ## Neleri yapamaz
 
 - **IP adresini gizlemez.** Shroudly bir VPN değildir. Kendi kuralları ya da yaptırımlar yüzünden ülkendeki kullanıcıları kendisi reddeden bir servis seni yine reddeder. Bir site seni kendisi geri çevirdiğinde Shroudly bunu söyler, boşuna denemeye devam etmezsin.
-- **Doğrudan adresi engellenmiş bir siteye ulaşamaz.** Ağ, sitenin adını değil IP adresinin kendisini engelliyorsa, yalnızca bir VPN ya da benzeri bir tünel işe yarar.
+- **Doğrudan adresi engellenmiş bir siteye ulaşamaz.** Ağ, sitenin adını değil IP adresinin kendisini engelliyorsa, yalnızca bir VPN ya da benzeri bir tünel işe yarar. Ağ bir uygulamanın trafiğini tanımakla kalmayıp sunucularının adreslerinin kendisini engelliyorsa, Shroudly bunu tek satırla söyler; o zaman çözüm uygulamanın kendi proxy ayarı ya da bir VPN'dir, çünkü Shroudly bir VPN değildir.
 
 ## İndirme ve kurulum
 
@@ -147,7 +147,7 @@ Hangi engelli sitenin hangi teknikle açıldığı yalnızca senin bilgisayarın
 ## Sorun bildirme
 
 1. En yeni sürümde olduğundan ve başka bir atlatma aracının ya da VPN'in çalışmadığından emin ol.
-2. Sorunu tekrar oluştur, sonra **Kayıtlar**'ı aç ve oturumun başından sorunun sonrasına kadar her şeyi kopyala.
+2. Sorunu tekrar oluştur, sonra **Kayıtlar**'ı aç ve **Kayıtları kopyala**'ya bas (bildirim alanındaki simgenin menüsünde de var): sürümün ve sistem bilgilerinle birlikte kaydın tamamı panoya kopyalanır. Android'de **Hakkında**'yı aç ve **Kayıtları paylaş**'a dokun. Hiçbir şey kendiliğinden bir yere gönderilmez.
 3. <https://github.com/umutxyp/Shroudly/issues/new> adresinden bir sorun kaydı (issue) aç. Hangi site ya da programın çalışmadığını, işletim sistemini ve internet sağlayıcını yaz, kayıtları yapıştır. Kayıtlarda açtığın sitelerin adları geçer; paylaşmak istemediklerini sil.
 
 **Güvenlik sorunlarını** (kullanıcılara zarar verebilecek her şeyi) herkese açık bildirme. <https://github.com/umutxyp/Shroudly/security/advisories/new> adresinden gizli olarak bildir.

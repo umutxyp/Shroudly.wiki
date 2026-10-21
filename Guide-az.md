@@ -16,7 +16,7 @@
 ## Nələri edə bilmir
 
 - **IP ünvanını gizlətmir.** Shroudly VPN deyil. Sənin ölkəndən olan istifadəçiləri özü (öz qaydalarına görə və ya sanksiyalar səbəbindən) qəbul etməyən xidmət səni yenə də qəbul etməyəcək. Sayt səni özü geri çevirəndə Shroudly bunu sənə bildirir ki, boş yerə cəhd etməyə davam etməyəsən.
-- **Tamamilə bloklanmış ünvana çata bilmir.** Şəbəkə saytın adını deyil, IP ünvanının özünü bloklayırsa, yalnız VPN və ya oxşar tunel keçə bilir.
+- **Tamamilə bloklanmış ünvana çata bilmir.** Şəbəkə saytın adını deyil, IP ünvanının özünü bloklayırsa, yalnız VPN və ya oxşar tunel keçə bilir. Şəbəkə bir tətbiqin trafikini sadəcə tanımır, onun serverlərinin ünvanlarının özünü bloklayırsa, Shroudly bunu bir sətirlə deyir; o zaman yol tətbiqin öz proksi ayarı və ya VPN-dir, çünki Shroudly VPN deyil.
 
 ## Yükləmə və quraşdırma
 
@@ -147,7 +147,7 @@ Hansı bloklanmış saytın hansı üsulla açıldığı yalnız sənin kompüte
 ## Problemi bildirmək
 
 1. Ən yeni versiyanın quraşdırıldığından və başqa yan keçmə alətinin və ya VPN-in işləmədiyindən əmin ol.
-2. Problemi təkrarla, sonra **Qeydlər** bölməsini aç və sessiyanın əvvəlindən problemdən sonrakı ana qədər hər şeyi kopyala.
+2. Problemi təkrarla, sonra **Qeydlər** bölməsini aç və **Qeydləri köçür** düyməsini bas (o, bildiriş sahəsindəki nişanın menyusunda da var): bütün qeydlər versiyan və sistemin haqqında məlumatla birlikdə mübadilə buferinə köçürülür. Android-də **Haqqında** bölməsini aç və **Qeydləri paylaş** düyməsinə toxun. Heç nə öz-özünə heç yerə göndərilmir.
 3. <https://github.com/umutxyp/Shroudly/issues/new> ünvanında yeni müraciət (issue) yarat. Hansı saytın və ya proqramın işləmədiyini, əməliyyat sistemini və internet provayderini yaz, qeydləri yapışdır. Qeydlərdə açdığın saytların adları olur; paylaşmaq istəmədiklərini sil.
 
 **Təhlükəsizlik problemləri** (istifadəçilərə zərər verə biləcək hər şey) barədə hamının görə biləcəyi yerdə məlumat verilməməlidir. Onları <https://github.com/umutxyp/Shroudly/security/advisories/new> ünvanında məxfi şəkildə bildir.

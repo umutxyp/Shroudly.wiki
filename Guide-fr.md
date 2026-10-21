@@ -16,7 +16,7 @@ La plupart des filtres Internet décident de ce qu'ils bloquent en lisant le pre
 ## Ce que Shroudly ne peut pas faire
 
 - **Il ne masque pas votre adresse.** Shroudly n'est pas un VPN. Un service qui refuse de lui-même les utilisateurs de votre pays (en raison de ses propres règles ou de sanctions) continuera de vous refuser. Shroudly vous indique quand un site vous rejette lui-même, pour que vous n'insistiez pas inutilement.
-- **Il ne peut pas atteindre une adresse bloquée purement et simplement.** Si le réseau bloque l'adresse IP du site elle-même, et non son nom, seul un VPN ou un tunnel similaire permet de passer.
+- **Il ne peut pas atteindre une adresse bloquée purement et simplement.** Si le réseau bloque l'adresse IP du site elle-même, et non son nom, seul un VPN ou un tunnel similaire permet de passer. Quand un réseau bloque les adresses mêmes des serveurs d'une application, au lieu de seulement reconnaître son trafic, Shroudly le dit en une ligne : la solution passe alors par le réglage proxy propre à l'application ou par un VPN, car Shroudly n'est pas un VPN.
 
 ## Téléchargement et installation
 
@@ -147,7 +147,7 @@ La technique qui a permis d'ouvrir chaque site bloqué est mémorisée uniquemen
 ## Signaler un problème
 
 1. Vérifiez que vous avez la dernière version et qu'aucun autre outil de contournement ni aucun VPN ne tourne.
-2. Reproduisez le problème, puis ouvrez le **Journal** et copiez tout, du début de la session jusqu'après le problème.
+2. Reproduisez le problème, puis ouvrez le **Journal** et appuyez sur **Copier le journal** (il figure aussi dans le menu de l'icône de la zone de notification) : tout le journal, avec votre version et votre système, est copié dans le presse-papiers. Sur Android, ouvrez **À propos** et touchez **Partager le journal**. Rien n'est envoyé nulle part de lui-même.
 3. Créez un ticket (issue) sur <https://github.com/umutxyp/Shroudly/issues/new>. Indiquez quel site ou quel programme ne fonctionne pas, votre système d'exploitation et votre fournisseur d'accès à Internet, et collez le journal. Le journal contient les noms des sites que vous avez ouverts ; supprimez ceux que vous ne souhaitez pas partager.
 
 **Les problèmes de sécurité** (tout ce qui pourrait nuire aux utilisateurs) ne doivent pas être signalés publiquement. Signalez-les en privé sur <https://github.com/umutxyp/Shroudly/security/advisories/new>.

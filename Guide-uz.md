@@ -16,7 +16,7 @@ Aksariyat internet filtrlari nimani bloklashni har bir ulanishning birinchi pake
 ## Nimalarni qila olmaydi
 
 - **IP manzilingizni yashirmaydi.** Shroudly VPN emas. Mamlakatingizdagi foydalanuvchilarni oʻzi (oʻz qoidalari yoki sanksiyalar sababli) rad etadigan xizmat sizni ham baribir rad etadi. Sayt sizni oʻzi rad etganda Shroudly bu haqda aytadi, shunda siz behuda urinishda davom etmaysiz.
-- **Butunlay bloklangan manzilga ulana olmaydi.** Agar tarmoq saytning nomini emas, balki IP manzilining oʻzini bloklasa, faqat VPN yoki shunga oʻxshash tunnel orqali oʻtish mumkin.
+- **Butunlay bloklangan manzilga ulana olmaydi.** Agar tarmoq saytning nomini emas, balki IP manzilining oʻzini bloklasa, faqat VPN yoki shunga oʻxshash tunnel orqali oʻtish mumkin. Agar tarmoq ilovaning trafigini shunchaki tanib qolmay, uning serverlari manzillarining oʻzini bloklasa, Shroudly buni bir qatorda aytadi; unda yechim ilovaning oʻz proksi sozlamasi yoki VPN boʻladi, chunki Shroudly VPN emas.
 
 ## Yuklab olish va oʻrnatish
 
@@ -147,7 +147,7 @@ Qaysi bloklangan sayt qaysi usul bilan ochilgani faqat kompyuteringizda, cheklan
 ## Muammo haqida xabar berish
 
 1. Eng soʻnggi versiyadan foydalanayotganingizga va boshqa hech qanday chetlab oʻtish vositasi yoki VPN ishlamayotganiga ishonch hosil qiling.
-2. Muammoni qayta yuzaga keltiring, soʻng **Jurnal** boʻlimini oching va seans boshidan muammo yuz bergandan keyingacha boʻlgan hamma narsani nusxalang.
+2. Muammoni qayta yuzaga keltiring, soʻng **Jurnal** boʻlimini oching va **Jurnalni nusxalash** tugmasini bosing (u bildirishnomalar sohasidagi belgining menyusida ham bor): butun jurnal versiyangiz va tizimingiz haqidagi maʼlumot bilan birga almashish buferiga koʻchiriladi. Androidda **Haqida** boʻlimini oching va **Jurnalni ulashish** tugmasini bosing. Hech narsa oʻz-oʻzidan hech qayerga yuborilmaydi.
 3. <https://github.com/umutxyp/Shroudly/issues/new> sahifasida yangi murojaat (issue) oching. Qaysi sayt yoki dastur ishlamayotganini, operatsion tizimingizni va internet provayderingizni yozing hamda jurnalni joylashtiring. Jurnalda siz ochgan saytlarning nomlari boʻladi; ulashishni istamaganlaringizni oʻchirib tashlang.
 
 **Xavfsizlik muammolari** (foydalanuvchilarga zarar yetkazishi mumkin boʻlgan har qanday narsa) haqida ochiq xabar berilmasligi kerak. Ular haqida <https://github.com/umutxyp/Shroudly/security/advisories/new> sahifasida maxfiy tarzda xabar bering.

@@ -16,7 +16,7 @@ Most internet filters decide what to block by reading the first packet of each c
 ## What it cannot do
 
 - **It does not hide your address.** Shroudly is not a VPN. A service that refuses users from your country on its own (because of its own rules or sanctions) still refuses you. Shroudly tells you when a site turns you away itself, so you do not keep trying.
-- **It cannot reach an address that is blocked outright.** If the network blocks the site's IP address itself, rather than its name, only a VPN or a similar tunnel gets through.
+- **It cannot reach an address that is blocked outright.** If the network blocks the site's IP address itself, rather than its name, only a VPN or a similar tunnel gets through. When a network blocks an app's server addresses themselves, not just recognises its traffic, Shroudly says so in one line: the app's own proxy setting or a VPN is the way then, because Shroudly is not a VPN.
 
 ## Download and install
 
@@ -147,7 +147,7 @@ Which technique opened which blocked site is remembered on your computer only, f
 ## Reporting a problem
 
 1. Make sure you have the newest version and that no other bypass tool or VPN is running.
-2. Make the problem happen, then open **Logs** and copy everything from the start of the session until after the problem.
+2. Make the problem happen, then open **Logs** and press **Copy logs** (it is also in the menu of the icon in the notification area): the whole log, with your version and system, goes to the clipboard. On Android, open **About** and tap **Share logs**. Nothing is sent anywhere by itself.
 3. Open an issue at <https://github.com/umutxyp/Shroudly/issues/new>. Write which site or program fails, your operating system and your internet provider, and paste the log. The log contains the names of the sites you opened; remove any you do not want to share.
 
 **Security problems** (anything that could harm users) should not be reported in public. Report them privately at <https://github.com/umutxyp/Shroudly/security/advisories/new>.

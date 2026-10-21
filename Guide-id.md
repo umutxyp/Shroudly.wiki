@@ -16,7 +16,7 @@ Sebagian besar filter internet menentukan apa yang diblokir dengan membaca paket
 ## Apa yang tidak bisa dilakukan
 
 - **Shroudly tidak menyembunyikan alamat IP Anda.** Shroudly bukan VPN. Layanan yang atas kemauannya sendiri menolak pengguna dari negara Anda (karena aturannya sendiri atau karena sanksi) tetap akan menolak Anda. Shroudly memberi tahu Anda jika situs itu sendiri yang menolak Anda, jadi Anda tidak perlu terus mencoba.
-- **Shroudly tidak bisa menjangkau alamat yang diblokir sepenuhnya.** Jika jaringan memblokir alamat IP situs itu sendiri, bukan namanya, hanya VPN atau terowongan serupa yang bisa menembusnya.
+- **Shroudly tidak bisa menjangkau alamat yang diblokir sepenuhnya.** Jika jaringan memblokir alamat IP situs itu sendiri, bukan namanya, hanya VPN atau terowongan serupa yang bisa menembusnya. Jika jaringan memblokir alamat server sebuah aplikasi itu sendiri, bukan sekadar mengenali lalu lintasnya, Shroudly memberi tahu hal itu dalam satu baris; jalan keluarnya adalah pengaturan proxy milik aplikasi itu sendiri atau VPN, karena Shroudly bukan VPN.
 
 ## Unduh dan instal
 
@@ -147,7 +147,7 @@ Teknik yang berhasil membuka tiap situs terblokir hanya diingat di komputer Anda
 ## Melaporkan masalah
 
 1. Pastikan Anda memakai versi terbaru dan tidak ada alat penembus blokir atau VPN lain yang sedang berjalan.
-2. Munculkan masalahnya, lalu buka **Log** dan salin semuanya dari awal sesi hingga setelah masalah terjadi.
+2. Munculkan masalahnya, lalu buka **Log** dan tekan **Salin log** (tombol ini juga ada di menu ikon di area notifikasi): seluruh log, beserta versi dan sistem Anda, disalin ke papan klip. Di Android, buka **Tentang** lalu ketuk **Bagikan log**. Tidak ada yang dikirim ke mana pun dengan sendirinya.
 3. Buka issue di <https://github.com/umutxyp/Shroudly/issues/new>. Tuliskan situs atau program mana yang gagal, sistem operasi Anda, dan penyedia internet Anda, lalu tempelkan log-nya. Log berisi nama-nama situs yang Anda buka; hapus yang tidak ingin Anda bagikan.
 
 **Masalah keamanan** (apa pun yang bisa merugikan pengguna) jangan dilaporkan secara publik. Laporkan secara pribadi di <https://github.com/umutxyp/Shroudly/security/advisories/new>.

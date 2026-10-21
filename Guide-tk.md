@@ -16,7 +16,7 @@ Internet süzgüçleriniň köpüsi nämäni petiklemelidigini her birikmäniň 
 ## Näme edip bilmeýär
 
 - **IP salgyňyzy gizlemeýär.** Shroudly VPN däl. Siziň ýurduňyzdaky ulanyjylary özi (öz düzgünleri ýa-da sanksiýalar sebäpli) kabul etmeýän hyzmat sizi hem barybir kabul etmeýär. Saýt sizi özi ret edende Shroudly muny size aýdýar, şeýlelikde siz biderek synanyşmagy dowam etdirmeýärsiňiz.
-- **Doly petiklenen salga ýetip bilmeýär.** Eger tor saýtyň adyny däl-de, IP salgysynyň özüni petikleýän bolsa, diňe VPN ýa-da şoňa meňzeş tunel geçip bilýär.
+- **Doly petiklenen salga ýetip bilmeýär.** Eger tor saýtyň adyny däl-de, IP salgysynyň özüni petikleýän bolsa, diňe VPN ýa-da şoňa meňzeş tunel geçip bilýär. Eger tor bir programmanyň trafigini diňe tanamak bilen çäklenmän, onuň serwerleriniň salgylarynyň özüni petikleýän bolsa, Shroudly muny bir setirde aýdýar; şonda çykalga programmanyň öz proksi sazlamasy ýa-da VPN bolýar, sebäbi Shroudly VPN däl.
 
 ## Ýükläp almak we gurnamak
 
@@ -147,7 +147,7 @@ Haýsy petiklenen saýtyň haýsy usul bilen açylandygy diňe siziň kompýuter
 ## Mesele barada habar bermek
 
 1. Iň täze wersiýany ulanýandygyňyza we başga hiç bir aýlanyp geçiş guralynyň ýa-da VPN-iň işlemeýändigine göz ýetiriň.
-2. Meseläni gaýtadan dörediň, soňra **Ýazgylar** bölümini açyň we sessiýanyň başyndan başlap mesele ýüze çykandan soňky pursada çenli ähli zady göçüriň.
+2. Meseläni gaýtadan dörediň, soňra **Ýazgylar** bölümini açyň we **Ýazgylary göçüriň** düwmesine basyň (ol bildiriş meýdançasyndaky nyşanyň menýusynda hem bar): ähli ýazgylar wersiýaňyz we ulgamyňyz bilen bilelikde alyş-çalyş buferine göçürilýär. Android-de **Maglumat** bölümini açyň we **Ýazgylary paýlaş** düwmesine basyň. Hiç zat öz-özünden hiç ýere iberilmeýär.
 3. <https://github.com/umutxyp/Shroudly/issues/new> salgysynda täze mesele (issue) açyň. Haýsy saýtyň ýa-da programmanyň işlemeýändigini, operasiýa ulgamyňyzy we internet üpjünçiňizi ýazyň we ýazgylary goýuň. Ýazgylarda açan saýtlaryňyzyň atlary bolýar; paýlaşmak islemeýänleriňizi pozuň.
 
 **Howpsuzlyk meseleleri** (ulanyjylara zyýan ýetirip biljek islendik zat) barada açyk habar berilmeli däl. Olar barada <https://github.com/umutxyp/Shroudly/security/advisories/new> salgysynda gizlin habar beriň.

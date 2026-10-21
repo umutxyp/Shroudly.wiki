@@ -16,7 +16,7 @@ A maioria dos filtros de internet decide o que bloquear lendo o primeiro pacote 
 ## O que o Shroudly não consegue fazer
 
 - **Ele não esconde seu endereço.** O Shroudly não é uma VPN. Um serviço que recusa por conta própria usuários do seu país (por regras próprias ou por sanções) continua recusando você. O Shroudly avisa quando um site recusa você por conta própria, para que você não fique tentando à toa.
-- **Ele não alcança um endereço bloqueado por completo.** Se a rede bloqueia o próprio endereço IP do site, e não o nome dele, só uma VPN ou um túnel parecido consegue passar.
+- **Ele não alcança um endereço bloqueado por completo.** Se a rede bloqueia o próprio endereço IP do site, e não o nome dele, só uma VPN ou um túnel parecido consegue passar. Quando uma rede bloqueia os próprios endereços dos servidores de um aplicativo, e não só reconhece o tráfego dele, o Shroudly avisa isso em uma linha: aí o caminho é a configuração de proxy do próprio aplicativo ou uma VPN, porque o Shroudly não é uma VPN.
 
 ## Download e instalação
 
@@ -147,7 +147,7 @@ A técnica que abriu cada site bloqueado fica guardada só no seu computador, po
 ## Como relatar um problema
 
 1. Confira se você está com a versão mais recente e se nenhuma outra ferramenta de contorno ou VPN está rodando.
-2. Faça o problema acontecer; depois abra **Registros** e copie tudo desde o início da sessão até depois do problema.
+2. Faça o problema acontecer; depois abra **Registros** e clique em **Copiar registros** (também está no menu do ícone na área de notificação): o registro inteiro, com a sua versão e o seu sistema, vai para a área de transferência. No Android, abra **Sobre** e toque em **Compartilhar registros**. Nada é enviado para lugar nenhum por conta própria.
 3. Abra uma issue em <https://github.com/umutxyp/Shroudly/issues/new>. Informe qual site ou programa está falhando, seu sistema operacional e seu provedor de internet, e cole o registro. O registro contém os nomes dos sites que você abriu; apague os que você não quiser compartilhar.
 
 **Problemas de segurança** (qualquer coisa que possa prejudicar os usuários) não devem ser relatados publicamente. Relate-os de forma privada em <https://github.com/umutxyp/Shroudly/security/advisories/new>.

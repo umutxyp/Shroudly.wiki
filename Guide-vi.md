@@ -16,7 +16,7 @@ Hầu hết các bộ lọc internet quyết định chặn cái gì bằng các
 ## Những điều Shroudly không làm được
 
 - **Không ẩn địa chỉ IP của bạn.** Shroudly không phải là VPN. Một dịch vụ tự từ chối người dùng từ quốc gia của bạn (do quy định riêng của họ hoặc do lệnh trừng phạt) vẫn sẽ từ chối bạn. Shroudly sẽ cho bạn biết khi chính trang đó từ chối bạn, để bạn không phải thử mãi.
-- **Không thể truy cập địa chỉ đã bị chặn hẳn.** Nếu mạng chặn chính địa chỉ IP của trang chứ không phải tên của nó, chỉ VPN hoặc một đường hầm tương tự mới vượt qua được.
+- **Không thể truy cập địa chỉ đã bị chặn hẳn.** Nếu mạng chặn chính địa chỉ IP của trang chứ không phải tên của nó, chỉ VPN hoặc một đường hầm tương tự mới vượt qua được. Khi mạng chặn chính địa chỉ các máy chủ của một ứng dụng, chứ không chỉ nhận ra lưu lượng của nó, Shroudly sẽ cho bạn biết bằng một dòng; khi đó cách giải quyết là thiết lập proxy riêng của ứng dụng hoặc một VPN, vì Shroudly không phải là VPN.
 
 ## Tải về và cài đặt
 
@@ -147,7 +147,7 @@ Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nh�
 ## Báo cáo sự cố
 
 1. Đảm bảo bạn đang dùng phiên bản mới nhất và không có công cụ vượt chặn hay VPN nào khác đang chạy.
-2. Tái hiện sự cố, rồi mở **Nhật ký** và sao chép toàn bộ nội dung từ đầu phiên cho đến sau khi sự cố xảy ra.
+2. Tái hiện sự cố, rồi mở **Nhật ký** và nhấn **Sao chép nhật ký** (nút này cũng có trong menu của biểu tượng ở vùng thông báo): toàn bộ nhật ký, kèm phiên bản và hệ thống của bạn, được sao chép vào bộ nhớ tạm. Trên Android, mở **Giới thiệu** và chạm vào **Chia sẻ nhật ký**. Không có gì tự động được gửi đi đâu cả.
 3. Mở một issue tại <https://github.com/umutxyp/Shroudly/issues/new>. Ghi rõ trang hoặc chương trình nào bị lỗi, hệ điều hành và nhà cung cấp internet của bạn, rồi dán nhật ký vào. Nhật ký có chứa tên các trang bạn đã mở; hãy xóa những trang bạn không muốn chia sẻ.
 
 **Sự cố bảo mật** (bất cứ điều gì có thể gây hại cho người dùng) không nên được báo cáo công khai. Hãy báo cáo riêng tư tại <https://github.com/umutxyp/Shroudly/security/advisories/new>.
