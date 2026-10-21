@@ -87,7 +87,7 @@ O Shroudly continua rodando em segundo plano quando você fecha a janela dele, c
 - **Testar um site:** digite o endereço de um site; o Shroudly testa todas as técnicas nele e diz o que o bloqueia, qual técnica funciona ou se é o próprio site que está recusando você.
 - **Instalar atualizações automaticamente**, **Mostrar notificações**, **Me incluir na contagem ao vivo** (uma contagem anônima das cópias em execução; veja Privacidade), **Minimizar para a bandeja** e **Mostrar ícone na área de notificação**: quando o ícone está oculto, abra o Shroudly de novo para ver a janela dele.
 - **Sair do Shroudly:** para a proteção e restaura todas as configurações.
-- **No Android** não há ajustes para mudar: o app segue o idioma do celular (a partir do Android 13, você também pode escolher um idioma só para o Shroudly nas configurações do sistema), e todo o resto funciona sozinho.
+- **No Android** há um único ajuste, em Sobre: **Me incluir na contagem ao vivo** (veja Privacidade). O app segue o idioma do celular (a partir do Android 13, você também pode escolher um idioma só para o Shroudly nas configurações do sistema), e todo o resto funciona sozinho.
 
 ## Quando algo não abre
 
@@ -133,7 +133,7 @@ Siga estes passos na ordem; a maioria dos problemas se resolve em um deles.
 
 O Shroudly não coleta dados pessoais e não tem contas. Ele só se comunica com:
 
-- **A contagem ao vivo**, só se **Me incluir na contagem ao vivo** estiver ativado e só enquanto a proteção estiver ativa: um número aleatório que muda toda vez que o app é aberto. Nenhum endereço nem qualquer outro dado é armazenado.
+- **A contagem ao vivo**, só se **Me incluir na contagem ao vivo** estiver ativado e só enquanto a proteção estiver ativa: um número aleatório que muda toda vez que a proteção é iniciada (nos Ajustes no computador, em Sobre no Android). Nenhum endereço nem qualquer outro dado é armazenado.
 - **GitHub**, para as atualizações e para a lista de sites bloqueados.
 - **Resolvedores de DNS criptografado** (como Cloudflare, Google e Quad9), para consultar nomes, enquanto o **DNS antienvenenamento** estiver ativado.
 - **Os servidores de atualização do Discord**, só com **App do Discord** ativado, pedindo exatamente o que o próprio Discord pediria.
@@ -142,7 +142,7 @@ O Shroudly não coleta dados pessoais e não tem contas. Ele só se comunica com
 
 A técnica que abriu cada site bloqueado fica guardada só no seu computador, por um tempo limitado, e nunca é enviada para lugar nenhum. A descrição completa, com links para a política de privacidade de cada serviço, está no [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**O app para Android** também não coleta nada e não tem contagem ao vivo. Ele só se comunica com os sites e apps que você usa, com os resolvedores de DNS criptografado e, no máximo uma vez a cada seis horas, com o GitHub, para ver se saiu uma versão nova (na versão instalada pelo APK; ele nunca baixa nem instala nada sozinho). Nada dele entra em backup nem é copiado para outro aparelho, porque os dados dele incluem quais sites bloqueados foram abertos.
+**O app para Android** também não coleta nada. Ele entra na mesma contagem ao vivo exatamente do mesmo jeito (só enquanto a proteção estiver ativa, pela conexão protegida; desative em Sobre → **Me incluir na contagem ao vivo**) e, fora isso, só se comunica com os sites e apps que você usa, com os resolvedores de DNS criptografado e, no máximo uma vez a cada seis horas, com o GitHub, para ver se saiu uma versão nova (na versão instalada pelo APK; ele nunca baixa nem instala nada sozinho). Nada dele entra em backup nem é copiado para outro aparelho, porque os dados dele incluem quais sites bloqueados foram abertos.
 
 ## Como relatar um problema
 

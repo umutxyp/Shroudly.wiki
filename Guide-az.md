@@ -87,7 +87,7 @@ Pəncərəsini bağlayanda Shroudly arxa planda işləməyə davam edir, nişan�
 - **Sayt testi:** saytın ünvanını yaz; Shroudly bütün üsulları onun üzərində sınayır və saytı nəyin blokladığını, hansı üsulun işlədiyini və ya saytın səni özünün rədd etdiyini deyir.
 - **Yeniləmələri avtomatik quraşdır**, **Bildirişləri göstər**, **Məni də canlı saya əlavə et** (işləyən nüsxələrin anonim sayı; Məxfilik bölməsinə bax), **Treyə kiçilt** və **Bildiriş sahəsində nişanı göstər**: nişan gizli olanda pəncərəni açmaq üçün Shroudly-ni yenidən işə sal.
 - **Shroudly-dən çıx:** qorumanı dayandırır və bütün ayarları əvvəlki vəziyyətinə qaytarır.
-- **Android-də** dəyişiləsi ayar yoxdur: tətbiq telefonun dilindən istifadə edir (Android 13 və sonrakılarda sistem ayarlarından yalnız Shroudly üçün ayrıca dil də seçə bilərsən), qalan hər şey özü işləyir.
+- **Android-də** bir ayar var, Haqqında bölməsində: **Məni də canlı saya əlavə et** (Məxfilik bölməsinə bax). Tətbiq telefonun dilindən istifadə edir (Android 13 və sonrakılarda sistem ayarlarından yalnız Shroudly üçün ayrıca dil də seçə bilərsən), qalan hər şey özü işləyir.
 
 ## Nəsə açılmırsa
 
@@ -133,7 +133,7 @@ Bunları ardıcıllıqla yoxla; problemlərin çoxu onlardan birində həll olun
 
 Shroudly şəxsi məlumat toplamır, hesab da yoxdur. Onun əlaqə saxladığı yeganə yerlər bunlardır:
 
-- **Canlı say**, yalnız **Məni də canlı saya əlavə et** açıq olduqda və yalnız qoruma açıq olarkən: tətbiq hər dəfə başlayanda dəyişən təsadüfi bir ədəd. Heç bir ünvan və ya başqa məlumat saxlanılmır.
+- **Canlı say**, yalnız **Məni də canlı saya əlavə et** açıq olduqda və yalnız qoruma açıq olarkən: qoruma hər dəfə başlayanda dəyişən təsadüfi bir ədəd (kompüterdə Ayarlarda, Android-də Haqqında bölməsində). Heç bir ünvan və ya başqa məlumat saxlanılmır.
 - **GitHub**, yeniləmələr və bloklanmış saytların siyahısı üçün.
 - **Şifrələnmiş DNS serverləri** (məsələn, Cloudflare, Google və Quad9), **DNS zəhərlənməsindən qoruma** açıq olarkən adları sorğulamaq üçün.
 - **Discord-un yeniləmə serverləri**, yalnız **Discord tətbiqi** açıq olduqda; Discord-un özünün soruşacağı şeyin eynisini soruşur.
@@ -142,7 +142,7 @@ Shroudly şəxsi məlumat toplamır, hesab da yoxdur. Onun əlaqə saxladığı 
 
 Hansı bloklanmış saytın hansı üsulla açıldığı yalnız sənin kompüterində, məhdud müddət ərzində yadda saxlanılır və heç yerə göndərilmir. Hər xidmətin məxfilik siyasətinə keçidlərlə birlikdə tam təsvir [README](https://github.com/umutxyp/Shroudly#privacy) faylındadır.
 
-**Android tətbiqi** də heç nə toplamır və onda canlı say yoxdur. O, yalnız istifadə etdiyin saytlar və tətbiqlər, şifrələnmiş DNS serverləri ilə və yeni versiyanın çıxıb-çıxmadığını yoxlamaq üçün ən çoxu altı saatda bir dəfə GitHub ilə əlaqə saxlayır (APK-dan quraşdırılmış versiyada; özü heç nə yükləmir və quraşdırmır). Məlumatlarında hansı bloklanmış saytların açıldığı da olduğu üçün heç biri ehtiyat nüsxəyə düşmür və başqa cihaza köçürülmür.
+**Android tətbiqi** də heç nə toplamır. O, eyni canlı saya tam eyni qaydada qoşulur (yalnız qoruma açıq olarkən, qorunan bağlantı üzərindən; Haqqında → **Məni də canlı saya əlavə et** ilə söndürülür), bundan başqa isə yalnız istifadə etdiyin saytlar və tətbiqlər, şifrələnmiş DNS serverləri ilə və yeni versiyanın çıxıb-çıxmadığını yoxlamaq üçün ən çoxu altı saatda bir dəfə GitHub ilə əlaqə saxlayır (APK-dan quraşdırılmış versiyada; özü heç nə yükləmir və quraşdırmır). Məlumatlarında hansı bloklanmış saytların açıldığı da olduğu üçün heç biri ehtiyat nüsxəyə düşmür və başqa cihaza köçürülmür.
 
 ## Problemi bildirmək
 

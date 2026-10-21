@@ -87,7 +87,7 @@ Shroudly tetap berjalan di latar belakang saat Anda menutup jendelanya, dengan i
 - **Uji situs:** masukkan alamat situs; Shroudly mencoba setiap teknik pada situs itu lalu memberi tahu Anda apa yang memblokirnya, teknik mana yang berhasil, atau bahwa situs itu sendiri yang menolak Anda.
 - **Pasang pembaruan secara otomatis**, **Tampilkan notifikasi**, **Hitung saya dalam jumlah pengguna online** (hitungan anonim jumlah Shroudly yang sedang berjalan; lihat Privasi), **Perkecil ke baki**, dan **Tampilkan ikon di area notifikasi**: jika ikonnya disembunyikan, jalankan Shroudly lagi untuk membuka jendelanya.
 - **Keluar dari Shroudly:** menghentikan perlindungan dan mengembalikan semua pengaturan.
-- **Di Android** tidak ada pengaturan yang perlu diubah: aplikasi mengikuti bahasa ponsel (mulai Android 13 Anda juga bisa memilih bahasa tersendiri khusus untuk Shroudly di setelan sistem), dan semua hal lain berjalan sendiri.
+- **Di Android** hanya ada satu pengaturan, di Tentang: **Hitung saya dalam jumlah pengguna online** (lihat Privasi). Aplikasi mengikuti bahasa ponsel (mulai Android 13 Anda juga bisa memilih bahasa tersendiri khusus untuk Shroudly di setelan sistem), dan semua hal lain berjalan sendiri.
 
 ## Jika ada yang tidak terbuka
 
@@ -133,7 +133,7 @@ Coba langkah-langkah ini secara berurutan; sebagian besar masalah selesai di sal
 
 Shroudly tidak mengumpulkan data pribadi dan tidak memakai akun. Satu-satunya yang dihubungi Shroudly adalah:
 
-- **Penghitung langsung**, hanya jika **Hitung saya dalam jumlah pengguna online** aktif dan hanya selama perlindungan aktif: sebuah angka acak yang berubah setiap kali aplikasi dijalankan. Tidak ada alamat atau detail lain yang disimpan.
+- **Penghitung langsung**, hanya jika **Hitung saya dalam jumlah pengguna online** aktif dan hanya selama perlindungan aktif: sebuah angka acak yang berubah setiap kali perlindungan dimulai (di Pengaturan pada komputer, di Tentang pada Android). Tidak ada alamat atau detail lain yang disimpan.
 - **GitHub**, untuk pembaruan dan untuk daftar situs yang diblokir.
 - **Server DNS terenkripsi** (seperti Cloudflare, Google, dan Quad9) untuk mencari nama domain, selama **Antiperacunan DNS** aktif.
 - **Server pembaruan Discord**, hanya jika **Aplikasi Discord** aktif, dengan permintaan yang persis sama dengan yang akan dikirim Discord sendiri.
@@ -142,7 +142,7 @@ Shroudly tidak mengumpulkan data pribadi dan tidak memakai akun. Satu-satunya ya
 
 Teknik yang berhasil membuka tiap situs terblokir hanya diingat di komputer Anda, untuk waktu yang terbatas, dan tidak pernah dikirim ke mana pun. Penjelasan lengkapnya, beserta tautan ke kebijakan privasi setiap layanan, ada di [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**Aplikasi Android** juga tidak mengumpulkan apa pun dan tidak memiliki penghitung langsung. Aplikasi ini hanya menghubungi situs dan aplikasi yang Anda gunakan, server DNS terenkripsi, dan paling sering sekali setiap enam jam GitHub, untuk melihat apakah ada versi baru (pada versi yang dipasang dari APK; aplikasi ini tidak pernah mengunduh atau memasang apa pun sendiri). Tidak ada datanya yang dicadangkan atau disalin ke perangkat lain, karena data itu juga mencakup situs terblokir mana saja yang pernah dibuka.
+**Aplikasi Android** juga tidak mengumpulkan apa pun. Aplikasi ini dihitung dalam penghitung langsung yang sama dengan cara yang persis sama (hanya selama perlindungan aktif, melalui koneksi yang dilindungi; matikan di Tentang → **Hitung saya dalam jumlah pengguna online**), dan selain itu hanya menghubungi situs dan aplikasi yang Anda gunakan, server DNS terenkripsi, dan paling sering sekali setiap enam jam GitHub, untuk melihat apakah ada versi baru (pada versi yang dipasang dari APK; aplikasi ini tidak pernah mengunduh atau memasang apa pun sendiri). Tidak ada datanya yang dicadangkan atau disalin ke perangkat lain, karena data itu juga mencakup situs terblokir mana saja yang pernah dibuka.
 
 ## Melaporkan masalah
 

@@ -87,7 +87,7 @@ Shroudly keeps running in the background when you close its window, with an icon
 - **Test a site:** enter a site's address; Shroudly tries every technique on it and tells you what blocks it, which technique works, or that the site refuses you itself.
 - **Install updates automatically**, **Show notifications**, **Count me in the live total** (an anonymous count of running copies; see Privacy), **Minimize to tray** and **Show icon in the notification area**: when the icon is hidden, start Shroudly again to open its window.
 - **Quit Shroudly:** stops protection and puts every setting back.
-- **On Android** there are no settings to change: the app follows the phone's language (on Android 13 and later you can also choose a language for Shroudly alone in the system settings), and everything else works by itself.
+- **On Android** there is one setting, under About: **Count me in the live total** (see Privacy). The app follows the phone's language (on Android 13 and later you can also choose a language for Shroudly alone in the system settings), and everything else works by itself.
 
 ## When something does not open
 
@@ -133,7 +133,7 @@ Go through these in order; most problems end at one of them.
 
 Shroudly does not collect personal data and has no account. The only things it contacts are:
 
-- **The live count**, only if **Count me in the live total** is on and only while protection is on: a random number that changes every time the app starts. No address or other detail is stored.
+- **The live count**, only if **Count me in the live total** is on and only while protection is on: a random number that changes every time protection starts (in Settings on a computer, under About on Android). No address or other detail is stored.
 - **GitHub**, for updates and for the list of blocked sites.
 - **Encrypted DNS resolvers** (such as Cloudflare, Google and Quad9) to look names up, while **DNS anti-poisoning** is on.
 - **Discord's update servers**, only with **Discord app** on, asking exactly what Discord itself would ask.
@@ -142,7 +142,7 @@ Shroudly does not collect personal data and has no account. The only things it c
 
 Which technique opened which blocked site is remembered on your computer only, for a limited time, and never sent anywhere. The full description, with links to each service's privacy policy, is in the [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**The Android app** collects nothing either and has no live count. It contacts only the sites and apps you use, the encrypted DNS resolvers and, at most every six hours, GitHub, to see whether a newer version is out (in the version installed from the APK; it never downloads or installs anything by itself). Nothing of it is backed up or copied to another device, because its data includes which blocked sites were opened.
+**The Android app** collects nothing either. It is counted in the same live count in exactly the same way (only while protection is on, through the protected connection; turn it off under About → **Count me in the live total**), and otherwise contacts only the sites and apps you use, the encrypted DNS resolvers and, at most every six hours, GitHub, to see whether a newer version is out (in the version installed from the APK; it never downloads or installs anything by itself). Nothing of it is backed up or copied to another device, because its data includes which blocked sites were opened.
 
 ## Reporting a problem
 

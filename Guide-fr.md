@@ -87,7 +87,7 @@ Shroudly continue de fonctionner en arrière-plan quand vous fermez sa fenêtre,
 - **Tester un site :** saisissez l'adresse d'un site ; Shroudly essaie toutes les techniques sur ce site et vous dit ce qui le bloque, quelle technique fonctionne, ou bien que le site vous refuse lui-même.
 - **Installer les mises à jour automatiquement**, **Afficher les notifications**, **Me compter dans le total en direct** (un décompte anonyme des copies en cours d'exécution ; voir Confidentialité), **Réduire dans la barre système** et **Afficher l'icône dans la zone de notification** : quand l'icône est masquée, relancez Shroudly pour ouvrir sa fenêtre.
 - **Quitter Shroudly :** désactive la protection et rétablit tous les réglages.
-- **Sur Android**, il n'y a aucun réglage à modifier : l'appli suit la langue du téléphone (à partir d'Android 13, vous pouvez aussi choisir une langue pour Shroudly seul dans les paramètres du système), et tout le reste se fait tout seul.
+- **Sur Android**, il y a un seul réglage, dans À propos : **Me compter dans le total en direct** (voir Confidentialité). L'appli suit la langue du téléphone (à partir d'Android 13, vous pouvez aussi choisir une langue pour Shroudly seul dans les paramètres du système), et tout le reste se fait tout seul.
 
 ## Quand quelque chose ne s'ouvre pas
 
@@ -133,7 +133,7 @@ Suivez ces étapes dans l'ordre ; la plupart des problèmes se règlent à l'une
 
 Shroudly ne collecte aucune donnée personnelle et n'utilise aucun compte. Les seuls services qu'il contacte sont :
 
-- **Le total en direct**, uniquement si **Me compter dans le total en direct** est activé et seulement tant que la protection est active : un nombre aléatoire qui change à chaque démarrage de l'application. Aucune adresse ni aucune autre information n'est conservée.
+- **Le total en direct**, uniquement si **Me compter dans le total en direct** est activé et seulement tant que la protection est active : un nombre aléatoire qui change à chaque démarrage de la protection (dans les Réglages sur un ordinateur, dans À propos sur Android). Aucune adresse ni aucune autre information n'est conservée.
 - **GitHub**, pour les mises à jour et pour la liste des sites bloqués.
 - **Des résolveurs DNS chiffrés** (comme Cloudflare, Google et Quad9), pour résoudre les noms, tant que l'**Anti-empoisonnement DNS** est activé.
 - **Les serveurs de mise à jour de Discord**, uniquement si **App Discord** est activé, en demandant exactement ce que Discord lui-même demanderait.
@@ -142,7 +142,7 @@ Shroudly ne collecte aucune donnée personnelle et n'utilise aucun compte. Les s
 
 La technique qui a permis d'ouvrir chaque site bloqué est mémorisée uniquement sur votre ordinateur, pour une durée limitée, et n'est jamais envoyée nulle part. La description complète, avec les liens vers la politique de confidentialité de chaque service, se trouve dans le [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**L'appli Android** ne collecte rien non plus et n'a pas de total en direct. Elle ne contacte que les sites et les applis que vous utilisez, les résolveurs DNS chiffrés et, au plus une fois toutes les six heures, GitHub, pour savoir si une nouvelle version est sortie (dans la version installée depuis l'APK ; elle ne télécharge ni n'installe jamais rien d'elle-même). Rien n'en est sauvegardé ni copié sur un autre appareil, car ses données indiquent quels sites bloqués ont été ouverts.
+**L'appli Android** ne collecte rien non plus. Elle est comptée dans le même total en direct exactement de la même façon (uniquement tant que la protection est active, par la connexion protégée ; à désactiver dans À propos → **Me compter dans le total en direct**), et sinon elle ne contacte que les sites et les applis que vous utilisez, les résolveurs DNS chiffrés et, au plus une fois toutes les six heures, GitHub, pour savoir si une nouvelle version est sortie (dans la version installée depuis l'APK ; elle ne télécharge ni n'installe jamais rien d'elle-même). Rien n'en est sauvegardé ni copié sur un autre appareil, car ses données indiquent quels sites bloqués ont été ouverts.
 
 ## Signaler un problème
 

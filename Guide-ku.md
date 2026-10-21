@@ -87,7 +87,7 @@ Gava tu pencereya wê bigirî, Shroudly di paşxanê de dixebite û îkona wê l
 - **Malperekê biceribîne:** navnîşana malperekê binivîse; Shroudly hemû rêbazan li ser wê diceribîne û ji te re dibêje ka çi wê asteng dike, kîjan rêbaz dixebite, an jî ku malper bi xwe te red dike.
 - **Nûvekirinan bi xweber saz bike**, **Agahdariyan nîşan bide**, **Min jî têxe hejmara zindî** (hejmartineke bênav a kopiyên ku dixebitin; li beşa Nepenîtiyê binêre), **Biçûk bike nav sîniyê** û **Îkonê li qada agahdariyan nîşan bide**: dema îkon veşartî be, ji bo vekirina pencereyê Shroudly dîsa bide destpêkirin.
 - **Ji Shroudly derkeve:** parastinê radiwestîne û hemû mîhengan vedigerîne rewşa berê.
-- **Li ser Android** ti mîhenga ku were guhertin tune: sepan zimanê telefonê dişopîne (ji Android 13 û pê ve tu dikarî di mîhengên pergalê de tenê ji bo Shroudly zimanekî cuda jî hilbijêrî), û her tiştê din bi xwe dixebite.
+- **Li ser Android** tenê mîhengek heye, di beşa Derbarê de: **Min jî têxe hejmara zindî** (li Nepenîtî binêre). Sepan zimanê telefonê dişopîne (ji Android 13 û pê ve tu dikarî di mîhengên pergalê de tenê ji bo Shroudly zimanekî cuda jî hilbijêrî), û her tiştê din bi xwe dixebite.
 
 ## Gava tiştek venebe
 
@@ -133,7 +133,7 @@ Van gavan bi rêzê biceribîne; piraniya pirsgirêkan bi yek ji wan çareser di
 
 Shroudly daneyên kesane berhev nake û hesab jî tune. Ew tenê bi van re têkilî datîne:
 
-- **Hejmara zindî**, tenê heke **Min jî têxe hejmara zindî** vekirî be û tenê dema parastin vekirî be: hejmareke rasthatî ku her cara sepan dest pê dike diguhere. Ti navnîşan an hûrguliyeke din nayê tomarkirin.
+- **Hejmara zindî**, tenê heke **Min jî têxe hejmara zindî** vekirî be û tenê dema parastin vekirî be: hejmareke rasthatî ku her cara parastin dest pê dike diguhere (li komputerê di Mîhengan de, li Android di beşa Derbarê de). Ti navnîşan an hûrguliyeke din nayê tomarkirin.
 - **GitHub**, ji bo nûvekirinan û lîsteya malperên astengkirî.
 - **Serverên DNS-a şîfrekirî** (wek Cloudflare, Google û Quad9), ji bo pirsîna navan, dema **Dijî jehrkirina DNS** vekirî be.
 - **Serverên nûvekirinê yên Discordê**, tenê dema **Sepana Discord** vekirî be; tam heman tiştî dipirse ku Discord bi xwe dê bipirsiya.
@@ -142,7 +142,7 @@ Shroudly daneyên kesane berhev nake û hesab jî tune. Ew tenê bi van re têki
 
 Kîjan rêbazê kîjan malpera astengkirî vekir, tenê li ser komputera te û ji bo demeke sînordar tê tomarkirin û ti carî ji derekê re nayê şandin. Danasîna tevahî, bi lînkên polîtîkaya nepenîtiyê ya her xizmetekê re, di [README](https://github.com/umutxyp/Shroudly#privacy) de ye.
 
-**Sepana Android** jî tiştekî berhev nake û hejmara zindî tê de tune. Ew tenê bi malper û sepanên ku tu bikar tînî, bi serverên DNS-a şîfrekirî re û herî zêde her şeş saetan carekê bi GitHub re têkilî datîne, da ku bibîne ka guhertoyeke nû derketiye an na (di guhertoya ku ji APK hatiye sazkirin de; bi xwe ti tiştî danaxîne û saz nake). Ji ber ku di daneyên wê de kîjan malperên astengkirî hatine vekirin jî heye, tiştek ji wê nakeve paşkeftinê û nayê kopîkirin li cîhazeke din.
+**Sepana Android** jî tiştekî berhev nake. Ew jî tam bi heman awayî di heman hejmara zindî de tê hejmartin (tenê dema parastin vekirî be, bi riya girêdana parastî; bi Derbarê → **Min jî têxe hejmara zindî** tê girtin), û ji bilî vê ew tenê bi malper û sepanên ku tu bikar tînî, bi serverên DNS-a şîfrekirî re û herî zêde her şeş saetan carekê bi GitHub re têkilî datîne, da ku bibîne ka guhertoyeke nû derketiye an na (di guhertoya ku ji APK hatiye sazkirin de; bi xwe ti tiştî danaxîne û saz nake). Ji ber ku di daneyên wê de kîjan malperên astengkirî hatine vekirin jî heye, tiştek ji wê nakeve paşkeftinê û nayê kopîkirin li cîhazeke din.
 
 ## Ragihandina pirsgirêkê
 

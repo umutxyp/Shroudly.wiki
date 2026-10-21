@@ -87,7 +87,7 @@ Wenn du das Fenster schließt, läuft Shroudly im Hintergrund weiter, mit einem 
 - **Website testen:** Gib die Adresse einer Seite ein; Shroudly probiert alle Techniken daran aus und sagt dir, was sie sperrt, welche Technik funktioniert oder ob die Seite dich von sich aus ablehnt.
 - **Updates automatisch installieren**, **Benachrichtigungen anzeigen**, **Mich bei der Live-Zahl mitzählen** (eine anonyme Zählung der laufenden Kopien; siehe Datenschutz), **In den Infobereich minimieren** und **Symbol im Infobereich anzeigen**: Ist das Symbol ausgeblendet, starte Shroudly erneut, um sein Fenster zu öffnen.
 - **Shroudly beenden:** beendet den Schutz und stellt alle Einstellungen wieder her.
-- **Auf Android** gibt es nichts einzustellen: Die App folgt der Sprache des Handys (ab Android 13 kannst du in den Systemeinstellungen auch nur für Shroudly eine eigene Sprache wählen), alles andere läuft von selbst.
+- **Auf Android** gibt es eine einzige Einstellung, unter Info: **Mich bei der Live-Zahl mitzählen** (siehe Datenschutz). Die App folgt der Sprache des Handys (ab Android 13 kannst du in den Systemeinstellungen auch nur für Shroudly eine eigene Sprache wählen), alles andere läuft von selbst.
 
 ## Wenn sich etwas nicht öffnet
 
@@ -133,7 +133,7 @@ Geh diese Punkte der Reihe nach durch; die meisten Probleme sind bei einem davon
 
 Shroudly sammelt keine personenbezogenen Daten, und es gibt kein Konto. Die einzigen Stellen, mit denen Shroudly Verbindung aufnimmt, sind:
 
-- **Die Live-Zahl**, nur wenn **Mich bei der Live-Zahl mitzählen** eingeschaltet ist und nur, solange der Schutz läuft: eine Zufallszahl, die sich bei jedem Start der App ändert. Weder eine Adresse noch andere Angaben werden gespeichert.
+- **Die Live-Zahl**, nur wenn **Mich bei der Live-Zahl mitzählen** eingeschaltet ist und nur, solange der Schutz läuft: eine Zufallszahl, die sich bei jedem Start des Schutzes ändert (am Computer in den Optionen, auf Android unter Info). Weder eine Adresse noch andere Angaben werden gespeichert.
 - **GitHub**, für Updates und für die Liste der gesperrten Seiten.
 - **Verschlüsselte DNS-Resolver** (etwa Cloudflare, Google und Quad9), um Namen abzufragen, solange **Schutz vor DNS-Vergiftung** eingeschaltet ist.
 - **Die Update-Server von Discord**, nur wenn **Discord-App** eingeschaltet ist; dabei wird genau das abgefragt, was Discord selbst abfragen würde.
@@ -142,7 +142,7 @@ Shroudly sammelt keine personenbezogenen Daten, und es gibt kein Konto. Die einz
 
 Welche Technik welche gesperrte Seite geöffnet hat, wird nur auf deinem Computer und nur für begrenzte Zeit gespeichert und nie irgendwohin gesendet. Die vollständige Beschreibung mit Links zu den Datenschutzerklärungen der einzelnen Dienste steht im [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**Die Android-App** sammelt ebenfalls nichts und hat keine Live-Zahl. Sie nimmt nur Verbindung zu den Seiten und Apps auf, die du nutzt, zu den verschlüsselten DNS-Resolvern und höchstens alle sechs Stunden zu GitHub, um nachzusehen, ob es eine neue Version gibt (in der aus der APK installierten Version; sie lädt nie von selbst etwas herunter und installiert nichts). Nichts davon wird gesichert oder auf ein anderes Gerät kopiert, weil zu ihren Daten auch gehört, welche gesperrten Seiten geöffnet wurden.
+**Die Android-App** sammelt ebenfalls nichts. Sie wird in derselben Live-Zahl auf genau dieselbe Weise mitgezählt (nur solange der Schutz läuft, über die geschützte Verbindung; abschalten unter Info → **Mich bei der Live-Zahl mitzählen**) und nimmt sonst nur Verbindung zu den Seiten und Apps auf, die du nutzt, zu den verschlüsselten DNS-Resolvern und höchstens alle sechs Stunden zu GitHub, um nachzusehen, ob es eine neue Version gibt (in der aus der APK installierten Version; sie lädt nie von selbst etwas herunter und installiert nichts). Nichts davon wird gesichert oder auf ein anderes Gerät kopiert, weil zu ihren Daten auch gehört, welche gesperrten Seiten geöffnet wurden.
 
 ## Ein Problem melden
 

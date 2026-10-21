@@ -87,7 +87,7 @@ Pencereyi kapattığında Shroudly arka planda çalışmaya devam eder; simgesi 
 - **Site testi:** bir sitenin adresini yaz; Shroudly bütün teknikleri dener ve onu neyin engellediğini, hangi tekniğin işe yaradığını ya da seni sitenin kendisinin reddettiğini söyler.
 - **Güncellemeleri otomatik kur**, **Bildirimleri göster**, **Canlı sayıma beni de kat** (çalışan kopyaların anonim sayımı; Gizlilik bölümüne bak), **Sistem tepsisine küçült** ve **Bildirim alanında simge göster**: simge gizliyken pencereyi açmak için Shroudly'yi yeniden aç.
 - **Shroudly'den çık:** korumayı durdurur ve bütün ayarları eski haline getirir.
-- **Android'de** değiştirilecek bir ayar yoktur: uygulama telefonun dilini kullanır (Android 13 ve üstünde sistem ayarlarından yalnızca Shroudly için ayrı bir dil de seçebilirsin), geri kalan her şey kendiliğinden işler.
+- **Android'de** tek bir ayar vardır, Hakkında bölümünde: **Canlı sayıma beni de kat** (Gizlilik bölümüne bak). Uygulama telefonun dilini kullanır (Android 13 ve üstünde sistem ayarlarından yalnızca Shroudly için ayrı bir dil de seçebilirsin), geri kalan her şey kendiliğinden işler.
 
 ## Bir şey açılmıyorsa
 
@@ -133,7 +133,7 @@ Sırayla dene; sorunların çoğu bunlardan birinde çözülür.
 
 Shroudly kişisel veri toplamaz, hesap da yoktur. İletişim kurduğu yerler yalnızca şunlardır:
 
-- **Canlı sayım:** yalnızca **Canlı sayıma beni de kat** açıksa ve yalnızca koruma açıkken; uygulama her açıldığında değişen rastgele bir sayı. Adres ya da başka bir bilgi saklanmaz.
+- **Canlı sayım:** yalnızca **Canlı sayıma beni de kat** açıksa ve yalnızca koruma açıkken; koruma her başladığında değişen rastgele bir sayı (bilgisayarda Ayarlar'da, Android'de Hakkında bölümünde). Adres ya da başka bir bilgi saklanmaz.
 - **GitHub:** güncellemeler ve engelli siteler listesi için.
 - **Şifreli DNS sunucuları** (Cloudflare, Google, Quad9 gibi): **DNS zehirlenme koruması** açıkken adları sorgulamak için.
 - **Discord'un güncelleme sunucuları:** yalnızca **Discord uygulaması** açıksa; Discord'un kendisinin soracağı şeyin aynısını sorar.
@@ -142,7 +142,7 @@ Shroudly kişisel veri toplamaz, hesap da yoktur. İletişim kurduğu yerler yal
 
 Hangi engelli sitenin hangi teknikle açıldığı yalnızca senin bilgisayarında, sınırlı bir süre hatırlanır ve hiçbir yere gönderilmez. Her servisin gizlilik politikasının bağlantılarıyla birlikte tam açıklama [README](https://github.com/umutxyp/Shroudly#privacy)'de.
 
-**Android uygulaması** da hiçbir veri toplamaz ve canlı sayımı yoktur. Yalnızca kullandığın sitelerle ve uygulamalarla, şifreli DNS sunucularıyla ve en fazla altı saatte bir, yeni sürüm olup olmadığına bakmak için GitHub ile iletişim kurar (APK'dan kurulan sürümde; kendiliğinden hiçbir şey indirmez ya da kurmaz). Verilerinde hangi engelli sitelerin açıldığı da bulunduğu için hiçbiri yedeklenmez ya da başka bir cihaza kopyalanmaz.
+**Android uygulaması** da hiçbir veri toplamaz. Aynı canlı sayıma tam olarak aynı şekilde katılır (yalnızca koruma açıkken, korumalı bağlantı üzerinden; Hakkında → **Canlı sayıma beni de kat** ile kapatılır); bunun dışında yalnızca kullandığın sitelerle ve uygulamalarla, şifreli DNS sunucularıyla ve en fazla altı saatte bir, yeni sürüm olup olmadığına bakmak için GitHub ile iletişim kurar (APK'dan kurulan sürümde; kendiliğinden hiçbir şey indirmez ya da kurmaz). Verilerinde hangi engelli sitelerin açıldığı da bulunduğu için hiçbiri yedeklenmez ya da başka bir cihaza kopyalanmaz.
 
 ## Sorun bildirme
 

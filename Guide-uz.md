@@ -87,7 +87,7 @@ Oynasini yopganingizda Shroudly fonda ishlashda davom etadi, uning belgisi esa b
 - **Saytni tekshirish:** sayt manzilini kiriting; Shroudly unda barcha usullarni sinab koʻradi va saytni nima bloklayotganini, qaysi usul ishlashini yoki sayt sizni oʻzi rad etayotganini aytadi.
 - **Yangilanishlarni avtomatik oʻrnatish**, **Bildirishnomalarni koʻrsatish**, **Meni jonli hisobga qoʻshish** (ishlab turgan nusxalarning anonim soni; Maxfiylik boʻlimiga qarang), **Treyga yigʻish** va **Bildirishnomalar sohasida belgini koʻrsatish**: belgi yashirilgan boʻlsa, oynani ochish uchun Shroudlyni qaytadan ishga tushiring.
 - **Shroudlydan chiqish:** himoyani toʻxtatadi va barcha sozlamalarni avvalgi holiga qaytaradi.
-- **Androidda** oʻzgartiriladigan sozlama yoʻq: ilova telefonning tilidan foydalanadi (Android 13 dan boshlab tizim sozlamalarida faqat Shroudly uchun alohida til ham tanlashingiz mumkin), qolgan hamma narsa oʻz-oʻzidan ishlaydi.
+- **Androidda** bitta sozlama bor, Haqida boʻlimida: **Meni jonli hisobga qoʻshish** (Maxfiylik boʻlimiga qarang). Ilova telefonning tilidan foydalanadi (Android 13 dan boshlab tizim sozlamalarida faqat Shroudly uchun alohida til ham tanlashingiz mumkin), qolgan hamma narsa oʻz-oʻzidan ishlaydi.
 
 ## Biror narsa ochilmasa
 
@@ -133,7 +133,7 @@ Quyidagilarni tartib bilan bajaring; aksariyat muammolar ulardan birida hal boʻ
 
 Shroudly shaxsiy maʼlumotlarni toʻplamaydi va unda hisob yoʻq. U faqat quyidagilar bilan bogʻlanadi:
 
-- **Jonli hisob** — faqat **Meni jonli hisobga qoʻshish** yoqilgan boʻlsa va faqat himoya yoqilgan paytda: ilova har safar ishga tushganda oʻzgaradigan tasodifiy raqam. Hech qanday manzil yoki boshqa maʼlumot saqlanmaydi.
+- **Jonli hisob** — faqat **Meni jonli hisobga qoʻshish** yoqilgan boʻlsa va faqat himoya yoqilgan paytda: himoya har safar ishga tushganda oʻzgaradigan tasodifiy raqam (kompyuterda Sozlamalarda, Androidda Haqida boʻlimida). Hech qanday manzil yoki boshqa maʼlumot saqlanmaydi.
 - **GitHub** — yangilanishlar va bloklangan saytlar roʻyxati uchun.
 - **Shifrlangan DNS serverlari** (masalan, Cloudflare, Google va Quad9) — **DNS soxtalashtirishdan himoya** yoqilgan paytda nom soʻrovlari uchun.
 - **Discordning yangilanish serverlari** — faqat **Discord ilovasi** yoqilgan boʻlsa; Discordning oʻzi soʻraydigan narsaning aynan oʻzini soʻraydi.
@@ -142,7 +142,7 @@ Shroudly shaxsiy maʼlumotlarni toʻplamaydi va unda hisob yoʻq. U faqat quyida
 
 Qaysi bloklangan sayt qaysi usul bilan ochilgani faqat kompyuteringizda, cheklangan muddat davomida eslab qolinadi va hech qayerga yuborilmaydi. Har bir xizmatning maxfiylik siyosatiga havolalar bilan toʻliq tavsif [README](https://github.com/umutxyp/Shroudly#privacy) faylida keltirilgan.
 
-**Android ilovasi** ham hech narsa toʻplamaydi va unda jonli hisob yoʻq. U faqat siz foydalanadigan saytlar va ilovalar, shifrlangan DNS serverlari bilan hamda yangi versiya chiqqan-chiqmaganini bilish uchun koʻpi bilan olti soatda bir marta GitHub bilan bogʻlanadi (APK orqali oʻrnatilgan versiyada; oʻzi hech narsa yuklab olmaydi va oʻrnatmaydi). Uning maʼlumotlarida qaysi bloklangan saytlar ochilgani ham borligi uchun ularning hech biri zaxira nusxaga tushmaydi va boshqa qurilmaga koʻchirilmaydi.
+**Android ilovasi** ham hech narsa toʻplamaydi. U ham xuddi shu jonli hisobga aynan shu tarzda qoʻshiladi (faqat himoya yoqilgan paytda, himoyalangan ulanish orqali; Haqida → **Meni jonli hisobga qoʻshish** orqali oʻchiriladi), bundan tashqari esa u faqat siz foydalanadigan saytlar va ilovalar, shifrlangan DNS serverlari bilan hamda yangi versiya chiqqan-chiqmaganini bilish uchun koʻpi bilan olti soatda bir marta GitHub bilan bogʻlanadi (APK orqali oʻrnatilgan versiyada; oʻzi hech narsa yuklab olmaydi va oʻrnatmaydi). Uning maʼlumotlarida qaysi bloklangan saytlar ochilgani ham borligi uchun ularning hech biri zaxira nusxaga tushmaydi va boshqa qurilmaga koʻchirilmaydi.
 
 ## Muammo haqida xabar berish
 

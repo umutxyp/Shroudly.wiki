@@ -87,7 +87,7 @@ Shroudly vẫn tiếp tục chạy nền khi bạn đóng cửa sổ, với mộ
 - **Kiểm tra trang:** nhập địa chỉ của một trang; Shroudly sẽ thử mọi kỹ thuật trên trang đó và cho bạn biết cái gì đang chặn nó, kỹ thuật nào hiệu quả, hoặc chính trang đó đang từ chối bạn.
 - **Tự động cài đặt bản cập nhật**, **Hiện thông báo**, **Tính tôi vào tổng số trực tuyến** (đếm ẩn danh số bản Shroudly đang chạy; xem phần Quyền riêng tư), **Thu nhỏ xuống khay** và **Hiện biểu tượng ở vùng thông báo**: khi biểu tượng bị ẩn, hãy mở Shroudly thêm một lần nữa để hiện cửa sổ của nó.
 - **Thoát Shroudly:** tắt bảo vệ và khôi phục mọi cài đặt như cũ.
-- **Trên Android** không có cài đặt nào cần thay đổi: ứng dụng theo ngôn ngữ của điện thoại (từ Android 13, bạn cũng có thể chọn ngôn ngữ riêng chỉ cho Shroudly trong cài đặt hệ thống), mọi thứ khác đều tự hoạt động.
+- **Trên Android** chỉ có một cài đặt, trong Giới thiệu: **Tính tôi vào tổng số trực tuyến** (xem Quyền riêng tư). Ứng dụng theo ngôn ngữ của điện thoại (từ Android 13, bạn cũng có thể chọn ngôn ngữ riêng chỉ cho Shroudly trong cài đặt hệ thống), mọi thứ khác đều tự hoạt động.
 
 ## Khi có thứ không mở được
 
@@ -133,7 +133,7 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 
 Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Những nơi duy nhất ứng dụng kết nối tới là:
 
-- **Bộ đếm trực tuyến**, chỉ khi **Tính tôi vào tổng số trực tuyến** được bật và chỉ trong lúc bảo vệ đang bật: một số ngẫu nhiên thay đổi mỗi lần ứng dụng khởi động. Không lưu địa chỉ hay bất kỳ thông tin nào khác.
+- **Bộ đếm trực tuyến**, chỉ khi **Tính tôi vào tổng số trực tuyến** được bật và chỉ trong lúc bảo vệ đang bật: một số ngẫu nhiên thay đổi mỗi lần bảo vệ bắt đầu (trong Cài đặt trên máy tính, trong Giới thiệu trên Android). Không lưu địa chỉ hay bất kỳ thông tin nào khác.
 - **GitHub**, để cập nhật và lấy danh sách các trang bị chặn.
 - **Máy chủ DNS mã hóa** (như Cloudflare, Google và Quad9) để tra cứu tên miền, khi **Chống đầu độc DNS** đang bật.
 - **Máy chủ cập nhật của Discord**, chỉ khi bật **Ứng dụng Discord**; Shroudly gửi đúng những yêu cầu mà chính Discord vẫn gửi.
@@ -142,7 +142,7 @@ Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Nh
 
 Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nhớ trên máy tính của bạn, trong một thời gian có hạn, và không bao giờ được gửi đi đâu. Mô tả đầy đủ, kèm liên kết tới chính sách quyền riêng tư của từng dịch vụ, có trong [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**Ứng dụng Android** cũng không thu thập gì và không có bộ đếm trực tuyến. Ứng dụng chỉ kết nối tới các trang web và ứng dụng bạn dùng, các máy chủ DNS mã hóa, và tối đa mỗi sáu giờ một lần tới GitHub để xem có phiên bản mới không (ở bản cài từ APK; ứng dụng không bao giờ tự tải về hay cài đặt gì). Không có dữ liệu nào của ứng dụng được sao lưu hay chép sang thiết bị khác, vì dữ liệu đó có cả thông tin về những trang bị chặn đã được mở.
+**Ứng dụng Android** cũng không thu thập gì. Ứng dụng được tính vào cùng bộ đếm trực tuyến theo đúng cách đó (chỉ trong lúc bảo vệ đang bật, qua kết nối được bảo vệ; tắt trong Giới thiệu → **Tính tôi vào tổng số trực tuyến**), và ngoài ra chỉ kết nối tới các trang web và ứng dụng bạn dùng, các máy chủ DNS mã hóa, và tối đa mỗi sáu giờ một lần tới GitHub để xem có phiên bản mới không (ở bản cài từ APK; ứng dụng không bao giờ tự tải về hay cài đặt gì). Không có dữ liệu nào của ứng dụng được sao lưu hay chép sang thiết bị khác, vì dữ liệu đó có cả thông tin về những trang bị chặn đã được mở.
 
 ## Báo cáo sự cố
 

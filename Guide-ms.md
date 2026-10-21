@@ -87,7 +87,7 @@ Shroudly terus berjalan di latar belakang apabila anda menutup tetingkapnya, den
 - **Uji laman:** masukkan alamat laman; Shroudly mencuba setiap teknik pada laman itu dan memberitahu anda apa yang menyekatnya, teknik mana yang berkesan, atau bahawa laman itu sendiri yang menolak anda.
 - **Pasang kemas kini secara automatik**, **Tunjukkan pemberitahuan**, **Kira saya dalam jumlah pengguna dalam talian** (kiraan tanpa nama bilangan Shroudly yang sedang berjalan; lihat Privasi), **Minimumkan ke dulang** dan **Tunjukkan ikon di kawasan pemberitahuan**: apabila ikon disembunyikan, mulakan Shroudly sekali lagi untuk membuka tetingkapnya.
 - **Keluar daripada Shroudly:** menghentikan perlindungan dan memulihkan semua tetapan.
-- **Di Android** tiada tetapan yang perlu diubah: aplikasi mengikut bahasa telefon (mulai Android 13 anda juga boleh memilih bahasa berasingan untuk Shroudly sahaja dalam tetapan sistem), dan semua yang lain berjalan sendiri.
+- **Di Android** hanya ada satu tetapan, di Perihal: **Kira saya dalam jumlah pengguna dalam talian** (lihat Privasi). Aplikasi mengikut bahasa telefon (mulai Android 13 anda juga boleh memilih bahasa berasingan untuk Shroudly sahaja dalam tetapan sistem), dan semua yang lain berjalan sendiri.
 
 ## Apabila sesuatu tidak dapat dibuka
 
@@ -133,7 +133,7 @@ Cuba langkah-langkah ini mengikut urutan; kebanyakan masalah selesai pada salah 
 
 Shroudly tidak mengumpul data peribadi dan tidak memerlukan akaun. Satu-satunya pihak yang dihubunginya ialah:
 
-- **Kiraan langsung**, hanya jika **Kira saya dalam jumlah pengguna dalam talian** dihidupkan dan hanya semasa perlindungan dihidupkan: nombor rawak yang berubah setiap kali aplikasi dimulakan. Tiada alamat atau butiran lain yang disimpan.
+- **Kiraan langsung**, hanya jika **Kira saya dalam jumlah pengguna dalam talian** dihidupkan dan hanya semasa perlindungan dihidupkan: nombor rawak yang berubah setiap kali perlindungan dimulakan (dalam Tetapan pada komputer, di Perihal pada Android). Tiada alamat atau butiran lain yang disimpan.
 - **GitHub**, untuk kemas kini dan untuk senarai laman yang disekat.
 - **Pelayan DNS tersulit** (seperti Cloudflare, Google dan Quad9) untuk mencari nama domain, semasa **Anti-keracunan DNS** dihidupkan.
 - **Pelayan kemas kini Discord**, hanya apabila **Aplikasi Discord** dihidupkan, dengan bertanyakan perkara yang betul-betul sama seperti yang akan ditanya oleh Discord sendiri.
@@ -142,7 +142,7 @@ Shroudly tidak mengumpul data peribadi dan tidak memerlukan akaun. Satu-satunya 
 
 Maklumat tentang teknik yang membuka setiap laman yang disekat hanya disimpan pada komputer anda, untuk tempoh yang terhad, dan tidak pernah dihantar ke mana-mana. Penerangan penuh, berserta pautan ke dasar privasi setiap perkhidmatan, terdapat dalam [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**Aplikasi Android** juga tidak mengumpul apa-apa dan tiada kiraan langsung. Ia hanya menghubungi laman dan aplikasi yang anda gunakan, pelayan DNS tersulit dan, paling kerap sekali setiap enam jam, GitHub, untuk melihat sama ada versi baharu sudah keluar (dalam versi yang dipasang daripada APK; ia tidak pernah memuat turun atau memasang apa-apa sendiri). Tiada datanya yang disandarkan atau disalin ke peranti lain, kerana data itu turut merangkumi laman disekat mana yang pernah dibuka.
+**Aplikasi Android** juga tidak mengumpul apa-apa. Ia dikira dalam kiraan langsung yang sama dengan cara yang betul-betul sama (hanya semasa perlindungan dihidupkan, melalui sambungan yang dilindungi; matikan di Perihal → **Kira saya dalam jumlah pengguna dalam talian**), dan selain itu ia hanya menghubungi laman dan aplikasi yang anda gunakan, pelayan DNS tersulit dan, paling kerap sekali setiap enam jam, GitHub, untuk melihat sama ada versi baharu sudah keluar (dalam versi yang dipasang daripada APK; ia tidak pernah memuat turun atau memasang apa-apa sendiri). Tiada datanya yang disandarkan atau disalin ke peranti lain, kerana data itu turut merangkumi laman disekat mana yang pernah dibuka.
 
 ## Melaporkan masalah
 

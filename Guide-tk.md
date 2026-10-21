@@ -87,7 +87,7 @@ Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany b
 - **Saýt barlagy:** saýtyň salgysyny giriziň; Shroudly onda ähli usullary synap görýär we saýty nämäniň petikleýändigini, haýsy usulyň işleýändigini ýa-da saýtyň sizi özüniň ret edýändigini aýdýar.
 - **Täzelenmeleri awtomatik gurnamak**, **Bildirişleri görkezmek**, **Meni onlaýn sana goşmak** (işläp duran nusgalaryň anonim sanagy; Gizlinlik bölümine serediň), **Bildiriş meýdançasyna kiçeltmek** we **Bildiriş meýdançasynda nyşany görkezmek**: nyşan gizlenen bolsa, penjiräni açmak üçin Shroudly-ni gaýtadan işlediň.
 - **Shroudly-den çykyň:** goragy togtadýar we ähli sazlamalary öňki ýagdaýyna gaýtarýar.
-- **Android-de** üýtgetmeli sazlama ýok: programma telefonyň dilini ulanýar (Android 13-den başlap ulgam sazlamalarynda diňe Shroudly üçin aýratyn dil hem saýlap bilersiňiz), galan zatlaryň hemmesi özbaşdak işleýär.
+- **Android-de** diňe bir sazlama bar, Maglumat bölüminde: **Meni onlaýn sana goşmak** (Gizlinlik bölümine serediň). Programma telefonyň dilini ulanýar (Android 13-den başlap ulgam sazlamalarynda diňe Shroudly üçin aýratyn dil hem saýlap bilersiňiz), galan zatlaryň hemmesi özbaşdak işleýär.
 
 ## Bir zat açylmasa
 
@@ -133,7 +133,7 @@ Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany b
 
 Shroudly şahsy maglumatlary ýygnamaýar we onda hasap ýok. Onuň baglanyşýan ýerleri diňe şulardyr:
 
-- **Onlaýn san**, diňe **Meni onlaýn sana goşmak** açyk bolsa we diňe gorag açyk wagty: programma her gezek açylanda üýtgeýän tötänleýin san. Hiç hili salgy ýa-da başga maglumat saklanmaýar.
+- **Onlaýn san**, diňe **Meni onlaýn sana goşmak** açyk bolsa we diňe gorag açyk wagty: gorag her gezek başlanda üýtgeýän tötänleýin san (kompýuterde Sazlamalarda, Android-de Maglumat bölüminde). Hiç hili salgy ýa-da başga maglumat saklanmaýar.
 - **GitHub**, täzelenmeler we petiklenen saýtlaryň sanawy üçin.
 - **Şifrlenen DNS serwerleri** (meselem, Cloudflare, Google we Quad9), **DNS zäherlenmesine garşy gorag** açyk wagty atlary soramak üçin.
 - **Discord-yň täzelenme serwerleri**, diňe **Discord programmasy** açyk bolsa; Discord-yň özüniň soraýan zadynyň edil özüni soraýar.
@@ -142,7 +142,7 @@ Shroudly şahsy maglumatlary ýygnamaýar we onda hasap ýok. Onuň baglanyşýa
 
 Haýsy petiklenen saýtyň haýsy usul bilen açylandygy diňe siziň kompýuteriňizde, belli bir wagtlyk ýatda saklanýar we hiç ýere iberilmeýär. Her hyzmatyň gizlinlik syýasatyna salgylanmalar bilen doly düşündiriş [README](https://github.com/umutxyp/Shroudly#privacy) faýlynda berlendir.
 
-**Android programmasy** hem hiç zat ýygnamaýar we onda onlaýn san ýok. Ol diňe özüňiziň ulanýan saýtlaryňyz we programmalaryňyz, şifrlenen DNS serwerleri bilen hem-de täze wersiýanyň çykandygyny bilmek üçin iň köp alty sagatda bir gezek GitHub bilen baglanyşýar (APK arkaly gurnalan wersiýada; özbaşdak hiç zat ýükläp almaýar we gurnamaýar). Onuň maglumatlarynda haýsy petiklenen saýtlaryň açylandygy hem bolany üçin, olaryň hiç biri ätiýaçlyk nusgasyna düşmeýär we başga enjama göçürilmeýär.
+**Android programmasy** hem hiç zat ýygnamaýar. Ol şol bir onlaýn sana takyk şol bir usulda goşulýar (diňe gorag açyk wagty, goralýan baglanyşyk arkaly; Maglumat → **Meni onlaýn sana goşmak** arkaly öçürilýär), mundan başga ol diňe özüňiziň ulanýan saýtlaryňyz we programmalaryňyz, şifrlenen DNS serwerleri bilen hem-de täze wersiýanyň çykandygyny bilmek üçin iň köp alty sagatda bir gezek GitHub bilen baglanyşýar (APK arkaly gurnalan wersiýada; özbaşdak hiç zat ýükläp almaýar we gurnamaýar). Onuň maglumatlarynda haýsy petiklenen saýtlaryň açylandygy hem bolany üçin, olaryň hiç biri ätiýaçlyk nusgasyna düşmeýär we başga enjama göçürilmeýär.
 
 ## Mesele barada habar bermek
 
