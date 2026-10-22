@@ -59,9 +59,11 @@ Shroudly cho Android cần Android 8 trở lên, không cần root. Một tệp 
 - **Mọi ứng dụng đều đi qua Shroudly:** trình duyệt, Discord (cả cuộc gọi thoại), Roblox và các trò chơi khác. Không có chế độ riêng; vẫn là các kỹ thuật tự động và DNS mã hóa như trên máy tính, và các truy vấn DNS không mã hóa mà ứng dụng tự gửi đi cũng được mã hóa.
 - **Ô Cài đặt nhanh:** thêm ô Shroudly vào bảng bạn kéo xuống từ đầu màn hình để bật và tắt bảo vệ mà không cần mở ứng dụng.
 - **VPN luôn bật:** trong phần cài đặt VPN của Android, mở Shroudly và bật VPN luôn bật (Always-on VPN); khi đó bảo vệ sẽ tự bật lại sau khi điện thoại khởi động lại.
+- **Cài đặt** (Giới thiệu → Cài đặt): **Màu nhấn**, **Chiến lược vượt chặn** (mặc định là tự động), **Ứng dụng đi tắt qua Shroudly** (lưu lượng của chúng đi thẳng ra ngoài, ví dụ một trò chơi không cần Shroudly) và **Khởi động cùng điện thoại**.
+- **Chỉ proxy** (Cài đặt → Chế độ): thay vì VPN, Shroudly chạy như một proxy tại `127.0.0.1:10808` (SOCKS5 và HTTP), để một ứng dụng VPN khác vẫn giữ kết nối. Chỉ các ứng dụng được đặt để dùng nó mới đi qua Shroudly: đặt proxy của mạng Wi-Fi thành thủ công với máy chủ `127.0.0.1` và cổng `10808`, hoặc dùng cài đặt proxy riêng của ứng dụng. Không cần quyền VPN.
 - **Báo cho bạn khi bảo vệ dừng:** nếu một ứng dụng VPN khác hoặc Android tắt nó, hoặc một lỗi làm nó dừng, sẽ có thông báo cho bạn biết, để bạn biết các ứng dụng đang kết nối trực tiếp.
 - **Cập nhật:** ứng dụng sẽ báo khi có phiên bản mới. Nhấn **Tải bản cập nhật**, mở tệp vừa tải về và xác nhận. Mọi tệp APK đều được ký bằng khóa riêng của dự án, nên bản cập nhật được cài đè lên phiên bản trước. SHA-256 của chứng chỉ là `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
-- **Những gì không làm được trên Android:** không có Chế độ nâng cao (vì cần root). Android chỉ cho phép một VPN tại một thời điểm, nên Shroudly và một ứng dụng VPN khác không thể bật cùng lúc.
+- **Những gì không làm được trên Android:** không có Chế độ nâng cao (vì cần root). Android chỉ cho phép một VPN tại một thời điểm, nên Shroudly và một ứng dụng VPN khác không thể bật cùng lúc. Với **Chỉ proxy** (xem ở trên), Shroudly để VPN cho ứng dụng kia.
 
 ## Lần đầu sử dụng
 
@@ -80,14 +82,16 @@ Shroudly vẫn tiếp tục chạy nền khi bạn đóng cửa sổ, với mộ
 - **Định tuyến:** **Tất cả các trang (khuyên dùng)** cho mọi trang đi qua Shroudly, nên một trang bị chặn vẫn mở được mà bạn không cần khai báo trước; các trang không bị chặn được cho đi qua nguyên vẹn. **Chỉ các trang trong danh sách** chỉ cho các trang có trong danh sách đi qua Shroudly; danh sách được tự động cập nhật, và bạn cũng có thể tự viết danh sách của mình.
 - **Ứng dụng Discord** (Windows, macOS): ứng dụng Discord kiểm tra bản cập nhật trước khi mở, và bước kiểm tra này bỏ qua proxy hệ thống, nên trên mạng bị lọc, Discord có thể bị kẹt ở bước kiểm tra cập nhật ("Checking for updates"). Cài đặt này đưa Discord đi qua Shroudly bằng cách thêm một dòng vào tệp cấu hình của Discord; tắt cài đặt này sẽ xóa dòng đó. Shroudly tự bật cài đặt này khi Discord bị chặn trên mạng của bạn, và khởi động lại Discord nếu nó đang bị kẹt; Discord đang hoạt động bình thường thì được giữ nguyên.
 - **Trò chơi và ứng dụng (Roblox)** (Windows, macOS): một số chương trình bỏ qua proxy hệ thống nhưng tuân theo thiết lập `HTTPS_PROXY`, trong đó có Roblox, Roblox Studio và trình cài đặt của chúng. Cài đặt này đưa các chương trình đó đi qua Shroudly. Shroudly tự bật cài đặt này khi Roblox bị chặn trên mạng của bạn, và khởi động lại ứng dụng Roblox hoặc trình cài đặt qua chính nó nếu chúng đã được mở mà không đi qua Shroudly. Shroudly không bao giờ đóng Roblox Studio, vì trong đó có thể có công việc chưa lưu: nếu Shroudly yêu cầu, hãy lưu công việc của bạn, đóng Studio rồi mở lại.
+- Khi **Trò chơi và ứng dụng (Roblox)** đang bật, các liên kết của Roblox (các nút trên trang web khởi động trò chơi hoặc Roblox Studio, kể cả qua trình khởi chạy như Bloxstrap) mở chương trình của chúng qua Shroudly, nên Roblox Studio mở từ trang web cũng đi qua nó; trên Windows, chúng được trả lại như cũ khi tắt chế độ, thoát hoặc gỡ cài đặt Shroudly. Các chương trình không bao giờ đọc proxy hệ thống, như bot và công cụ dòng lệnh (kể cả loại viết bằng Node.js), cũng đi qua Shroudly ở chế độ này: hãy khởi động lại những chương trình đã mở sẵn. Trên mạng giả mạo câu trả lời DNS, Shroudly tự bật chế độ này.
 - Trên Windows, thiết lập mà chế độ Trò chơi và ứng dụng tạo cho các chương trình chỉ có hiệu lực trong phiên Windows hiện tại: nó biến mất khi bạn đăng xuất hoặc khởi động lại, nên không có gì sót lại trên máy dùng chung (quán net, phòng học) hay trong ảnh đĩa.
 - **Chế độ nâng cao** (Windows x64, Linux): dành cho các mạng theo dõi toàn bộ kết nối chứ không chỉ cách kết nối bắt đầu. Chế độ này tác động trực tiếp lên các gói tin, nên cũng áp dụng được cho các chương trình bỏ qua mọi thiết lập proxy. Shroudly tự bật chế độ này khi một trang cần đến nó và cho bạn biết lý do trước; hãy cho phép khi máy tính yêu cầu quyền quản trị. Chế độ này hoàn tác mọi thay đổi khi được tắt hoặc khi bạn thoát ứng dụng.
-- Chế độ nâng cao không động đến mạng nội bộ của bạn (bộ định tuyến, máy in, các máy tính khác ở gần). Shroudly không tự bật chế độ này khi phần mềm chống gian lận của trò chơi (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT và tương tự) đang chạy; bạn vẫn có thể tự bật.
+- Chế độ nâng cao không động đến mạng nội bộ của bạn (bộ định tuyến, máy in, các máy tính khác ở gần). Shroudly không tự bật chế độ này khi phần mềm chống gian lận của trò chơi (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT và tương tự) đang chạy; bạn vẫn có thể tự bật. Một phần mềm chống gian lận chỉ được tính khi trò chơi của nó đang được chơi: dịch vụ của nó vẫn chạy nền khi không mở trò chơi nào (ví dụ của Riot Vanguard) không ngăn Shroudly bật chế độ này.
 - Một công tắc bạn tự tay tắt sẽ giữ nguyên trạng thái tắt trong hai tuần; sau đó, Shroudly có thể bật lại nếu cùng vấn đề đó quay lại.
 - **Kiểm tra trang:** nhập địa chỉ của một trang; Shroudly sẽ thử mọi kỹ thuật trên trang đó và cho bạn biết cái gì đang chặn nó, kỹ thuật nào hiệu quả, hoặc chính trang đó đang từ chối bạn.
 - **Tự động cài đặt bản cập nhật**, **Hiện thông báo**, **Tính tôi vào tổng số trực tuyến** (đếm ẩn danh số bản Shroudly đang chạy; xem phần Quyền riêng tư), **Thu nhỏ xuống khay** và **Hiện biểu tượng ở vùng thông báo**: khi biểu tượng bị ẩn, hãy mở Shroudly thêm một lần nữa để hiện cửa sổ của nó.
+- **Chặn quảng cáo và trình theo dõi** (mặc định tắt; trên Android nằm trong Giới thiệu): các tên có trong một danh sách công khai về quảng cáo và trình theo dõi ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) không nhận được câu trả lời, trong mọi ứng dụng đi qua Shroudly. Danh sách được tải xuống qua Shroudly và cập nhật hằng tuần. Nếu một trang bị hỏng, hãy thêm nó vào **Trang không bao giờ bị chặn**. Số lượt tra cứu bị chặn được hiển thị cùng thống kê; không có gì về chúng được ghi lại hay gửi đi.
 - **Thoát Shroudly:** tắt bảo vệ và khôi phục mọi cài đặt như cũ.
-- **Trên Android** chỉ có một cài đặt, trong Giới thiệu: **Tính tôi vào tổng số trực tuyến** (xem Quyền riêng tư). Ứng dụng theo ngôn ngữ của điện thoại (từ Android 13, bạn cũng có thể chọn ngôn ngữ riêng chỉ cho Shroudly trong cài đặt hệ thống), mọi thứ khác đều tự hoạt động.
+- **Trên Android**, trong Giới thiệu: **Tính tôi vào tổng số trực tuyến** (xem Quyền riêng tư), **Chặn quảng cáo và trình theo dõi** và **Cài đặt** (xem phần Android ở trên). Ứng dụng theo ngôn ngữ của điện thoại (trên Android 13 trở lên, bạn cũng có thể chọn ngôn ngữ riêng cho Shroudly trong cài đặt hệ thống).
 
 ## Khi có thứ không mở được
 
@@ -103,7 +107,7 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 
 **Trên Android:**
 
-- Hãy chắc chắn không có ứng dụng VPN nào khác đang bật. Android chỉ cho phép một VPN tại một thời điểm, và bật một VPN khác sẽ làm Shroudly dừng.
+- Hãy chắc chắn không có ứng dụng VPN nào khác đang bật. Android chỉ cho phép một VPN tại một thời điểm, và bật một VPN khác sẽ làm Shroudly dừng. Để giữ một ứng dụng VPN khác đang bật, hãy chọn **Chỉ proxy** trong Cài đặt → Chế độ.
 - Nếu bảo vệ đã dừng, thông báo sẽ cho biết lý do. Mở Shroudly và nhấn **Bật bảo vệ**. Khi đã bật VPN luôn bật, bảo vệ sẽ tự bật lại sau khi khởi động lại.
 - Một số điện thoại đóng ứng dụng chạy nền để tiết kiệm pin. Nếu bảo vệ cứ dừng, hãy cho phép Shroudly chạy nền mà không bị giới hạn pin (tên cài đặt này khác nhau tùy điện thoại).
 - Một ứng dụng đã kết nối từ trước khi bạn bật bảo vệ có thể cần được đóng và mở lại.
@@ -134,7 +138,7 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Những nơi duy nhất ứng dụng kết nối tới là:
 
 - **Bộ đếm trực tuyến**, chỉ khi **Tính tôi vào tổng số trực tuyến** được bật và chỉ trong lúc bảo vệ đang bật: một số ngẫu nhiên thay đổi mỗi lần bảo vệ bắt đầu (trong Cài đặt trên máy tính, trong Giới thiệu trên Android). Không lưu địa chỉ hay bất kỳ thông tin nào khác.
-- **GitHub**, để cập nhật và lấy danh sách các trang bị chặn.
+- **GitHub**, để cập nhật và lấy danh sách các trang bị chặn. Khi bật **Chặn quảng cáo và trình theo dõi**, còn có danh sách quảng cáo và trình theo dõi, mỗi tuần một lần.
 - **Máy chủ DNS mã hóa** (như Cloudflare, Google và Quad9) để tra cứu tên miền, khi **Chống đầu độc DNS** đang bật.
 - **Máy chủ cập nhật của Discord**, chỉ khi bật **Ứng dụng Discord**; Shroudly gửi đúng những yêu cầu mà chính Discord vẫn gửi.
 - **Chính trang web đó**, một lần, khi bạn dùng **Kiểm tra trang** hoặc khi một trang liên tục bị cắt kết nối: một yêu cầu thông thường tới trang chủ của nó, để xem có phải chính trang đó từ chối bạn hay không.
@@ -142,12 +146,12 @@ Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Nh
 
 Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nhớ trên máy tính của bạn, trong một thời gian có hạn, và không bao giờ được gửi đi đâu. Mô tả đầy đủ, kèm liên kết tới chính sách quyền riêng tư của từng dịch vụ, có trong [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**Ứng dụng Android** cũng không thu thập gì. Ứng dụng được tính vào cùng bộ đếm trực tuyến theo đúng cách đó (chỉ trong lúc bảo vệ đang bật, qua kết nối được bảo vệ; tắt trong Giới thiệu → **Tính tôi vào tổng số trực tuyến**), và ngoài ra chỉ kết nối tới các trang web và ứng dụng bạn dùng, các máy chủ DNS mã hóa, và tối đa mỗi sáu giờ một lần tới GitHub để xem có phiên bản mới không (ở bản cài từ APK; ứng dụng không bao giờ tự tải về hay cài đặt gì). Không có dữ liệu nào của ứng dụng được sao lưu hay chép sang thiết bị khác, vì dữ liệu đó có cả thông tin về những trang bị chặn đã được mở.
+**Ứng dụng Android** cũng không thu thập gì. Ứng dụng được tính vào cùng bộ đếm trực tuyến theo đúng cách đó (chỉ trong lúc bảo vệ đang bật, qua kết nối được bảo vệ; tắt trong Giới thiệu → **Tính tôi vào tổng số trực tuyến**), và ngoài ra chỉ kết nối tới các trang web và ứng dụng bạn dùng, các máy chủ DNS mã hóa, và tối đa mỗi sáu giờ một lần tới GitHub để xem có phiên bản mới không (ở bản cài từ APK; ứng dụng không bao giờ tự tải về hay cài đặt gì). Không có dữ liệu nào của ứng dụng được sao lưu hay chép sang thiết bị khác, vì dữ liệu đó có cả thông tin về những trang bị chặn đã được mở. Khi bật **Chặn quảng cáo và trình theo dõi**, ứng dụng còn tải danh sách quảng cáo và trình theo dõi từ GitHub mỗi tuần một lần.
 
 ## Báo cáo sự cố
 
 1. Đảm bảo bạn đang dùng phiên bản mới nhất và không có công cụ vượt chặn hay VPN nào khác đang chạy.
-2. Tái hiện sự cố, rồi mở **Nhật ký** và nhấn **Sao chép nhật ký** (nút này cũng có trong menu của biểu tượng ở vùng thông báo): toàn bộ nhật ký, kèm phiên bản và hệ thống của bạn, được sao chép vào bộ nhớ tạm. Trên Android, mở **Giới thiệu** và chạm vào **Chia sẻ nhật ký**. Không có gì tự động được gửi đi đâu cả.
+2. Làm cho sự cố xảy ra, rồi mở **Nhật ký** và nhấn **Sao chép nhật ký** (cũng có trong menu của biểu tượng ở vùng thông báo): phiên bản, hệ thống của bạn và phần mới nhất của nhật ký được chép vào bộ nhớ tạm, đủ ngắn cho một tin nhắn. **Lưu nhật ký** lưu toàn bộ nhật ký thành tệp văn bản trong thư mục Tải xuống, để đính kèm vào một issue. Trên Android, mở **Giới thiệu** và chạm **Chia sẻ nhật ký**. Không có gì tự động được gửi đi đâu.
 3. Mở một issue tại <https://github.com/umutxyp/Shroudly/issues/new>. Ghi rõ trang hoặc chương trình nào bị lỗi, hệ điều hành và nhà cung cấp internet của bạn, rồi dán nhật ký vào. Nhật ký có chứa tên các trang bạn đã mở; hãy xóa những trang bạn không muốn chia sẻ.
 
 **Sự cố bảo mật** (bất cứ điều gì có thể gây hại cho người dùng) không nên được báo cáo công khai. Hãy báo cáo riêng tư tại <https://github.com/umutxyp/Shroudly/security/advisories/new>.

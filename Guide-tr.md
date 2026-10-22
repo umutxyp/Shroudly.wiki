@@ -59,9 +59,11 @@ Android için Shroudly, Android 8 ve üstünü ister; root gerekmez. Yaklaşık 
 - **Her uygulama Shroudly'den geçer:** tarayıcılar, Discord (sesli görüşmeler de), Roblox ve diğer oyunlar. Ayrı modlar yoktur; bilgisayardakiyle aynı otomatik teknikler ve şifreli DNS kullanılır, uygulamaların kendi yaptığı şifresiz DNS sorguları da şifrelenir.
 - **Hızlı Ayarlar kutucuğu:** ekranın üstünden aşağı çektiğin panele Shroudly kutucuğunu ekle; korumayı uygulamayı açmadan açıp kapatabilirsin.
 - **Her zaman açık VPN:** Android'in VPN ayarlarında Shroudly'yi aç ve Her zaman açık VPN'i etkinleştir; böylece telefon yeniden başladıktan sonra koruma kendiliğinden geri gelir.
+- **Ayarlar** (Hakkında → Ayarlar): **Vurgu rengi**, **Atlatma stratejisi** (varsayılan olarak otomatik), **Shroudly'yi atlayan uygulamalar** (bu uygulamaların trafiği doğrudan çıkar; örneğin Shroudly'ye ihtiyacı olmayan bir oyun) ve **Telefon açılınca başlat**.
+- **Yalnızca proxy** (Ayarlar → Mod): Shroudly VPN yerine `127.0.0.1:10808` adresinde proxy olarak çalışır (SOCKS5 ve HTTP), böylece başka bir VPN uygulaması bağlı kalabilir. Yalnızca bunu kullanacak şekilde ayarlanan uygulamalar Shroudly'den geçer: Wi-Fi ağının proxy ayarını elle yap, sunucuya `127.0.0.1`, porta `10808` yaz ya da bir uygulamanın kendi proxy ayarını kullan. VPN izni istenmez.
 - **Koruma durduğunda haber verir:** başka bir VPN uygulaması ya da Android onu kapatırsa veya bir hata onu durdurursa bir bildirim bunu söyler; böylece uygulamalarının doğrudan bağlandığını bilirsin.
 - **Güncellemeler:** yeni bir sürüm çıktığında uygulama söyler. **Güncellemeyi indir**'e dokun, inen dosyayı aç ve onayla. Her APK projenin kendi anahtarıyla imzalanır, bu yüzden güncelleme önceki sürümün üzerine kurulur. Sertifikanın SHA-256 değeri: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
-- **Android'de yapamadıkları:** Gelişmiş mod yoktur (root gerektirirdi). Android aynı anda yalnızca bir VPN'e izin verir, bu yüzden Shroudly ile başka bir VPN uygulaması birlikte açık olamaz.
+- **Android'de yapamadıkları:** Gelişmiş mod yoktur (root gerektirirdi). Android aynı anda yalnızca bir VPN'e izin verir, bu yüzden Shroudly ile başka bir VPN uygulaması birlikte açık olamaz. **Yalnızca proxy** seçiliyken (yukarıya bak) Shroudly VPN'i diğer uygulamaya bırakır.
 
 ## İlk açılış
 
@@ -80,14 +82,16 @@ Pencereyi kapattığında Shroudly arka planda çalışmaya devam eder; simgesi 
 - **Yönlendirme:** **Tüm siteler (önerilen)** her siteyi Shroudly'den geçirir, böylece engelli bir site önceden adını yazmana gerek kalmadan açılır; engelli olmayan sitelere dokunulmaz. **Yalnızca listedeki siteler** yalnızca bir listedeki siteleri Shroudly'den geçirir; liste kendiliğinden güncel tutulur, istersen kendi listeni yazabilirsin.
 - **Discord uygulaması** (Windows, macOS): Discord uygulaması açılmadan önce güncelleme olup olmadığına bakar ve bu kontrol sistem proxy'sini yok sayar; bu yüzden filtreli bir ağda Discord "Checking for updates" (güncellemeler denetleniyor) ekranında takılı kalabilir. Bu ayar, Discord'un ayar dosyasına tek bir satır ekleyerek onu Shroudly'den geçirir; kapatınca satır silinir. Discord ağında engelliyse Shroudly bu ayarı kendisi açar ve takılı kalmış bir Discord'u yeniden başlatır; zaten çalışan bir Discord'a dokunmaz.
 - **Oyunlar ve uygulamalar (Roblox)** (Windows, macOS): bazı programlar sistem proxy'sini yok sayar ama `HTTPS_PROXY` ayarına uyar; Roblox, Roblox Studio ve bunların kurulum programları da bunlardandır. Bu ayar onları Shroudly'den geçirir. Roblox ağında engelliyse Shroudly bu ayarı kendisi açar; Roblox Player ya da kurulum programı Shroudly'den geçmeden açılmışsa onu kendi üzerinden yeniden başlatır. Roblox Studio'yu Shroudly asla kapatmaz, çünkü içinde kaydedilmemiş çalışman olabilir: Shroudly isterse çalışmanı kaydet, Studio'yu kapatıp yeniden aç.
+- **Oyunlar ve uygulamalar (Roblox)** açıkken Roblox'un bağlantıları (sitede bir oyunu ya da Roblox Studio'yu başlatan düğmeler, Bloxstrap gibi başlatıcılar üzerinden olanlar da) programlarını Shroudly üzerinden açar; böylece siteden açılan Roblox Studio da Shroudly'den geçer. Windows'ta bu bağlantılar mod kapatılınca, Shroudly kapanınca ya da kaldırılınca eski hâline getirilir. Sistem proxy'sini hiç okumayan programlar da (botlar ve komut satırı araçları, Node.js ile yazılanlar dahil) bu modda Shroudly'den geçer: zaten açık olanları yeniden başlat. DNS yanıtlarını sahteleyen bir ağda Shroudly bu modu kendiliğinden açar.
 - Windows'ta Oyunlar ve uygulamalar modunun programlar için yaptığı ayar yalnızca o anki Windows oturumunda geçerlidir: oturumu kapattığında ya da yeniden başlattığında silinir, böylece ortak kullanılan bir bilgisayarda (internet kafe, sınıf) ya da bir disk imajında geride hiçbir şey kalmaz.
 - **Gelişmiş mod** (Windows x64, Linux): bağlantıların yalnızca başına değil tamamına bakan ağlar için. Doğrudan paketler üzerinde çalışır, bu yüzden hiçbir proxy ayarına uymayan programlara da ulaşır. Bir site gerektirdiğinde Shroudly onu kendisi açar ve önce nedenini söyler; bilgisayarın yönetici izni isteyince onayla. Kapatıldığında ya da Shroudly'den çıktığında yaptığı her şeyi geri alır.
-- Gelişmiş mod yerel ağına dokunmaz (modem, yazıcılar, yakındaki diğer bilgisayarlar). Bir oyunun hile koruması (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT ve benzerleri) çalışırken Shroudly onu kendiliğinden açmaz; istersen kendin açabilirsin.
+- Gelişmiş mod yerel ağına dokunmaz (modem, yazıcılar, yakındaki diğer bilgisayarlar). Bir oyunun hile koruması (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT ve benzerleri) çalışırken Shroudly onu kendiliğinden açmaz; istersen kendin açabilirsin. Hile koruması yalnızca oyunu oynanırken sayılır: oyun açık değilken arka planda çalışmaya devam eden servisi (örneğin Riot Vanguard'ınki) Shroudly'nin onu açmasını engellemez.
 - Kendin kapattığın bir ayar iki hafta boyunca kapalı kalır; sonrasında aynı sorun yeniden çıkarsa Shroudly onu tekrar açabilir.
 - **Site testi:** bir sitenin adresini yaz; Shroudly bütün teknikleri dener ve onu neyin engellediğini, hangi tekniğin işe yaradığını ya da seni sitenin kendisinin reddettiğini söyler.
 - **Güncellemeleri otomatik kur**, **Bildirimleri göster**, **Canlı sayıma beni de kat** (çalışan kopyaların anonim sayımı; Gizlilik bölümüne bak), **Sistem tepsisine küçült** ve **Bildirim alanında simge göster**: simge gizliyken pencereyi açmak için Shroudly'yi yeniden aç.
+- **Reklamları ve izleyicileri engelle** (varsayılan olarak kapalı; Android'de Hakkında bölümünde): herkese açık bir reklam ve izleyici listesindeki ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) adlar, Shroudly'den geçen her uygulamada yanıtsız kalır. Liste Shroudly üzerinden indirilir ve haftada bir yenilenir. Bir site bozulursa onu **Hiç engellenmeyecek siteler** listesine ekle. Engellenen sorguların sayısı istatistiklerde görünür; bunlarla ilgili hiçbir şey kaydedilmez ya da gönderilmez.
 - **Shroudly'den çık:** korumayı durdurur ve bütün ayarları eski haline getirir.
-- **Android'de** tek bir ayar vardır, Hakkında bölümünde: **Canlı sayıma beni de kat** (Gizlilik bölümüne bak). Uygulama telefonun dilini kullanır (Android 13 ve üstünde sistem ayarlarından yalnızca Shroudly için ayrı bir dil de seçebilirsin), geri kalan her şey kendiliğinden işler.
+- **Android'de**, Hakkında bölümünde: **Canlı sayıma beni de kat** (Gizlilik bölümüne bak), **Reklamları ve izleyicileri engelle** ve **Ayarlar** (yukarıdaki Android bölümüne bak). Uygulama telefonun dilini kullanır (Android 13 ve üstünde sistem ayarlarından yalnızca Shroudly için ayrı bir dil de seçebilirsin).
 
 ## Bir şey açılmıyorsa
 
@@ -103,7 +107,7 @@ Sırayla dene; sorunların çoğu bunlardan birinde çözülür.
 
 **Android'de:**
 
-- Başka bir VPN uygulamasının açık olmadığından emin ol. Android aynı anda tek bir VPN'e izin verir ve başka birini açmak Shroudly'yi durdurur.
+- Başka bir VPN uygulamasının açık olmadığından emin ol. Android aynı anda tek bir VPN'e izin verir ve başka birini açmak Shroudly'yi durdurur. Başka bir VPN uygulamasını açık tutmak için Ayarlar → Mod altında **Yalnızca proxy** seçeneğini seç.
 - Koruma durduysa nedenini bir bildirim söyler. Shroudly'yi aç ve **Korumayı başlat**'a dokun. Her zaman açık VPN açıksa koruma yeniden başlatmadan sonra kendiliğinden geri gelir.
 - Bazı telefonlar pil tasarrufu için arka plandaki uygulamaları kapatır. Koruma sürekli duruyorsa Shroudly'nin arka planda pil kısıtlaması olmadan çalışmasına izin ver (ayarın adı telefona göre değişir).
 - Korumayı başlatmadan önce zaten bağlı olan bir uygulamayı kapatıp yeniden açman gerekebilir.
@@ -134,7 +138,7 @@ Sırayla dene; sorunların çoğu bunlardan birinde çözülür.
 Shroudly kişisel veri toplamaz, hesap da yoktur. İletişim kurduğu yerler yalnızca şunlardır:
 
 - **Canlı sayım:** yalnızca **Canlı sayıma beni de kat** açıksa ve yalnızca koruma açıkken; koruma her başladığında değişen rastgele bir sayı (bilgisayarda Ayarlar'da, Android'de Hakkında bölümünde). Adres ya da başka bir bilgi saklanmaz.
-- **GitHub:** güncellemeler ve engelli siteler listesi için.
+- **GitHub:** güncellemeler ve engelli siteler listesi için. **Reklamları ve izleyicileri engelle** açıkken haftada bir reklam ve izleyici listesi için de.
 - **Şifreli DNS sunucuları** (Cloudflare, Google, Quad9 gibi): **DNS zehirlenme koruması** açıkken adları sorgulamak için.
 - **Discord'un güncelleme sunucuları:** yalnızca **Discord uygulaması** açıksa; Discord'un kendisinin soracağı şeyin aynısını sorar.
 - **Sitenin kendisi:** **Site testi**'ni kullandığında ya da bir site sürekli kesildiğinde bir kez; seni sitenin kendisinin geri çevirip çevirmediğini görmek için ana sayfasına sıradan bir istek.
@@ -142,12 +146,12 @@ Shroudly kişisel veri toplamaz, hesap da yoktur. İletişim kurduğu yerler yal
 
 Hangi engelli sitenin hangi teknikle açıldığı yalnızca senin bilgisayarında, sınırlı bir süre hatırlanır ve hiçbir yere gönderilmez. Her servisin gizlilik politikasının bağlantılarıyla birlikte tam açıklama [README](https://github.com/umutxyp/Shroudly#privacy)'de.
 
-**Android uygulaması** da hiçbir veri toplamaz. Aynı canlı sayıma tam olarak aynı şekilde katılır (yalnızca koruma açıkken, korumalı bağlantı üzerinden; Hakkında → **Canlı sayıma beni de kat** ile kapatılır); bunun dışında yalnızca kullandığın sitelerle ve uygulamalarla, şifreli DNS sunucularıyla ve en fazla altı saatte bir, yeni sürüm olup olmadığına bakmak için GitHub ile iletişim kurar (APK'dan kurulan sürümde; kendiliğinden hiçbir şey indirmez ya da kurmaz). Verilerinde hangi engelli sitelerin açıldığı da bulunduğu için hiçbiri yedeklenmez ya da başka bir cihaza kopyalanmaz.
+**Android uygulaması** da hiçbir veri toplamaz. Aynı canlı sayıma tam olarak aynı şekilde katılır (yalnızca koruma açıkken, korumalı bağlantı üzerinden; Hakkında → **Canlı sayıma beni de kat** ile kapatılır); bunun dışında yalnızca kullandığın sitelerle ve uygulamalarla, şifreli DNS sunucularıyla ve en fazla altı saatte bir, yeni sürüm olup olmadığına bakmak için GitHub ile iletişim kurar (APK'dan kurulan sürümde; kendiliğinden hiçbir şey indirmez ya da kurmaz). Verilerinde hangi engelli sitelerin açıldığı da bulunduğu için hiçbiri yedeklenmez ya da başka bir cihaza kopyalanmaz. **Reklamları ve izleyicileri engelle** açıkken reklam ve izleyici listesini de haftada bir GitHub'dan indirir.
 
 ## Sorun bildirme
 
 1. En yeni sürümde olduğundan ve başka bir atlatma aracının ya da VPN'in çalışmadığından emin ol.
-2. Sorunu tekrar oluştur, sonra **Kayıtlar**'ı aç ve **Kayıtları kopyala**'ya bas (bildirim alanındaki simgenin menüsünde de var): sürümün ve sistem bilgilerinle birlikte kaydın tamamı panoya kopyalanır. Android'de **Hakkında**'yı aç ve **Kayıtları paylaş**'a dokun. Hiçbir şey kendiliğinden bir yere gönderilmez.
+2. Sorunu tekrar oluştur, sonra **Kayıtlar**'ı aç ve **Kayıtları kopyala**'ya bas (bildirim alanındaki simgenin menüsünde de var): sürümün, sistem bilgilerin ve kaydın en yeni kısmı tek bir mesaja sığacak kadar kısa olarak panoya kopyalanır. **Kayıtları kaydet**, kaydın tamamını İndirilenler klasörüne metin dosyası olarak kaydeder; bunu bir hata kaydına ekleyebilirsin. Android'de **Hakkında**'yı aç ve **Kayıtları paylaş**'a dokun. Hiçbir şey kendiliğinden bir yere gönderilmez.
 3. <https://github.com/umutxyp/Shroudly/issues/new> adresinden bir sorun kaydı (issue) aç. Hangi site ya da programın çalışmadığını, işletim sistemini ve internet sağlayıcını yaz, kayıtları yapıştır. Kayıtlarda açtığın sitelerin adları geçer; paylaşmak istemediklerini sil.
 
 **Güvenlik sorunlarını** (kullanıcılara zarar verebilecek her şeyi) herkese açık bildirme. <https://github.com/umutxyp/Shroudly/security/advisories/new> adresinden gizli olarak bildir.

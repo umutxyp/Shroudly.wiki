@@ -59,9 +59,11 @@ Shroudly for Android needs Android 8 or newer and no root. One APK of about 1 MB
 - **Every app goes through Shroudly:** browsers, Discord (voice too), Roblox and other games. There are no separate modes; the same automatic techniques and encrypted DNS as on the computer are used, and the plain DNS lookups that apps make themselves are encrypted too.
 - **Quick Settings tile:** add the Shroudly tile to the panel you pull down from the top of the screen, to turn protection on and off without opening the app.
 - **Always-on VPN:** in Android's VPN settings, open Shroudly and turn on Always-on VPN; protection then comes back by itself after the phone restarts.
+- **Settings** (About → Settings): **Accent colour**, **Bypass strategy** (automatic by default), **Apps that skip Shroudly** (their traffic goes straight out, for example a game that does not need Shroudly) and **Start when the phone starts**.
+- **Proxy only** (Settings → Mode): instead of the VPN, Shroudly runs as a proxy on `127.0.0.1:10808` (SOCKS5 and HTTP), so another VPN app can stay connected. Only apps set to use it go through Shroudly: set the Wi-Fi network's proxy to manual with host `127.0.0.1` and port `10808`, or use an app's own proxy setting. No VPN permission is asked for.
 - **It tells you when protection stops:** if another VPN app or Android turns it off, or an error stops it, a notification says so, so you know your apps are connecting directly.
 - **Updates:** the app tells you when a new version is out. Tap **Download update**, open the downloaded file and confirm. Every APK is signed with the project's own key, so an update installs over the previous version. The certificate's SHA-256 is `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`.
-- **What it cannot do on Android:** Advanced mode is not available (it would need root). Android allows only one VPN at a time, so Shroudly and another VPN app cannot be on together.
+- **What it cannot do on Android:** Advanced mode is not available (it would need root). Android allows only one VPN at a time, so Shroudly and another VPN app cannot be on together. With **Proxy only** (see above), Shroudly leaves the VPN to the other app.
 
 ## First start
 
@@ -80,14 +82,16 @@ Shroudly keeps running in the background when you close its window, with an icon
 - **Routing:** **All sites (recommended)** sends every site through Shroudly, so a blocked site works without you naming it first; sites that are not blocked are passed through untouched. **Only listed sites** sends only the sites on a list through Shroudly; the list is kept up to date automatically, and you can write your own.
 - **Discord app** (Windows, macOS): the Discord app checks for updates before it opens, and that check ignores the system proxy, so on a filtered network Discord can stay on "Checking for updates". This setting takes it through Shroudly by adding one line to Discord's settings file; turning it off removes the line. Shroudly turns it on by itself when Discord is blocked on your network, and restarts a Discord that is stuck; a Discord that already works is left alone.
 - **Games and apps (Roblox)** (Windows, macOS): some programs ignore the system proxy but follow the `HTTPS_PROXY` setting, Roblox, Roblox Studio and their installers among them. This setting sends them through Shroudly. Shroudly turns it on by itself when Roblox is blocked on your network, and starts the Roblox player or installer again through itself if one was opened around it. Roblox Studio is never closed by Shroudly, because it may hold unsaved work: if Shroudly asks, save your work, close Studio and open it again.
+- While **Games and apps (Roblox)** is on, Roblox's links (the buttons on the website that start a game or Roblox Studio, also through launchers such as Bloxstrap) open their program through Shroudly, so Roblox Studio opened from the website goes through it too; on Windows they are put back as they were when the mode is turned off or Shroudly quits or is uninstalled. Programs that never read the system proxy, such as bots and command-line tools (Node.js ones included), go through Shroudly in this mode too: restart the ones that were already open. On a network that forges DNS answers, Shroudly turns this mode on by itself.
 - On Windows, the setting that Games and apps mode makes for programs lasts only for the current Windows session: it is gone after you sign out or restart, so nothing stays behind on a shared computer (an internet cafe, a classroom) or in a disk image.
 - **Advanced mode** (Windows x64, Linux): for networks that follow whole connections, not just how they start. It works on the packets themselves, so it also reaches programs that ignore every proxy setting. Shroudly turns it on by itself when a site needs it and tells you why first; allow it when your computer asks for administrator permission. It undoes everything when it is turned off or you quit.
-- Advanced mode leaves your local network alone (the router, printers, other computers nearby). Shroudly does not turn it on by itself while a game's anti-cheat (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT and similar) is running; you can still turn it on yourself.
+- Advanced mode leaves your local network alone (the router, printers, other computers nearby). Shroudly does not turn it on by itself while a game's anti-cheat (Vanguard, Easy Anti-Cheat, BattlEye, FACEIT and similar) is running; you can still turn it on yourself. An anti-cheat counts only while its game is being played: its service that keeps running in the background with no game open (Riot Vanguard's, for example) does not keep Shroudly from turning it on.
 - A switch you turn off yourself stays off for two weeks; after that, Shroudly may turn it on again if the same problem comes back.
 - **Test a site:** enter a site's address; Shroudly tries every technique on it and tells you what blocks it, which technique works, or that the site refuses you itself.
 - **Install updates automatically**, **Show notifications**, **Count me in the live total** (an anonymous count of running copies; see Privacy), **Minimize to tray** and **Show icon in the notification area**: when the icon is hidden, start Shroudly again to open its window.
+- **Block ads and trackers** (off by default; on Android under About): names on a public ad and tracker list ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) get no answer, in every app that goes through Shroudly. The list is downloaded through Shroudly and refreshed weekly. If a site breaks, add it to **Sites never to block**. The number of blocked lookups is shown with the stats; nothing about them is logged or sent.
 - **Quit Shroudly:** stops protection and puts every setting back.
-- **On Android** there is one setting, under About: **Count me in the live total** (see Privacy). The app follows the phone's language (on Android 13 and later you can also choose a language for Shroudly alone in the system settings), and everything else works by itself.
+- **On Android**, under About: **Count me in the live total** (see Privacy), **Block ads and trackers** and **Settings** (see the Android section above). The app follows the phone's language (on Android 13 and later you can also choose a language for Shroudly alone in the system settings).
 
 ## When something does not open
 
@@ -103,7 +107,7 @@ Go through these in order; most problems end at one of them.
 
 **On Android:**
 
-- Make sure no other VPN app is on. Android allows one VPN at a time, and turning another one on stops Shroudly.
+- Make sure no other VPN app is on. Android allows one VPN at a time, and turning another one on stops Shroudly. To keep another VPN app on, choose **Proxy only** in Settings → Mode.
 - If protection stopped, a notification says why. Open Shroudly and tap **Start protection**. With Always-on VPN turned on, it comes back by itself after a restart.
 - Some phones close apps in the background to save battery. If protection keeps stopping, let Shroudly run in the background without battery restrictions (the setting's name differs between phones).
 - An app that was already connected before you started protection may need to be closed and opened again.
@@ -134,7 +138,7 @@ Go through these in order; most problems end at one of them.
 Shroudly does not collect personal data and has no account. The only things it contacts are:
 
 - **The live count**, only if **Count me in the live total** is on and only while protection is on: a random number that changes every time protection starts (in Settings on a computer, under About on Android). No address or other detail is stored.
-- **GitHub**, for updates and for the list of blocked sites.
+- **GitHub**, for updates and for the list of blocked sites. With **Block ads and trackers** on, also the ad and tracker list, once a week.
 - **Encrypted DNS resolvers** (such as Cloudflare, Google and Quad9) to look names up, while **DNS anti-poisoning** is on.
 - **Discord's update servers**, only with **Discord app** on, asking exactly what Discord itself would ask.
 - **The site itself**, once, when you use **Test a site** or when a site keeps being cut off: one ordinary request for its front page, to see whether the site turns you away itself.
@@ -142,12 +146,12 @@ Shroudly does not collect personal data and has no account. The only things it c
 
 Which technique opened which blocked site is remembered on your computer only, for a limited time, and never sent anywhere. The full description, with links to each service's privacy policy, is in the [README](https://github.com/umutxyp/Shroudly#privacy).
 
-**The Android app** collects nothing either. It is counted in the same live count in exactly the same way (only while protection is on, through the protected connection; turn it off under About → **Count me in the live total**), and otherwise contacts only the sites and apps you use, the encrypted DNS resolvers and, at most every six hours, GitHub, to see whether a newer version is out (in the version installed from the APK; it never downloads or installs anything by itself). Nothing of it is backed up or copied to another device, because its data includes which blocked sites were opened.
+**The Android app** collects nothing either. It is counted in the same live count in exactly the same way (only while protection is on, through the protected connection; turn it off under About → **Count me in the live total**), and otherwise contacts only the sites and apps you use, the encrypted DNS resolvers and, at most every six hours, GitHub, to see whether a newer version is out (in the version installed from the APK; it never downloads or installs anything by itself). Nothing of it is backed up or copied to another device, because its data includes which blocked sites were opened. With **Block ads and trackers** on, it also downloads the ad and tracker list from GitHub once a week.
 
 ## Reporting a problem
 
 1. Make sure you have the newest version and that no other bypass tool or VPN is running.
-2. Make the problem happen, then open **Logs** and press **Copy logs** (it is also in the menu of the icon in the notification area): the whole log, with your version and system, goes to the clipboard. On Android, open **About** and tap **Share logs**. Nothing is sent anywhere by itself.
+2. Make the problem happen, then open **Logs** and press **Copy logs** (it is also in the menu of the icon in the notification area): your version, your system and the newest part of the log go to the clipboard, short enough for one message. **Save logs** saves the whole log as a text file in your Downloads folder, to attach to an issue. On Android, open **About** and tap **Share logs**. Nothing is sent anywhere by itself.
 3. Open an issue at <https://github.com/umutxyp/Shroudly/issues/new>. Write which site or program fails, your operating system and your internet provider, and paste the log. The log contains the names of the sites you opened; remove any you do not want to share.
 
 **Security problems** (anything that could harm users) should not be reported in public. Report them privately at <https://github.com/umutxyp/Shroudly/security/advisories/new>.
