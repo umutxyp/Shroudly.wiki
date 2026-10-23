@@ -103,7 +103,7 @@ Go through these in order; most problems end at one of them.
 2. **Use one tool at a time.** Other bypass tools and VPNs (GoodbyeDPI, zapret, SplitWire, WARP, VPN apps) change the same connections or the system proxy. Shroudly writes in **Logs** when it sees one. Close the others, then press **Start protection** again.
 3. **Leave protection on.** Each stop and start interrupts the apps that are connected.
 4. **Let Shroudly finish.** It turns on what is needed by itself, for Discord, Roblox and Roblox Studio too, and says so in one line. If your computer asks for permission for **Advanced mode**, allow it. If Shroudly asks you to reopen Roblox Studio, save your work first.
-5. **A program ignores every proxy setting:** turn on **Advanced mode** (Windows x64, Linux). With **DNS anti-poisoning** on, Advanced mode also answers that program's DNS with encrypted DNS, so names blocked in DNS open too.
+5. **A program ignores every proxy setting:** turn on **Advanced mode** (Windows x64, Linux). With **DNS anti-poisoning** on, Advanced mode also answers that program's DNS with encrypted DNS, so names blocked in DNS open too. Since 2.6.16 Shroudly notices by itself when your network stops such a program (a Discord bot, for example) and turns Advanced mode on for it, naming the program in one line.
 6. **One browser opens the site and another does not:** that browser goes around Shroudly, usually because of a proxy or VPN setting of its own or an extension. Shroudly names the browser in one line; turn that setting or extension off, or use another browser. If Firefox is set not to use the system proxy, Shroudly sets it back once you close Firefox.
 7. **Still nothing:** use **Test a site**. Its answer says what the problem is.
 
