@@ -80,7 +80,7 @@ Android 版 Shroudly 需要 Android 8 或更高版本，无需 root。一个约 
 - **语言**：应用默认跟随系统语言，也可以在这里更改。
 - **自动模式**：自动为每个被封锁的网站找到有效的方法。请保持开启。**绕过策略**是最先尝试的方法，一般很少需要更改。最后一种策略 **关闭（仅加密 DNS）** 让每个连接保持应用发送时的原样，只加密 DNS。
 - **DNS 防污染**：通过加密 DNS 查询域名，网络返回的虚假应答就不会传到你这里。请保持开启。
-- **DNS 服务器：** **自动** 使用 Shroudly 的加密 DNS。要使用自己的服务器，请选择类型（DNS over HTTPS、DNS over TLS、DNS over TCP 或普通 DNS），输入地址并点 **使用**：Shroudly 会先询问一次并显示结果。在网络拦截或伪造 UDP 53 端口的地方，DNS over TCP 很有用。如果你的服务器不再应答，在它恢复之前由 Shroudly 的加密 DNS 应答。Android 上在 关于 → 设置 中。
+- **DNS 服务器：** **自动** 使用 Shroudly 的加密 DNS。要使用自己的服务器，请选择类型（DNS over HTTPS、DNS over TLS、DNS over TCP 或普通 DNS），输入地址并点 **使用**：Shroudly 会先询问一次并显示结果。在网络拦截或伪造 UDP 53 端口的地方，DNS over TCP 很有用。如果你的服务器不再应答，在它恢复之前由 Shroudly 的加密 DNS 应答。Android 上在 关于 → 设置 中。勾选 **仅使用此服务器** 后，绝不会询问其他服务器：如果你的服务器不响应，域名解析会失败，直到它响应（用于测试服务器，或不希望其他任何人看到你的查询时）。
 - **路由**：选择**所有网站（推荐）**，所有网站都会经过 Shroudly，被封锁的网站无需事先指定就能打开；未被封锁的网站会原样放行。选择**仅列表中的网站**，则只有列表中的网站会经过 Shroudly；该列表会自动保持更新，你也可以自己编写列表。
 - **Discord 应用**（Windows、macOS）：Discord 应用在打开前会检查更新，而这项检查会忽略系统代理，所以在受过滤的网络上，Discord 可能会一直停在“正在检查更新”。此设置会在 Discord 的设置文件中添加一行，让 Discord 经过 Shroudly；关闭此设置会删除这一行。当 Discord 在你的网络上被封锁时，Shroudly 会自动开启此设置，并重启卡住的 Discord；已经能正常使用的 Discord 则不会被改动。
 - **游戏和应用（Roblox）**（Windows、macOS）：有些程序会忽略系统代理，但会遵循 `HTTPS_PROXY` 设置，Roblox、Roblox Studio 以及它们的安装程序就是这样。此设置会让这些程序经过 Shroudly。当 Roblox 在你的网络上被封锁时，Shroudly 会自动开启此设置；如果 Roblox 客户端或安装程序是在没有经过它的情况下打开的，它会让其经由自己重新启动。Shroudly 绝不会关闭 Roblox Studio，因为里面可能有未保存的工作：如果 Shroudly 提示你，请保存工作，关闭 Studio 后再重新打开。
