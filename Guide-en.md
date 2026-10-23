@@ -80,6 +80,7 @@ Shroudly keeps running in the background when you close its window, with an icon
 - **Language:** the app follows your system language and can be changed here.
 - **Auto mode:** finds a working technique for each blocked site by itself. Leave it on. **Bypass strategy** is the technique to start with; you rarely need to change it.
 - **DNS anti-poisoning:** looks names up over encrypted DNS, so false answers from your network do not reach you. Leave it on.
+- **DNS server:** **Automatic** uses Shroudly's encrypted DNS. To use a server of your own, choose its kind (DNS over HTTPS, DNS over TLS, DNS over TCP or plain DNS), type its address and press **Use**: Shroudly asks it once and shows the answer. DNS over TCP helps where a network blocks or forges UDP port 53. If your server stops answering, Shroudly's encrypted DNS answers until it is back. On Android it is under About → Settings.
 - **Routing:** **All sites (recommended)** sends every site through Shroudly, so a blocked site works without you naming it first; sites that are not blocked are passed through untouched. **Only listed sites** sends only the sites on a list through Shroudly; the list is kept up to date automatically, and you can write your own.
 - **Discord app** (Windows, macOS): the Discord app checks for updates before it opens, and that check ignores the system proxy, so on a filtered network Discord can stay on "Checking for updates". This setting takes it through Shroudly by adding one line to Discord's settings file; turning it off removes the line. Shroudly turns it on by itself when Discord is blocked on your network, and restarts a Discord that is stuck; a Discord that already works is left alone.
 - **Games and apps (Roblox)** (Windows, macOS): some programs ignore the system proxy but follow the `HTTPS_PROXY` setting, Roblox, Roblox Studio and their installers among them. This setting sends them through Shroudly. Shroudly turns it on by itself when Roblox is blocked on your network, and starts the Roblox player or installer again through itself if one was opened around it. Roblox Studio is never closed by Shroudly, because it may hold unsaved work: if Shroudly asks, save your work, close Studio and open it again.
@@ -129,10 +130,13 @@ Go through these in order; most problems end at one of them.
 | *Also running: …* | Another bypass tool or VPN is running at the same time. Close one of them. |
 | *Another program changed the system proxy* | A VPN or another tool took over the system proxy. Close it, or press the button that sets Shroudly again. |
 | *Encrypted DNS is blocked on this network* | Shroudly keeps trying other routes on its own; until one gets through, some sites may be slow. |
+| *Your DNS server … does not answer …* | The DNS server you chose in Settings does not answer; Shroudly's encrypted DNS answers meanwhile. Check its address, or set **DNS server** back to **Automatic**. |
+| *… where nothing is running* | A proxy tool that is no longer running (ByeDPI, an old VPN) left a setting pointing at it. Shroudly fixes what it can by itself (it moves Discord Drover's files aside and restarts Discord); for another program, remove the proxy from its settings or start that tool again. If Shroudly offers to clear Windows' WinHTTP proxy, allow it. |
 | *… is not going through Shroudly: a proxy or VPN setting of its own, or an extension, is in the way …* | That browser goes around Shroudly. Turn off its own proxy or VPN setting, or the extension, or use another browser. |
 | *Firefox is set not to use the system proxy, so it does not go through Shroudly …* | Close Firefox; Shroudly sets it back to use the system proxy. A proxy you entered yourself is never changed. |
 | *Protection was switched off by Android, usually because another VPN app was turned on* (Android) | Turn the other VPN app off, then open Shroudly and tap **Start protection**. |
 | *Protection stopped because of an error, so your apps are connecting directly …* (Android) | Open Shroudly and tap **Start protection** again. Until then your apps connect directly. |
+| *Leftover proxy in Wi-Fi settings* (Android) | Your Wi-Fi network's proxy points at an app that is no longer running. In Wi-Fi settings, open the network and set Proxy to None. |
 
 ## Privacy
 
