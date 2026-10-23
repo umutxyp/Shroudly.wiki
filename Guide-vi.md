@@ -57,7 +57,7 @@ Shroudly cho Android cần Android 8 trở lên, không cần root. Một tệp 
 4. Android hỏi có cho phép Shroudly thiết lập kết nối VPN không. Hãy cho phép: đây là cách duy nhất Android cho một ứng dụng chuyển tiếp kết nối của các ứng dụng khác. VPN này chỉ nằm trong điện thoại; không có gì đi qua máy chủ nào.
 
 - **Mọi ứng dụng đều đi qua Shroudly:** trình duyệt, Discord (cả cuộc gọi thoại), Roblox và các trò chơi khác. Không có chế độ riêng; vẫn là các kỹ thuật tự động và DNS mã hóa như trên máy tính, và các truy vấn DNS không mã hóa mà ứng dụng tự gửi đi cũng được mã hóa.
-- **Ô Cài đặt nhanh:** thêm ô Shroudly vào bảng bạn kéo xuống từ đầu màn hình để bật và tắt bảo vệ mà không cần mở ứng dụng.
+- **Ô Cài đặt nhanh:** thêm ô Shroudly vào bảng bạn kéo xuống từ đầu màn hình để bật và tắt bảo vệ mà không cần mở ứng dụng. Nhấn giữ ô để mở Shroudly.
 - **VPN luôn bật:** trong phần cài đặt VPN của Android, mở Shroudly và bật VPN luôn bật (Always-on VPN); khi đó bảo vệ sẽ tự bật lại sau khi điện thoại khởi động lại.
 - **Cài đặt** (Giới thiệu → Cài đặt): **Màu nhấn**, **Chiến lược vượt chặn** (mặc định là tự động), **Ứng dụng đi tắt qua Shroudly** (lưu lượng của chúng đi thẳng ra ngoài, ví dụ một trò chơi không cần Shroudly) và **Khởi động cùng điện thoại**.
 - **Chỉ proxy** (Cài đặt → Chế độ): thay vì VPN, Shroudly chạy như một proxy tại `127.0.0.1:10808` (SOCKS5 và HTTP), để một ứng dụng VPN khác vẫn giữ kết nối. Chỉ các ứng dụng được đặt để dùng nó mới đi qua Shroudly: đặt proxy của mạng Wi-Fi thành thủ công với máy chủ `127.0.0.1` và cổng `10808`, hoặc dùng cài đặt proxy riêng của ứng dụng. Không cần quyền VPN.

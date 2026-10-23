@@ -57,7 +57,7 @@ Android için Shroudly, Android 8 ve üstünü ister; root gerekmez. Yaklaşık 
 4. Android, Shroudly'nin bir VPN bağlantısı kurmasına izin verip vermediğini sorar. İzin ver: Android'in bir uygulamanın diğer uygulamaların bağlantılarını taşımasına izin verdiği tek yol budur. VPN telefonun içinde kalır; hiçbir şey bir sunucudan geçmez.
 
 - **Her uygulama Shroudly'den geçer:** tarayıcılar, Discord (sesli görüşmeler de), Roblox ve diğer oyunlar. Ayrı modlar yoktur; bilgisayardakiyle aynı otomatik teknikler ve şifreli DNS kullanılır, uygulamaların kendi yaptığı şifresiz DNS sorguları da şifrelenir.
-- **Hızlı Ayarlar kutucuğu:** ekranın üstünden aşağı çektiğin panele Shroudly kutucuğunu ekle; korumayı uygulamayı açmadan açıp kapatabilirsin.
+- **Hızlı Ayarlar kutucuğu:** ekranın üstünden aşağı çektiğin panele Shroudly kutucuğunu ekle; korumayı uygulamayı açmadan açıp kapatabilirsin. Kutucuğa basılı tutunca Shroudly açılır.
 - **Her zaman açık VPN:** Android'in VPN ayarlarında Shroudly'yi aç ve Her zaman açık VPN'i etkinleştir; böylece telefon yeniden başladıktan sonra koruma kendiliğinden geri gelir.
 - **Ayarlar** (Hakkında → Ayarlar): **Vurgu rengi**, **Atlatma stratejisi** (varsayılan olarak otomatik), **Shroudly'yi atlayan uygulamalar** (bu uygulamaların trafiği doğrudan çıkar; örneğin Shroudly'ye ihtiyacı olmayan bir oyun) ve **Telefon açılınca başlat**.
 - **Yalnızca proxy** (Ayarlar → Mod): Shroudly VPN yerine `127.0.0.1:10808` adresinde proxy olarak çalışır (SOCKS5 ve HTTP), böylece başka bir VPN uygulaması bağlı kalabilir. Yalnızca bunu kullanacak şekilde ayarlanan uygulamalar Shroudly'den geçer: Wi-Fi ağının proxy ayarını elle yap, sunucuya `127.0.0.1`, porta `10808` yaz ya da bir uygulamanın kendi proxy ayarını kullan. VPN izni istenmez.
