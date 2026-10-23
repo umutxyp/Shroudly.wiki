@@ -144,7 +144,7 @@ Shroudly daneyên kesane berhev nake û hesab jî tune. Ew tenê bi van re têki
 
 - **Hejmara zindî**, tenê heke **Min jî têxe hejmara zindî** vekirî be û tenê dema parastin vekirî be: hejmareke rasthatî ku her cara parastin dest pê dike diguhere (li komputerê di Mîhengan de, li Android di beşa Derbarê de). Ti navnîşan an hûrguliyeke din nayê tomarkirin.
 - **GitHub**, ji bo nûvekirinan û lîsteya malperên astengkirî. Dema **Reklam û şopîneran asteng bike** vekirî be, her wiha ji bo lîsteya reklam û şopîneran, hefteyê carekê.
-- **Serverên DNS-a şîfrekirî** (wek Cloudflare, Google û Quad9), ji bo pirsîna navan, dema **Dijî jehrkirina DNS** vekirî be.
+- **Serverên DNS-a şîfrekirî** (wek Cloudflare, Google û Quad9), ji bo pirsîna navan, dema **Dijî jehrkirina DNS** vekirî be. An jî pêşkêşkara ku te di **Pêşkêşkara DNS** de hilbijart. Ji DNS-a pergala te bi xwe tenê li ser navekî ku ev nizanin tê pirsîn (bo nimûne navekî intranetê).
 - **Serverên nûvekirinê yên Discordê**, tenê dema **Sepana Discord** vekirî be; tam heman tiştî dipirse ku Discord bi xwe dê bipirsiya.
 - **Malper bi xwe**, carekê, dema tu **Malperekê biceribîne** bikar tînî an dema girêdana malperekê dubare tê qutkirin: daxwazeke asayî ji bo rûpela wê ya sereke, da ku diyar bibe ka malper bi xwe te red dike an na.
 - **Discord an Roblox**, tenê dema parastin vekirî be û tenê heke ew sepan sazkirî be, herî zêde her şeş saetan carekê: lêgerîneke navê wan û girêdanek bi serverê wan re, wekî ku sepan bi xwe dike, da ku diyar bibe ka tora te wan asteng dike an na. Tiştek li ser te nayê şandin.

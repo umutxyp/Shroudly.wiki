@@ -144,7 +144,7 @@ Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Nh
 
 - **Bộ đếm trực tuyến**, chỉ khi **Tính tôi vào tổng số trực tuyến** được bật và chỉ trong lúc bảo vệ đang bật: một số ngẫu nhiên thay đổi mỗi lần bảo vệ bắt đầu (trong Cài đặt trên máy tính, trong Giới thiệu trên Android). Không lưu địa chỉ hay bất kỳ thông tin nào khác.
 - **GitHub**, để cập nhật và lấy danh sách các trang bị chặn. Khi bật **Chặn quảng cáo và trình theo dõi**, còn có danh sách quảng cáo và trình theo dõi, mỗi tuần một lần.
-- **Máy chủ DNS mã hóa** (như Cloudflare, Google và Quad9) để tra cứu tên miền, khi **Chống đầu độc DNS** đang bật.
+- **Máy chủ DNS mã hóa** (như Cloudflare, Google và Quad9) để tra cứu tên miền, khi **Chống đầu độc DNS** đang bật. Hoặc máy chủ bạn chọn trong **Máy chủ DNS**. DNS của chính hệ thống chỉ được hỏi về tên mà các máy chủ này không biết (ví dụ tên trong mạng nội bộ).
 - **Máy chủ cập nhật của Discord**, chỉ khi bật **Ứng dụng Discord**; Shroudly gửi đúng những yêu cầu mà chính Discord vẫn gửi.
 - **Chính trang web đó**, một lần, khi bạn dùng **Kiểm tra trang** hoặc khi một trang liên tục bị cắt kết nối: một yêu cầu thông thường tới trang chủ của nó, để xem có phải chính trang đó từ chối bạn hay không.
 - **Discord hoặc Roblox**, chỉ trong lúc bảo vệ đang bật và chỉ khi ứng dụng đó đã được cài đặt, tối đa một lần mỗi sáu giờ: một lần tra cứu tên miền và một kết nối tới máy chủ của họ, giống hệt những gì chính ứng dụng đó thực hiện, để biết mạng của bạn có chặn chúng hay không. Không có thông tin nào về bạn được gửi đi.

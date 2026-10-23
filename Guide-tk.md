@@ -144,7 +144,7 @@ Shroudly şahsy maglumatlary ýygnamaýar we onda hasap ýok. Onuň baglanyşýa
 
 - **Onlaýn san**, diňe **Meni onlaýn sana goşmak** açyk bolsa we diňe gorag açyk wagty: gorag her gezek başlanda üýtgeýän tötänleýin san (kompýuterde Sazlamalarda, Android-de Maglumat bölüminde). Hiç hili salgy ýa-da başga maglumat saklanmaýar.
 - **GitHub**, täzelenmeler we petiklenen saýtlaryň sanawy üçin. **Mahabatlary we yzarlaýjylary blokla** açyk bolsa, hepdede bir gezek mahabat we yzarlaýjylar sanawy üçin hem.
-- **Şifrlenen DNS serwerleri** (meselem, Cloudflare, Google we Quad9), **DNS zäherlenmesine garşy gorag** açyk wagty atlary soramak üçin.
+- **Şifrlenen DNS serwerleri** (meselem, Cloudflare, Google we Quad9), **DNS zäherlenmesine garşy gorag** açyk wagty atlary soramak üçin. Ýa-da **DNS serweri** bölüminde saýlan serweriňiz. Ulgamyňyzyň öz DNS-inden diňe olaryň bilmeýän ady soralýar (meselem, intranet ady).
 - **Discord-yň täzelenme serwerleri**, diňe **Discord programmasy** açyk bolsa; Discord-yň özüniň soraýan zadynyň edil özüni soraýar.
 - **Saýtyň özi**, **Saýt barlagy** ulanylanda ýa-da saýt yzygiderli kesilende bir gezek: saýtyň sizi özüniň yzyna gaýtarýandygyny ýa-da gaýtarmaýandygyny bilmek üçin onuň baş sahypasyna bir adaty haýyş.
 - **Discord ýa-da Roblox**, diňe gorag açyk wagty we diňe şol programma gurnalan bolsa, iň köp alty sagatda bir gezek: toruňyzyň olary petikleýändigini ýa-da petiklemeýändigini bilmek üçin programmanyň özüniň edýäni ýaly bir at soragy we olaryň serwerine bir birikme. Siz barada hiç zat iberilmeýär.

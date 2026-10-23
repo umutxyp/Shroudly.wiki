@@ -144,7 +144,7 @@ Shroudly does not collect personal data and has no account. The only things it c
 
 - **The live count**, only if **Count me in the live total** is on and only while protection is on: a random number that changes every time protection starts (in Settings on a computer, under About on Android). No address or other detail is stored.
 - **GitHub**, for updates and for the list of blocked sites. With **Block ads and trackers** on, also the ad and tracker list, once a week.
-- **Encrypted DNS resolvers** (such as Cloudflare, Google and Quad9) to look names up, while **DNS anti-poisoning** is on.
+- **Encrypted DNS resolvers** (such as Cloudflare, Google and Quad9) to look names up, while **DNS anti-poisoning** is on. Or the server you chose under **DNS server**. Your system's own DNS is asked only about a name these do not know (an intranet name, for example).
 - **Discord's update servers**, only with **Discord app** on, asking exactly what Discord itself would ask.
 - **The site itself**, once, when you use **Test a site** or when a site keeps being cut off: one ordinary request for its front page, to see whether the site turns you away itself.
 - **Discord or Roblox**, only while protection is on and only if that app is installed, at most every six hours: a name lookup and a connection to their server, the same ones the app itself makes, to learn whether your network blocks them. Nothing about you is sent.

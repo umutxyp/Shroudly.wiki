@@ -144,7 +144,7 @@ Shroudly sammelt keine personenbezogenen Daten, und es gibt kein Konto. Die einz
 
 - **Die Live-Zahl**, nur wenn **Mich bei der Live-Zahl mitzählen** eingeschaltet ist und nur, solange der Schutz läuft: eine Zufallszahl, die sich bei jedem Start des Schutzes ändert (am Computer in den Optionen, auf Android unter Info). Weder eine Adresse noch andere Angaben werden gespeichert.
 - **GitHub**, für Updates und für die Liste der gesperrten Seiten. Mit eingeschaltetem **Werbung und Tracker blockieren** auch für die Liste von Werbung und Trackern, einmal pro Woche.
-- **Verschlüsselte DNS-Resolver** (etwa Cloudflare, Google und Quad9), um Namen abzufragen, solange **Schutz vor DNS-Vergiftung** eingeschaltet ist.
+- **Verschlüsselte DNS-Resolver** (etwa Cloudflare, Google und Quad9), um Namen abzufragen, solange **Schutz vor DNS-Vergiftung** eingeschaltet ist. Oder der Server, den du unter **DNS-Server** gewählt hast. Das eigene DNS deines Systems wird nur zu Namen gefragt, die diese nicht kennen (etwa ein Intranet-Name).
 - **Die Update-Server von Discord**, nur wenn **Discord-App** eingeschaltet ist; dabei wird genau das abgefragt, was Discord selbst abfragen würde.
 - **Die Seite selbst**, einmalig, wenn du **Website testen** verwendest oder wenn die Verbindung zu einer Seite immer wieder getrennt wird: eine gewöhnliche Anfrage nach ihrer Startseite, um zu sehen, ob die Seite dich von sich aus abweist.
 - **Discord oder Roblox**, nur solange der Schutz läuft und nur, wenn die jeweilige App installiert ist, höchstens alle sechs Stunden, um festzustellen, ob dein Netz sie sperrt: eine Namensabfrage und eine Verbindung zu ihrem Server, also genau das, was die App selbst auch tut. Dabei wird nichts über dich gesendet.

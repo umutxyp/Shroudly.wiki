@@ -144,7 +144,7 @@ Shroudly şəxsi məlumat toplamır, hesab da yoxdur. Onun əlaqə saxladığı 
 
 - **Canlı say**, yalnız **Məni də canlı saya əlavə et** açıq olduqda və yalnız qoruma açıq olarkən: qoruma hər dəfə başlayanda dəyişən təsadüfi bir ədəd (kompüterdə Ayarlarda, Android-də Haqqında bölməsində). Heç bir ünvan və ya başqa məlumat saxlanılmır.
 - **GitHub**, yeniləmələr və bloklanmış saytların siyahısı üçün. **Reklamları və izləyiciləri blokla** açıq olanda həftədə bir dəfə reklam və izləyici siyahısı üçün də.
-- **Şifrələnmiş DNS serverləri** (məsələn, Cloudflare, Google və Quad9), **DNS zəhərlənməsindən qoruma** açıq olarkən adları sorğulamaq üçün.
+- **Şifrələnmiş DNS serverləri** (məsələn, Cloudflare, Google və Quad9), **DNS zəhərlənməsindən qoruma** açıq olarkən adları sorğulamaq üçün. Və ya **DNS serveri** bölməsində seçdiyiniz server. Sisteminizin öz DNS-indən yalnız bunların bilmədiyi ad soruşulur (məsələn, intranet adı).
 - **Discord-un yeniləmə serverləri**, yalnız **Discord tətbiqi** açıq olduqda; Discord-un özünün soruşacağı şeyin eynisini soruşur.
 - **Saytın özü**, **Sayt testi** funksiyasından istifadə edəndə və ya saytla bağlantı dəfələrlə kəsiləndə bir dəfə: saytın səni özünün geri çevirib-çevirmədiyini görmək üçün onun ana səhifəsinə adi bir sorğu.
 - **Discord və ya Roblox**, yalnız qoruma açıq olarkən və yalnız həmin tətbiq quraşdırılıbsa, ən çoxu altı saatda bir dəfə: şəbəkənin onları bloklayıb-bloklamadığını öyrənmək üçün tətbiqin özünün etdiyi kimi bir ad sorğusu və onların serverinə bir bağlantı. Sənin haqqında heç nə göndərilmir.
