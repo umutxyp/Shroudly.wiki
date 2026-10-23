@@ -110,7 +110,7 @@ Van gavan bi rêzê biceribîne; piraniya pirsgirêkan bi yek ji wan çareser di
 **Li ser Android:**
 
 - Piştrast bike ku ti sepaneke din a VPN ne vekirî ye. Android di heman demê de tenê destûrê dide yek VPN, û vekirina yeke din Shroudly radiwestîne. Ji bo ku sepaneke din a VPN vekirî bimîne, di Mîheng → Mod de **Tenê proksî** hilbijêre.
-- Heke parastin rawestiyabe, agahdariyek sedemê dibêje. Shroudly veke û li ser **Parastinê dest pê bike** bitikîne. Bi VPN-a her tim vekirî re, parastin piştî destpêkirineke nû bi xwe vedigere.
+- Heke parastin rawestiyabe, agahdariyek sedemê dibêje. Shroudly veke û li ser **Parastinê dest pê bike** bitikîne. Bi VPN-a her tim vekirî re, parastin piştî destpêkirineke nû bi xwe vedigere. Heke telefonê Shroudly girtibe (mînak dema ku ekran kilîtkirî bû), gava tor hebe ew bi xwe dîsa vedibe; tenê heke te bi xwe ew girtibe girtî dimîne.
 - Hin telefon ji bo teserûfa bataryayê sepanên di paşxanê de digirin. Heke parastin dîsa û dîsa raweste, destûrê bide ku Shroudly di paşxanê de bêyî sînorkirina bataryayê bixebite (navê mîhengê li gor telefonê diguhere).
 - Dibe ku hewce bike tu sepaneke ku berî destpêkirina parastinê jixwe girêdayî bû bigirî û dîsa vekî.
 

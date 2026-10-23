@@ -110,7 +110,7 @@ Coba langkah-langkah ini secara berurutan; sebagian besar masalah selesai di sal
 **Di Android:**
 
 - Pastikan tidak ada aplikasi VPN lain yang aktif. Android hanya mengizinkan satu VPN pada satu waktu, dan menyalakan yang lain akan menghentikan Shroudly. Agar aplikasi VPN lain tetap aktif, pilih **Hanya proxy** di Pengaturan → Mode.
-- Jika perlindungan berhenti, notifikasi akan memberi tahu alasannya. Buka Shroudly dan ketuk **Mulai perlindungan**. Dengan VPN selalu aktif dinyalakan, perlindungan kembali sendiri setelah dimulai ulang.
+- Jika perlindungan berhenti, notifikasi akan memberi tahu alasannya. Buka Shroudly dan ketuk **Mulai perlindungan**. Dengan VPN selalu aktif dinyalakan, perlindungan kembali sendiri setelah dimulai ulang. Jika ponsel menutup Shroudly (misalnya saat layar terkunci), Shroudly menyala lagi dengan sendirinya begitu ada jaringan; ia tetap mati hanya jika Anda yang mematikannya.
 - Sebagian ponsel menutup aplikasi di latar belakang untuk menghemat baterai. Jika perlindungan terus berhenti, izinkan Shroudly berjalan di latar belakang tanpa batasan baterai (nama pengaturannya berbeda di tiap ponsel).
 - Aplikasi yang sudah terhubung sebelum Anda memulai perlindungan mungkin perlu ditutup lalu dibuka lagi.
 

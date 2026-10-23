@@ -110,7 +110,7 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 **Trên Android:**
 
 - Hãy chắc chắn không có ứng dụng VPN nào khác đang bật. Android chỉ cho phép một VPN tại một thời điểm, và bật một VPN khác sẽ làm Shroudly dừng. Để giữ một ứng dụng VPN khác đang bật, hãy chọn **Chỉ proxy** trong Cài đặt → Chế độ.
-- Nếu bảo vệ đã dừng, thông báo sẽ cho biết lý do. Mở Shroudly và nhấn **Bật bảo vệ**. Khi đã bật VPN luôn bật, bảo vệ sẽ tự bật lại sau khi khởi động lại.
+- Nếu bảo vệ đã dừng, thông báo sẽ cho biết lý do. Mở Shroudly và nhấn **Bật bảo vệ**. Khi đã bật VPN luôn bật, bảo vệ sẽ tự bật lại sau khi khởi động lại. Nếu điện thoại đã tắt Shroudly (chẳng hạn khi màn hình bị khóa), nó sẽ tự bật lại ngay khi có mạng; nó chỉ tắt hẳn khi chính bạn tắt nó.
 - Một số điện thoại đóng ứng dụng chạy nền để tiết kiệm pin. Nếu bảo vệ cứ dừng, hãy cho phép Shroudly chạy nền mà không bị giới hạn pin (tên cài đặt này khác nhau tùy điện thoại).
 - Một ứng dụng đã kết nối từ trước khi bạn bật bảo vệ có thể cần được đóng và mở lại.
 

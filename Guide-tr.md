@@ -110,7 +110,7 @@ Sırayla dene; sorunların çoğu bunlardan birinde çözülür.
 **Android'de:**
 
 - Başka bir VPN uygulamasının açık olmadığından emin ol. Android aynı anda tek bir VPN'e izin verir ve başka birini açmak Shroudly'yi durdurur. Başka bir VPN uygulamasını açık tutmak için Ayarlar → Mod altında **Yalnızca proxy** seçeneğini seç.
-- Koruma durduysa nedenini bir bildirim söyler. Shroudly'yi aç ve **Korumayı başlat**'a dokun. Her zaman açık VPN açıksa koruma yeniden başlatmadan sonra kendiliğinden geri gelir.
+- Koruma durduysa nedenini bir bildirim söyler. Shroudly'yi aç ve **Korumayı başlat**'a dokun. Her zaman açık VPN açıksa koruma yeniden başlatmadan sonra kendiliğinden geri gelir. Shroudly'yi telefon kapattıysa (örneğin ekran kilitliyken), ağ gelir gelmez kendiliğinden geri açılır; yalnızca sen kapattıysan kapalı kalır.
 - Bazı telefonlar pil tasarrufu için arka plandaki uygulamaları kapatır. Koruma sürekli duruyorsa Shroudly'nin arka planda pil kısıtlaması olmadan çalışmasına izin ver (ayarın adı telefona göre değişir).
 - Korumayı başlatmadan önce zaten bağlı olan bir uygulamayı kapatıp yeniden açman gerekebilir.
 

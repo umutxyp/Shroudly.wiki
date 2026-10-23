@@ -110,7 +110,7 @@ Siga estes passos na ordem; a maioria dos problemas se resolve em um deles.
 **No Android:**
 
 - Verifique se nenhum outro app de VPN está ligado. O Android só permite uma VPN por vez, e ligar outra faz o Shroudly parar. Para manter outro app de VPN ligado, escolha **Só proxy** em Ajustes → Modo.
-- Se a proteção parou, uma notificação diz o motivo. Abra o Shroudly e toque em **Iniciar proteção**. Com a VPN sempre ativa ligada, ela volta sozinha depois de reiniciar.
+- Se a proteção parou, uma notificação diz o motivo. Abra o Shroudly e toque em **Iniciar proteção**. Com a VPN sempre ativa ligada, ela volta sozinha depois de reiniciar. Se o telefone fechou o Shroudly (com a tela bloqueada, por exemplo), ele volta sozinho assim que houver rede; só fica desligado se você o desligou.
 - Alguns celulares fecham apps em segundo plano para economizar bateria. Se a proteção parar o tempo todo, deixe o Shroudly rodar em segundo plano sem restrições de bateria (o nome dessa configuração muda de um celular para outro).
 - Um app que já estava conectado antes de você iniciar a proteção pode precisar ser fechado e aberto de novo.
 

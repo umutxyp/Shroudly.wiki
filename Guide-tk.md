@@ -110,7 +110,7 @@ Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany b
 **Android-de:**
 
 - Başga hiç bir VPN programmasynyň açyk däldigine göz ýetiriň. Android bir wagtda diňe bir VPN-e rugsat berýär we başgasyny açmak Shroudly-ni togtadýar. Başga VPN programmasyny açyk saklamak üçin Sazlamalar → Režim içinde **Diňe proksi** saýlaň.
-- Gorag duran bolsa, sebäbini bildiriş aýdýar. Shroudly-ni açyň we **Goragy işlediň** düwmesine basyň. Hemişe açyk VPN açyk bolsa, gorag täzeden açylandan soň özbaşdak yzyna gelýär.
+- Gorag duran bolsa, sebäbini bildiriş aýdýar. Shroudly-ni açyň we **Goragy işlediň** düwmesine basyň. Hemişe açyk VPN açyk bolsa, gorag täzeden açylandan soň özbaşdak yzyna gelýär. Eger telefon Shroudly-ni ýapan bolsa (meselem, ekran gulplananda), tor peýda bolan badyna ol özi täzeden açylýar; diňe özüňiz öçüren bolsaňyz öçük galýar.
 - Käbir telefonlar batareýany tygşytlamak üçin fondaky programmalary ýapýar. Gorag yzygiderli durýan bolsa, Shroudly-e fonda batareýa çäklendirmesiz işlemäge rugsat beriň (sazlamanyň ady telefona görä tapawutlanýar).
 - Goragy başlatmazdan öň eýýäm birikdirilen programmany ýapyp, täzeden açmaly bolmagyňyz mümkin.
 

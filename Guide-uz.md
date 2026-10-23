@@ -110,7 +110,7 @@ Quyidagilarni tartib bilan bajaring; aksariyat muammolar ulardan birida hal boʻ
 **Androidda:**
 
 - Boshqa VPN ilovasi yoqilmaganiga ishonch hosil qiling. Android bir vaqtda faqat bitta VPNga ruxsat beradi, boshqasini yoqish esa Shroudlyni toʻxtatadi. Boshqa VPN ilovasini yoqiq saqlash uchun Sozlamalar → Rejim ichida **Faqat proksi** ni tanlang.
-- Himoya toʻxtagan boʻlsa, bildirishnoma sababini aytadi. Shroudlyni oching va **Himoyani yoqish** tugmasini bosing. Doimiy VPN yoqilgan boʻlsa, himoya qayta ishga tushirilgandan keyin oʻz-oʻzidan qaytadi.
+- Himoya toʻxtagan boʻlsa, bildirishnoma sababini aytadi. Shroudlyni oching va **Himoyani yoqish** tugmasini bosing. Doimiy VPN yoqilgan boʻlsa, himoya qayta ishga tushirilgandan keyin oʻz-oʻzidan qaytadi. Agar telefon Shroudly'ni yopgan bo‘lsa (masalan, ekran qulflanganida), tarmoq paydo bo‘lishi bilan u o‘zi qayta yoqiladi; faqat o‘zingiz o‘chirgan bo‘lsangiz o‘chiq qoladi.
 - Baʼzi telefonlar batareyani tejash uchun fondagi ilovalarni yopadi. Himoya qayta-qayta toʻxtayversa, Shroudlyga fonda batareya cheklovisiz ishlashga ruxsat bering (sozlamaning nomi telefonga qarab har xil).
 - Himoyani yoqishdan oldin allaqachon ulangan ilovani yopib, qayta ochish kerak boʻlishi mumkin.
 

@@ -110,7 +110,7 @@ Cuba langkah-langkah ini mengikut urutan; kebanyakan masalah selesai pada salah 
 **Di Android:**
 
 - Pastikan tiada aplikasi VPN lain yang dihidupkan. Android hanya membenarkan satu VPN pada satu masa, dan menghidupkan yang lain akan menghentikan Shroudly. Untuk mengekalkan aplikasi VPN lain dihidupkan, pilih **Proksi sahaja** dalam Tetapan → Mod.
-- Jika perlindungan berhenti, pemberitahuan akan memaklumkan sebabnya. Buka Shroudly dan ketik **Mulakan perlindungan**. Dengan VPN sentiasa hidup dihidupkan, perlindungan kembali sendiri selepas dimulakan semula.
+- Jika perlindungan berhenti, pemberitahuan akan memaklumkan sebabnya. Buka Shroudly dan ketik **Mulakan perlindungan**. Dengan VPN sentiasa hidup dihidupkan, perlindungan kembali sendiri selepas dimulakan semula. Jika telefon menutup Shroudly (contohnya semasa skrin dikunci), ia hidup semula dengan sendirinya sebaik sahaja ada rangkaian; ia kekal mati hanya jika anda yang mematikannya.
 - Sesetengah telefon menutup aplikasi di latar belakang untuk menjimatkan bateri. Jika perlindungan sentiasa berhenti, benarkan Shroudly berjalan di latar belakang tanpa sekatan bateri (nama tetapan ini berbeza mengikut telefon).
 - Aplikasi yang sudah bersambung sebelum anda memulakan perlindungan mungkin perlu ditutup dan dibuka semula.
 

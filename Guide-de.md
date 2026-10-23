@@ -110,7 +110,7 @@ Geh diese Punkte der Reihe nach durch; die meisten Probleme sind bei einem davon
 **Auf Android:**
 
 - Achte darauf, dass keine andere VPN-App eingeschaltet ist. Android erlaubt nur ein VPN gleichzeitig, und sobald ein anderes eingeschaltet wird, endet der Schutz von Shroudly. Damit eine andere VPN-App eingeschaltet bleibt, wähle **Nur Proxy** unter Optionen → Modus.
-- Wenn der Schutz beendet wurde, sagt dir eine Benachrichtigung, warum. Öffne Shroudly und tippe auf **Schutz starten**. Mit „Durchgehend aktives VPN“ kommt der Schutz nach einem Neustart von selbst zurück.
+- Wenn der Schutz beendet wurde, sagt dir eine Benachrichtigung, warum. Öffne Shroudly und tippe auf **Schutz starten**. Mit „Durchgehend aktives VPN“ kommt der Schutz nach einem Neustart von selbst zurück. Hat das Telefon Shroudly beendet (etwa bei gesperrtem Bildschirm), schaltet es sich von selbst wieder ein, sobald ein Netz da ist; aus bleibt es nur, wenn du es ausgeschaltet hast.
 - Manche Handys beenden Apps im Hintergrund, um Akku zu sparen. Wenn der Schutz immer wieder endet, erlaube Shroudly, ohne Akku-Einschränkungen im Hintergrund zu laufen (die Einstellung heißt auf jedem Handy etwas anders).
 - Eine App, die schon verbunden war, bevor du den Schutz gestartet hast, musst du eventuell schließen und neu öffnen.
 

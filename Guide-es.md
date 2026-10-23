@@ -110,7 +110,7 @@ Sigue estos pasos en orden; la mayoría de los problemas se resuelven en alguno 
 **En Android:**
 
 - Comprueba que no haya otra app de VPN activada. Android permite una sola VPN a la vez, y al activar otra se detiene Shroudly. Para mantener otra app de VPN activada, elige **Solo proxy** en Ajustes → Modo.
-- Si la protección se detuvo, una notificación te dice por qué. Abre Shroudly y toca **Iniciar protección**. Con la VPN siempre activada, vuelve sola después de un reinicio.
+- Si la protección se detuvo, una notificación te dice por qué. Abre Shroudly y toca **Iniciar protección**. Con la VPN siempre activada, vuelve sola después de un reinicio. Si el teléfono cerró Shroudly (por ejemplo, con la pantalla bloqueada), vuelve solo en cuanto hay red; solo se queda apagado si lo apagaste tú.
 - Algunos teléfonos cierran las apps en segundo plano para ahorrar batería. Si la protección se detiene una y otra vez, deja que Shroudly funcione en segundo plano sin restricciones de batería (el nombre del ajuste cambia según el teléfono).
 - Puede que tengas que cerrar y volver a abrir una app que ya estaba conectada antes de iniciar la protección.
 

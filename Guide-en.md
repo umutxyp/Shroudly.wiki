@@ -110,7 +110,7 @@ Go through these in order; most problems end at one of them.
 **On Android:**
 
 - Make sure no other VPN app is on. Android allows one VPN at a time, and turning another one on stops Shroudly. To keep another VPN app on, choose **Proxy only** in Settings → Mode.
-- If protection stopped, a notification says why. Open Shroudly and tap **Start protection**. With Always-on VPN turned on, it comes back by itself after a restart.
+- If protection stopped, a notification says why. Open Shroudly and tap **Start protection**. With Always-on VPN turned on, it comes back by itself after a restart. If the phone ended Shroudly (while the screen was locked, for example), it comes back by itself as soon as a network is there; it stays off only when you turned it off.
 - Some phones close apps in the background to save battery. If protection keeps stopping, let Shroudly run in the background without battery restrictions (the setting's name differs between phones).
 - An app that was already connected before you started protection may need to be closed and opened again.
 
