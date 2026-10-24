@@ -125,6 +125,7 @@ Suivez ces étapes dans l'ordre ; la plupart des problèmes se règlent à l'une
 | *… a besoin du mode Avancé sur ce réseau …* | Autorisez-le quand votre ordinateur vous le demande. |
 | *ne s’est ouvert par aucune méthode* | Toutes les techniques ont été refusées. Sur les réseaux qui filtrent aussi profondément, le **Mode Avancé** aide généralement. |
 | *se connecte, puis le réseau coupe la connexion* | Le réseau laisse la connexion commencer, puis l'interrompt. Le **Mode Avancé** peut aider. Si l'adresse du site elle-même est bloquée, seul un VPN permet de passer. |
+| *Les serveurs de … ne répondent pas du tout sur ce réseau* | Le réseau bloque les serveurs de ce service par leur adresse (ceux de Roblox, sur certains réseaux). Aucune technique sur votre ordinateur ne contourne cela ; seul un VPN le fait. |
 | *ne répond pas, alors que le reste du site fonctionne via Shroudly* | Une adresse d'un site qui fonctionne par ailleurs (une API, un traceur) ne répond pas. Ce n'est pas un blocage ; rien à faire. |
 | *le serveur a lui-même refusé la connexion* | C'est le site, et non le réseau, qui a refusé la connexion. Ce n'est pas un blocage. |
 | *Également en cours : …* | Un autre outil de contournement ou un VPN tourne en même temps. Fermez l'un des deux. |

@@ -125,6 +125,7 @@ Bunları ardıcıllıqla yoxla; problemlərin çoxu onlardan birində həll olun
 | *… üçün bu şəbəkədə Təkmil rejim lazımdır …* | Kompüterin icazə soruşanda icazə ver. |
 | *heç bir üsulla açılmadı* | Bütün üsullar rədd edildi. Bu qədər dərindən filtrləyən şəbəkələrdə adətən **Təkmil rejim** kömək edir. |
 | *qoşulur, sonra şəbəkə bağlantını kəsir* | Şəbəkə bağlantının başlamasına icazə verir, sonra onu kəsir. **Təkmil rejim** kömək edə bilər. Saytın ünvanının özü bloklanıbsa, yalnız VPN keçə bilir. |
+| *… serverləri bu şəbəkədə ümumiyyətlə cavab vermir* | Şəbəkə o xidmətin serverlərini ünvanına görə bloklayır (bəzi şəbəkələrdə Roblox-unkuları). Kompüterindəki heç bir üsul bunu keçə bilməz; yalnız VPN keçir. |
 | *cavab vermir, saytın qalan hissəsi isə Shroudly vasitəsilə işləyir* | Qalan hissəsi işləyən saytın bir ünvanı (API, izləyici) cavab vermir. Bu bloklama deyil; heç nə etməyə ehtiyac yoxdur. |
 | *bağlantını serverin özü rədd etdi* | Bağlantını şəbəkə deyil, saytın özü rədd etdi. Bu bloklama deyil. |
 | *Həmçinin işləyir: …* | Eyni vaxtda başqa yan keçmə aləti və ya VPN işləyir. Onlardan birini bağla. |

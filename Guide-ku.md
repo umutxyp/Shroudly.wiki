@@ -125,6 +125,7 @@ Van gavan bi rêzê biceribîne; piraniya pirsgirêkan bi yek ji wan çareser di
 | *… li ser vê torê Moda pêşketî hewce dike …* | Dema komputera te destûrê bipirse, destûr bide. |
 | *bi tu rêbazê venebû* | Hemû rêbaz hatin redkirin. Li ser torên ku ewqas kûr fîltre dikin, **Moda pêşketî** bi gelemperî dibe alîkar. |
 | *girê dide, paşê tor wê qut dike* | Tor destûrê dide ku girêdan dest pê bike û paşê wê radiwestîne. **Moda pêşketî** dikare bibe alîkar. Heke navnîşana malperê bi xwe astengkirî be, tenê VPN derbas dibe. |
+| *Rajekarên … li ser vê torê qet bersiv nadin* | Tor rajekarên wê xizmetê li gorî navnîşana wan asteng dike (li hin toran yên Roblox). Tu teknîk li ser komputera te vê derbas nake; tenê VPN. |
 | *bersiv nade, lê beşa mayî ya malperê bi Shroudly dixebite* | Malper bi giştî dixebite, lê navnîşanek wê (API, şopîner) bersiv nade. Ev ne astengkirin e; ne hewce ye tu tiştekî bikî. |
 | *serverê bi xwe girêdan red kir* | Ne tor, lê malper bi xwe girêdan red kir. Ev ne astengkirin e. |
 | *Ev jî dixebitin: …* | Di heman demê de amûreke din a derbaskirinê an VPN dixebite. Yekê ji wan bigire. |

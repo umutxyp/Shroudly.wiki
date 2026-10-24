@@ -125,6 +125,7 @@ Geh diese Punkte der Reihe nach durch; die meisten Probleme sind bei einem davon
 | *… braucht in diesem Netz den erweiterten Modus …* | Erlaube ihn, wenn dein Computer um Erlaubnis fragt. |
 | *ließ sich mit keiner Methode öffnen* | Alle Techniken wurden abgewiesen. In Netzen, die so tief filtern, hilft meist die Option **Erweiterter Modus**. |
 | *verbindet sich, dann trennt das Netz die Verbindung* | Das Netz lässt den Verbindungsaufbau zu und bricht die Verbindung dann ab. Die Option **Erweiterter Modus** kann helfen. Wenn die Adresse der Seite selbst gesperrt ist, kommt nur ein VPN durch. |
+| *Die Server von … antworten in diesem Netz überhaupt nicht* | Das Netz sperrt die Server dieses Dienstes anhand ihrer Adresse (in manchen Netzen die von Roblox). Daran kommt keine Technik auf deinem Computer vorbei, nur ein VPN. |
 | *antwortet nicht, während der Rest der Seite über Shroudly funktioniert* | Eine einzelne Adresse einer Seite, die ansonsten funktioniert (eine API, ein Tracker), antwortet nicht. Keine Sperre; du musst nichts tun. |
 | *der Server hat die Verbindung selbst abgelehnt* | Die Seite, nicht das Netz, hat die Verbindung abgelehnt. Keine Sperre. |
 | *Läuft ebenfalls: …* | Gleichzeitig läuft ein anderes Umgehungs-Tool oder VPN. Schließe eines davon. |

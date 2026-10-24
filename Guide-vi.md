@@ -125,6 +125,7 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 | *… cần Chế độ nâng cao trên mạng này …* | Hãy cho phép khi máy tính hỏi quyền. |
 | *Không thể mở … bằng bất kỳ cách nào* | Mọi kỹ thuật đều bị từ chối. **Chế độ nâng cao** thường có ích trên những mạng lọc sâu đến mức này. |
 | *kết nối được, rồi bị mạng cắt* | Mạng để kết nối bắt đầu rồi chặn nó lại. **Chế độ nâng cao** có thể giúp ích. Nếu chính địa chỉ của trang bị chặn, chỉ VPN mới vượt qua được. |
+| *Máy chủ của … hoàn toàn không phản hồi trên mạng này* | Mạng chặn máy chủ của dịch vụ đó theo địa chỉ (của Roblox, trên một số mạng). Không kỹ thuật nào trên máy tính vượt qua được; chỉ VPN. |
 | *không phản hồi, trong khi phần còn lại của trang vẫn chạy qua Shroudly* | Một địa chỉ của một trang vốn vẫn hoạt động bình thường (một API, một trình theo dõi) không phản hồi. Đây không phải do bị chặn; bạn không cần làm gì. |
 | *chính máy chủ đã từ chối kết nối* | Chính trang web, chứ không phải mạng, đã từ chối kết nối. Đây không phải do bị chặn. |
 | *Cũng đang chạy: …* | Một công cụ vượt chặn khác hoặc VPN đang chạy cùng lúc. Hãy đóng một trong hai. |

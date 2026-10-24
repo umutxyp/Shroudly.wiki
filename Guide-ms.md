@@ -125,6 +125,7 @@ Cuba langkah-langkah ini mengikut urutan; kebanyakan masalah selesai pada salah 
 | *… memerlukan Mod Lanjutan pada rangkaian ini …* | Benarkan apabila komputer anda meminta kebenaran. |
 | *tidak dapat dibuka dengan sebarang kaedah* | Setiap teknik ditolak. **Mod Lanjutan** biasanya membantu pada rangkaian yang menapis sedalam ini. |
 | *bersambung, kemudian rangkaian memutuskannya* | Rangkaian membenarkan sambungan bermula, kemudian menghentikannya. **Mod Lanjutan** mungkin membantu. Jika alamat laman itu sendiri disekat, hanya VPN dapat menembusinya. |
+| *Pelayan … langsung tidak menjawab pada rangkaian ini* | Rangkaian menyekat pelayan perkhidmatan itu mengikut alamatnya (milik Roblox, pada sesetengah rangkaian). Tiada teknik pada komputer anda dapat memintasnya; hanya VPN. |
 | *tidak menjawab, sedangkan bahagian lain laman berfungsi melalui Shroudly* | Satu alamat bagi laman yang selebihnya berfungsi (contohnya API atau penjejak) tidak menjawab. Ini bukan sekatan; tiada apa-apa yang perlu dilakukan. |
 | *pelayan sendiri menolak sambungan* | Laman itu sendiri, bukan rangkaian, yang menolak sambungan. Ini bukan sekatan. |
 | *Turut berjalan: …* | Alat pintasan atau VPN lain sedang berjalan pada masa yang sama. Tutup salah satu daripadanya. |

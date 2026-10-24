@@ -125,6 +125,7 @@ Sırayla dene; sorunların çoğu bunlardan birinde çözülür.
 | *… bu ağda Gelişmiş mod gerektiriyor …* | Bilgisayarın izin isteyince onayla. |
 | *hiçbir yöntemle açılmadı* | Bütün teknikler reddedildi. Bu kadar derinden filtreleyen ağlarda **Gelişmiş mod** genelde işe yarar. |
 | *bağlanıyor, sonra ağ bağlantıyı kesiyor* | Ağ bağlantının başlamasına izin verip sonra kesiyor. **Gelişmiş mod** yardımcı olabilir. Sitenin adresinin kendisi engelliyse yalnızca bir VPN işe yarar. |
+| *… sunucuları bu ağda hiç cevap vermiyor* | Ağ o servisin sunucularını adresinden engelliyor (bazı ağlarda Roblox'unkileri). Bunu bilgisayardaki hiçbir teknik aşamaz; yalnızca bir VPN aşar. |
 | *cevap vermiyor ama sitenin geri kalanı Shroudly üzerinden çalışıyor* | Geri kalanı çalışan bir sitenin tek bir adresi (bir API, bir izleme servisi) cevap vermiyor. Engel değil, yapacak bir şey yok. |
 | *bağlantıyı sunucunun kendisi reddetti* | Bağlantıyı ağ değil, sitenin kendisi reddetti. Engel değil. |
 | *Ayrıca çalışıyor: …* | Aynı anda başka bir atlatma aracı ya da VPN çalışıyor. Birini kapat. |

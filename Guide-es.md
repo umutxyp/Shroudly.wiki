@@ -125,6 +125,7 @@ Sigue estos pasos en orden; la mayoría de los problemas se resuelven en alguno 
 | *… necesita el modo Avanzado en esta red …* | Permítelo cuando tu equipo te lo pida. |
 | *no se abrió con ningún método* | Todas las técnicas fueron rechazadas. En redes que filtran tan a fondo, el **Modo Avanzado** suele ayudar. |
 | *conecta y luego la red corta la conexión* | La red deja que la conexión empiece y luego la corta. El **Modo Avanzado** puede ayudar. Si está bloqueada la propia dirección del sitio, solo una VPN consigue pasar. |
+| *Los servidores de … no responden en absoluto en esta red* | La red bloquea los servidores de ese servicio por su dirección (en algunas redes, los de Roblox). Ninguna técnica en tu equipo puede sortear eso; solo una VPN. |
 | *no responde, mientras el resto del sitio funciona a través de Shroudly* | Una dirección de un sitio que por lo demás funciona (una API, un rastreador) no responde. No es un bloqueo; no tienes que hacer nada. |
 | *el propio servidor rechazó la conexión* | Fue el sitio, y no la red, el que rechazó la conexión. No es un bloqueo. |
 | *También en ejecución: …* | Otra herramienta de evasión o una VPN se está ejecutando al mismo tiempo. Cierra una de las dos. |

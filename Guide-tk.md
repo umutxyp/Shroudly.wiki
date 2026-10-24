@@ -125,6 +125,7 @@ Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany b
 | *… üçin bu torda Giňişleýin tertip gerek …* | Kompýuteriňiz rugsat soranda rugsat beriň. |
 | *hiç bir usul bilen açylmady* | Ähli usullar ret edildi. Şeýle çuňňur süzýän torlarda adatça **Giňişleýin tertip** kömek edýär. |
 | *birikýär, soňra tor ony kesýär* | Tor birikmäniň başlanmagyna rugsat berýär, soňra ony kesýär. **Giňişleýin tertip** kömek edip biler. Eger saýtyň salgysynyň özi petikli bolsa, diňe VPN geçip bilýär. |
+| *… serwerleri bu torda asla jogap bermeýär* | Tor bu hyzmatyň serwerlerini salgysy boýunça petikleýär (käbir torlarda Roblox-yň serwerlerini). Muny kompýuteriňizdäki hiç bir usul aýlanyp geçip bilmeýär, diňe VPN. |
 | *jogap bermeýär, saýtyň galan bölegi bolsa Shroudly arkaly işleýär* | Galan ýerleri işleýän saýtyň bir salgysy (API, yzarlaýjy) jogap bermeýär. Bu petikleme däl; hiç zat etmek gerek däl. |
 | *birikmäni serweriň özi ret etdi* | Birikmäni tor däl-de, saýtyň özi ret etdi. Bu petikleme däl. |
 | *Şeýle hem işleýär: …* | Şol bir wagtda başga bir aýlanyp geçiş guraly ýa-da VPN işleýär. Olaryň birini ýapyň. |

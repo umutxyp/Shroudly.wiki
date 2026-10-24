@@ -125,6 +125,7 @@ Coba langkah-langkah ini secara berurutan; sebagian besar masalah selesai di sal
 | *… perlu mode Lanjutan di jaringan ini …* | Izinkan saat komputer Anda meminta izin. |
 | *tidak terbuka dengan metode apa pun* | Semua teknik ditolak. **Mode Lanjutan** biasanya membantu di jaringan yang memfilter sedalam ini. |
 | *tersambung, lalu jaringan memutusnya* | Jaringan membiarkan koneksi dimulai, lalu menghentikannya. **Mode Lanjutan** mungkin membantu. Jika alamat situs itu sendiri yang diblokir, hanya VPN yang bisa menembusnya. |
+| *Server … sama sekali tidak menjawab di jaringan ini* | Jaringan memblokir server layanan itu berdasarkan alamatnya (milik Roblox, di beberapa jaringan). Tidak ada teknik di komputer Anda yang bisa menembusnya; hanya VPN. |
 | *tidak menjawab, sementara bagian lain situs berjalan lewat Shroudly* | Satu alamat dari situs yang selebihnya berfungsi (misalnya API atau pelacak) tidak menjawab. Ini bukan pemblokiran; tidak ada yang perlu dilakukan. |
 | *server sendiri menolak koneksi* | Situs itu sendiri, bukan jaringan, yang menolak koneksi. Ini bukan pemblokiran. |
 | *Juga berjalan: …* | Alat penembus blokir atau VPN lain sedang berjalan bersamaan. Tutup salah satunya. |

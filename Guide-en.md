@@ -125,6 +125,7 @@ Go through these in order; most problems end at one of them.
 | *… needs Advanced mode on this network …* | Allow it when your computer asks for permission. |
 | *would not open with any method* | Every technique was refused. **Advanced mode** usually helps on networks that filter this deeply. |
 | *connects, then the network cuts it* | The network lets the connection start and then stops it. **Advanced mode** may help. If the site's address itself is blocked, only a VPN gets through. |
+| *… servers do not answer on this network at all* | The network blocks that service's servers by their address (Roblox's, on some networks). No technique on your computer gets past that; only a VPN does. |
 | *does not answer, while the rest of the site works through Shroudly* | One address of a site that otherwise works (an API, a tracker) does not answer. Not a block; nothing to do. |
 | *the server refused the connection itself* | The site, not the network, turned the connection down. Not a block. |
 | *Also running: …* | Another bypass tool or VPN is running at the same time. Close one of them. |

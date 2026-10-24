@@ -125,6 +125,7 @@ Quyidagilarni tartib bilan bajaring; aksariyat muammolar ulardan birida hal boʻ
 | *Bu tarmoqda … uchun Kengaytirilgan rejim kerak …* | Kompyuteringiz ruxsat soʻraganda ruxsat bering. |
 | *hech qanday usul bilan ochilmadi* | Barcha usullar rad etildi. Bunday chuqur filtrlaydigan tarmoqlarda odatda **Kengaytirilgan rejim** yordam beradi. |
 | *ulanadi, keyin tarmoq uni uzib qoʻyadi* | Tarmoq ulanishning boshlanishiga ruxsat beradi, soʻng uni toʻxtatadi. **Kengaytirilgan rejim** yordam berishi mumkin. Agar sayt manzilining oʻzi bloklangan boʻlsa, faqat VPN orqali oʻtish mumkin. |
+| *… serverlari bu tarmoqda umuman javob bermaydi* | Tarmoq bu xizmat serverlarini manzili boʻyicha bloklaydi (baʼzi tarmoqlarda Roblox serverlarini). Buni kompyuteringizdagi hech bir usul chetlab oʻta olmaydi, faqat VPN. |
 | *javob bermayapti, saytning qolgan qismi esa Shroudly orqali ishlayapti* | Qolgan qismi ishlayotgan saytning bitta manzili (API, treker) javob bermayapti. Bu bloklash emas; hech narsa qilish shart emas. |
 | *ulanishni serverning oʻzi rad etdi* | Ulanishni tarmoq emas, saytning oʻzi rad etdi. Bu bloklash emas. |
 | *Shuningdek ishlamoqda: …* | Bir vaqtning oʻzida boshqa chetlab oʻtish vositasi yoki VPN ishlayapti. Ulardan birini yoping. |
