@@ -33,3 +33,5 @@
 - [Tiếng Việt](Guide-vi)
 
 [Download](https://github.com/umutxyp/Shroudly/releases/latest) · [Android](https://shroudly.codeshare.me/dl/android) · [Source](https://github.com/umutxyp/Shroudly) · [Codeshare](https://codeshare.me)
+
+♥ [Support Shroudly](https://github.com/umutxyp/Shroudly#support-shroudly)

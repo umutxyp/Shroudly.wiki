@@ -38,6 +38,10 @@ Each guide covers installing (on Android too), the first start, every setting, w
 
 That is all. Details for your system are in the guide for your language.
 
+## Support Shroudly
+
+Shroudly is free, with no ads and no tracking, and it will stay that way. Donations pay for its servers, code signing and the work of keeping up with new blocks. You can give with [PayPal](https://www.paypal.com/donate?campaign_id=BV7WTVT9VJQQ6) or by a bank transfer from your own country: [every account](https://github.com/umutxyp/Shroudly#support-shroudly). In the app it is under **About → Support Shroudly**.
+
 ## Open, transparent, safe
 
 - **Open source** under the MIT license: every line is public at <https://github.com/umutxyp/Shroudly>.
