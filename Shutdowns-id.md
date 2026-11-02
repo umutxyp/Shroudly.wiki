@@ -19,7 +19,7 @@ Pemutusan memotong koneksi biasa negara ke dunia, tetapi jarang semuanya: sebagi
 Jika Anda punya alamat server yang masih terhubung ke dunia, Shroudly bisa mengirim semuanya lewat server itu.
 
 1. Dapatkan tautannya dari orang yang Anda percayai. Shroudly menerima tautan `socks5://…`, `http://…`, dan Shadowsocks `ss://…`, jenis yang dibagikan untuk keperluan ini.
-2. **Komputer:** Pengaturan → Pengaturan lainnya → **Server sendiri**. **Android:** Pengaturan → Lanjutan → **Server sendiri**. **iPhone, iPad:** Pengaturan → **Server sendiri**.
+2. **Komputer:** Pengaturan → Server dan berbagi → **Server sendiri**. **Android:** Pengaturan → Lanjutan → **Server sendiri**. **iPhone, iPad:** Pengaturan → **Server sendiri**.
 3. Tempel tautannya dan tekan **Gunakan**. Shroudly lebih dulu membuka sebuah situs lewat server itu dan memberi tahu apakah berfungsi, dan jika tidak, alasannya (tidak menjawab, kata sandi salah, server yang tidak meneruskan situs).
 
 Selama diatur, setiap situs lewat server tersebut, dan teknik Shroudly sendiri tetap bekerja di jalan menuju ke sana. Jika server berhenti berfungsi, jendela utama memberi tahu; **Berhenti memakai** mematikannya.
@@ -30,7 +30,7 @@ Server itu bisa melihat situs apa yang Anda buka (bukan apa yang Anda baca di sa
 
 Jika koneksi **Anda** masih terhubung ke dunia (penyedia lain, tempat kerja, pusat data, tautan satelit), Anda bisa mengizinkan orang yang Anda percayai memakainya lewat Shroudly.
 
-1. Komputer: Pengaturan → Pengaturan lainnya → **Bagikan koneksi saya**, lalu nyalakan. Sistem Anda mungkin bertanya apakah Shroudly boleh menerima koneksi: izinkan.
+1. Komputer: Pengaturan → Server dan berbagi → **Bagikan koneksi saya**, lalu nyalakan. Sistem Anda mungkin bertanya apakah Shroudly boleh menerima koneksi: izinkan.
 2. Shroudly menampilkan tautan (`ss://…`). Salin dan berikan kepada orang yang Anda percayai: lewat aplikasi pesan yang berfungsi di dalam negeri, langsung, atau di secarik kertas.
 3. Mereka memasukkannya ke **Server sendiri** di Shroudly (komputer atau Android), atau ke aplikasi Shadowsocks apa pun (v2rayNG, Hiddify, Shadowrocket, sing-box, dan lainnya).
 
@@ -65,7 +65,7 @@ Internet satelit (Starlink dan lainnya) tidak lewat jaringan negara, jadi pemutu
 
 ## Bantu orang di negara yang disensor
 
-- **Windows, macOS, Linux** (Pengaturan → Pengaturan lainnya → **Bantu orang di negara yang disensor**): Memungkinkan orang di negara yang memblokir Tor menjangkaunya melalui komputer ini (proxy Snowflake dari Tor Project). Mereka orang asing yang memakai Tor: yang mereka buka tetap terenkripsi, dan mereka tidak bisa menjangkau komputer atau jaringan Anda. Selama seseorang dibantu, sebagian koneksi Anda terpakai, dan tidak ada yang dicatat.
+- **Windows, macOS, Linux** (Pengaturan → Server dan berbagi → **Bantu orang di negara yang disensor**): Selama ini menyala, orang di negara yang menyensor internet memakai sedikit koneksi komputer ini untuk menembus blokir. Ini aman bagi Anda: mereka tidak bisa menjangkau komputer ini atau jaringan Anda, yang mereka buka tetap terenkripsi, dan situs yang mereka buka tidak pernah melihat alamat Anda. Tidak ada yang dicatat, dan koneksi Anda hanya dipakai saat seseorang sedang dibantu. Cara kerjanya: mereka datang lewat Snowflake milik jaringan Tor, jadi yang mereka buka keluar dari server Tor, bukan dari server Anda.
 - **Android** (Tentang → **Bantu orang di negara yang disensor**): Ponsel ini bisa membantu orang di negara yang memblokir internet menembus blokir, dengan aplikasi yang dibuat untuk itu: Conduit dari Psiphon, atau Kindness Mode di Orbot untuk Tor. Aplikasi itu berjalan sendiri; selama seseorang dibantu, sebagian koneksi Anda terpakai, dan orang yang dibantu tidak pernah menjangkau ponsel atau jaringan Anda.
 - **iPhone, iPad** (Tentang → **Bantu orang di negara yang disensor**): Perangkat ini bisa membantu orang di negara yang memblokir internet menembus blokir, dengan Conduit dari Psiphon, aplikasi yang dibuat untuk itu. Aplikasi itu berjalan sendiri; selama seseorang dibantu, sebagian koneksi Anda terpakai, dan orang yang dibantu tidak pernah menjangkau perangkat atau jaringan Anda.
 

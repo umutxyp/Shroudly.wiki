@@ -19,7 +19,7 @@ Um apagão corta as conexões comuns do país com o mundo, mas raramente todas: 
 Se você tem o endereço de um servidor que ainda alcança o mundo, o Shroudly pode mandar tudo por ele.
 
 1. Pegue o link dele com alguém de confiança. O Shroudly aceita links `socks5://…`, `http://…` e Shadowsocks `ss://…`, do tipo que circula para isso.
-2. **Computador:** Ajustes → Mais ajustes → **Seu próprio servidor**. **Android:** Ajustes → Avançado → **Seu próprio servidor**. **iPhone, iPad:** Ajustes → **Seu próprio servidor**.
+2. **Computador:** Ajustes → Servidor e compartilhamento → **Seu próprio servidor**. **Android:** Ajustes → Avançado → **Seu próprio servidor**. **iPhone, iPad:** Ajustes → **Seu próprio servidor**.
 3. Cole o link e toque em **Usar**. O Shroudly primeiro abre um site por ele e diz se funciona, e se não, por quê (sem resposta, senha errada, um servidor que não deixa sites passarem).
 
 Enquanto estiver configurado, todos os sites passam por esse servidor, e as técnicas do próprio Shroudly continuam valendo no caminho até ele. Se o servidor parar de funcionar, a janela principal avisa; **Parar de usar** desliga.
@@ -30,7 +30,7 @@ O servidor pode ver quais sites você abre (não o que você lê neles, que cont
 
 Se a **sua** conexão ainda alcança o mundo (outro provedor, um trabalho, um data center, um link por satélite), você pode deixar pessoas de confiança usá-la pelo Shroudly.
 
-1. Computador: Ajustes → Mais ajustes → **Compartilhar minha conexão**, e ligue. Seu sistema pode perguntar se o Shroudly pode aceitar conexões: permita.
+1. Computador: Ajustes → Servidor e compartilhamento → **Compartilhar minha conexão**, e ligue. Seu sistema pode perguntar se o Shroudly pode aceitar conexões: permita.
 2. O Shroudly mostra um link (`ss://…`). Copie e entregue às pessoas de confiança: por um mensageiro que funcione dentro do país, pessoalmente ou num papel.
 3. Elas colocam o link em **Seu próprio servidor** no Shroudly (computador ou Android), ou em qualquer app de Shadowsocks (v2rayNG, Hiddify, Shadowrocket, sing-box e outros).
 
@@ -65,7 +65,7 @@ A internet por satélite (Starlink e outras) não passa pela rede do país, ent�
 
 ## Ajudar pessoas em países com censura
 
-- **Windows, macOS, Linux** (Ajustes → Mais ajustes → **Ajudar pessoas em países com censura**): Permite que pessoas em países que bloqueiam o Tor cheguem a ele por este computador (um proxy Snowflake do Projeto Tor). São desconhecidos usando o Tor: o que abrem continua criptografado, e eles não alcançam seu computador nem sua rede. Usa parte da sua conexão enquanto alguém é ajudado e não guarda nenhum registro.
+- **Windows, macOS, Linux** (Ajustes → Servidor e compartilhamento → **Ajudar pessoas em países com censura**): Enquanto isto estiver ativado, pessoas em países que censuram a internet usam um pouco da conexão deste computador para passar pelos bloqueios. É seguro para você: elas não conseguem chegar a este computador nem à sua rede, o que abrem continua criptografado, e os sites que abrem nunca veem o seu endereço. Nada é registrado, e a sua conexão só é usada enquanto alguém está sendo ajudado. Como funciona: elas chegam pelo Snowflake da rede Tor, então o que abrem sai pelos servidores do Tor, não pelos seus.
 - **Android** (Sobre → **Ajudar pessoas em países com censura**): Este celular pode ajudar pessoas em países que bloqueiam a internet a passar pelo bloqueio, com um app feito para isso: o Conduit, da Psiphon, ou o Kindness Mode do Orbot para o Tor. Eles funcionam sozinhos; enquanto alguém é ajudado, usam parte da sua conexão, e as pessoas ajudadas nunca alcançam seu celular nem sua rede.
 - **iPhone, iPad** (Sobre → **Ajudar pessoas em países com censura**): Este dispositivo pode ajudar pessoas em países que bloqueiam a internet a passar pelo bloqueio, com o Conduit, da Psiphon, um app feito para isso. Ele funciona sozinho; enquanto alguém é ajudado, usa parte da sua conexão, e as pessoas ajudadas nunca alcançam seu dispositivo nem sua rede.
 

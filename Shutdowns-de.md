@@ -19,7 +19,7 @@ Eine Abschaltung kappt die gewöhnlichen Verbindungen des Landes zur Welt, aber 
 Hast du die Adresse eines Servers, der die Welt noch erreicht, kann Shroudly alles darüber senden.
 
 1. Hol dir seinen Link von jemandem, dem du vertraust. Shroudly nimmt `socks5://…`-, `http://…`- und Shadowsocks-`ss://…`-Links, wie sie dafür weitergegeben werden.
-2. **Computer:** Optionen → Weitere Optionen → **Eigener Server**. **Android:** Optionen → Erweitert → **Eigener Server**. **iPhone, iPad:** Optionen → **Eigener Server**.
+2. **Computer:** Optionen → Server und Teilen → **Eigener Server**. **Android:** Optionen → Erweitert → **Eigener Server**. **iPhone, iPad:** Optionen → **Eigener Server**.
 3. Füge den Link ein und drücke **Verwenden**. Shroudly öffnet zuerst eine Seite darüber und sagt dir, ob es funktioniert, und wenn nicht, warum (keine Antwort, falsches Passwort, ein Server, der keine Seiten durchlässt).
 
 Solange er eingestellt ist, läuft jede Seite über diesen Server, und Shroudlys eigene Techniken wirken auf dem Weg dorthin weiter. Hört der Server auf zu funktionieren, sagt das Hauptfenster es; **Nicht mehr verwenden** schaltet ihn ab.
@@ -30,7 +30,7 @@ Der Server kann sehen, welche Seiten du öffnest (nicht, was du dort liest; das 
 
 Erreicht **deine** Verbindung die Welt noch (ein anderer Anbieter, ein Arbeitsplatz, ein Rechenzentrum, eine Satellitenverbindung), kannst du Leute, denen du vertraust, sie über Shroudly nutzen lassen.
 
-1. Computer: Optionen → Weitere Optionen → **Meine Verbindung teilen** und einschalten. Dein System fragt vielleicht, ob Shroudly Verbindungen annehmen darf: Erlaube es.
+1. Computer: Optionen → Server und Teilen → **Meine Verbindung teilen** und einschalten. Dein System fragt vielleicht, ob Shroudly Verbindungen annehmen darf: Erlaube es.
 2. Shroudly zeigt einen Link (`ss://…`). Kopiere ihn und gib ihn den Leuten, denen du vertraust: über einen Messenger, der im Land funktioniert, persönlich oder auf einem Zettel.
 3. Sie tragen ihn in Shroudly (Computer oder Android) unter **Eigener Server** ein oder in einer beliebigen Shadowsocks-App (v2rayNG, Hiddify, Shadowrocket, sing-box und andere).
 
@@ -65,7 +65,7 @@ Satelliteninternet (Starlink und andere) läuft nicht über das Netz des Landes,
 
 ## Menschen in zensierten Ländern helfen
 
-- **Windows, macOS, Linux** (Optionen → Weitere Optionen → **Menschen in zensierten Ländern helfen**): Lässt Menschen in Ländern, die Tor sperren, Tor über diesen Computer erreichen (ein Snowflake-Proxy des Tor-Projekts). Es sind Fremde, die Tor nutzen: Was sie öffnen, bleibt verschlüsselt, und sie erreichen weder deinen Computer noch dein Netzwerk. Solange jemandem geholfen wird, nutzt es einen Teil deiner Verbindung; es wird nichts aufgezeichnet.
+- **Windows, macOS, Linux** (Optionen → Server und Teilen → **Menschen in zensierten Ländern helfen**): Solange das an ist, nutzen Menschen in Ländern, die das Internet zensieren, ein wenig der Verbindung dieses Computers, um die Sperren zu umgehen. Für dich ist es sicher: Sie erreichen weder diesen Computer noch dein Netzwerk, was sie öffnen, bleibt verschlüsselt, und die Websites, die sie öffnen, sehen nie deine Adresse. Nichts wird aufgezeichnet, und deine Verbindung wird nur genutzt, während jemandem geholfen wird. So funktioniert es: Sie kommen über Snowflake des Tor-Netzwerks, deshalb verlässt das, was sie öffnen, das Netz über Tors Server, nicht über deine.
 - **Android** (Info → **Menschen in zensierten Ländern helfen**): Dieses Telefon kann Menschen in Ländern, die das Internet sperren, mit einer eigens dafür gemachten App helfen durchzukommen: Conduit von Psiphon oder dem Kindness Mode von Orbot für Tor. Sie laufen von selbst; solange jemandem geholfen wird, nutzen sie einen Teil deiner Verbindung, und die Menschen, denen geholfen wird, erreichen nie dein Telefon oder dein Netzwerk.
 - **iPhone, iPad** (Info → **Menschen in zensierten Ländern helfen**): Dieses Gerät kann Menschen in Ländern, die das Internet sperren, mit Conduit von Psiphon helfen durchzukommen, einer eigens dafür gemachten App. Sie läuft von selbst; solange jemandem geholfen wird, nutzt sie einen Teil deiner Verbindung, und die Menschen, denen geholfen wird, erreichen nie dein Gerät oder dein Netzwerk.
 

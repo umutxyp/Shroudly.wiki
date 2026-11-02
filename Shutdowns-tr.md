@@ -19,7 +19,7 @@ Bir kesinti ülkenin dünyayla olan sıradan bağlantılarını keser ama nadire
 Dünyaya hâlâ ulaşan bir sunucunun adresi sende varsa, Shroudly her şeyi onun üzerinden gönderebilir.
 
 1. Bağlantısını güvendiğin birinden al. Shroudly bunun için elden ele dolaşan türden `socks5://…`, `http://…` ve Shadowsocks `ss://…` bağlantılarını kabul eder.
-2. **Bilgisayar:** Ayarlar → Diğer ayarlar → **Kendi sunucun**. **Android:** Ayarlar → Gelişmiş → **Kendi sunucun**. **iPhone, iPad:** Ayarlar → **Kendi sunucun**.
+2. **Bilgisayar:** Ayarlar → Sunucu ve paylaşım → **Kendi sunucun**. **Android:** Ayarlar → Gelişmiş → **Kendi sunucun**. **iPhone, iPad:** Ayarlar → **Kendi sunucun**.
 3. Bağlantıyı yapıştır ve **Kullan**'a bas. Shroudly önce onun üzerinden bir site açar ve çalışıp çalışmadığını, çalışmıyorsa nedenini söyler (cevap yok, şifre yanlış, site taşımayan bir sunucu).
 
 Ayarlıyken her site o sunucudan geçer ve oraya giden yolda Shroudly'nin kendi teknikleri de çalışır. Sunucu çalışmayı bırakırsa ana pencere bunu söyler; **Kullanmayı bırak** onu kapatır.
@@ -30,7 +30,7 @@ Sunucu hangi siteleri açtığını görebilir (onlarda ne okuduğunu değil; o 
 
 **Senin** bağlantın dünyaya hâlâ ulaşıyorsa (başka bir servis sağlayıcı, iş yeri, veri merkezi, uydu bağlantısı), güvendiğin kişilerin onu Shroudly üzerinden kullanmasına izin verebilirsin.
 
-1. Bilgisayar: Ayarlar → Diğer ayarlar → **Bağlantımı paylaş** ve aç. Sistemin, Shroudly'nin bağlantı kabul etmesine izin verip vermeyeceğini sorabilir: izin ver.
+1. Bilgisayar: Ayarlar → Sunucu ve paylaşım → **Bağlantımı paylaş** ve aç. Sistemin, Shroudly'nin bağlantı kabul etmesine izin verip vermeyeceğini sorabilir: izin ver.
 2. Shroudly bir bağlantı (`ss://…`) gösterir. Kopyala ve güvendiğin kişilere ver: ülke içinde çalışan bir mesajlaşma uygulamasıyla, yüz yüze ya da bir kâğıda yazarak.
 3. Onlar bunu Shroudly'de (bilgisayar ya da Android) **Kendi sunucun**'a ya da herhangi bir Shadowsocks uygulamasına (v2rayNG, Hiddify, Shadowrocket, sing-box ve diğerleri) girer.
 
@@ -65,7 +65,7 @@ Uydu interneti (Starlink ve diğerleri) ülkenin ağından geçmez, bu yüzden u
 
 ## Sansürlü ülkelerdeki insanlara yardım et
 
-- **Windows, macOS, Linux** (Ayarlar → Diğer ayarlar → **Sansürlü ülkelerdeki insanlara yardım et**): Tor'u engelleyen ülkelerdeki insanların Tor'a bu bilgisayar üzerinden ulaşmasını sağlar (Tor Projesi'nin bir Snowflake vekili). Bunlar Tor kullanan tanımadığınız kişilerdir: açtıkları şeyler şifreli kalır, bilgisayarınıza ve ağınıza ulaşamazlar. Biri yardım alırken bağlantınızın bir kısmını kullanır ve hiçbir kayıt tutmaz.
+- **Windows, macOS, Linux** (Ayarlar → Sunucu ve paylaşım → **Sansürlü ülkelerdeki insanlara yardım et**): Bu açıkken, interneti sansürlenen ülkelerdeki insanlar engelleri aşmak için bu bilgisayarın bağlantısının küçük bir kısmını kullanır. Senin için güvenli: bu bilgisayara ya da ağına ulaşamazlar, açtıkları şeyler şifreli kalır ve açtıkları siteler senin adresini hiçbir zaman görmez. Hiçbir şey kaydedilmez; bağlantın yalnızca biri yardım alırken kullanılır. Nasıl çalışır: Tor ağının Snowflake'i üzerinden gelirler; açtıkları şeyler senin değil, Tor'un sunucularından çıkar.
 - **Android** (Hakkında → **Sansürlü ülkelerdeki insanlara yardım et**): Bu telefon, interneti engelleyen ülkelerdeki insanların engeli aşmasına bunun için yapılmış bir uygulamayla yardım edebilir: Psiphon'un Conduit'i ya da Orbot'un Tor için Gönüllü Modu (Kindness Mode). Kendi başlarına çalışırlar; biri yardım alırken bağlantınızın bir kısmını kullanırlar ve yardım edilen kişiler telefonunuza ya da ağınıza asla ulaşamaz.
 - **iPhone, iPad** (Hakkında → **Sansürlü ülkelerdeki insanlara yardım et**): Bu cihaz, interneti engelleyen ülkelerdeki insanların engeli aşmasına, bunun için yapılmış bir uygulama olan Psiphon'un Conduit'iyle yardım edebilir. Kendi başına çalışır; biri yardım alırken bağlantınızın bir kısmını kullanır ve yardım edilen kişiler cihazınıza ya da ağınıza asla ulaşamaz.
 

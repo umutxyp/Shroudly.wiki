@@ -21,7 +21,7 @@ Each guide covers installing (on Android too), the first start, every setting, w
 
 ## iPhone and iPad
 
-Shroudly for iPhone and iPad (iOS 16 or newer) is on each [release](https://github.com/umutxyp/Shroudly/releases/latest) as an `.ipa` until the App Store has it: install it with TrollStore, or sign it with your own Apple developer account (AltStore, SideStore, Sideloadly). It works as a VPN on the device, with the same engine as the desktop and Android, and has **Your own server** too.
+Shroudly for iPhone and iPad (iOS 16 or newer) is on each [release](https://github.com/umutxyp/Shroudly/releases/latest) as an `.ipa` until the App Store has it: install it with TrollStore (iOS 16.0–16.6.1, 16.7 RC, 17.0), or sign it with a paid Apple developer account. Signing it with a free Apple ID (AltStore, SideStore, Sideloadly) removes its VPN permission, and the app then says so. It works as a VPN on the device, with the same engine as the desktop and Android, and has **Your own server** too.
 
 ## Internet shutdowns
 

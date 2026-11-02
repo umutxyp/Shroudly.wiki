@@ -19,7 +19,7 @@ A shutdown cuts the country's ordinary connections to the world, but rarely all 
 If you have the address of a server that still reaches the world, Shroudly can send everything through it.
 
 1. Get its link from someone you trust. Shroudly accepts `socks5://…`, `http://…` and Shadowsocks `ss://…` links, the kind that are passed around for this.
-2. **Computer:** Settings → More settings → **Your own server**. **Android:** Settings → Advanced → **Your own server**. **iPhone, iPad:** Settings → **Your own server**.
+2. **Computer:** Settings → Server and sharing → **Your own server**. **Android:** Settings → Advanced → **Your own server**. **iPhone, iPad:** Settings → **Your own server**.
 3. Paste the link and press **Use**. Shroudly first opens a site through it and tells you whether it works, and why not if it does not (no answer, a wrong password, a server that does not carry sites).
 
 While it is set, every site goes through that server, and Shroudly's own techniques still apply on the way to it. If the server stops working, the main window says so; **Stop using** turns it off.
@@ -30,7 +30,7 @@ The server can see which sites you open (not what you read on them, which stays 
 
 If **your** connection still reaches the world (a different provider, a workplace, a data centre, a satellite link), you can let people you trust use it through Shroudly.
 
-1. Computer: Settings → More settings → **Share my connection**, and turn it on. Your system may ask whether Shroudly may accept connections: allow it.
+1. Computer: Settings → Server and sharing → **Share my connection**, and turn it on. Your system may ask whether Shroudly may accept connections: allow it.
 2. Shroudly shows a link (`ss://…`). Copy it and give it to the people you trust, through a messenger that works inside the country, in person, or on a piece of paper.
 3. They put it into **Your own server** in Shroudly (computer or Android), or into any Shadowsocks app (v2rayNG, Hiddify, Shadowrocket, sing-box and others).
 
@@ -65,7 +65,7 @@ Satellite internet (Starlink and others) does not go through the country's netwo
 
 ## Help people in censored countries
 
-- **Windows, macOS, Linux** (Settings → More settings → **Help people in censored countries**): Lets people in countries that block Tor reach it through this computer (a Snowflake proxy of the Tor Project). They are strangers using Tor: what they open stays encrypted, and they cannot reach your computer or your network. It uses some of your connection while someone is helped, and keeps no record.
+- **Windows, macOS, Linux** (Settings → Server and sharing → **Help people in censored countries**): While this is on, people in countries that censor the internet use a little of this computer's connection to get past the blocks. It is safe for you: they cannot reach this computer or your network, what they open stays encrypted, and the sites they open never see your address. Nothing is recorded, and your connection is used only while someone is being helped. How it works: they come through the Tor network's Snowflake, so what they open leaves from Tor's servers, not from yours.
 - **Android** (About → **Help people in censored countries**): This phone can help people in countries that block the internet get through, with an app made for it: Psiphon's Conduit, or Orbot's Kindness Mode for Tor. They run on their own; while someone is helped they use some of your connection, and the people helped never reach your phone or your network.
 - **iPhone, iPad** (About → **Help people in censored countries**): This device can help people in countries that block the internet get through, with Psiphon's Conduit, an app made for it. It runs on its own; while someone is helped it uses some of your connection, and the people helped never reach your device or your network.
 

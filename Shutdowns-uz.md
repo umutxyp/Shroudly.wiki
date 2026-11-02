@@ -19,7 +19,7 @@ Oʻchirish mamlakatning dunyo bilan oddiy aloqalarini uzadi, lekin kamdan-kam ha
 Agar sizda hali dunyoga yetadigan server manzili boʻlsa, Shroudly hamma narsani u orqali yubora oladi.
 
 1. Uning havolasini ishonadigan odamingizdan oling. Shroudly shu maqsadda qoʻldan qoʻlga oʻtadigan `socks5://…`, `http://…` va Shadowsocks `ss://…` havolalarini qabul qiladi.
-2. **Kompyuter:** Sozlamalar → Boshqa sozlamalar → **Oʻz serveringiz**. **Android:** Sozlamalar → Qoʻshimcha → **Oʻz serveringiz**. **iPhone, iPad:** Sozlamalar → **Oʻz serveringiz**.
+2. **Kompyuter:** Sozlamalar → Server va ulashish → **Oʻz serveringiz**. **Android:** Sozlamalar → Qoʻshimcha → **Oʻz serveringiz**. **iPhone, iPad:** Sozlamalar → **Oʻz serveringiz**.
 3. Havolani qoʻying va **Foydalanish** tugmasini bosing. Shroudly avval u orqali bir saytni ochadi va ishlashi yoki ishlamasligini, ishlamasa sababini aytadi (javob bermaydi, parol notoʻgʻri, saytlarni oʻtkazmaydigan server).
 
 U sozlangan ekan, har bir sayt oʻsha serverdan oʻtadi va unga boradigan yoʻlda Shroudly’ning oʻz usullari ham ishlaydi. Server ishlashdan toʻxtasa, asosiy oyna buni aytadi; **Foydalanishni toʻxtatish** uni oʻchiradi.
@@ -30,7 +30,7 @@ Server qaysi saytlarni ochayotganingizni koʻra oladi (ularda nimani oʻqiyotgan
 
 Agar **sizning** ulanishingiz hali dunyoga yetsa (boshqa provayder, ish joyi, maʼlumotlar markazi, sunʼiy yoʻldosh aloqasi), ishonadigan odamlaringizga undan Shroudly orqali foydalanishga ruxsat berishingiz mumkin.
 
-1. Kompyuter: Sozlamalar → Boshqa sozlamalar → **Ulanishimni ulashish** va uni yoqing. Tizimingiz Shroudly’ga ulanishlarni qabul qilishga ruxsat berishni soʻrashi mumkin: ruxsat bering.
+1. Kompyuter: Sozlamalar → Server va ulashish → **Ulanishimni ulashish** va uni yoqing. Tizimingiz Shroudly’ga ulanishlarni qabul qilishga ruxsat berishni soʻrashi mumkin: ruxsat bering.
 2. Shroudly havola (`ss://…`) koʻrsatadi. Uni nusxalab, ishonadigan odamlaringizga bering: mamlakat ichida ishlaydigan messenjer orqali, yuzma-yuz yoki qogʻozga yozib.
 3. Ular uni Shroudly’da (kompyuter yoki Android) **Oʻz serveringiz** boʻlimiga yoki istalgan Shadowsocks ilovasiga (v2rayNG, Hiddify, Shadowrocket, sing-box va boshqalar) kiritadi.
 
@@ -65,7 +65,7 @@ Sunʼiy yoʻldosh interneti (Starlink va boshqalar) mamlakat tarmogʻidan oʻtma
 
 ## Senzura bor mamlakatlardagi odamlarga yordam berish
 
-- **Windows, macOS, Linux** (Sozlamalar → Boshqa sozlamalar → **Senzura bor mamlakatlardagi odamlarga yordam berish**): Tor bloklangan mamlakatlardagi odamlarga Tor'ga shu kompyuter orqali ulanish imkonini beradi (Tor loyihasining Snowflake proksisi). Ular Tor'dan foydalanadigan notanish odamlar: ular ochgan narsalar shifrlangan holda qoladi, kompyuteringiz va tarmog'ingizga esa yeta olmaydi. Kimgadir yordam berilayotganda ulanishingizning bir qismidan foydalanadi va hech qanday yozuv saqlamaydi.
+- **Windows, macOS, Linux** (Sozlamalar → Server va ulashish → **Senzura bor mamlakatlardagi odamlarga yordam berish**): Bu yoqilgan ekan, internetni senzura qiladigan mamlakatlardagi odamlar bloklarni chetlab oʻtish uchun bu kompyuter ulanishining kichik bir qismidan foydalanadi. Siz uchun xavfsiz: ular bu kompyuterga ham, tarmogʻingizga ham yeta olmaydi, ochganlari shifrlangan holda qoladi, ochgan saytlari esa hech qachon manzilingizni koʻrmaydi. Hech narsa yozib olinmaydi, ulanishingiz faqat kimgadir yordam berilayotganda ishlatiladi. Qanday ishlaydi: ular Tor tarmogʻining Snowflake’i orqali keladi, shuning uchun ochganlari sizning emas, Tor serverlaridan chiqadi.
 - **Android** (Haqida → **Senzura bor mamlakatlardagi odamlarga yordam berish**): Bu telefon internetni bloklaydigan mamlakatlardagi odamlarga blokdan o'tishga shu maqsadda yaratilgan ilova bilan yordam bera oladi: Psiphon'ning Conduit ilovasi yoki Tor uchun Orbot'ning Kindness Mode rejimi. Ular o'zi ishlaydi; kimgadir yordam berilayotganda ulanishingizning bir qismidan foydalanadi, yordam olganlar esa telefoningiz yoki tarmog'ingizga hech qachon yeta olmaydi.
 - **iPhone, iPad** (Haqida → **Senzura bor mamlakatlardagi odamlarga yordam berish**): Bu qurilma internetni bloklaydigan mamlakatlardagi odamlarga blokdan o'tishga shu maqsadda yaratilgan Psiphon'ning Conduit ilovasi bilan yordam bera oladi. U o'zi ishlaydi; kimgadir yordam berilayotganda ulanishingizning bir qismidan foydalanadi, yordam olganlar esa qurilmangiz yoki tarmog'ingizga hech qachon yeta olmaydi.
 

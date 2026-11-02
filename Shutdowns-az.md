@@ -19,7 +19,7 @@ Kəsinti ölkənin dünya ilə adi bağlantılarını kəsir, amma nadir hallard
 Hələ dünyaya çatan bir serverin ünvanı sizdə varsa, Shroudly hər şeyi onun vasitəsilə göndərə bilər.
 
 1. Onun linkini etibar etdiyiniz birindən alın. Shroudly bunun üçün əldən-ələ ötürülən `socks5://…`, `http://…` və Shadowsocks `ss://…` linklərini qəbul edir.
-2. **Kompüter:** Ayarlar → Digər ayarlar → **Öz serveriniz**. **Android:** Ayarlar → Əlavə → **Öz serveriniz**. **iPhone, iPad:** Ayarlar → **Öz serveriniz**.
+2. **Kompüter:** Ayarlar → Server və paylaşım → **Öz serveriniz**. **Android:** Ayarlar → Əlavə → **Öz serveriniz**. **iPhone, iPad:** Ayarlar → **Öz serveriniz**.
 3. Linki yapışdırın və **İstifadə et** düyməsini basın. Shroudly əvvəlcə onun vasitəsilə bir sayt açır və işləyib-işləmədiyini, işləmirsə səbəbini deyir (cavab vermir, şifrə səhvdir, saytları ötürməyən server).
 
 Ayarlandığı müddətdə hər sayt o serverdən keçir və ora gedən yolda Shroudly-nin öz texnikaları da işləyir. Server işləməyi dayandırsa, əsas pəncərə bunu deyir; **İstifadəni dayandır** onu söndürür.
@@ -30,7 +30,7 @@ Server hansı saytları açdığınızı görə bilər (orada nə oxuduğunuzu y
 
 **Sizin** bağlantınız hələ dünyaya çatırsa (başqa provayder, iş yeri, məlumat mərkəzi, peyk bağlantısı), etibar etdiyiniz insanların onu Shroudly vasitəsilə istifadə etməsinə icazə verə bilərsiniz.
 
-1. Kompüter: Ayarlar → Digər ayarlar → **Bağlantımı paylaş** və onu açın. Sisteminiz Shroudly-nin bağlantıları qəbul etməsinə icazə verib-verməyəcəyinizi soruşa bilər: icazə verin.
+1. Kompüter: Ayarlar → Server və paylaşım → **Bağlantımı paylaş** və onu açın. Sisteminiz Shroudly-nin bağlantıları qəbul etməsinə icazə verib-verməyəcəyinizi soruşa bilər: icazə verin.
 2. Shroudly bir link (`ss://…`) göstərir. Onu kopyalayın və etibar etdiyiniz insanlara verin: ölkə daxilində işləyən messencerlə, üzbəüz və ya kağıza yazaraq.
 3. Onlar onu Shroudly-də (kompüter və ya Android) **Öz serveriniz** bölməsinə, ya da istənilən Shadowsocks tətbiqinə (v2rayNG, Hiddify, Shadowrocket, sing-box və başqaları) daxil edirlər.
 
@@ -65,7 +65,7 @@ Peyk interneti (Starlink və başqaları) ölkənin şəbəkəsindən keçmir, b
 
 ## Senzuralı ölkələrdəki insanlara kömək et
 
-- **Windows, macOS, Linux** (Ayarlar → Digər ayarlar → **Senzuralı ölkələrdəki insanlara kömək et**): Tor-u bloklayan ölkələrdəki insanların Tor-a bu kompüter vasitəsilə çatmasına imkan verir (Tor Layihəsinin Snowflake proksisi). Onlar Tor istifadə edən tanımadığınız insanlardır: açdıqları şeylər şifrəli qalır, kompüterinizə və şəbəkənizə çata bilmirlər. Kiməsə kömək edilərkən bağlantınızın bir hissəsindən istifadə edir və heç bir qeyd saxlamır.
+- **Windows, macOS, Linux** (Ayarlar → Server və paylaşım → **Senzuralı ölkələrdəki insanlara kömək et**): Bu açıq olduqca, interneti senzura edən ölkələrdəki insanlar blokları keçmək üçün bu kompüterin bağlantısının kiçik bir hissəsindən istifadə edir. Sizin üçün təhlükəsizdir: onlar bu kompüterə və ya şəbəkənizə çata bilmir, açdıqları şifrəli qalır, açdıqları saytlar isə heç vaxt sizin ünvanınızı görmür. Heç nə qeydə alınmır və bağlantınız yalnız kiməsə kömək edilərkən istifadə olunur. Necə işləyir: onlar Tor şəbəkəsinin Snowflake-i vasitəsilə gəlir, buna görə açdıqları sizin deyil, Tor-un serverlərindən çıxır.
 - **Android** (Haqqında → **Senzuralı ölkələrdəki insanlara kömək et**): Bu telefon interneti bloklayan ölkələrdəki insanlara maneəni keçməyə bunun üçün hazırlanmış tətbiqlə kömək edə bilər: Psiphon-un Conduit-i və ya Orbot-un Tor üçün Xeyirxahlıq rejimi (Kindness Mode). Onlar özbaşına işləyir; kiməsə kömək edilərkən bağlantınızın bir hissəsindən istifadə edir, kömək alan insanlar isə telefonunuza və ya şəbəkənizə heç vaxt çata bilmir.
 - **iPhone, iPad** (Haqqında → **Senzuralı ölkələrdəki insanlara kömək et**): Bu cihaz interneti bloklayan ölkələrdəki insanlara maneəni keçməyə bunun üçün hazırlanmış tətbiq olan Psiphon-un Conduit-i ilə kömək edə bilər. O, özbaşına işləyir; kiməsə kömək edilərkən bağlantınızın bir hissəsindən istifadə edir, kömək alan insanlar isə cihazınıza və ya şəbəkənizə heç vaxt çata bilmir.
 

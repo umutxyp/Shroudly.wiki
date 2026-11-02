@@ -19,7 +19,7 @@ Une coupure tranche les connexions ordinaires du pays avec le monde, mais rareme
 Si vous avez l’adresse d’un serveur qui atteint encore le monde, Shroudly peut tout envoyer par lui.
 
 1. Obtenez son lien de quelqu’un en qui vous avez confiance. Shroudly accepte les liens `socks5://…`, `http://…` et Shadowsocks `ss://…`, ceux qui circulent pour cela.
-2. **Ordinateur :** Réglages → Autres réglages → **Votre propre serveur**. **Android :** Réglages → Avancé → **Votre propre serveur**. **iPhone, iPad:** Réglages → **Votre propre serveur**.
+2. **Ordinateur :** Réglages → Serveur et partage → **Votre propre serveur**. **Android :** Réglages → Avancé → **Votre propre serveur**. **iPhone, iPad:** Réglages → **Votre propre serveur**.
 3. Collez le lien et appuyez sur **Utiliser**. Shroudly ouvre d’abord un site par ce serveur et vous dit s’il fonctionne, et sinon pourquoi (pas de réponse, mauvais mot de passe, un serveur qui ne laisse passer aucun site).
 
 Tant qu’il est réglé, chaque site passe par ce serveur, et les techniques de Shroudly s’appliquent toujours sur le chemin. Si le serveur cesse de fonctionner, la fenêtre principale le dit ; **Ne plus l’utiliser** le désactive.
@@ -30,7 +30,7 @@ Le serveur peut voir quels sites vous ouvrez (pas ce que vous y lisez, qui reste
 
 Si **votre** connexion atteint encore le monde (un autre fournisseur, un lieu de travail, un centre de données, une liaison satellite), vous pouvez laisser des personnes de confiance l’utiliser via Shroudly.
 
-1. Ordinateur : Réglages → Autres réglages → **Partager ma connexion**, et activez-le. Votre système peut demander si Shroudly peut accepter des connexions : autorisez-le.
+1. Ordinateur : Réglages → Serveur et partage → **Partager ma connexion**, et activez-le. Votre système peut demander si Shroudly peut accepter des connexions : autorisez-le.
 2. Shroudly affiche un lien (`ss://…`). Copiez-le et donnez-le aux personnes de confiance : par une messagerie qui fonctionne dans le pays, en personne ou sur un papier.
 3. Elles le mettent dans **Votre propre serveur** de Shroudly (ordinateur ou Android), ou dans n’importe quelle appli Shadowsocks (v2rayNG, Hiddify, Shadowrocket, sing-box et d’autres).
 
@@ -65,7 +65,7 @@ L’internet par satellite (Starlink et d’autres) ne passe pas par le réseau 
 
 ## Aider les personnes des pays censurés
 
-- **Windows, macOS, Linux** (Réglages → Autres réglages → **Aider les personnes des pays censurés**): Permet à des personnes de pays qui bloquent Tor d'y accéder par cet ordinateur (un proxy Snowflake du projet Tor). Ce sont des inconnus qui utilisent Tor : ce qu'ils ouvrent reste chiffré, et ils ne peuvent atteindre ni votre ordinateur ni votre réseau. Une partie de votre connexion est utilisée pendant qu'une personne est aidée, et rien n'est enregistré.
+- **Windows, macOS, Linux** (Réglages → Serveur et partage → **Aider les personnes des pays censurés**): Tant que c’est activé, des personnes de pays qui censurent internet utilisent un peu de la connexion de cet ordinateur pour passer les blocages. C’est sans risque pour vous : elles ne peuvent atteindre ni cet ordinateur ni votre réseau, ce qu’elles ouvrent reste chiffré, et les sites qu’elles ouvrent ne voient jamais votre adresse. Rien n’est enregistré, et votre connexion n’est utilisée que pendant qu’on aide quelqu’un. Comment ça marche : elles passent par Snowflake, du réseau Tor ; ce qu’elles ouvrent sort donc par les serveurs de Tor, pas par les vôtres.
 - **Android** (À propos → **Aider les personnes des pays censurés**): Ce téléphone peut aider des personnes de pays qui bloquent Internet à passer, avec une app conçue pour cela : Conduit de Psiphon, ou le Kindness Mode d'Orbot pour Tor. Elles fonctionnent seules ; pendant qu'une personne est aidée, elles utilisent une partie de votre connexion, et les personnes aidées n'atteignent jamais votre téléphone ni votre réseau.
 - **iPhone, iPad** (À propos → **Aider les personnes des pays censurés**): Cet appareil peut aider des personnes de pays qui bloquent Internet à passer, avec Conduit de Psiphon, une app conçue pour cela. Elle fonctionne seule ; pendant qu'une personne est aidée, elle utilise une partie de votre connexion, et les personnes aidées n'atteignent jamais votre appareil ni votre réseau.
 

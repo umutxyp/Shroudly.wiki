@@ -19,7 +19,7 @@ Pemutusan memotong sambungan biasa negara ke dunia, tetapi jarang kesemuanya: se
 Jika anda mempunyai alamat pelayan yang masih sampai ke dunia, Shroudly boleh menghantar segala-galanya melaluinya.
 
 1. Dapatkan pautannya daripada orang yang anda percayai. Shroudly menerima pautan `socks5://…`, `http://…` dan Shadowsocks `ss://…`, jenis yang dikongsi untuk tujuan ini.
-2. **Komputer:** Tetapan → Tetapan lain → **Pelayan sendiri**. **Android:** Tetapan → Lanjutan → **Pelayan sendiri**. **iPhone, iPad:** Tetapan → **Pelayan sendiri**.
+2. **Komputer:** Tetapan → Pelayan dan perkongsian → **Pelayan sendiri**. **Android:** Tetapan → Lanjutan → **Pelayan sendiri**. **iPhone, iPad:** Tetapan → **Pelayan sendiri**.
 3. Tampal pautan dan tekan **Guna**. Shroudly mula-mula membuka sebuah laman melaluinya dan memberitahu sama ada ia berfungsi, dan jika tidak, sebabnya (tidak menjawab, kata laluan salah, pelayan yang tidak meneruskan laman).
 
 Selagi ia ditetapkan, setiap laman melalui pelayan itu, dan teknik Shroudly sendiri terus berfungsi dalam perjalanan ke sana. Jika pelayan berhenti berfungsi, tetingkap utama memberitahu; **Berhenti guna** mematikannya.
@@ -30,7 +30,7 @@ Pelayan itu boleh melihat laman yang anda buka (bukan apa yang anda baca di sana
 
 Jika sambungan **anda** masih sampai ke dunia (pembekal lain, tempat kerja, pusat data, pautan satelit), anda boleh membenarkan orang yang anda percayai menggunakannya melalui Shroudly.
 
-1. Komputer: Tetapan → Tetapan lain → **Kongsi sambungan saya**, dan hidupkan. Sistem anda mungkin bertanya sama ada Shroudly boleh menerima sambungan: benarkan.
+1. Komputer: Tetapan → Pelayan dan perkongsian → **Kongsi sambungan saya**, dan hidupkan. Sistem anda mungkin bertanya sama ada Shroudly boleh menerima sambungan: benarkan.
 2. Shroudly memaparkan pautan (`ss://…`). Salin dan berikan kepada orang yang anda percayai: melalui aplikasi pesanan yang berfungsi dalam negara, secara bersemuka, atau di atas sekeping kertas.
 3. Mereka memasukkannya ke **Pelayan sendiri** dalam Shroudly (komputer atau Android), atau ke mana-mana aplikasi Shadowsocks (v2rayNG, Hiddify, Shadowrocket, sing-box dan lain-lain).
 
@@ -65,7 +65,7 @@ Internet satelit (Starlink dan lain-lain) tidak melalui rangkaian negara, jadi p
 
 ## Bantu orang di negara yang ditapis
 
-- **Windows, macOS, Linux** (Tetapan → Tetapan lain → **Bantu orang di negara yang ditapis**): Membolehkan orang di negara yang menyekat Tor mencapainya melalui komputer ini (proksi Snowflake daripada Projek Tor). Mereka orang asing yang menggunakan Tor: apa yang mereka buka kekal disulitkan, dan mereka tidak boleh mencapai komputer atau rangkaian anda. Sebahagian sambungan anda digunakan semasa seseorang dibantu, dan tiada rekod disimpan.
+- **Windows, macOS, Linux** (Tetapan → Pelayan dan perkongsian → **Bantu orang di negara yang ditapis**): Selagi ini dihidupkan, orang di negara yang menapis internet menggunakan sedikit sambungan komputer ini untuk melepasi sekatan. Ia selamat untuk anda: mereka tidak boleh sampai ke komputer ini atau rangkaian anda, apa yang mereka buka kekal disulitkan, dan laman web yang mereka buka tidak pernah melihat alamat anda. Tiada apa yang direkodkan, dan sambungan anda hanya digunakan semasa seseorang sedang dibantu. Cara ia berfungsi: mereka datang melalui Snowflake rangkaian Tor, jadi apa yang mereka buka keluar dari pelayan Tor, bukan dari pelayan anda.
 - **Android** (Perihal → **Bantu orang di negara yang ditapis**): Telefon ini boleh membantu orang di negara yang menyekat internet melepasi sekatan, dengan aplikasi yang dibuat untuknya: Conduit daripada Psiphon, atau Kindness Mode dalam Orbot untuk Tor. Ia berjalan sendiri; semasa seseorang dibantu, sebahagian sambungan anda digunakan, dan orang yang dibantu tidak pernah mencapai telefon atau rangkaian anda.
 - **iPhone, iPad** (Perihal → **Bantu orang di negara yang ditapis**): Peranti ini boleh membantu orang di negara yang menyekat internet melepasi sekatan, dengan Conduit daripada Psiphon, aplikasi yang dibuat untuknya. Ia berjalan sendiri; semasa seseorang dibantu, sebahagian sambungan anda digunakan, dan orang yang dibantu tidak pernah mencapai peranti atau rangkaian anda.
 

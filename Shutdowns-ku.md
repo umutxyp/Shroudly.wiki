@@ -19,7 +19,7 @@ Birîn girêdanên asayî yên welat bi cîhanê re qut dike, lê kêm caran hem
 Heke navnîşana pêşkêşkareke ku hîn digihîje cîhanê li ba te hebe, Shroudly dikare her tiştî bi riya wê bişîne.
 
 1. Girêdana wê ji kesekî ku tu pê bawer dikî bistîne. Shroudly girêdanên `socks5://…`, `http://…` û Shadowsocks `ss://…` qebûl dike, yên ku ji bo vê ji dest bi dest diçin.
-2. **Komputer:** Mîheng → Mîhengên din → **Pêşkêşkara te ya xwe**. **Android:** Mîheng → Pêşketî → **Pêşkêşkara te ya xwe**. **iPhone, iPad:** Mîheng → **Pêşkêşkara te ya xwe**.
+2. **Komputer:** Mîheng → Pêşkêşkar û parvekirin → **Pêşkêşkara te ya xwe**. **Android:** Mîheng → Pêşketî → **Pêşkêşkara te ya xwe**. **iPhone, iPad:** Mîheng → **Pêşkêşkara te ya xwe**.
 3. Girêdanê bi cih bike û **Bi kar bîne** bitikîne. Shroudly pêşî bi riya wê malperekê vedike û dibêje ka dixebite an na, û heke naxebite, çima (bersiv nade, şîfre şaş e, pêşkêşkareke ku malperan derbas nake).
 
 Heta ku ew hatibe danîn, her malper di ser wê pêşkêşkarê re derbas dibe, û di rêya wê de teknîkên Shroudly bi xwe jî dixebitin. Heke pêşkêşkar ji kar bikeve, pencereya sereke vê dibêje; **Bikaranînê rawestîne** wê digire.
@@ -30,7 +30,7 @@ Pêşkêşkar dikare bibîne tu kîjan malperan vedikî (ne tiştê ku tu li wan
 
 Heke girêdana **te** hîn digihîje cîhanê (pêşkêşkareke din, cihê kar, navendeke daneyan, girêdaneke satelîtê), tu dikarî destûrê bidî kesên ku tu pê bawer dikî ku bi riya Shroudly wê bi kar bînin.
 
-1. Komputer: Mîheng → Mîhengên din → **Girêdana min parve bike**, û wê veke. Pergala te dikare bipirse ka Shroudly dikare girêdanan qebûl bike: destûrê bide.
+1. Komputer: Mîheng → Pêşkêşkar û parvekirin → **Girêdana min parve bike**, û wê veke. Pergala te dikare bipirse ka Shroudly dikare girêdanan qebûl bike: destûrê bide.
 2. Shroudly girêdanekê (`ss://…`) nîşan dide. Wê kopî bike û bide kesên ku tu pê bawer dikî: bi peyamnêrekî ku li hundirê welat dixebite, rû bi rû an li ser kaxezekê.
 3. Ew wê li Shroudly (komputer an Android) di **Pêşkêşkara te ya xwe** de, an jî di her sepana Shadowsocks de (v2rayNG, Hiddify, Shadowrocket, sing-box û yên din) bi cih dikin.
 
@@ -65,7 +65,7 @@ Tiştên ku ew vedikin ji girêdana **te** derdikevin. Girêdanê tenê bide kes
 
 ## Alîkariya mirovên li welatên bi sansûr bike
 
-- **Windows, macOS, Linux** (Mîheng → Mîhengên din → **Alîkariya mirovên li welatên bi sansûr bike**): Dihêle mirovên li welatên ku Tor asteng dikin bi rêya vê komputerê bigihîjin Tor (proksiyek Snowflake ya Projeya Tor). Ew kesên nenas in ku Tor bi kar tînin: tiştên ku vedikin şîfrekirî dimînin, û nikarin bigihîjin komputer an tora te. Dema alîkariya kesekî tê kirin beşek ji girêdana te bi kar tîne û ti tomar nahêle.
+- **Windows, macOS, Linux** (Mîheng → Pêşkêşkar û parvekirin → **Alîkariya mirovên li welatên bi sansûr bike**): Heta ku ev vekirî be, mirovên li welatên ku înternetê sansûr dikin beşek piçûk ji girêdana vê komputerê bi kar tînin da ku astengan derbas bikin. Ji bo te ewle ye: ew nagihîjin vê komputerê an tora te, tiştên ku ew vedikin şîfrekirî dimînin, û malperên ku ew vedikin qet navnîşana te nabînin. Tiştek nayê tomarkirin, û girêdana te tenê dema ku alîkariya kesekî tê kirin tê bikaranîn. Çawa dixebite: ew bi riya Snowflake ya tora Tor tên, ji ber vê tiştên ku ew vedikin ji pêşkêşkarên Tor derdikevin, ne ji yên te.
 - **Android** (Derbarê → **Alîkariya mirovên li welatên bi sansûr bike**): Ev telefon dikare bi sepanekê ku ji bo vê hatiye çêkirin alîkariya mirovên li welatên ku înternetê asteng dikin bike da ku astengiyê derbas bikin: Conduit ya Psiphon, an Kindness Mode ya Orbot ji bo Tor. Ew bi serê xwe dixebitin; dema alîkariya kesekî tê kirin beşek ji girêdana te bi kar tînin, û kesên ku alîkarî digirin qet nagihîjin telefon an tora te.
 - **iPhone, iPad** (Derbarê → **Alîkariya mirovên li welatên bi sansûr bike**): Ev amûr dikare bi Conduit ya Psiphon, sepanekê ku ji bo vê hatiye çêkirin, alîkariya mirovên li welatên ku înternetê asteng dikin bike da ku astengiyê derbas bikin. Ew bi serê xwe dixebite; dema alîkariya kesekî tê kirin beşek ji girêdana te bi kar tîne, û kesên ku alîkarî digirin qet nagihîjin amûr an tora te.
 

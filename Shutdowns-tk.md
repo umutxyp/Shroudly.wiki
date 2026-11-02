@@ -19,7 +19,7 @@ Hiç bir programma ýok baglanyşygy döredip bilmez. Shroudly-niň usullary tra
 Henizem dünýä ýetýän serweriň salgysy sizde bar bolsa, Shroudly hemme zady onuň üsti bilen iberip biler.
 
 1. Onuň salgysyny ynanýan adamyňyzdan alyň. Shroudly şu maksat bilen elden-ele geçýän `socks5://…`, `http://…` we Shadowsocks `ss://…` salgylaryny kabul edýär.
-2. **Kompýuter:** Sazlamalar → Başga sazlamalar → **Öz serweriňiz**. **Android:** Sazlamalar → Giňişleýin → **Öz serweriňiz**. **iPhone, iPad:** Sazlamalar → **Öz serweriňiz**.
+2. **Kompýuter:** Sazlamalar → Serwer we paýlaşmak → **Öz serweriňiz**. **Android:** Sazlamalar → Giňişleýin → **Öz serweriňiz**. **iPhone, iPad:** Sazlamalar → **Öz serweriňiz**.
 3. Salgyny goýuň we **Ulanmak** düwmesine basyň. Shroudly ilki onuň üsti bilen bir saýt açýar we işleýändigini ýa-da ýokdugyny, işlemeýän bolsa sebäbini aýdýar (jogap bermeýär, parol nädogry, saýtlary geçirmeýän serwer).
 
 Ol sazlanan wagtynda her saýt şol serwerden geçýär we oňa barýan ýolda Shroudly-niň öz usullary hem işleýär. Serwer işlemesini bes etse, esasy penjire muny aýdýar; **Ulanmagy bes et** ony öçürýär.
@@ -30,7 +30,7 @@ Serwer haýsy saýtlary açýandygyňyzy görüp biler (olarda näme okaýandygy
 
 **Siziň** baglanyşygyňyz henizem dünýä ýetýän bolsa (başga prowaýder, iş ýeri, maglumat merkezi, hemra baglanyşygy), ynanýan adamlaryňyza ony Shroudly arkaly ulanmaga rugsat berip bilersiňiz.
 
-1. Kompýuter: Sazlamalar → Başga sazlamalar → **Baglanyşygymy paýlaş** we ony açyň. Ulgamyňyz Shroudly-niň baglanyşyklary kabul etmegine rugsat bermegi sorap biler: rugsat beriň.
+1. Kompýuter: Sazlamalar → Serwer we paýlaşmak → **Baglanyşygymy paýlaş** we ony açyň. Ulgamyňyz Shroudly-niň baglanyşyklary kabul etmegine rugsat bermegi sorap biler: rugsat beriň.
 2. Shroudly bir salgy (`ss://…`) görkezýär. Ony göçüriň we ynanýan adamlaryňyza beriň: ýurduň içinde işleýän messenjer arkaly, ýüzbe-ýüz ýa-da kagyza ýazyp.
 3. Olar ony Shroudly-de (kompýuter ýa-da Android) **Öz serweriňiz** bölümine ýa-da islendik Shadowsocks programmasyna (v2rayNG, Hiddify, Shadowrocket, sing-box we başgalar) girizýärler.
 
@@ -65,7 +65,7 @@ Hemra interneti (Starlink we başgalar) ýurduň torundan geçmeýär, şonuň �
 
 ## Senzuraly ýurtlardaky adamlara kömek et
 
-- **Windows, macOS, Linux** (Sazlamalar → Başga sazlamalar → **Senzuraly ýurtlardaky adamlara kömek et**): Tor petiklenen ýurtlardaky adamlara Tor-a şu kompýuter arkaly birikmäge mümkinçilik berýär (Tor taslamasynyň Snowflake proksisi). Olar Tor ulanýan nätanyş adamlar: olaryň açýan zatlary şifrlenen bolup galýar, siziň kompýuteriňize we ulgamyňyza baryp bilmeýärler. Kimdir birine kömek edilýärkä birikmäňiziň bir bölegini ulanýar we hiç hili ýazgy saklamaýar.
+- **Windows, macOS, Linux** (Sazlamalar → Serwer we paýlaşmak → **Senzuraly ýurtlardaky adamlara kömek et**): Bu açyk wagtynda interneti senzura edýän ýurtlardaky adamlar petikleri geçmek üçin bu kompýuteriň baglanyşygynyň az bölegini ulanýarlar. Siziň üçin howpsuz: olar bu kompýutere ýa-da ulgamyňyza ýetip bilmeýär, açýan zatlary şifrlenen galýar, açýan saýtlary bolsa siziň salgyňyzy hiç haçan görmeýär. Hiç zat ýazylmaýar, baglanyşygyňyz diňe birine kömek edilýän wagty ulanylýar. Nädip işleýär: olar Tor ulgamynyň Snowflake-i arkaly gelýärler, şonuň üçin açýan zatlary siziň däl-de, Tor-uň serwerlerinden çykýar.
 - **Android** (Maglumat → **Senzuraly ýurtlardaky adamlara kömek et**): Bu telefon interneti petikleýän ýurtlardaky adamlara petikden geçmäge şol maksat bilen döredilen programma arkaly kömek edip biler: Psiphon-yň Conduit programmasy ýa-da Tor üçin Orbot-yň Kindness Mode tertibi. Olar özbaşdak işleýär; kimdir birine kömek edilýärkä birikmäňiziň bir bölegini ulanýar, kömek alýanlar bolsa telefonyňyza ýa-da ulgamyňyza hiç haçan baryp bilmeýär.
 - **iPhone, iPad** (Maglumat → **Senzuraly ýurtlardaky adamlara kömek et**): Bu enjam interneti petikleýän ýurtlardaky adamlara petikden geçmäge şol maksat bilen döredilen Psiphon-yň Conduit programmasy arkaly kömek edip biler. Ol özbaşdak işleýär; kimdir birine kömek edilýärkä birikmäňiziň bir bölegini ulanýar, kömek alýanlar bolsa enjamyňyza ýa-da ulgamyňyza hiç haçan baryp bilmeýär.
 
