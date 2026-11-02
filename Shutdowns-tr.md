@@ -19,7 +19,7 @@ Bir kesinti ülkenin dünyayla olan sıradan bağlantılarını keser ama nadire
 Dünyaya hâlâ ulaşan bir sunucunun adresi sende varsa, Shroudly her şeyi onun üzerinden gönderebilir.
 
 1. Bağlantısını güvendiğin birinden al. Shroudly bunun için elden ele dolaşan türden `socks5://…`, `http://…` ve Shadowsocks `ss://…` bağlantılarını kabul eder.
-2. **Bilgisayar:** Ayarlar → Diğer ayarlar → **Kendi sunucun**. **Android:** Ayarlar → Gelişmiş → **Kendi sunucun**.
+2. **Bilgisayar:** Ayarlar → Diğer ayarlar → **Kendi sunucun**. **Android:** Ayarlar → Gelişmiş → **Kendi sunucun**. **iPhone, iPad:** Ayarlar → **Kendi sunucun**.
 3. Bağlantıyı yapıştır ve **Kullan**'a bas. Shroudly önce onun üzerinden bir site açar ve çalışıp çalışmadığını, çalışmıyorsa nedenini söyler (cevap yok, şifre yanlış, site taşımayan bir sunucu).
 
 Ayarlıyken her site o sunucudan geçer ve oraya giden yolda Shroudly'nin kendi teknikleri de çalışır. Sunucu çalışmayı bırakırsa ana pencere bunu söyler; **Kullanmayı bırak** onu kapatır.
@@ -62,6 +62,12 @@ Uydu interneti (Starlink ve diğerleri) ülkenin ağından geçmez, bu yüzden u
 ## Diğer araçlar
 
 [Tor Browser](https://www.torproject.org/) (Snowflake köprüleriyle), [Psiphon](https://psiphon.ca/) ve [Lantern](https://lantern.io/) başka projelerin ücretsiz sansür aşma araçlarıdır. Shroudly gibi onların da çalışmak için dışarıya bir bağlantıya ihtiyacı vardır; sadece ulusal ağın çalıştığı bir kesintide yalnızca böyle bir bağlantının hâlâ var olduğu yerde çalışırlar.
+
+## Sansürlü ülkelerdeki insanlara yardım et
+
+- **Windows, macOS, Linux** (Ayarlar → Diğer ayarlar → **Sansürlü ülkelerdeki insanlara yardım et**): Tor'u engelleyen ülkelerdeki insanların Tor'a bu bilgisayar üzerinden ulaşmasını sağlar (Tor Projesi'nin bir Snowflake vekili). Bunlar Tor kullanan tanımadığınız kişilerdir: açtıkları şeyler şifreli kalır, bilgisayarınıza ve ağınıza ulaşamazlar. Biri yardım alırken bağlantınızın bir kısmını kullanır ve hiçbir kayıt tutmaz.
+- **Android** (Hakkında → **Sansürlü ülkelerdeki insanlara yardım et**): Bu telefon, interneti engelleyen ülkelerdeki insanların engeli aşmasına bunun için yapılmış bir uygulamayla yardım edebilir: Psiphon'un Conduit'i ya da Orbot'un Tor için Gönüllü Modu (Kindness Mode). Kendi başlarına çalışırlar; biri yardım alırken bağlantınızın bir kısmını kullanırlar ve yardım edilen kişiler telefonunuza ya da ağınıza asla ulaşamaz.
+- **iPhone, iPad** (Hakkında → **Sansürlü ülkelerdeki insanlara yardım et**): Bu cihaz, interneti engelleyen ülkelerdeki insanların engeli aşmasına, bunun için yapılmış bir uygulama olan Psiphon'un Conduit'iyle yardım edebilir. Kendi başına çalışır; biri yardım alırken bağlantınızın bir kısmını kullanır ve yardım edilen kişiler cihazınıza ya da ağınıza asla ulaşamaz.
 
 ## Güvenlik
 

@@ -19,7 +19,7 @@ A shutdown cuts the country's ordinary connections to the world, but rarely all 
 If you have the address of a server that still reaches the world, Shroudly can send everything through it.
 
 1. Get its link from someone you trust. Shroudly accepts `socks5://…`, `http://…` and Shadowsocks `ss://…` links, the kind that are passed around for this.
-2. **Computer:** Settings → More settings → **Your own server**. **Android:** Settings → Advanced → **Your own server**.
+2. **Computer:** Settings → More settings → **Your own server**. **Android:** Settings → Advanced → **Your own server**. **iPhone, iPad:** Settings → **Your own server**.
 3. Paste the link and press **Use**. Shroudly first opens a site through it and tells you whether it works, and why not if it does not (no answer, a wrong password, a server that does not carry sites).
 
 While it is set, every site goes through that server, and Shroudly's own techniques still apply on the way to it. If the server stops working, the main window says so; **Stop using** turns it off.
@@ -62,6 +62,12 @@ Satellite internet (Starlink and others) does not go through the country's netwo
 ## Other tools
 
 [Tor Browser](https://www.torproject.org/) (with Snowflake bridges), [Psiphon](https://psiphon.ca/) and [Lantern](https://lantern.io/) are free anti-censorship tools from other projects. Like Shroudly, they need some connection to the outside to work; during a national-only shutdown they work only where such a connection still exists.
+
+## Help people in censored countries
+
+- **Windows, macOS, Linux** (Settings → More settings → **Help people in censored countries**): Lets people in countries that block Tor reach it through this computer (a Snowflake proxy of the Tor Project). They are strangers using Tor: what they open stays encrypted, and they cannot reach your computer or your network. It uses some of your connection while someone is helped, and keeps no record.
+- **Android** (About → **Help people in censored countries**): This phone can help people in countries that block the internet get through, with an app made for it: Psiphon's Conduit, or Orbot's Kindness Mode for Tor. They run on their own; while someone is helped they use some of your connection, and the people helped never reach your phone or your network.
+- **iPhone, iPad** (About → **Help people in censored countries**): This device can help people in countries that block the internet get through, with Psiphon's Conduit, an app made for it. It runs on its own; while someone is helped it uses some of your connection, and the people helped never reach your device or your network.
 
 ## Safety
 

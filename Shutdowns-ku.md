@@ -19,7 +19,7 @@ Birîn girêdanên asayî yên welat bi cîhanê re qut dike, lê kêm caran hem
 Heke navnîşana pêşkêşkareke ku hîn digihîje cîhanê li ba te hebe, Shroudly dikare her tiştî bi riya wê bişîne.
 
 1. Girêdana wê ji kesekî ku tu pê bawer dikî bistîne. Shroudly girêdanên `socks5://…`, `http://…` û Shadowsocks `ss://…` qebûl dike, yên ku ji bo vê ji dest bi dest diçin.
-2. **Komputer:** Mîheng → Mîhengên din → **Pêşkêşkara te ya xwe**. **Android:** Mîheng → Pêşketî → **Pêşkêşkara te ya xwe**.
+2. **Komputer:** Mîheng → Mîhengên din → **Pêşkêşkara te ya xwe**. **Android:** Mîheng → Pêşketî → **Pêşkêşkara te ya xwe**. **iPhone, iPad:** Mîheng → **Pêşkêşkara te ya xwe**.
 3. Girêdanê bi cih bike û **Bi kar bîne** bitikîne. Shroudly pêşî bi riya wê malperekê vedike û dibêje ka dixebite an na, û heke naxebite, çima (bersiv nade, şîfre şaş e, pêşkêşkareke ku malperan derbas nake).
 
 Heta ku ew hatibe danîn, her malper di ser wê pêşkêşkarê re derbas dibe, û di rêya wê de teknîkên Shroudly bi xwe jî dixebitin. Heke pêşkêşkar ji kar bikeve, pencereya sereke vê dibêje; **Bikaranînê rawestîne** wê digire.
@@ -62,6 +62,12 @@ Tiştên ku ew vedikin ji girêdana **te** derdikevin. Girêdanê tenê bide kes
 ## Amûrên din
 
 [Tor Browser](https://www.torproject.org/) (bi pirên Snowflake), [Psiphon](https://psiphon.ca/) û [Lantern](https://lantern.io/) amûrên belaş ên dijî sansurê yên projeyên din in. Mîna Shroudly, ew jî ji bo xebatê hewceyî girêdanekê bi derve ne; di birînekê de ku tenê tora neteweyî dixebite, ew tenê li cihê ku girêdaneke wisa hîn heye dixebitin.
+
+## Alîkariya mirovên li welatên bi sansûr bike
+
+- **Windows, macOS, Linux** (Mîheng → Mîhengên din → **Alîkariya mirovên li welatên bi sansûr bike**): Dihêle mirovên li welatên ku Tor asteng dikin bi rêya vê komputerê bigihîjin Tor (proksiyek Snowflake ya Projeya Tor). Ew kesên nenas in ku Tor bi kar tînin: tiştên ku vedikin şîfrekirî dimînin, û nikarin bigihîjin komputer an tora te. Dema alîkariya kesekî tê kirin beşek ji girêdana te bi kar tîne û ti tomar nahêle.
+- **Android** (Derbarê → **Alîkariya mirovên li welatên bi sansûr bike**): Ev telefon dikare bi sepanekê ku ji bo vê hatiye çêkirin alîkariya mirovên li welatên ku înternetê asteng dikin bike da ku astengiyê derbas bikin: Conduit ya Psiphon, an Kindness Mode ya Orbot ji bo Tor. Ew bi serê xwe dixebitin; dema alîkariya kesekî tê kirin beşek ji girêdana te bi kar tînin, û kesên ku alîkarî digirin qet nagihîjin telefon an tora te.
+- **iPhone, iPad** (Derbarê → **Alîkariya mirovên li welatên bi sansûr bike**): Ev amûr dikare bi Conduit ya Psiphon, sepanekê ku ji bo vê hatiye çêkirin, alîkariya mirovên li welatên ku înternetê asteng dikin bike da ku astengiyê derbas bikin. Ew bi serê xwe dixebite; dema alîkariya kesekî tê kirin beşek ji girêdana te bi kar tîne, û kesên ku alîkarî digirin qet nagihîjin amûr an tora te.
 
 ## Ewlehî
 

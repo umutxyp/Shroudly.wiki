@@ -19,6 +19,10 @@ Shroudly is a free, open-source app for **Windows, macOS, Linux and Android** th
 
 Each guide covers installing (on Android too), the first start, every setting, what to do when something does not open, what the app's messages mean, privacy, and how to report a problem. The app itself is available in 31 languages.
 
+## iPhone and iPad
+
+Shroudly for iPhone and iPad (iOS 16 or newer) is on each [release](https://github.com/umutxyp/Shroudly/releases/latest) as an `.ipa` until the App Store has it: install it with TrollStore, or sign it with your own Apple developer account (AltStore, SideStore, Sideloadly). It works as a VPN on the device, with the same engine as the desktop and Android, and has **Your own server** too.
+
 ## Internet shutdowns
 
 When a country cuts the connection to the rest of the world and only its own network works, Shroudly says so. What can still help (a server of your own, sharing a connection with people you trust, passing the app from phone to phone) and what to prepare beforehand:

@@ -19,7 +19,7 @@ Pemutusan memotong koneksi biasa negara ke dunia, tetapi jarang semuanya: sebagi
 Jika Anda punya alamat server yang masih terhubung ke dunia, Shroudly bisa mengirim semuanya lewat server itu.
 
 1. Dapatkan tautannya dari orang yang Anda percayai. Shroudly menerima tautan `socks5://…`, `http://…`, dan Shadowsocks `ss://…`, jenis yang dibagikan untuk keperluan ini.
-2. **Komputer:** Pengaturan → Pengaturan lainnya → **Server sendiri**. **Android:** Pengaturan → Lanjutan → **Server sendiri**.
+2. **Komputer:** Pengaturan → Pengaturan lainnya → **Server sendiri**. **Android:** Pengaturan → Lanjutan → **Server sendiri**. **iPhone, iPad:** Pengaturan → **Server sendiri**.
 3. Tempel tautannya dan tekan **Gunakan**. Shroudly lebih dulu membuka sebuah situs lewat server itu dan memberi tahu apakah berfungsi, dan jika tidak, alasannya (tidak menjawab, kata sandi salah, server yang tidak meneruskan situs).
 
 Selama diatur, setiap situs lewat server tersebut, dan teknik Shroudly sendiri tetap bekerja di jalan menuju ke sana. Jika server berhenti berfungsi, jendela utama memberi tahu; **Berhenti memakai** mematikannya.
@@ -62,6 +62,12 @@ Internet satelit (Starlink dan lainnya) tidak lewat jaringan negara, jadi pemutu
 ## Alat lain
 
 [Tor Browser](https://www.torproject.org/) (dengan jembatan Snowflake), [Psiphon](https://psiphon.ca/), dan [Lantern](https://lantern.io/) adalah alat antisensor gratis dari proyek lain. Seperti Shroudly, alat-alat itu butuh koneksi ke luar; selama pemutusan yang hanya menyisakan jaringan nasional, alat-alat itu hanya berfungsi di tempat koneksi semacam itu masih ada.
+
+## Bantu orang di negara yang disensor
+
+- **Windows, macOS, Linux** (Pengaturan → Pengaturan lainnya → **Bantu orang di negara yang disensor**): Memungkinkan orang di negara yang memblokir Tor menjangkaunya melalui komputer ini (proxy Snowflake dari Tor Project). Mereka orang asing yang memakai Tor: yang mereka buka tetap terenkripsi, dan mereka tidak bisa menjangkau komputer atau jaringan Anda. Selama seseorang dibantu, sebagian koneksi Anda terpakai, dan tidak ada yang dicatat.
+- **Android** (Tentang → **Bantu orang di negara yang disensor**): Ponsel ini bisa membantu orang di negara yang memblokir internet menembus blokir, dengan aplikasi yang dibuat untuk itu: Conduit dari Psiphon, atau Kindness Mode di Orbot untuk Tor. Aplikasi itu berjalan sendiri; selama seseorang dibantu, sebagian koneksi Anda terpakai, dan orang yang dibantu tidak pernah menjangkau ponsel atau jaringan Anda.
+- **iPhone, iPad** (Tentang → **Bantu orang di negara yang disensor**): Perangkat ini bisa membantu orang di negara yang memblokir internet menembus blokir, dengan Conduit dari Psiphon, aplikasi yang dibuat untuk itu. Aplikasi itu berjalan sendiri; selama seseorang dibantu, sebagian koneksi Anda terpakai, dan orang yang dibantu tidak pernah menjangkau perangkat atau jaringan Anda.
 
 ## Keamanan
 

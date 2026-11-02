@@ -19,7 +19,7 @@ Um apagão corta as conexões comuns do país com o mundo, mas raramente todas: 
 Se você tem o endereço de um servidor que ainda alcança o mundo, o Shroudly pode mandar tudo por ele.
 
 1. Pegue o link dele com alguém de confiança. O Shroudly aceita links `socks5://…`, `http://…` e Shadowsocks `ss://…`, do tipo que circula para isso.
-2. **Computador:** Ajustes → Mais ajustes → **Seu próprio servidor**. **Android:** Ajustes → Avançado → **Seu próprio servidor**.
+2. **Computador:** Ajustes → Mais ajustes → **Seu próprio servidor**. **Android:** Ajustes → Avançado → **Seu próprio servidor**. **iPhone, iPad:** Ajustes → **Seu próprio servidor**.
 3. Cole o link e toque em **Usar**. O Shroudly primeiro abre um site por ele e diz se funciona, e se não, por quê (sem resposta, senha errada, um servidor que não deixa sites passarem).
 
 Enquanto estiver configurado, todos os sites passam por esse servidor, e as técnicas do próprio Shroudly continuam valendo no caminho até ele. Se o servidor parar de funcionar, a janela principal avisa; **Parar de usar** desliga.
@@ -62,6 +62,12 @@ A internet por satélite (Starlink e outras) não passa pela rede do país, ent�
 ## Outras ferramentas
 
 [Tor Browser](https://www.torproject.org/) (com pontes Snowflake), [Psiphon](https://psiphon.ca/) e [Lantern](https://lantern.io/) são ferramentas gratuitas contra a censura de outros projetos. Como o Shroudly, elas precisam de alguma conexão com o exterior; num apagão em que só a rede nacional funciona, só funcionam onde ainda existe uma conexão assim.
+
+## Ajudar pessoas em países com censura
+
+- **Windows, macOS, Linux** (Ajustes → Mais ajustes → **Ajudar pessoas em países com censura**): Permite que pessoas em países que bloqueiam o Tor cheguem a ele por este computador (um proxy Snowflake do Projeto Tor). São desconhecidos usando o Tor: o que abrem continua criptografado, e eles não alcançam seu computador nem sua rede. Usa parte da sua conexão enquanto alguém é ajudado e não guarda nenhum registro.
+- **Android** (Sobre → **Ajudar pessoas em países com censura**): Este celular pode ajudar pessoas em países que bloqueiam a internet a passar pelo bloqueio, com um app feito para isso: o Conduit, da Psiphon, ou o Kindness Mode do Orbot para o Tor. Eles funcionam sozinhos; enquanto alguém é ajudado, usam parte da sua conexão, e as pessoas ajudadas nunca alcançam seu celular nem sua rede.
+- **iPhone, iPad** (Sobre → **Ajudar pessoas em países com censura**): Este dispositivo pode ajudar pessoas em países que bloqueiam a internet a passar pelo bloqueio, com o Conduit, da Psiphon, um app feito para isso. Ele funciona sozinho; enquanto alguém é ajudado, usa parte da sua conexão, e as pessoas ajudadas nunca alcançam seu dispositivo nem sua rede.
 
 ## Segurança
 

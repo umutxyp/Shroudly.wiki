@@ -19,7 +19,7 @@ Việc cắt mạng cắt các kết nối thông thường của đất nước
 Nếu bạn có địa chỉ của một máy chủ vẫn ra được thế giới, Shroudly có thể gửi mọi thứ qua máy chủ đó.
 
 1. Lấy liên kết của nó từ người bạn tin tưởng. Shroudly nhận các liên kết `socks5://…`, `http://…` và Shadowsocks `ss://…`, loại được chuyền tay nhau cho việc này.
-2. **Máy tính:** Cài đặt → Cài đặt khác → **Máy chủ riêng**. **Android:** Cài đặt → Nâng cao → **Máy chủ riêng**.
+2. **Máy tính:** Cài đặt → Cài đặt khác → **Máy chủ riêng**. **Android:** Cài đặt → Nâng cao → **Máy chủ riêng**. **iPhone, iPad:** Cài đặt → **Máy chủ riêng**.
 3. Dán liên kết và nhấn **Dùng**. Shroudly trước tiên mở một trang qua máy chủ đó và cho biết nó có hoạt động không, nếu không thì vì sao (không trả lời, sai mật khẩu, máy chủ không chuyển tiếp trang).
 
 Khi đã đặt, mọi trang đều đi qua máy chủ đó, và kỹ thuật của chính Shroudly vẫn hoạt động trên đường tới đó. Nếu máy chủ ngừng hoạt động, cửa sổ chính sẽ báo; **Ngừng dùng** tắt nó.
@@ -62,6 +62,12 @@ Internet vệ tinh (Starlink và các dịch vụ khác) không đi qua mạng c
 ## Công cụ khác
 
 [Tor Browser](https://www.torproject.org/) (với cầu Snowflake), [Psiphon](https://psiphon.ca/) và [Lantern](https://lantern.io/) là các công cụ chống kiểm duyệt miễn phí của các dự án khác. Giống Shroudly, chúng cần một kết nối nào đó ra bên ngoài; trong lúc cắt mạng chỉ còn mạng quốc gia, chúng chỉ hoạt động ở nơi kết nối như vậy vẫn còn.
+
+## Giúp người ở các nước bị kiểm duyệt
+
+- **Windows, macOS, Linux** (Cài đặt → Cài đặt khác → **Giúp người ở các nước bị kiểm duyệt**): Cho phép người ở những nước chặn Tor truy cập Tor qua máy tính này (một proxy Snowflake của Dự án Tor). Họ là người lạ dùng Tor: những gì họ mở vẫn được mã hóa, và họ không thể truy cập máy tính hay mạng của bạn. Khi có người được giúp, một phần kết nối của bạn được dùng, và không có gì được ghi lại.
+- **Android** (Giới thiệu → **Giúp người ở các nước bị kiểm duyệt**): Điện thoại này có thể giúp người ở những nước chặn internet vượt qua bằng một ứng dụng làm cho việc đó: Conduit của Psiphon, hoặc Kindness Mode của Orbot cho Tor. Chúng tự chạy; khi có người được giúp, chúng dùng một phần kết nối của bạn, và người được giúp không bao giờ truy cập được điện thoại hay mạng của bạn.
+- **iPhone, iPad** (Giới thiệu → **Giúp người ở các nước bị kiểm duyệt**): Thiết bị này có thể giúp người ở những nước chặn internet vượt qua bằng Conduit của Psiphon, một ứng dụng làm cho việc đó. Nó tự chạy; khi có người được giúp, nó dùng một phần kết nối của bạn, và người được giúp không bao giờ truy cập được thiết bị hay mạng của bạn.
 
 ## An toàn
 

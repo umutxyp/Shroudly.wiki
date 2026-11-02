@@ -19,7 +19,7 @@ Oʻchirish mamlakatning dunyo bilan oddiy aloqalarini uzadi, lekin kamdan-kam ha
 Agar sizda hali dunyoga yetadigan server manzili boʻlsa, Shroudly hamma narsani u orqali yubora oladi.
 
 1. Uning havolasini ishonadigan odamingizdan oling. Shroudly shu maqsadda qoʻldan qoʻlga oʻtadigan `socks5://…`, `http://…` va Shadowsocks `ss://…` havolalarini qabul qiladi.
-2. **Kompyuter:** Sozlamalar → Boshqa sozlamalar → **Oʻz serveringiz**. **Android:** Sozlamalar → Qoʻshimcha → **Oʻz serveringiz**.
+2. **Kompyuter:** Sozlamalar → Boshqa sozlamalar → **Oʻz serveringiz**. **Android:** Sozlamalar → Qoʻshimcha → **Oʻz serveringiz**. **iPhone, iPad:** Sozlamalar → **Oʻz serveringiz**.
 3. Havolani qoʻying va **Foydalanish** tugmasini bosing. Shroudly avval u orqali bir saytni ochadi va ishlashi yoki ishlamasligini, ishlamasa sababini aytadi (javob bermaydi, parol notoʻgʻri, saytlarni oʻtkazmaydigan server).
 
 U sozlangan ekan, har bir sayt oʻsha serverdan oʻtadi va unga boradigan yoʻlda Shroudly’ning oʻz usullari ham ishlaydi. Server ishlashdan toʻxtasa, asosiy oyna buni aytadi; **Foydalanishni toʻxtatish** uni oʻchiradi.
@@ -62,6 +62,12 @@ Sunʼiy yoʻldosh interneti (Starlink va boshqalar) mamlakat tarmogʻidan oʻtma
 ## Boshqa vositalar
 
 [Tor Browser](https://www.torproject.org/) (Snowflake koʻpriklari bilan), [Psiphon](https://psiphon.ca/) va [Lantern](https://lantern.io/) — boshqa loyihalarning bepul senzuraga qarshi vositalari. Shroudly kabi ularga ham tashqariga qandaydir aloqa kerak; faqat milliy tarmoq ishlaydigan oʻchirishda ular faqat shunday aloqa hali mavjud joyda ishlaydi.
+
+## Senzura bor mamlakatlardagi odamlarga yordam berish
+
+- **Windows, macOS, Linux** (Sozlamalar → Boshqa sozlamalar → **Senzura bor mamlakatlardagi odamlarga yordam berish**): Tor bloklangan mamlakatlardagi odamlarga Tor'ga shu kompyuter orqali ulanish imkonini beradi (Tor loyihasining Snowflake proksisi). Ular Tor'dan foydalanadigan notanish odamlar: ular ochgan narsalar shifrlangan holda qoladi, kompyuteringiz va tarmog'ingizga esa yeta olmaydi. Kimgadir yordam berilayotganda ulanishingizning bir qismidan foydalanadi va hech qanday yozuv saqlamaydi.
+- **Android** (Haqida → **Senzura bor mamlakatlardagi odamlarga yordam berish**): Bu telefon internetni bloklaydigan mamlakatlardagi odamlarga blokdan o'tishga shu maqsadda yaratilgan ilova bilan yordam bera oladi: Psiphon'ning Conduit ilovasi yoki Tor uchun Orbot'ning Kindness Mode rejimi. Ular o'zi ishlaydi; kimgadir yordam berilayotganda ulanishingizning bir qismidan foydalanadi, yordam olganlar esa telefoningiz yoki tarmog'ingizga hech qachon yeta olmaydi.
+- **iPhone, iPad** (Haqida → **Senzura bor mamlakatlardagi odamlarga yordam berish**): Bu qurilma internetni bloklaydigan mamlakatlardagi odamlarga blokdan o'tishga shu maqsadda yaratilgan Psiphon'ning Conduit ilovasi bilan yordam bera oladi. U o'zi ishlaydi; kimgadir yordam berilayotganda ulanishingizning bir qismidan foydalanadi, yordam olganlar esa qurilmangiz yoki tarmog'ingizga hech qachon yeta olmaydi.
 
 ## Xavfsizlik
 

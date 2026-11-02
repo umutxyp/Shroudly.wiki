@@ -19,7 +19,7 @@ Pemutusan memotong sambungan biasa negara ke dunia, tetapi jarang kesemuanya: se
 Jika anda mempunyai alamat pelayan yang masih sampai ke dunia, Shroudly boleh menghantar segala-galanya melaluinya.
 
 1. Dapatkan pautannya daripada orang yang anda percayai. Shroudly menerima pautan `socks5://…`, `http://…` dan Shadowsocks `ss://…`, jenis yang dikongsi untuk tujuan ini.
-2. **Komputer:** Tetapan → Tetapan lain → **Pelayan sendiri**. **Android:** Tetapan → Lanjutan → **Pelayan sendiri**.
+2. **Komputer:** Tetapan → Tetapan lain → **Pelayan sendiri**. **Android:** Tetapan → Lanjutan → **Pelayan sendiri**. **iPhone, iPad:** Tetapan → **Pelayan sendiri**.
 3. Tampal pautan dan tekan **Guna**. Shroudly mula-mula membuka sebuah laman melaluinya dan memberitahu sama ada ia berfungsi, dan jika tidak, sebabnya (tidak menjawab, kata laluan salah, pelayan yang tidak meneruskan laman).
 
 Selagi ia ditetapkan, setiap laman melalui pelayan itu, dan teknik Shroudly sendiri terus berfungsi dalam perjalanan ke sana. Jika pelayan berhenti berfungsi, tetingkap utama memberitahu; **Berhenti guna** mematikannya.
@@ -62,6 +62,12 @@ Internet satelit (Starlink dan lain-lain) tidak melalui rangkaian negara, jadi p
 ## Alat lain
 
 [Tor Browser](https://www.torproject.org/) (dengan jambatan Snowflake), [Psiphon](https://psiphon.ca/) dan [Lantern](https://lantern.io/) ialah alat antitapisan percuma daripada projek lain. Seperti Shroudly, alat-alat ini memerlukan sambungan ke luar; semasa pemutusan yang hanya meninggalkan rangkaian nasional, ia hanya berfungsi di tempat sambungan sedemikian masih wujud.
+
+## Bantu orang di negara yang ditapis
+
+- **Windows, macOS, Linux** (Tetapan → Tetapan lain → **Bantu orang di negara yang ditapis**): Membolehkan orang di negara yang menyekat Tor mencapainya melalui komputer ini (proksi Snowflake daripada Projek Tor). Mereka orang asing yang menggunakan Tor: apa yang mereka buka kekal disulitkan, dan mereka tidak boleh mencapai komputer atau rangkaian anda. Sebahagian sambungan anda digunakan semasa seseorang dibantu, dan tiada rekod disimpan.
+- **Android** (Perihal → **Bantu orang di negara yang ditapis**): Telefon ini boleh membantu orang di negara yang menyekat internet melepasi sekatan, dengan aplikasi yang dibuat untuknya: Conduit daripada Psiphon, atau Kindness Mode dalam Orbot untuk Tor. Ia berjalan sendiri; semasa seseorang dibantu, sebahagian sambungan anda digunakan, dan orang yang dibantu tidak pernah mencapai telefon atau rangkaian anda.
+- **iPhone, iPad** (Perihal → **Bantu orang di negara yang ditapis**): Peranti ini boleh membantu orang di negara yang menyekat internet melepasi sekatan, dengan Conduit daripada Psiphon, aplikasi yang dibuat untuknya. Ia berjalan sendiri; semasa seseorang dibantu, sebahagian sambungan anda digunakan, dan orang yang dibantu tidak pernah mencapai peranti atau rangkaian anda.
 
 ## Keselamatan
 

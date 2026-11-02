@@ -19,7 +19,7 @@ Hiç bir programma ýok baglanyşygy döredip bilmez. Shroudly-niň usullary tra
 Henizem dünýä ýetýän serweriň salgysy sizde bar bolsa, Shroudly hemme zady onuň üsti bilen iberip biler.
 
 1. Onuň salgysyny ynanýan adamyňyzdan alyň. Shroudly şu maksat bilen elden-ele geçýän `socks5://…`, `http://…` we Shadowsocks `ss://…` salgylaryny kabul edýär.
-2. **Kompýuter:** Sazlamalar → Başga sazlamalar → **Öz serweriňiz**. **Android:** Sazlamalar → Giňişleýin → **Öz serweriňiz**.
+2. **Kompýuter:** Sazlamalar → Başga sazlamalar → **Öz serweriňiz**. **Android:** Sazlamalar → Giňişleýin → **Öz serweriňiz**. **iPhone, iPad:** Sazlamalar → **Öz serweriňiz**.
 3. Salgyny goýuň we **Ulanmak** düwmesine basyň. Shroudly ilki onuň üsti bilen bir saýt açýar we işleýändigini ýa-da ýokdugyny, işlemeýän bolsa sebäbini aýdýar (jogap bermeýär, parol nädogry, saýtlary geçirmeýän serwer).
 
 Ol sazlanan wagtynda her saýt şol serwerden geçýär we oňa barýan ýolda Shroudly-niň öz usullary hem işleýär. Serwer işlemesini bes etse, esasy penjire muny aýdýar; **Ulanmagy bes et** ony öçürýär.
@@ -62,6 +62,12 @@ Hemra interneti (Starlink we başgalar) ýurduň torundan geçmeýär, şonuň �
 ## Beýleki gurallar
 
 [Tor Browser](https://www.torproject.org/) (Snowflake köprüleri bilen), [Psiphon](https://psiphon.ca/) we [Lantern](https://lantern.io/) — başga taslamalaryň senzura garşy mugt gurallary. Shroudly ýaly olara hem daşaryk haýsydyr bir baglanyşyk gerek; diňe milli tor işleýän öçürmekde olar diňe şeýle baglanyşyk henizem bar ýerde işleýär.
+
+## Senzuraly ýurtlardaky adamlara kömek et
+
+- **Windows, macOS, Linux** (Sazlamalar → Başga sazlamalar → **Senzuraly ýurtlardaky adamlara kömek et**): Tor petiklenen ýurtlardaky adamlara Tor-a şu kompýuter arkaly birikmäge mümkinçilik berýär (Tor taslamasynyň Snowflake proksisi). Olar Tor ulanýan nätanyş adamlar: olaryň açýan zatlary şifrlenen bolup galýar, siziň kompýuteriňize we ulgamyňyza baryp bilmeýärler. Kimdir birine kömek edilýärkä birikmäňiziň bir bölegini ulanýar we hiç hili ýazgy saklamaýar.
+- **Android** (Maglumat → **Senzuraly ýurtlardaky adamlara kömek et**): Bu telefon interneti petikleýän ýurtlardaky adamlara petikden geçmäge şol maksat bilen döredilen programma arkaly kömek edip biler: Psiphon-yň Conduit programmasy ýa-da Tor üçin Orbot-yň Kindness Mode tertibi. Olar özbaşdak işleýär; kimdir birine kömek edilýärkä birikmäňiziň bir bölegini ulanýar, kömek alýanlar bolsa telefonyňyza ýa-da ulgamyňyza hiç haçan baryp bilmeýär.
+- **iPhone, iPad** (Maglumat → **Senzuraly ýurtlardaky adamlara kömek et**): Bu enjam interneti petikleýän ýurtlardaky adamlara petikden geçmäge şol maksat bilen döredilen Psiphon-yň Conduit programmasy arkaly kömek edip biler. Ol özbaşdak işleýär; kimdir birine kömek edilýärkä birikmäňiziň bir bölegini ulanýar, kömek alýanlar bolsa enjamyňyza ýa-da ulgamyňyza hiç haçan baryp bilmeýär.
 
 ## Howpsuzlyk
 

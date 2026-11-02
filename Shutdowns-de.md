@@ -19,7 +19,7 @@ Eine Abschaltung kappt die gewöhnlichen Verbindungen des Landes zur Welt, aber 
 Hast du die Adresse eines Servers, der die Welt noch erreicht, kann Shroudly alles darüber senden.
 
 1. Hol dir seinen Link von jemandem, dem du vertraust. Shroudly nimmt `socks5://…`-, `http://…`- und Shadowsocks-`ss://…`-Links, wie sie dafür weitergegeben werden.
-2. **Computer:** Optionen → Weitere Optionen → **Eigener Server**. **Android:** Optionen → Erweitert → **Eigener Server**.
+2. **Computer:** Optionen → Weitere Optionen → **Eigener Server**. **Android:** Optionen → Erweitert → **Eigener Server**. **iPhone, iPad:** Optionen → **Eigener Server**.
 3. Füge den Link ein und drücke **Verwenden**. Shroudly öffnet zuerst eine Seite darüber und sagt dir, ob es funktioniert, und wenn nicht, warum (keine Antwort, falsches Passwort, ein Server, der keine Seiten durchlässt).
 
 Solange er eingestellt ist, läuft jede Seite über diesen Server, und Shroudlys eigene Techniken wirken auf dem Weg dorthin weiter. Hört der Server auf zu funktionieren, sagt das Hauptfenster es; **Nicht mehr verwenden** schaltet ihn ab.
@@ -62,6 +62,12 @@ Satelliteninternet (Starlink und andere) läuft nicht über das Netz des Landes,
 ## Andere Werkzeuge
 
 [Tor Browser](https://www.torproject.org/) (mit Snowflake-Brücken), [Psiphon](https://psiphon.ca/) und [Lantern](https://lantern.io/) sind kostenlose Werkzeuge gegen Zensur aus anderen Projekten. Wie Shroudly brauchen sie irgendeine Verbindung nach außen; während einer Abschaltung, in der nur das nationale Netz läuft, funktionieren sie nur dort, wo es eine solche Verbindung noch gibt.
+
+## Menschen in zensierten Ländern helfen
+
+- **Windows, macOS, Linux** (Optionen → Weitere Optionen → **Menschen in zensierten Ländern helfen**): Lässt Menschen in Ländern, die Tor sperren, Tor über diesen Computer erreichen (ein Snowflake-Proxy des Tor-Projekts). Es sind Fremde, die Tor nutzen: Was sie öffnen, bleibt verschlüsselt, und sie erreichen weder deinen Computer noch dein Netzwerk. Solange jemandem geholfen wird, nutzt es einen Teil deiner Verbindung; es wird nichts aufgezeichnet.
+- **Android** (Info → **Menschen in zensierten Ländern helfen**): Dieses Telefon kann Menschen in Ländern, die das Internet sperren, mit einer eigens dafür gemachten App helfen durchzukommen: Conduit von Psiphon oder dem Kindness Mode von Orbot für Tor. Sie laufen von selbst; solange jemandem geholfen wird, nutzen sie einen Teil deiner Verbindung, und die Menschen, denen geholfen wird, erreichen nie dein Telefon oder dein Netzwerk.
+- **iPhone, iPad** (Info → **Menschen in zensierten Ländern helfen**): Dieses Gerät kann Menschen in Ländern, die das Internet sperren, mit Conduit von Psiphon helfen durchzukommen, einer eigens dafür gemachten App. Sie läuft von selbst; solange jemandem geholfen wird, nutzt sie einen Teil deiner Verbindung, und die Menschen, denen geholfen wird, erreichen nie dein Gerät oder dein Netzwerk.
 
 ## Sicherheit
 
