@@ -17,6 +17,7 @@
 
 - **IP adresini gizlemez.** Shroudly bir VPN değildir. Kendi kuralları ya da yaptırımlar yüzünden ülkendeki kullanıcıları kendisi reddeden bir servis seni yine reddeder. Bir site seni kendisi geri çevirdiğinde Shroudly bunu söyler, boşuna denemeye devam etmezsin.
 - **Doğrudan adresi engellenmiş bir siteye ulaşamaz.** Ağ, sitenin adını değil IP adresinin kendisini engelliyorsa, yalnızca bir VPN ya da benzeri bir tünel işe yarar. Ağ bir uygulamanın trafiğini tanımakla kalmayıp sunucularının adreslerinin kendisini engelliyorsa, Shroudly bunu tek satırla söyler; o zaman çözüm uygulamanın kendi proxy ayarı ya da bir VPN'dir, çünkü Shroudly bir VPN değildir.
+- **Kesilmiş bir bağlantıyı geri getiremez.** Sadece ülkenin kendi ağı çalıştığında Shroudly bunu söyler; [İnternet kesintileri: hâlâ ne işe yarar](Shutdowns-tr) hâlâ neyin işe yarayabileceğini anlatır.
 
 ## İndirme ve kurulum
 
@@ -94,6 +95,9 @@ Pencereyi kapattığında Shroudly arka planda çalışmaya devam eder; simgesi 
 - **Site testi:** bir sitenin adresini yaz; Shroudly bütün teknikleri dener ve onu neyin engellediğini, hangi tekniğin işe yaradığını ya da seni sitenin kendisinin reddettiğini söyler.
 - **Güncellemeleri otomatik kur**, **Bildirimleri göster**, **Canlı sayıma beni de kat** (çalışan kopyaların anonim sayımı; Gizlilik bölümüne bak), **Sistem tepsisine küçült** ve **Bildirim alanında simge göster**: simge gizliyken pencereyi açmak için Shroudly'yi yeniden aç.
 - **Reklamları ve izleyicileri engelle** (varsayılan olarak kapalı): herkese açık bir reklam ve izleyici listesindeki ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) adlar, Shroudly'den geçen her uygulamada yanıtsız kalır. Liste Shroudly üzerinden indirilir ve haftada bir yenilenir. Bir site bozulursa onu **Hiç engellenmeyecek siteler** listesine ekle. Engellenen sorguların sayısı istatistiklerde görünür; bunlarla ilgili hiçbir şey kaydedilmez ya da gönderilmez.
+- **Kendi sunucun** (Diğer ayarlar; Android'de Ayarlar → Gelişmiş): her site belirttiğin bir sunucudan geçer; `socks5://`, `http://` ya da Shadowsocks `ss://` bağlantısı olarak verilir. Shroudly kullanmadan önce onun üzerinden bir site açar ve çalışmazsa nedenini söyler; çalışmayı bırakırsa ana pencere bunu söyler. Kesintide, ülke içinde olup dünyaya hâlâ ulaşan bir sunucu bir çıkış yoludur. Sunucu hangi siteleri açtığını görür: yalnızca güvendiğin birini kullan.
+- **Bağlantımı paylaş** (Diğer ayarlar, bilgisayar; sen açana kadar kapalı): bağlantısını verdiğin kişiler **Kendi sunucun** ya da herhangi bir Shadowsocks uygulamasıyla senin internetini Shroudly üzerinden kullanır; aynı ağda hemen, internet üzerinden ise yönlendiricin bir giriş yolu açtığında. Yalnızca sitelere ulaşabilirler, bilgisayarına ya da ev ağına asla; açtıkları senin bağlantından çıkar, bu yüzden bağlantıyı yalnızca güvendiğin kişilere ver. **Yeni bağlantı** eski bağlantıyı hemen bitirir.
+- **Shroudly'yi paylaş** (Android, Hakkında; GitHub'dan indirilen APK): uygulamanın kendisini Bluetooth, yakın paylaşım uygulaması ya da bir mesajlaşma uygulamasıyla başka bir telefona gönderir; indirme sayfasına ulaşılamadığında işe yarar.
 - **Shroudly'den çık:** korumayı durdurur ve bütün ayarları eski haline getirir.
 - **Android'de**, **Ayarlar** içinde: **Canlı sayıma beni de kat** (Gizlilik bölümüne bak) ve **Reklamları ve izleyicileri engelle** (Google Play kopyasında yok); gerisi yukarıdaki Android bölümünde anlatılıyor. Uygulama telefonun dilini izler (Android 13 ve sonrasında sistem ayarlarından yalnızca Shroudly için bir dil de seçebilirsin).
 
@@ -151,6 +155,8 @@ Shroudly kişisel veri toplamaz, hesap da yoktur. İletişim kurduğu yerler yal
 - **Discord'un güncelleme sunucuları:** yalnızca **Discord uygulaması** açıksa; Discord'un kendisinin soracağı şeyin aynısını sorar.
 - **Sitenin kendisi:** **Site testi**'ni kullandığında ya da bir site sürekli kesildiğinde bir kez; seni sitenin kendisinin geri çevirip çevirmediğini görmek için ana sayfasına sıradan bir istek.
 - **Discord ya da Roblox:** yalnızca koruma açıkken ve yalnızca o uygulama yüklüyse, en fazla altı saatte bir; ağının onları engelleyip engellemediğini anlamak için bir ad sorgusu ve sunucularına bir bağlantı, uygulamanın kendisinin yaptıklarının aynısı. Seninle ilgili hiçbir şey gönderilmez.
+- **Kendi sunucun**, bir tane ayarladıysan: her site o sunucudan geçer, bu yüzden hangi siteleri açtığını görür (onlarda ne okuduğun şifreli kalır).
+- **Yönlendiricin**, yalnızca **Bağlantımı paylaş** açıkken: bir portu bilgisayarına yönlendirmesi (UPnP) ve paylaşım bitince bunu bırakması istenir. Shroudly bağlananların ya da ne açtıklarının kaydını tutmaz, yalnızca şu an kaç kişinin bağlı olduğunu bilir.
 
 Hangi engelli sitenin hangi teknikle açıldığı yalnızca senin bilgisayarında, sınırlı bir süre hatırlanır ve hiçbir yere gönderilmez. Her servisin gizlilik politikasının bağlantılarıyla birlikte tam açıklama [README](https://github.com/umutxyp/Shroudly#privacy)'de.
 

@@ -17,6 +17,7 @@ Most internet filters decide what to block by reading the first packet of each c
 
 - **It does not hide your address.** Shroudly is not a VPN. A service that refuses users from your country on its own (because of its own rules or sanctions) still refuses you. Shroudly tells you when a site turns you away itself, so you do not keep trying.
 - **It cannot reach an address that is blocked outright.** If the network blocks the site's IP address itself, rather than its name, only a VPN or a similar tunnel gets through. When a network blocks an app's server addresses themselves, not just recognises its traffic, Shroudly says so in one line: the app's own proxy setting or a VPN is the way then, because Shroudly is not a VPN.
+- **It cannot bring back a connection that is cut.** When only the country's own network works, Shroudly says so; [Internet shutdowns: what still works](Shutdowns-en) explains what can still help.
 
 ## Download and install
 
@@ -94,6 +95,9 @@ What most people need comes first: the language, testing a site, the apps, the a
 - **Test a site:** enter a site's address; Shroudly tries every technique on it and tells you what blocks it, which technique works, or that the site refuses you itself.
 - **Install updates automatically**, **Show notifications**, **Count me in the live total** (an anonymous count of running copies; see Privacy), **Minimize to tray** and **Show icon in the notification area**: when the icon is hidden, start Shroudly again to open its window.
 - **Block ads and trackers** (off by default): names on a public ad and tracker list ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) get no answer, in every app that goes through Shroudly. The list is downloaded through Shroudly and refreshed weekly. If a site breaks, add it to **Sites never to block**. The number of blocked lookups is shown with the stats; nothing about them is logged or sent.
+- **Your own server** (More settings; on Android, Settings → Advanced): every site goes through a server you name, given as a `socks5://`, `http://` or Shadowsocks `ss://` link. Shroudly opens a site through it before using it and says why if it does not work; the main window says so if it stops working. In a shutdown, a server inside the country that still reaches the world is a way out. The server sees which sites you open: use only one you trust.
+- **Share my connection** (More settings, computer; off until you turn it on): people you give its link to use your internet through Shroudly, from **Your own server** or any Shadowsocks app, on the same network at once, over the internet where your router opens a way in. They can reach only sites, never your computer or home network; what they open goes out from your connection, so give the link only to people you trust. **New link** ends the old link at once.
+- **Share Shroudly** (Android, About; the APK from GitHub): sends the app itself to another phone through Bluetooth, a nearby-share app or a messenger, for when its download page cannot be reached.
 - **Quit Shroudly:** stops protection and puts every setting back.
 - **On Android**, in **Settings**: **Count me in the live total** (see Privacy) and **Block ads and trackers** (not in the Google Play copy); the rest is described in the Android section above. The app follows the phone's language (on Android 13 and later you can also choose a language for Shroudly alone in the system settings).
 
@@ -151,6 +155,8 @@ Shroudly does not collect personal data and has no account. The only things it c
 - **Discord's update servers**, only with **Discord app** on, asking exactly what Discord itself would ask.
 - **The site itself**, once, when you use **Test a site** or when a site keeps being cut off: one ordinary request for its front page, to see whether the site turns you away itself.
 - **Discord or Roblox**, only while protection is on and only if that app is installed, at most every six hours: a name lookup and a connection to their server, the same ones the app itself makes, to learn whether your network blocks them. Nothing about you is sent.
+- **Your own server**, if you set one: every site goes through that server, so it sees which sites you open (what you read on them stays encrypted).
+- **Your router**, only while **Share my connection** is on: asked (UPnP) to forward one port to your computer, and to stop when sharing stops. Shroudly keeps no record of the people who connect or of what they open, only how many are connected now.
 
 Which technique opened which blocked site is remembered on your computer only, for a limited time, and never sent anywhere. The full description, with links to each service's privacy policy, is in the [README](https://github.com/umutxyp/Shroudly#privacy).
 

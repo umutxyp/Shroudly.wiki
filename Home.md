@@ -19,6 +19,12 @@ Shroudly is a free, open-source app for **Windows, macOS, Linux and Android** th
 
 Each guide covers installing (on Android too), the first start, every setting, what to do when something does not open, what the app's messages mean, privacy, and how to report a problem. The app itself is available in 31 languages.
 
+## Internet shutdowns
+
+When a country cuts the connection to the rest of the world and only its own network works, Shroudly says so. What can still help (a server of your own, sharing a connection with people you trust, passing the app from phone to phone) and what to prepare beforehand:
+
+[English](Shutdowns-en) · [Türkçe](Shutdowns-tr) · [Deutsch](Shutdowns-de) · [Français](Shutdowns-fr) · [Español](Shutdowns-es) · [Português](Shutdowns-pt) · [Русский](Shutdowns-ru) · [Українська](Shutdowns-uk) · [Беларуская](Shutdowns-be) · [Қазақша](Shutdowns-kk) · [Кыргызча](Shutdowns-ky) · [Тоҷикӣ](Shutdowns-tg) · [Oʻzbekcha](Shutdowns-uz) · [Türkmençe](Shutdowns-tk) · [Azərbaycanca](Shutdowns-az) · [Kurdî](Shutdowns-ku) · [العربية](Shutdowns-ar) · [فارسی](Shutdowns-fa) · [اردو](Shutdowns-ur) · [پښتو](Shutdowns-ps) · [עברית](Shutdowns-he) · [हिन्दी](Shutdowns-hi) · [বাংলা](Shutdowns-bn) · [မြန်မာ](Shutdowns-my) · [ไทย](Shutdowns-th) · [አማርኛ](Shutdowns-am) · [中文](Shutdowns-zh) · [日本語](Shutdowns-ja) · [Bahasa Indonesia](Shutdowns-id) · [Bahasa Melayu](Shutdowns-ms) · [Tiếng Việt](Shutdowns-vi)
+
 ## Why Shroudly
 
 - **Not a VPN service.** Your traffic goes straight to the real site. Nothing passes through someone else's server, so no extra party handles your traffic and nothing slows you down.

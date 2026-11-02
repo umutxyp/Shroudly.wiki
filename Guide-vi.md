@@ -17,6 +17,7 @@ Hầu hết các bộ lọc internet quyết định chặn cái gì bằng các
 
 - **Không ẩn địa chỉ IP của bạn.** Shroudly không phải là VPN. Một dịch vụ tự từ chối người dùng từ quốc gia của bạn (do quy định riêng của họ hoặc do lệnh trừng phạt) vẫn sẽ từ chối bạn. Shroudly sẽ cho bạn biết khi chính trang đó từ chối bạn, để bạn không phải thử mãi.
 - **Không thể truy cập địa chỉ đã bị chặn hẳn.** Nếu mạng chặn chính địa chỉ IP của trang chứ không phải tên của nó, chỉ VPN hoặc một đường hầm tương tự mới vượt qua được. Khi mạng chặn chính địa chỉ các máy chủ của một ứng dụng, chứ không chỉ nhận ra lưu lượng của nó, Shroudly sẽ cho bạn biết bằng một dòng; khi đó cách giải quyết là thiết lập proxy riêng của ứng dụng hoặc một VPN, vì Shroudly không phải là VPN.
+- **Nó không thể khôi phục kết nối đã bị cắt.** Khi chỉ mạng trong nước hoạt động, Shroudly sẽ báo; [Cắt internet: những gì vẫn hoạt động](Shutdowns-vi) giải thích những gì vẫn có thể giúp.
 
 ## Tải về và cài đặt
 
@@ -94,6 +95,9 @@ Những gì hầu hết mọi người cần đứng trước: ngôn ngữ, ki�
 - **Kiểm tra trang:** nhập địa chỉ của một trang; Shroudly sẽ thử mọi kỹ thuật trên trang đó và cho bạn biết cái gì đang chặn nó, kỹ thuật nào hiệu quả, hoặc chính trang đó đang từ chối bạn.
 - **Tự động cài đặt bản cập nhật**, **Hiện thông báo**, **Tính tôi vào tổng số trực tuyến** (đếm ẩn danh số bản Shroudly đang chạy; xem phần Quyền riêng tư), **Thu nhỏ xuống khay** và **Hiện biểu tượng ở vùng thông báo**: khi biểu tượng bị ẩn, hãy mở Shroudly thêm một lần nữa để hiện cửa sổ của nó.
 - **Chặn quảng cáo và trình theo dõi** (mặc định tắt): các tên có trong một danh sách công khai về quảng cáo và trình theo dõi ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) không nhận được câu trả lời, trong mọi ứng dụng đi qua Shroudly. Danh sách được tải xuống qua Shroudly và cập nhật hằng tuần. Nếu một trang bị hỏng, hãy thêm nó vào **Trang không bao giờ bị chặn**. Số lượt tra cứu bị chặn được hiển thị cùng thống kê; không có gì về chúng được ghi lại hay gửi đi.
+- **Máy chủ riêng** (Cài đặt khác; trên Android, Cài đặt → Nâng cao): mọi trang đều đi qua một máy chủ bạn chỉ định, dưới dạng liên kết `socks5://`, `http://` hoặc Shadowsocks `ss://`. Shroudly mở thử một trang qua đó trước khi dùng và cho biết lý do nếu không được; cửa sổ chính sẽ báo nếu nó ngừng hoạt động. Khi bị cắt mạng, một máy chủ trong nước vẫn ra được thế giới là một lối thoát. Máy chủ thấy bạn mở những trang nào: chỉ dùng máy chủ bạn tin tưởng.
+- **Chia sẻ kết nối của tôi** (Cài đặt khác, máy tính; tắt cho đến khi bạn bật): những người bạn đưa liên kết dùng internet của bạn qua Shroudly, bằng **Máy chủ riêng** hoặc bất kỳ ứng dụng Shadowsocks nào; trong cùng mạng thì dùng được ngay, qua internet thì ở nơi bộ định tuyến mở đường vào. Họ chỉ tới được các trang, không bao giờ vào được máy tính hay mạng gia đình của bạn; những gì họ mở đi ra từ kết nối của bạn, nên chỉ đưa liên kết cho người bạn tin tưởng. **Liên kết mới** chấm dứt liên kết cũ ngay lập tức.
+- **Chia sẻ Shroudly** (Android, Giới thiệu; APK từ GitHub): gửi chính ứng dụng sang điện thoại khác qua Bluetooth, ứng dụng chia sẻ gần hoặc ứng dụng nhắn tin, dành cho lúc không vào được trang tải về.
 - **Thoát Shroudly:** tắt bảo vệ và khôi phục mọi cài đặt như cũ.
 - **Trên Android**, trong **Cài đặt**: **Tính tôi vào tổng số trực tuyến** (xem Quyền riêng tư) và **Chặn quảng cáo và trình theo dõi** (không có trong bản Google Play); phần còn lại được mô tả ở mục Android phía trên. Ứng dụng theo ngôn ngữ của điện thoại (từ Android 13 trở đi bạn cũng có thể chọn ngôn ngữ riêng cho Shroudly trong cài đặt hệ thống).
 
@@ -151,6 +155,8 @@ Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Nh
 - **Máy chủ cập nhật của Discord**, chỉ khi bật **Ứng dụng Discord**; Shroudly gửi đúng những yêu cầu mà chính Discord vẫn gửi.
 - **Chính trang web đó**, một lần, khi bạn dùng **Kiểm tra trang** hoặc khi một trang liên tục bị cắt kết nối: một yêu cầu thông thường tới trang chủ của nó, để xem có phải chính trang đó từ chối bạn hay không.
 - **Discord hoặc Roblox**, chỉ trong lúc bảo vệ đang bật và chỉ khi ứng dụng đó đã được cài đặt, tối đa một lần mỗi sáu giờ: một lần tra cứu tên miền và một kết nối tới máy chủ của họ, giống hệt những gì chính ứng dụng đó thực hiện, để biết mạng của bạn có chặn chúng hay không. Không có thông tin nào về bạn được gửi đi.
+- **Máy chủ riêng**, nếu bạn đã đặt: mọi trang đều đi qua máy chủ đó, nên nó thấy bạn mở những trang nào (những gì bạn đọc trên đó vẫn được mã hóa).
+- **Bộ định tuyến của bạn**, chỉ khi **Chia sẻ kết nối của tôi** đang bật: được yêu cầu (UPnP) chuyển tiếp một cổng tới máy tính của bạn, và dừng khi ngừng chia sẻ. Shroudly không ghi lại những người kết nối hay những gì họ mở, chỉ biết hiện có bao nhiêu người đang kết nối.
 
 Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nhớ trên máy tính của bạn, trong một thời gian có hạn, và không bao giờ được gửi đi đâu. Mô tả đầy đủ, kèm liên kết tới chính sách quyền riêng tư của từng dịch vụ, có trong [README](https://github.com/umutxyp/Shroudly#privacy).
 

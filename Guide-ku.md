@@ -17,6 +17,7 @@ Piraniya fîltreyên înternetê bi xwendina pakêta yekem a her girêdanê biry
 
 - **Navnîşana te ya IP venaşêre.** Shroudly ne VPN e. Xizmeteke ku bi xwe (ji ber qaîdeyên xwe an sanksiyonan) bikarhênerên welatê te red dike, dîsa jî te red dike. Gava malperek bi xwe te red bike, Shroudly vê yekê ji te re dibêje, da ku tu bêhûde hewl nedî.
 - **Nikare bigihîje navnîşaneke ku bi tevahî hatiye astengkirin.** Heke tor ne navê malperê, lê navnîşana IP ya wê bi xwe asteng bike, tenê VPN an tunelek mîna wê dikare derbas bibe. Gava tor ne tenê trafîka sepanekê nas dike, lê navnîşanên serverên wê bi xwe asteng dike, Shroudly vê di rêzekê de dibêje; wê demê rê mîhenga proksiyê ya sepanê bi xwe an VPN e, ji ber ku Shroudly ne VPN e.
+- **Ew nikare girêdaneke qutbûyî vegerîne.** Dema ku tenê tora welat bi xwe dixebite, Shroudly vê dibêje; [Birîna înternetê: çi hîn dixebite](Shutdowns-ku) rave dike ka hîn çi dikare alîkariyê bike.
 
 ## Daxistin û sazkirin
 
@@ -94,6 +95,9 @@ Pêşî tiştên ku piraniya mirovan hewce dikin tên: ziman, ceribandina malper
 - **Malperekê biceribîne:** navnîşana malperekê binivîse; Shroudly hemû rêbazan li ser wê diceribîne û ji te re dibêje ka çi wê asteng dike, kîjan rêbaz dixebite, an jî ku malper bi xwe te red dike.
 - **Nûvekirinan bi xweber saz bike**, **Agahdariyan nîşan bide**, **Min jî têxe hejmara zindî** (hejmartineke bênav a kopiyên ku dixebitin; li beşa Nepenîtiyê binêre), **Biçûk bike nav sîniyê** û **Îkonê li qada agahdariyan nîşan bide**: dema îkon veşartî be, ji bo vekirina pencereyê Shroudly dîsa bide destpêkirin.
 - **Reklam û şopîneran asteng bike** (bi xweber girtî): navên li ser lîsteyeke giştî ya reklam û şopîneran ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) di hemû sepanên ku di Shroudly re derbas dibin de bê bersiv dimînin. Lîste bi Shroudly tê daxistin û her hefte tê nûkirin. Heke malperek xera bibe, wê li **Malperên ku qet nayên astengkirin** zêde bike. Hejmara pirsînên astengkirî bi statîstîkan re tê nîşandan; tiştek li ser wan nayê tomarkirin an şandin.
+- **Pêşkêşkara te ya xwe** (Mîhengên din; li Android, Mîheng → Pêşketî): her malper di ser pêşkêşkareke ku tu destnîşan dikî re derbas dibe, wekî girêdana `socks5://`, `http://` an Shadowsocks `ss://` tê dayîn. Shroudly berî bikaranînê malperekê bi riya wê vedike û heke naxebite sedemê dibêje; heke ji kar bikeve, pencereya sereke vê dibêje. Di birînê de, pêşkêşkareke li hundirê welat ku hîn digihîje cîhanê rêyeke derketinê ye. Pêşkêşkar dibîne tu kîjan malperan vedikî: tenê yeke ku tu pê bawer dikî bi kar bîne.
+- **Girêdana min parve bike** (Mîhengên din, komputer; heta ku tu veke girtî ye): kesên ku tu girêdanê didî wan bi **Pêşkêşkara te ya xwe** an her sepana Shadowsocks înterneta te bi riya Shroudly bi kar tînin; li ser heman torê yekser, bi riya înternetê li cihê ku router rêyeke ketinê veke. Ew tenê digihîjin malperan, qet ne komputera te an tora malê ya te; tiştên ku ew vedikin ji girêdana te derdikevin, ji ber vê girêdanê tenê bide kesên ku tu pê bawer dikî. **Girêdana nû** girêdana kevn yekser diqedîne.
+- **Shroudly parve bike** (Android, Derbarê; APK-ya GitHub): sepanê bi xwe bi Bluetooth, sepaneke parvekirina nêzîk an peyamnêrekê ji telefoneke din re dişîne — ji bo dema ku rûpela daxistinê nayê gihîştin.
 - **Ji Shroudly derkeve:** parastinê radiwestîne û hemû mîhengan vedigerîne rewşa berê.
 - **Li ser Android**, di **Mîheng** de: **Min jî têxe hejmara zindî** (li Nepenîtiyê binêre) û **Reklam û şopîneran asteng bike** (di kopiya Google Playê de tune); yên din di beşa Android a li jor de hatine şirovekirin. Sepan zimanê telefonê dişopîne (ji Android 13 û pê ve tu dikarî di mîhengên pergalê de tenê ji bo Shroudly jî zimanek hilbijêrî).
 
@@ -151,6 +155,8 @@ Shroudly daneyên kesane berhev nake û hesab jî tune. Ew tenê bi van re têki
 - **Serverên nûvekirinê yên Discordê**, tenê dema **Sepana Discord** vekirî be; tam heman tiştî dipirse ku Discord bi xwe dê bipirsiya.
 - **Malper bi xwe**, carekê, dema tu **Malperekê biceribîne** bikar tînî an dema girêdana malperekê dubare tê qutkirin: daxwazeke asayî ji bo rûpela wê ya sereke, da ku diyar bibe ka malper bi xwe te red dike an na.
 - **Discord an Roblox**, tenê dema parastin vekirî be û tenê heke ew sepan sazkirî be, herî zêde her şeş saetan carekê: lêgerîneke navê wan û girêdanek bi serverê wan re, wekî ku sepan bi xwe dike, da ku diyar bibe ka tora te wan asteng dike an na. Tiştek li ser te nayê şandin.
+- **Pêşkêşkara te ya xwe**, heke te yek danîbe: her malper di ser wê pêşkêşkarê re derbas dibe, ji ber vê ew dibîne tu kîjan malperan vedikî (tiştê ku tu li wan dixwînî şîfrekirî dimîne).
+- **Routera te**, tenê dema ku **Girêdana min parve bike** vekirî ye: jê tê xwestin (UPnP) ku portekê bişîne komputera te û dema parvekirin raweste wê rawestîne. Shroudly ti qeyd ji kesên ku girê didin an tiştên ku ew vedikin nagire, tenê dizane ka niha çend kes girêdayî ne.
 
 Kîjan rêbazê kîjan malpera astengkirî vekir, tenê li ser komputera te û ji bo demeke sînordar tê tomarkirin û ti carî ji derekê re nayê şandin. Danasîna tevahî, bi lînkên polîtîkaya nepenîtiyê ya her xizmetekê re, di [README](https://github.com/umutxyp/Shroudly#privacy) de ye.
 

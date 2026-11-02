@@ -17,6 +17,7 @@
 
 - **IP ünvanını gizlətmir.** Shroudly VPN deyil. Sənin ölkəndən olan istifadəçiləri özü (öz qaydalarına görə və ya sanksiyalar səbəbindən) qəbul etməyən xidmət səni yenə də qəbul etməyəcək. Sayt səni özü geri çevirəndə Shroudly bunu sənə bildirir ki, boş yerə cəhd etməyə davam etməyəsən.
 - **Tamamilə bloklanmış ünvana çata bilmir.** Şəbəkə saytın adını deyil, IP ünvanının özünü bloklayırsa, yalnız VPN və ya oxşar tunel keçə bilir. Şəbəkə bir tətbiqin trafikini sadəcə tanımır, onun serverlərinin ünvanlarının özünü bloklayırsa, Shroudly bunu bir sətirlə deyir; o zaman yol tətbiqin öz proksi ayarı və ya VPN-dir, çünki Shroudly VPN deyil.
+- **Kəsilmiş bağlantını geri qaytara bilməz.** Yalnız ölkənin öz şəbəkəsi işləyəndə Shroudly bunu deyir; [İnternet kəsintiləri: hələ nə işləyir](Shutdowns-az) hələ nəyin kömək edə biləcəyini izah edir.
 
 ## Yükləmə və quraşdırma
 
@@ -94,6 +95,9 @@ Pəncərəsini bağlayanda Shroudly arxa planda işləməyə davam edir, nişan�
 - **Sayt testi:** saytın ünvanını yaz; Shroudly bütün üsulları onun üzərində sınayır və saytı nəyin blokladığını, hansı üsulun işlədiyini və ya saytın səni özünün rədd etdiyini deyir.
 - **Yeniləmələri avtomatik quraşdır**, **Bildirişləri göstər**, **Məni də canlı saya əlavə et** (işləyən nüsxələrin anonim sayı; Məxfilik bölməsinə bax), **Treyə kiçilt** və **Bildiriş sahəsində nişanı göstər**: nişan gizli olanda pəncərəni açmaq üçün Shroudly-ni yenidən işə sal.
 - **Reklamları və izləyiciləri blokla** (standart olaraq söndürülüb): açıq reklam və izləyici siyahısındakı ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) adlar Shroudly-dən keçən hər tətbiqdə cavabsız qalır. Siyahı Shroudly vasitəsilə yüklənir və həftədə bir yenilənir. Bir sayt pozularsa, onu **Heç vaxt bloklanmayan saytlar** siyahısına əlavə et. Bloklanmış sorğuların sayı statistikada görünür; onlar haqqında heç nə qeyd olunmur və göndərilmir.
+- **Öz serveriniz** (Digər ayarlar; Android-də Ayarlar → Əlavə): hər sayt göstərdiyiniz serverdən keçir; `socks5://`, `http://` və ya Shadowsocks `ss://` linki kimi verilir. Shroudly istifadədən əvvəl onun vasitəsilə sayt açır və işləmirsə səbəbini deyir; işləməyi dayandırsa, əsas pəncərə bunu deyir. Kəsinti zamanı ölkə daxilində olub dünyaya hələ çatan server bir çıxış yoludur. Server hansı saytları açdığınızı görür: yalnız etibar etdiyinizdən istifadə edin.
+- **Bağlantımı paylaş** (Digər ayarlar, kompüter; siz açana qədər söndürülüb): linki verdiyiniz insanlar **Öz serveriniz** və ya istənilən Shadowsocks tətbiqi ilə internetinizdən Shroudly vasitəsilə istifadə edir; eyni şəbəkədə dərhal, internet üzərindən isə routeriniz giriş yolu açdıqda. Onlar yalnız saytlara çatır, heç vaxt kompüterinizə və ya ev şəbəkənizə; açdıqları sizin bağlantınızdan çıxır, ona görə linki yalnız etibar etdiyiniz insanlara verin. **Yeni link** köhnə linki dərhal bitirir.
+- **Shroudly-ni paylaş** (Android, Haqqında; GitHub-dan olan APK): tətbiqin özünü Bluetooth, yaxında paylaşma tətbiqi və ya messencer vasitəsilə başqa telefona göndərir — yükləmə səhifəsinə çatmaq mümkün olmayanda.
 - **Shroudly-dən çıx:** qorumanı dayandırır və bütün ayarları əvvəlki vəziyyətinə qaytarır.
 - **Android-də**, **Ayarlar** içində: **Məni də canlı saya əlavə et** (Məxfiliyə bax) və **Reklamları və izləyiciləri blokla** (Google Play nüsxəsində yoxdur); qalanı yuxarıdakı Android bölməsində izah olunub. Tətbiq telefonun dilini izləyir (Android 13 və sonrakı versiyalarda sistem ayarlarından yalnız Shroudly üçün dil də seçə bilərsən).
 
@@ -151,6 +155,8 @@ Shroudly şəxsi məlumat toplamır, hesab da yoxdur. Onun əlaqə saxladığı 
 - **Discord-un yeniləmə serverləri**, yalnız **Discord tətbiqi** açıq olduqda; Discord-un özünün soruşacağı şeyin eynisini soruşur.
 - **Saytın özü**, **Sayt testi** funksiyasından istifadə edəndə və ya saytla bağlantı dəfələrlə kəsiləndə bir dəfə: saytın səni özünün geri çevirib-çevirmədiyini görmək üçün onun ana səhifəsinə adi bir sorğu.
 - **Discord və ya Roblox**, yalnız qoruma açıq olarkən və yalnız həmin tətbiq quraşdırılıbsa, ən çoxu altı saatda bir dəfə: şəbəkənin onları bloklayıb-bloklamadığını öyrənmək üçün tətbiqin özünün etdiyi kimi bir ad sorğusu və onların serverinə bir bağlantı. Sənin haqqında heç nə göndərilmir.
+- **Öz serveriniz**, əgər ayarlamısınızsa: hər sayt o serverdən keçir, ona görə hansı saytları açdığınızı görür (orada oxuduğunuz şifrəli qalır).
+- **Routeriniz**, yalnız **Bağlantımı paylaş** açıq olanda: ondan (UPnP ilə) bir portu kompüterinizə yönləndirməsi və paylaşım dayananda bunu dayandırması istənilir. Shroudly qoşulan insanlar və onların nə açdığı barədə heç nə qeyd etmir, yalnız hazırda neçə nəfərin qoşulu olduğunu bilir.
 
 Hansı bloklanmış saytın hansı üsulla açıldığı yalnız sənin kompüterində, məhdud müddət ərzində yadda saxlanılır və heç yerə göndərilmir. Hər xidmətin məxfilik siyasətinə keçidlərlə birlikdə tam təsvir [README](https://github.com/umutxyp/Shroudly#privacy) faylındadır.
 

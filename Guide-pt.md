@@ -17,6 +17,7 @@ A maioria dos filtros de internet decide o que bloquear lendo o primeiro pacote 
 
 - **Ele não esconde seu endereço.** O Shroudly não é uma VPN. Um serviço que recusa por conta própria usuários do seu país (por regras próprias ou por sanções) continua recusando você. O Shroudly avisa quando um site recusa você por conta própria, para que você não fique tentando à toa.
 - **Ele não alcança um endereço bloqueado por completo.** Se a rede bloqueia o próprio endereço IP do site, e não o nome dele, só uma VPN ou um túnel parecido consegue passar. Quando uma rede bloqueia os próprios endereços dos servidores de um aplicativo, e não só reconhece o tráfego dele, o Shroudly avisa isso em uma linha: aí o caminho é a configuração de proxy do próprio aplicativo ou uma VPN, porque o Shroudly não é uma VPN.
+- **Ele não traz de volta uma conexão cortada.** Quando só a rede do próprio país funciona, o Shroudly avisa; [Apagões de internet: o que ainda funciona](Shutdowns-pt) explica o que ainda pode ajudar.
 
 ## Download e instalação
 
@@ -94,6 +95,9 @@ O que a maioria precisa vem primeiro: o idioma, testar um site, os apps, o aplic
 - **Testar um site:** digite o endereço de um site; o Shroudly testa todas as técnicas nele e diz o que o bloqueia, qual técnica funciona ou se é o próprio site que está recusando você.
 - **Instalar atualizações automaticamente**, **Mostrar notificações**, **Me incluir na contagem ao vivo** (uma contagem anônima das cópias em execução; veja Privacidade), **Minimizar para a bandeja** e **Mostrar ícone na área de notificação**: quando o ícone está oculto, abra o Shroudly de novo para ver a janela dele.
 - **Bloquear anúncios e rastreadores** (desligado por padrão): nomes de uma lista pública de anúncios e rastreadores ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) ficam sem resposta, em todo app que passa pelo Shroudly. A lista é baixada pelo Shroudly e atualizada toda semana. Se um site quebrar, adicione-o em **Sites que nunca são bloqueados**. O número de consultas bloqueadas aparece nas estatísticas; nada sobre elas é registrado ou enviado.
+- **Seu próprio servidor** (Mais ajustes; no Android, Ajustes → Avançado): todos os sites passam por um servidor que você indicar, como link `socks5://`, `http://` ou Shadowsocks `ss://`. O Shroudly abre antes um site por ele e diz por que, se não funcionar; a janela principal avisa se ele parar de funcionar. Num apagão, um servidor dentro do país que ainda alcança o mundo é uma saída. O servidor vê quais sites você abre: use só um de confiança.
+- **Compartilhar minha conexão** (Mais ajustes, computador; desligado até você ligar): as pessoas a quem você der o link usam sua internet pelo Shroudly, com **Seu próprio servidor** ou qualquer app de Shadowsocks, na hora na mesma rede, e pela internet onde o seu roteador abrir uma entrada. Elas alcançam só sites, nunca seu computador nem sua rede de casa; o que abrem sai pela sua conexão, então dê o link só a pessoas de confiança. **Novo link** encerra o link antigo na hora.
+- **Compartilhar o Shroudly** (Android, Sobre; o APK do GitHub): manda o próprio app para outro celular por Bluetooth, um app de compartilhamento por proximidade ou um mensageiro, para quando a página de download não pode ser acessada.
 - **Sair do Shroudly:** para a proteção e restaura todas as configurações.
 - **No Android**, em **Ajustes**: **Me incluir na contagem ao vivo** (veja Privacidade) e **Bloquear anúncios e rastreadores** (não na cópia do Google Play); o resto está na seção Android acima. O app segue o idioma do celular (a partir do Android 13 você também pode escolher um idioma só para o Shroudly nas configurações do sistema).
 
@@ -151,6 +155,8 @@ O Shroudly não coleta dados pessoais e não tem contas. Ele só se comunica com
 - **Os servidores de atualização do Discord**, só com **App do Discord** ativado, pedindo exatamente o que o próprio Discord pediria.
 - **O próprio site**, uma única vez, quando você usa **Testar um site** ou quando a conexão com um site é cortada repetidamente: uma requisição comum à página inicial dele, para ver se é o próprio site que está recusando você.
 - **Discord ou Roblox**, só enquanto a proteção estiver ativa e só se o app estiver instalado, no máximo uma vez a cada seis horas: uma consulta de nome e uma conexão ao servidor deles, as mesmas que o próprio app faz, para saber se a sua rede os bloqueia. Nada sobre você é enviado.
+- **Seu próprio servidor**, se você configurou um: todos os sites passam por esse servidor, então ele vê quais sites você abre (o que você lê neles continua criptografado).
+- **Seu roteador**, só enquanto **Compartilhar minha conexão** estiver ligado: ele recebe o pedido (UPnP) de encaminhar uma porta para o seu computador, e de parar quando o compartilhamento parar. O Shroudly não registra as pessoas que se conectam nem o que elas abrem, só quantas estão conectadas agora.
 
 A técnica que abriu cada site bloqueado fica guardada só no seu computador, por um tempo limitado, e nunca é enviada para lugar nenhum. A descrição completa, com links para a política de privacidade de cada serviço, está no [README](https://github.com/umutxyp/Shroudly#privacy).
 

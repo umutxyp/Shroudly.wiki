@@ -17,6 +17,7 @@ Internet süzgüçleriniň köpüsi nämäni petiklemelidigini her birikmäniň 
 
 - **IP salgyňyzy gizlemeýär.** Shroudly VPN däl. Siziň ýurduňyzdaky ulanyjylary özi (öz düzgünleri ýa-da sanksiýalar sebäpli) kabul etmeýän hyzmat sizi hem barybir kabul etmeýär. Saýt sizi özi ret edende Shroudly muny size aýdýar, şeýlelikde siz biderek synanyşmagy dowam etdirmeýärsiňiz.
 - **Doly petiklenen salga ýetip bilmeýär.** Eger tor saýtyň adyny däl-de, IP salgysynyň özüni petikleýän bolsa, diňe VPN ýa-da şoňa meňzeş tunel geçip bilýär. Eger tor bir programmanyň trafigini diňe tanamak bilen çäklenmän, onuň serwerleriniň salgylarynyň özüni petikleýän bolsa, Shroudly muny bir setirde aýdýar; şonda çykalga programmanyň öz proksi sazlamasy ýa-da VPN bolýar, sebäbi Shroudly VPN däl.
+- **Ol kesilen baglanyşygy yzyna getirip bilmeýär.** Diňe ýurduň öz tory işlände Shroudly muny aýdýar; [Interneti öçürmek: näme henizem işleýär](Shutdowns-tk) ýene nämäniň kömek edip biljekdigini düşündirýär.
 
 ## Ýükläp almak we gurnamak
 
@@ -94,6 +95,9 @@ Ilki köplere gerek zatlar gelýär: dil, saýty barlamak, programmalar, program
 - **Saýt barlagy:** saýtyň salgysyny giriziň; Shroudly onda ähli usullary synap görýär we saýty nämäniň petikleýändigini, haýsy usulyň işleýändigini ýa-da saýtyň sizi özüniň ret edýändigini aýdýar.
 - **Täzelenmeleri awtomatik gurnamak**, **Bildirişleri görkezmek**, **Meni onlaýn sana goşmak** (işläp duran nusgalaryň anonim sanagy; Gizlinlik bölümine serediň), **Bildiriş meýdançasyna kiçeltmek** we **Bildiriş meýdançasynda nyşany görkezmek**: nyşan gizlenen bolsa, penjiräni açmak üçin Shroudly-ni gaýtadan işlediň.
 - **Mahabatlary we yzarlaýjylary blokla** (adatça öçük): açyk mahabat we yzarlaýjylar sanawyndaky ([StevenBlack/hosts](https://github.com/StevenBlack/hosts)) atlar Shroudly-dan geçýän ähli programmalarda jogapsyz galýar. Sanaw Shroudly arkaly ýüklenýär we her hepde täzelenýär. Bir saýt bozulsa, ony **Hiç haçan bloklanmaýan saýtlar** sanawyna goşuň. Petiklenen soraglaryň sany statistikada görkezilýär; olar barada hiç zat ýazylmaýar we iberilmeýär.
+- **Öz serweriňiz** (Başga sazlamalar; Android-de Sazlamalar → Giňişleýin): her bir saýt siziň görkezen serweriňizden geçýär; `socks5://`, `http://` ýa-da Shadowsocks `ss://` salgysy hökmünde berilýär. Shroudly ulanmazdan öň onuň üsti bilen saýt açýar we işlemese sebäbini aýdýar; işlemesini bes etse, esasy penjire muny aýdýar. Öçürmek wagtynda ýurduň içinde bolup dünýä henizem ýetýän serwer çykalgadyr. Serwer haýsy saýtlary açýandygyňyzy görýär: diňe ynanýan serweriňizi ulanyň.
+- **Baglanyşygymy paýlaş** (Başga sazlamalar, kompýuter; özüňiz açýançaňyz öçük): salgy berýän adamlaryňyz **Öz serweriňiz** ýa-da islendik Shadowsocks programmasy arkaly internetiňizi Shroudly arkaly ulanýarlar; şol bir torda derrew, internet arkaly bolsa routeriňiz giriş ýoluny açan ýerinde. Olar diňe saýtlara ýetýär, hiç haçan kompýuteriňize ýa-da öý toruňyza däl; olaryň açýan zatlary siziň baglanyşygyňyzdan çykýar, şonuň üçin salgyny diňe ynanýan adamlaryňyza beriň. **Täze salgy** köne salgyny derrew bes edýär.
+- **Shroudly-ni paýlaş** (Android, Maglumat; GitHub-dan alnan APK): programmanyň özüni Bluetooth, ýakyndaky paýlaşma programmasy ýa-da messenjer arkaly başga telefona iberýär — ýükleme sahypasyna ýetip bolmaýan wagty üçin.
 - **Shroudly-den çykyň:** goragy togtadýar we ähli sazlamalary öňki ýagdaýyna gaýtarýar.
 - **Android-de**, **Sazlamalar** içinde: **Meni onlaýn sana goşmak** (Gizlinlige serediň) we **Mahabatlary we yzarlaýjylary blokla** (Google Play nusgasynda ýok); galanlary ýokardaky Android bölüminde beýan edilýär. Programma telefonyň diline eýerýär (Android 13 we soňky wersiýalarda ulgam sazlamalaryndan diňe Shroudly üçin dil hem saýlap bilersiňiz).
 
@@ -151,6 +155,8 @@ Shroudly şahsy maglumatlary ýygnamaýar we onda hasap ýok. Onuň baglanyşýa
 - **Discord-yň täzelenme serwerleri**, diňe **Discord programmasy** açyk bolsa; Discord-yň özüniň soraýan zadynyň edil özüni soraýar.
 - **Saýtyň özi**, **Saýt barlagy** ulanylanda ýa-da saýt yzygiderli kesilende bir gezek: saýtyň sizi özüniň yzyna gaýtarýandygyny ýa-da gaýtarmaýandygyny bilmek üçin onuň baş sahypasyna bir adaty haýyş.
 - **Discord ýa-da Roblox**, diňe gorag açyk wagty we diňe şol programma gurnalan bolsa, iň köp alty sagatda bir gezek: toruňyzyň olary petikleýändigini ýa-da petiklemeýändigini bilmek üçin programmanyň özüniň edýäni ýaly bir at soragy we olaryň serwerine bir birikme. Siz barada hiç zat iberilmeýär.
+- **Öz serweriňiz**, eger sazlan bolsaňyz: her bir saýt şol serwerden geçýär, şonuň üçin ol haýsy saýtlary açýandygyňyzy görýär (olarda näme okaýandygyňyz şifrlenen bolup galýar).
+- **Routeriňiz**, diňe **Baglanyşygymy paýlaş** açyk wagty: ondan (UPnP arkaly) bir porty kompýuteriňize ugrukdyrmak we paýlaşmak bes edilende ony bes etmek soralýar. Shroudly birikýän adamlar we olaryň näme açýandygy barada hiç zat ýazmaýar, diňe häzir näçe adamyň birikendigini bilýär.
 
 Haýsy petiklenen saýtyň haýsy usul bilen açylandygy diňe siziň kompýuteriňizde, belli bir wagtlyk ýatda saklanýar we hiç ýere iberilmeýär. Her hyzmatyň gizlinlik syýasatyna salgylanmalar bilen doly düşündiriş [README](https://github.com/umutxyp/Shroudly#privacy) faýlynda berlendir.
 
