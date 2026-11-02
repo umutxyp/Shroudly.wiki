@@ -67,6 +67,19 @@ Shroudly ji bo Android, Android 8 an nûtir hewce dike; root ne pêwîst e. Yek 
 - **Nûkirin:** APK-ya ji GitHubê dema guhertoyeke nû derkeve carekê dibêje. Li **Daxe û saz bike** bitikîne: Shroudly wê daxe, kontrol dike ku bi mifteya projeyê ya xwe hatiye îmzekirin, û Android pejirandina te dixwaze; cara yekem Android dixwaze ku tu destûrê bidî Shroudly ku sepanan saz bike. SHA-256 ya sertîfîkayê: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Kopiya ji Google Playê Play nû dike.
 - **Tiştên ku li ser Android nikare bike:** Moda pêşketî tune ye (dê root hewce bikira). Android di heman demê de tenê destûrê dide yek VPN, ji ber vê yekê Shroudly û sepaneke din a VPN nikarin bi hev re vekirî bin. Bi **Tenê proksî** (li jor binêre) Shroudly VPN-ê ji sepana din re dihêle.
 
+### iPhone û iPad
+
+Shroudly ji bo iPhone û iPad iOS 16 an nûtir dixwaze. Heta ku bigihîje App Store, di her [weşanê](https://github.com/umutxyp/Shroudly/releases/latest) de wek `Shroudly-…-iOS.ipa` heye.
+
+1. `.ipa` bi **TrollStore** saz bike (iOS 16.0–16.6.1, 16.7 RC û 17.0), an bi hesabekî pêşdebiran ê Apple yê **bi pere** îmze bike. Îmzekirin bi Apple ID-ya belaş (AltStore, SideStore, Sideloadly û yên wek wan) destûra VPN radike: wê demê iOS qet napirse, û Shroudly vê li ser ekrana sereke dibêje.
+2. Shroudly veke û li bişkoka mezin bitikîne.
+3. iOS dipirse gelo Shroudly dikare mîhengek VPN zêde bike. Destûrê bide: VPN li ser amûrê dimîne, û tiştek di ser pêşkêşkareke me re naçe.
+
+- **Her sepan di ser Shroudly re diçe**, bi heman teknîkên xweber û DNS-a şîfrekirî ya li ser komputer û Android.
+- **Mîheng:** **Stratejiya derbaskirinê**, **QUIC'ê bigire**, **IPv6'ê bigire**, **Parastinê vekirî bihêle** (parastin piştî ji nû ve destpêkirinê an qutbûnê bi xwe vedigere), **Pêşkêşkara te ya xwe** (pê re ekrana sereke navnîşana ku malper dibînin nîşan dide) û **Ziman**.
+- **Derbarê:** **Alîkariya mirovên li welatên bi sansûr bike** (Conduit ya Psiphon), **Polîtîkaya nepeniyê** û **Tomaran parve bike**.
+- **Tiştên ku li ser iPhone û iPad nikare bike:** moda pêşketî, astengkirina reklaman û tenê hin sepanan di ser Shroudly re derbas kirin; iOS destûr nade.
+
 ## Destpêka yekem
 
 1. Shroudly veke û li ser **Parastinê dest pê bike** bitikîne.
@@ -99,7 +112,7 @@ Mîheng çar tab in: **Giştî**, **Girêdan**, **Pêşkêşkar û parvekirin** 
 - **Girêdana min parve bike** (Pêşkêşkar û parvekirin, komputer; heta ku tu veke girtî ye): kesên ku tu girêdanê didî wan bi **Pêşkêşkara te ya xwe** an her sepana Shadowsocks înterneta te bi riya Shroudly bi kar tînin; li ser heman torê yekser, bi riya înternetê li cihê ku router rêyeke ketinê veke. Ew tenê digihîjin malperan, qet ne komputera te an tora malê ya te; tiştên ku ew vedikin ji girêdana te derdikevin, ji ber vê girêdanê tenê bide kesên ku tu pê bawer dikî. **Girêdana nû** girêdana kevn yekser diqedîne.
 - **Shroudly parve bike** (Android, Derbarê; APK-ya GitHub): sepanê bi xwe bi Bluetooth, sepaneke parvekirina nêzîk an peyamnêrekê ji telefoneke din re dişîne — ji bo dema ku rûpela daxistinê nayê gihîştin.
 - **Alîkariya mirovên li welatên bi sansûr bike** (Pêşkêşkar û parvekirin): Heta ku ev vekirî be, mirovên li welatên ku înternetê sansûr dikin beşek piçûk ji girêdana vê komputerê bi kar tînin da ku astengan derbas bikin. Ji bo te ewle ye: ew nagihîjin vê komputerê an tora te, tiştên ku ew vedikin şîfrekirî dimînin, û malperên ku ew vedikin qet navnîşana te nabînin. Tiştek nayê tomarkirin, û girêdana te tenê dema ku alîkariya kesekî tê kirin tê bikaranîn. Çawa dixebite: ew bi riya Snowflake ya tora Tor tên, ji ber vê tiştên ku ew vedikin ji pêşkêşkarên Tor derdikevin, ne ji yên te.
-- **Alîkariya mirovên li welatên bi sansûr bike** (Android, iPhone, iPad: Derbarê): Ev telefon dikare bi sepanekê ku ji bo vê hatiye çêkirin alîkariya mirovên li welatên ku înternetê asteng dikin bike da ku astengiyê derbas bikin: Conduit ya Psiphon, an Kindness Mode ya Orbot ji bo Tor. Ew bi serê xwe dixebitin; dema alîkariya kesekî tê kirin beşek ji girêdana te bi kar tînin, û kesên ku alîkarî digirin qet nagihîjin telefon an tora te.
+- **Alîkariya mirovên li welatên bi sansûr bike** (Android, iPhone, iPad: Derbarê): Mirovên li welatên ku înternetê sansûr dikin dikarin beşek piçûk ji girêdana vê telefonê bi kar bînin da ku astengan derbas bikin. Li ser telefonê sepaneke belaş a ji bo vê hatî çêkirin vî karî dike, û tu wê li wir vedikî û digirî: Conduit ya Psiphon, an Kindness Mode ya Orbot. Ji bo te ewle ye: ew nagihîjin telefon an tora te, û malperên ku ew vedikin qet navnîşana te nabînin.
 - **Ji Shroudly derkeve:** parastinê radiwestîne û hemû mîhengan vedigerîne rewşa berê.
 - **Li ser Android**, di **Mîheng** de: **Min jî têxe hejmara zindî** (li Nepenîtiyê binêre) û **Reklam û şopîneran asteng bike** (di kopiya Google Playê de tune); yên din di beşa Android a li jor de hatine şirovekirin. Sepan zimanê telefonê dişopîne (ji Android 13 û pê ve tu dikarî di mîhengên pergalê de tenê ji bo Shroudly jî zimanek hilbijêrî).
 

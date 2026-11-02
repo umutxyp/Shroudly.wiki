@@ -67,6 +67,19 @@ Android üçün Shroudly Android 8 və ya daha yeni versiya tələb edir, root l
 - **Yeniləmələr:** GitHub-dakı APK yeni versiya çıxanda bir dəfə xəbər verir. **Endir və quraşdır** düyməsinə toxun: Shroudly onu endirir, layihənin öz açarı ilə imzalandığını yoxlayır və Android təsdiq istəyir; ilk dəfə Android Shroudly-yə tətbiq quraşdırmağa icazə verməyini istəyir. Sertifikatın SHA-256 dəyəri: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Google Play-dən quraşdırılan nüsxəni Play yeniləyir.
 - **Android-də edə bilmədikləri:** Təkmil rejim yoxdur (root tələb edərdi). Android eyni anda yalnız bir VPN-ə icazə verir, buna görə Shroudly və başqa VPN tətbiqi birlikdə açıq ola bilməz. **Yalnız proksi** seçiləndə (yuxarıya bax) Shroudly VPN-i digər tətbiqə buraxır.
 
+### iPhone və iPad
+
+iPhone və iPad üçün Shroudly iOS 16 və ya daha yenisini tələb edir. App Store-a gələnə qədər hər [buraxılışda](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` kimi var.
+
+1. `.ipa`-nı **TrollStore** ilə quraşdırın (iOS 16.0–16.6.1, 16.7 RC və 17.0) və ya **ödənişli** Apple developer hesabı ilə imzalayın. Pulsuz Apple ID ilə imzalamaq (AltStore, SideStore, Sideloadly və bənzərləri) VPN icazəsini silir: onda iOS heç soruşmur, Shroudly da bunu əsas ekranda deyir.
+2. Shroudly-ni açın və böyük düyməyə toxunun.
+3. iOS Shroudly-nin VPN konfiqurasiyası əlavə etməsinə icazə verib-verməyəcəyinizi soruşur. İcazə verin: VPN cihazda qalır, heç nə bizim serverimizdən keçmir.
+
+- **Hər tətbiq Shroudly-dən keçir**, kompüterdəki və Android-dəki eyni avtomatik texnikalar və şifrəli DNS ilə.
+- **Ayarlar:** **Yan keçmə strategiyası**, **QUIC-i söndür**, **IPv6-nı söndür**, **Qorumanı açıq saxla** (qorunma yenidən başlatmadan və ya qırılmadan sonra özü qayıdır), **Öz serveriniz** (onunla əsas ekran saytların gördüyü ünvanı göstərir) və **Dil**.
+- **Haqqında:** **Senzuralı ölkələrdəki insanlara kömək et** (Psiphon-un Conduit-i), **Məxfilik siyasəti** və **Qeydləri paylaş**.
+- **iPhone və iPad-də edə bilmədikləri:** Qabaqcıl rejim, reklam bloklama və yalnız bəzi tətbiqləri Shroudly-dən keçirmək; iOS buna icazə vermir.
+
 ## İlk işə salma
 
 1. Shroudly-ni aç və **Qorumanı başlat** düyməsini bas.
@@ -99,7 +112,7 @@ Ayarlar dörd vərəqədən ibarətdir: **Ümumi**, **Bağlantı**, **Server və
 - **Bağlantımı paylaş** (Server və paylaşım, kompüter; siz açana qədər söndürülüb): linki verdiyiniz insanlar **Öz serveriniz** və ya istənilən Shadowsocks tətbiqi ilə internetinizdən Shroudly vasitəsilə istifadə edir; eyni şəbəkədə dərhal, internet üzərindən isə routeriniz giriş yolu açdıqda. Onlar yalnız saytlara çatır, heç vaxt kompüterinizə və ya ev şəbəkənizə; açdıqları sizin bağlantınızdan çıxır, ona görə linki yalnız etibar etdiyiniz insanlara verin. **Yeni link** köhnə linki dərhal bitirir.
 - **Shroudly-ni paylaş** (Android, Haqqında; GitHub-dan olan APK): tətbiqin özünü Bluetooth, yaxında paylaşma tətbiqi və ya messencer vasitəsilə başqa telefona göndərir — yükləmə səhifəsinə çatmaq mümkün olmayanda.
 - **Senzuralı ölkələrdəki insanlara kömək et** (Server və paylaşım): Bu açıq olduqca, interneti senzura edən ölkələrdəki insanlar blokları keçmək üçün bu kompüterin bağlantısının kiçik bir hissəsindən istifadə edir. Sizin üçün təhlükəsizdir: onlar bu kompüterə və ya şəbəkənizə çata bilmir, açdıqları şifrəli qalır, açdıqları saytlar isə heç vaxt sizin ünvanınızı görmür. Heç nə qeydə alınmır və bağlantınız yalnız kiməsə kömək edilərkən istifadə olunur. Necə işləyir: onlar Tor şəbəkəsinin Snowflake-i vasitəsilə gəlir, buna görə açdıqları sizin deyil, Tor-un serverlərindən çıxır.
-- **Senzuralı ölkələrdəki insanlara kömək et** (Android, iPhone, iPad: Haqqında): Bu telefon interneti bloklayan ölkələrdəki insanlara maneəni keçməyə bunun üçün hazırlanmış tətbiqlə kömək edə bilər: Psiphon-un Conduit-i və ya Orbot-un Tor üçün Xeyirxahlıq rejimi (Kindness Mode). Onlar özbaşına işləyir; kiməsə kömək edilərkən bağlantınızın bir hissəsindən istifadə edir, kömək alan insanlar isə telefonunuza və ya şəbəkənizə heç vaxt çata bilmir.
+- **Senzuralı ölkələrdəki insanlara kömək et** (Android, iPhone, iPad: Haqqında): İnterneti senzura edən ölkələrdəki insanlar blokları keçmək üçün bu telefonun bağlantısının kiçik bir hissəsindən istifadə edə bilər. Telefonda bunu məhz bunun üçün hazırlanmış pulsuz bir tətbiq edir, açıb-söndürmək də oradadır: Psiphon-un Conduit-i və ya Orbot-un Kindness Mode-u. Sizin üçün təhlükəsizdir: onlar telefonunuza və ya şəbəkənizə çata bilmir, açdıqları saytlar isə heç vaxt sizin ünvanınızı görmür.
 - **Shroudly-dən çıx:** qorumanı dayandırır və bütün ayarları əvvəlki vəziyyətinə qaytarır.
 - **Android-də**, **Ayarlar** içində: **Məni də canlı saya əlavə et** (Məxfiliyə bax) və **Reklamları və izləyiciləri blokla** (Google Play nüsxəsində yoxdur); qalanı yuxarıdakı Android bölməsində izah olunub. Tətbiq telefonun dilini izləyir (Android 13 və sonrakı versiyalarda sistem ayarlarından yalnız Shroudly üçün dil də seçə bilərsən).
 

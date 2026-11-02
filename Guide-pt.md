@@ -67,6 +67,19 @@ O Shroudly para Android precisa do Android 8 ou mais recente e não exige root. 
 - **Atualizações:** o APK do GitHub avisa uma vez quando sai uma versão nova. Toque em **Baixar e instalar**: o Shroudly a baixa, confere se está assinada com a chave do projeto e o Android pede sua confirmação; na primeira vez, o Android pede que você permita ao Shroudly instalar apps. O SHA-256 do certificado é `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Uma cópia do Google Play é atualizada pelo Play.
 - **O que ele não faz no Android:** o modo Avançado não está disponível (precisaria de root). O Android só permite uma VPN por vez, então o Shroudly e outro app de VPN não podem ficar ligados ao mesmo tempo. Com **Só proxy** (veja acima), o Shroudly deixa a VPN para o outro app.
 
+### iPhone e iPad
+
+O Shroudly para iPhone e iPad precisa do iOS 16 ou mais recente. Até chegar à App Store, cada [versão](https://github.com/umutxyp/Shroudly/releases/latest) o traz como `Shroudly-…-iOS.ipa`.
+
+1. Instale o `.ipa` com o **TrollStore** (iOS 16.0–16.6.1, 16.7 RC e 17.0) ou assine-o com uma conta de desenvolvedor da Apple **paga**. Assiná-lo com um Apple ID gratuito (AltStore, SideStore, Sideloadly e parecidos) remove a permissão de VPN: o iOS então nunca a pede, e o Shroudly diz isso na tela principal.
+2. Abra o Shroudly e toque no botão grande.
+3. O iOS pergunta se o Shroudly pode adicionar uma configuração de VPN. Permita: a VPN fica no aparelho, e nada passa por um servidor nosso.
+
+- **Todo app passa pelo Shroudly**, com as mesmas técnicas automáticas e o mesmo DNS criptografado do computador e do Android.
+- **Ajustes:** **Estratégia de evasão**, **Desativar QUIC**, **Desativar IPv6**, **Manter a proteção ligada** (a proteção volta sozinha depois de reiniciar ou cair), **Seu próprio servidor** (com ele, a tela principal mostra o endereço que os sites veem) e **Idioma**.
+- **Sobre:** **Ajudar pessoas em países com censura** (o Conduit do Psiphon), **Política de privacidade** e **Compartilhar registros**.
+- **O que ele não faz no iPhone e no iPad:** o modo avançado, bloquear anúncios e passar só alguns apps pelo Shroudly; o iOS não permite.
+
 ## Primeiro uso
 
 1. Abra o Shroudly e clique em **Iniciar proteção**.
@@ -99,7 +112,7 @@ Os ajustes têm quatro abas: **Geral**, **Conexão**, **Servidor e compartilhame
 - **Compartilhar minha conexão** (Servidor e compartilhamento, computador; desligado até você ligar): as pessoas a quem você der o link usam sua internet pelo Shroudly, com **Seu próprio servidor** ou qualquer app de Shadowsocks, na hora na mesma rede, e pela internet onde o seu roteador abrir uma entrada. Elas alcançam só sites, nunca seu computador nem sua rede de casa; o que abrem sai pela sua conexão, então dê o link só a pessoas de confiança. **Novo link** encerra o link antigo na hora.
 - **Compartilhar o Shroudly** (Android, Sobre; o APK do GitHub): manda o próprio app para outro celular por Bluetooth, um app de compartilhamento por proximidade ou um mensageiro, para quando a página de download não pode ser acessada.
 - **Ajudar pessoas em países com censura** (Servidor e compartilhamento): Enquanto isto estiver ativado, pessoas em países que censuram a internet usam um pouco da conexão deste computador para passar pelos bloqueios. É seguro para você: elas não conseguem chegar a este computador nem à sua rede, o que abrem continua criptografado, e os sites que abrem nunca veem o seu endereço. Nada é registrado, e a sua conexão só é usada enquanto alguém está sendo ajudado. Como funciona: elas chegam pelo Snowflake da rede Tor, então o que abrem sai pelos servidores do Tor, não pelos seus.
-- **Ajudar pessoas em países com censura** (Android, iPhone, iPad: Sobre): Este celular pode ajudar pessoas em países que bloqueiam a internet a passar pelo bloqueio, com um app feito para isso: o Conduit, da Psiphon, ou o Kindness Mode do Orbot para o Tor. Eles funcionam sozinhos; enquanto alguém é ajudado, usam parte da sua conexão, e as pessoas ajudadas nunca alcançam seu celular nem sua rede.
+- **Ajudar pessoas em países com censura** (Android, iPhone, iPad: Sobre): Pessoas em países que censuram a internet podem usar um pouco da conexão deste celular para passar pelos bloqueios. No celular, quem faz isso é um app gratuito feito para isso, e é lá que você liga e desliga: o Conduit do Psiphon ou o Kindness Mode do Orbot. É seguro para você: elas não conseguem chegar ao seu celular nem à sua rede, e os sites que abrem nunca veem o seu endereço.
 - **Sair do Shroudly:** para a proteção e restaura todas as configurações.
 - **No Android**, em **Ajustes**: **Me incluir na contagem ao vivo** (veja Privacidade) e **Bloquear anúncios e rastreadores** (não na cópia do Google Play); o resto está na seção Android acima. O app segue o idioma do celular (a partir do Android 13 você também pode escolher um idioma só para o Shroudly nas configurações do sistema).
 

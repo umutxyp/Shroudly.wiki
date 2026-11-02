@@ -67,6 +67,19 @@ Shroudly untuk Android memerlukan Android 8 atau lebih baharu, tanpa root. Satu 
 - **Kemas kini:** APK dari GitHub memberitahu sekali apabila versi baharu keluar. Ketik **Muat turun dan pasang**: Shroudly memuat turunnya, menyemak bahawa ia ditandatangani dengan kunci projek sendiri, dan Android meminta pengesahan anda; kali pertama, Android meminta anda membenarkan Shroudly memasang aplikasi. SHA-256 sijilnya `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Salinan dari Google Play dikemas kini oleh Play.
 - **Perkara yang tidak dapat dilakukan di Android:** Mod Lanjutan tidak tersedia (ia memerlukan root). Android hanya membenarkan satu VPN pada satu masa, jadi Shroudly dan aplikasi VPN lain tidak boleh dihidupkan serentak. Dengan **Proksi sahaja** (lihat di atas), Shroudly menyerahkan VPN kepada aplikasi lain.
 
+### iPhone dan iPad
+
+Shroudly untuk iPhone dan iPad memerlukan iOS 16 atau lebih baharu. Sehingga ada di App Store, setiap [keluaran](https://github.com/umutxyp/Shroudly/releases/latest) menyertakannya sebagai `Shroudly-…-iOS.ipa`.
+
+1. Pasang `.ipa` dengan **TrollStore** (iOS 16.0–16.6.1, 16.7 RC dan 17.0), atau tandatanganinya dengan akaun pembangun Apple **berbayar**. Menandatanganinya dengan Apple ID percuma (AltStore, SideStore, Sideloadly dan seumpamanya) membuang kebenaran VPN: iOS kemudian tidak pernah memintanya, dan Shroudly menyatakannya di skrin utama.
+2. Buka Shroudly dan ketik butang besar.
+3. iOS bertanya sama ada Shroudly boleh menambah konfigurasi VPN. Benarkan: VPN kekal pada peranti, dan tiada apa yang melalui pelayan kami.
+
+- **Setiap aplikasi melalui Shroudly**, dengan teknik automatik dan DNS tersulit yang sama seperti di komputer dan Android.
+- **Tetapan:** **Strategi pintasan**, **Matikan QUIC**, **Matikan IPv6**, **Kekalkan perlindungan hidup** (perlindungan kembali sendiri selepas dimulakan semula atau terputus), **Pelayan sendiri** (dengannya skrin utama menunjukkan alamat yang dilihat laman web) dan **Bahasa**.
+- **Perihal:** **Bantu orang di negara yang ditapis** (Conduit daripada Psiphon), **Dasar privasi** dan **Kongsi log**.
+- **Yang tidak boleh di iPhone dan iPad:** mod lanjutan, menyekat iklan, dan hanya menghantar sebahagian aplikasi melalui Shroudly; iOS tidak membenarkannya.
+
 ## Penggunaan kali pertama
 
 1. Buka Shroudly dan tekan **Mulakan perlindungan**.
@@ -99,7 +112,7 @@ Tetapan mempunyai empat tab: **Umum**, **Sambungan**, **Pelayan dan perkongsian*
 - **Kongsi sambungan saya** (Pelayan dan perkongsian, komputer; dimatikan sehingga anda menghidupkannya): orang yang anda beri pautan menggunakan internet anda melalui Shroudly, dengan **Pelayan sendiri** atau mana-mana aplikasi Shadowsocks; serta-merta dalam rangkaian yang sama, dan melalui internet di tempat penghala anda membuka jalan masuk. Mereka hanya sampai ke laman, tidak sekali-kali ke komputer atau rangkaian rumah anda; apa yang mereka buka keluar melalui sambungan anda, jadi beri pautan hanya kepada orang yang dipercayai. **Pautan baharu** menamatkan pautan lama serta-merta.
 - **Kongsi Shroudly** (Android, Perihal; APK dari GitHub): menghantar aplikasi itu sendiri ke telefon lain melalui Bluetooth, aplikasi kongsi berdekatan atau aplikasi pesanan, untuk ketika halaman muat turunnya tidak dapat dicapai.
 - **Bantu orang di negara yang ditapis** (Pelayan dan perkongsian): Selagi ini dihidupkan, orang di negara yang menapis internet menggunakan sedikit sambungan komputer ini untuk melepasi sekatan. Ia selamat untuk anda: mereka tidak boleh sampai ke komputer ini atau rangkaian anda, apa yang mereka buka kekal disulitkan, dan laman web yang mereka buka tidak pernah melihat alamat anda. Tiada apa yang direkodkan, dan sambungan anda hanya digunakan semasa seseorang sedang dibantu. Cara ia berfungsi: mereka datang melalui Snowflake rangkaian Tor, jadi apa yang mereka buka keluar dari pelayan Tor, bukan dari pelayan anda.
-- **Bantu orang di negara yang ditapis** (Android, iPhone, iPad: Perihal): Telefon ini boleh membantu orang di negara yang menyekat internet melepasi sekatan, dengan aplikasi yang dibuat untuknya: Conduit daripada Psiphon, atau Kindness Mode dalam Orbot untuk Tor. Ia berjalan sendiri; semasa seseorang dibantu, sebahagian sambungan anda digunakan, dan orang yang dibantu tidak pernah mencapai telefon atau rangkaian anda.
+- **Bantu orang di negara yang ditapis** (Android, iPhone, iPad: Perihal): Orang di negara yang menapis internet boleh menggunakan sedikit sambungan telefon ini untuk melepasi sekatan. Di telefon, ini dilakukan oleh aplikasi percuma yang dibuat untuknya, dan anda menghidupkan serta mematikannya di sana: Conduit daripada Psiphon, atau Kindness Mode dalam Orbot. Ia selamat untuk anda: mereka tidak boleh sampai ke telefon atau rangkaian anda, dan laman web yang mereka buka tidak pernah melihat alamat anda.
 - **Keluar daripada Shroudly:** menghentikan perlindungan dan memulihkan semua tetapan.
 - **Di Android**, dalam **Tetapan**: **Kira saya dalam jumlah pengguna dalam talian** (lihat Privasi) dan **Sekat iklan dan penjejak** (tiada dalam salinan Google Play); selebihnya diterangkan dalam bahagian Android di atas. Aplikasi mengikut bahasa telefon (pada Android 13 dan kemudian anda juga boleh memilih bahasa untuk Shroudly sahaja dalam tetapan sistem).
 

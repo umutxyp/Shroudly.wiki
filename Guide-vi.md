@@ -67,6 +67,19 @@ Shroudly cho Android cần Android 8 trở lên, không cần root. Một tệp 
 - **Cập nhật:** APK từ GitHub báo một lần khi có phiên bản mới. Chạm **Tải xuống và cài đặt**: Shroudly tải nó về, kiểm tra rằng nó được ký bằng khóa riêng của dự án, rồi Android hỏi bạn xác nhận; lần đầu, Android sẽ hỏi bạn cho phép Shroudly cài ứng dụng. SHA-256 của chứng chỉ là `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Bản cài từ Google Play do Play cập nhật.
 - **Những gì không làm được trên Android:** không có Chế độ nâng cao (vì cần root). Android chỉ cho phép một VPN tại một thời điểm, nên Shroudly và một ứng dụng VPN khác không thể bật cùng lúc. Với **Chỉ proxy** (xem ở trên), Shroudly để VPN cho ứng dụng kia.
 
+### iPhone và iPad
+
+Shroudly cho iPhone và iPad cần iOS 16 trở lên. Cho đến khi có trên App Store, mỗi [bản phát hành](https://github.com/umutxyp/Shroudly/releases/latest) đều kèm tệp `Shroudly-…-iOS.ipa`.
+
+1. Cài `.ipa` bằng **TrollStore** (iOS 16.0–16.6.1, 16.7 RC và 17.0), hoặc ký bằng tài khoản nhà phát triển Apple **trả phí**. Ký bằng Apple ID miễn phí (AltStore, SideStore, Sideloadly và tương tự) sẽ mất quyền VPN: khi đó iOS không bao giờ hỏi, và Shroudly báo điều đó trên màn hình chính.
+2. Mở Shroudly và chạm vào nút lớn.
+3. iOS hỏi có cho Shroudly thêm cấu hình VPN không. Hãy cho phép: VPN ở ngay trên thiết bị, không có gì đi qua máy chủ của chúng tôi.
+
+- **Mọi ứng dụng đều đi qua Shroudly**, với cùng các kỹ thuật tự động và DNS mã hóa như trên máy tính và Android.
+- **Cài đặt:** **Chiến lược vượt chặn**, **Tắt QUIC**, **Tắt IPv6**, **Luôn giữ bảo vệ bật** (bảo vệ tự quay lại sau khi khởi động lại hoặc bị ngắt), **Máy chủ riêng** (khi dùng, màn hình chính hiển thị địa chỉ mà các trang web thấy) và **Ngôn ngữ**.
+- **Giới thiệu:** **Giúp người ở các nước bị kiểm duyệt** (Conduit của Psiphon), **Chính sách quyền riêng tư** và **Chia sẻ nhật ký**.
+- **Những gì không làm được trên iPhone và iPad:** chế độ nâng cao, chặn quảng cáo, và chỉ cho một số ứng dụng đi qua Shroudly; iOS không cho phép.
+
 ## Lần đầu sử dụng
 
 1. Mở Shroudly và nhấn **Bật bảo vệ**.
@@ -99,7 +112,7 @@ Cài đặt có bốn thẻ: **Chung**, **Kết nối**, **Máy chủ và chia s
 - **Chia sẻ kết nối của tôi** (Máy chủ và chia sẻ, máy tính; tắt cho đến khi bạn bật): những người bạn đưa liên kết dùng internet của bạn qua Shroudly, bằng **Máy chủ riêng** hoặc bất kỳ ứng dụng Shadowsocks nào; trong cùng mạng thì dùng được ngay, qua internet thì ở nơi bộ định tuyến mở đường vào. Họ chỉ tới được các trang, không bao giờ vào được máy tính hay mạng gia đình của bạn; những gì họ mở đi ra từ kết nối của bạn, nên chỉ đưa liên kết cho người bạn tin tưởng. **Liên kết mới** chấm dứt liên kết cũ ngay lập tức.
 - **Chia sẻ Shroudly** (Android, Giới thiệu; APK từ GitHub): gửi chính ứng dụng sang điện thoại khác qua Bluetooth, ứng dụng chia sẻ gần hoặc ứng dụng nhắn tin, dành cho lúc không vào được trang tải về.
 - **Giúp người ở các nước bị kiểm duyệt** (Máy chủ và chia sẻ): Khi bật, người ở các nước kiểm duyệt internet dùng một chút kết nối của máy tính này để vượt qua chặn. Điều này an toàn với bạn: họ không thể vào máy tính này hay mạng của bạn, những gì họ mở vẫn được mã hóa, và các trang web họ mở không bao giờ thấy địa chỉ của bạn. Không có gì được ghi lại, và kết nối của bạn chỉ được dùng khi có người đang được giúp. Cách hoạt động: họ đến qua Snowflake của mạng Tor, nên những gì họ mở đi ra từ máy chủ của Tor, không phải từ bạn.
-- **Giúp người ở các nước bị kiểm duyệt** (Android, iPhone, iPad: Giới thiệu): Điện thoại này có thể giúp người ở những nước chặn internet vượt qua bằng một ứng dụng làm cho việc đó: Conduit của Psiphon, hoặc Kindness Mode của Orbot cho Tor. Chúng tự chạy; khi có người được giúp, chúng dùng một phần kết nối của bạn, và người được giúp không bao giờ truy cập được điện thoại hay mạng của bạn.
+- **Giúp người ở các nước bị kiểm duyệt** (Android, iPhone, iPad: Giới thiệu): Người ở các nước kiểm duyệt internet có thể dùng một chút kết nối của điện thoại này để vượt qua chặn. Trên điện thoại, việc này do một ứng dụng miễn phí làm riêng cho mục đích đó đảm nhận, và bạn bật tắt nó ngay trong ứng dụng: Conduit của Psiphon, hoặc Kindness Mode của Orbot. Điều này an toàn với bạn: họ không thể vào điện thoại hay mạng của bạn, và các trang web họ mở không bao giờ thấy địa chỉ của bạn.
 - **Thoát Shroudly:** tắt bảo vệ và khôi phục mọi cài đặt như cũ.
 - **Trên Android**, trong **Cài đặt**: **Tính tôi vào tổng số trực tuyến** (xem Quyền riêng tư) và **Chặn quảng cáo và trình theo dõi** (không có trong bản Google Play); phần còn lại được mô tả ở mục Android phía trên. Ứng dụng theo ngôn ngữ của điện thoại (từ Android 13 trở đi bạn cũng có thể chọn ngôn ngữ riêng cho Shroudly trong cài đặt hệ thống).
 

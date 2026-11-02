@@ -67,6 +67,19 @@ Shroudly for Android needs Android 8 or newer and no root. One APK of about 1 MB
 - **Updates:** the APK from GitHub tells you once when a new version is out. Tap **Download and install**: Shroudly downloads it, checks that it is signed with the project's own key, and Android asks you to confirm; the first time, Android asks you to let Shroudly install apps. The certificate's SHA-256 is `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. A copy from Google Play is updated by Play.
 - **What it cannot do on Android:** Advanced mode is not available (it would need root). Android allows only one VPN at a time, so Shroudly and another VPN app cannot be on together. With **Proxy only** (see above), Shroudly leaves the VPN to the other app.
 
+### iPhone and iPad
+
+Shroudly for iPhone and iPad needs iOS 16 or newer. Until the App Store has it, each [release](https://github.com/umutxyp/Shroudly/releases/latest) carries it as `Shroudly-…-iOS.ipa`.
+
+1. Install the `.ipa` with **TrollStore** (iOS 16.0–16.6.1, 16.7 RC and 17.0), or sign it with a **paid** Apple developer account. Signing it with a free Apple ID (AltStore, SideStore, Sideloadly and the like) removes its VPN permission: iOS then never asks for it, and Shroudly says so on its main screen.
+2. Open Shroudly and tap the big button.
+3. iOS asks whether Shroudly may add a VPN configuration. Allow it: the VPN stays on the device, and nothing goes through a server of ours.
+
+- **Every app goes through Shroudly**, with the same automatic techniques and encrypted DNS as on the computer and Android.
+- **Settings:** **Bypass strategy**, **Turn QUIC off**, **Turn IPv6 off**, **Keep protection on** (protection comes back by itself after a restart or a drop), **Your own server** (with it, the main screen shows the address sites see) and **Language**.
+- **About:** **Help people in censored countries** (Psiphon's Conduit), **Privacy policy** and **Share logs**.
+- **What it cannot do on iPhone and iPad:** Advanced mode, blocking ads, and sending only some apps through Shroudly; iOS does not allow these.
+
 ## First start
 
 1. Open Shroudly and press **Start protection**.
@@ -99,7 +112,7 @@ Settings has four tabs: **General**, **Connection**, **Server and sharing** and 
 - **Share my connection** (Server and sharing, computer; off until you turn it on): people you give its link to use your internet through Shroudly, from **Your own server** or any Shadowsocks app, on the same network at once, over the internet where your router opens a way in. They can reach only sites, never your computer or home network; what they open goes out from your connection, so give the link only to people you trust. **New link** ends the old link at once.
 - **Share Shroudly** (Android, About; the APK from GitHub): sends the app itself to another phone through Bluetooth, a nearby-share app or a messenger, for when its download page cannot be reached.
 - **Help people in censored countries** (Server and sharing): While this is on, people in countries that censor the internet use a little of this computer's connection to get past the blocks. It is safe for you: they cannot reach this computer or your network, what they open stays encrypted, and the sites they open never see your address. Nothing is recorded, and your connection is used only while someone is being helped. How it works: they come through the Tor network's Snowflake, so what they open leaves from Tor's servers, not from yours.
-- **Help people in censored countries** (Android, iPhone, iPad: About): This phone can help people in countries that block the internet get through, with an app made for it: Psiphon's Conduit, or Orbot's Kindness Mode for Tor. They run on their own; while someone is helped they use some of your connection, and the people helped never reach your phone or your network.
+- **Help people in censored countries** (Android, iPhone, iPad: About): People in countries that censor the internet can use a little of this phone's connection to get past the blocks. On a phone, a free app made for it does this, and you turn it on and off there: Psiphon's Conduit, or Orbot's Kindness Mode. It is safe for you: they cannot reach your phone or your network, and the sites they open never see your address.
 - **Quit Shroudly:** stops protection and puts every setting back.
 - **On Android**, in **Settings**: **Count me in the live total** (see Privacy) and **Block ads and trackers** (not in the Google Play copy); the rest is described in the Android section above. The app follows the phone's language (on Android 13 and later you can also choose a language for Shroudly alone in the system settings).
 

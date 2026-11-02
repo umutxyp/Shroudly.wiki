@@ -67,6 +67,19 @@ Android üçin Shroudly-e Android 8 ýa-da ondan täzesi gerek, root talap edilm
 - **Täzelenmeler:** GitHub-dan alnan APK täze wersiýa çykanda bir gezek habar berýär. **Ýükläp alyň we gurnaň** düwmesine basyň: Shroudly ony ýükläp alýar, taslamanyň öz açary bilen gol çekilendigini barlaýar we Android tassyklamagyňyzy soraýar; ilkinji gezek Android Shroudly-e programma gurnamaga rugsat bermegi soraýar. Sertifikatyň SHA-256 bahasy: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Google Play-den gurlan nusgany Play täzeleýär.
 - **Android-de edip bilmeýän zatlary:** Giňişleýin tertip ýok (onuň üçin root gerek bolardy). Android bir wagtda diňe bir VPN-e rugsat berýär, şonuň üçin Shroudly we başga bir VPN programmasy bilelikde açyk bolup bilmeýär. **Diňe proksi** saýlananda (ýokarda serediň) Shroudly VPN-i beýleki programma galdyrýar.
 
+### iPhone we iPad
+
+iPhone we iPad üçin Shroudly iOS 16 ýa-da täzesini isleýär. App Store-a gelýänçä, her [neşirde](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` hökmünde bar.
+
+1. `.ipa`-ny **TrollStore** bilen guruň (iOS 16.0–16.6.1, 16.7 RC we 17.0) ýa-da **tölegli** Apple işläp düzüji hasaby bilen gol çekiň. Mugt Apple ID bilen gol çekmek (AltStore, SideStore, Sideloadly we meňzeşleri) VPN rugsadyny aýyrýar: şonda iOS hiç soramaýar, Shroudly hem muny esasy ekranda aýdýar.
+2. Shroudly-ny açyň we uly düwmä basyň.
+3. iOS Shroudly-nyň VPN sazlamasyny goşmagyna rugsat berjekdigiňizi soraýar. Rugsat beriň: VPN enjamda galýar, hiç zat biziň serwerimizden geçmeýär.
+
+- **Her programma Shroudly-den geçýär**, kompýuterdäki we Android-däki şol bir awtomatik usullar we şifrlenen DNS bilen.
+- **Sazlamalar:** **Aýlanyp geçiş strategiýasy**, **QUIC-i öçür**, **IPv6-ny öçür**, **Goragy açyk sakla** (gorag gaýtadan işledilenden ýa-da kesilenden soň özi gaýdyp gelýär), **Öz serweriňiz** (onuň bilen esasy ekran saýtlaryň görýän salgysyny görkezýär) we **Dil**.
+- **Maglumat:** **Senzuraly ýurtlardaky adamlara kömek et** (Psiphon-yň Conduit-i), **Gizlinlik syýasaty** we **Ýazgylary paýlaş**.
+- **iPhone we iPad-de edip bilmeýänleri:** öňdebaryjy tertip, mahabatlary petiklemek we diňe käbir programmalary Shroudly-den geçirmek; iOS muňa rugsat bermeýär.
+
 ## Ilkinji gezek işletmek
 
 1. Shroudly-ni açyň we **Goragy işlediň** düwmesine basyň.
@@ -99,7 +112,7 @@ Sazlamalar dört bölümden ybarat: **Umumy**, **Baglanyşyk**, **Serwer we paý
 - **Baglanyşygymy paýlaş** (Serwer we paýlaşmak, kompýuter; özüňiz açýançaňyz öçük): salgy berýän adamlaryňyz **Öz serweriňiz** ýa-da islendik Shadowsocks programmasy arkaly internetiňizi Shroudly arkaly ulanýarlar; şol bir torda derrew, internet arkaly bolsa routeriňiz giriş ýoluny açan ýerinde. Olar diňe saýtlara ýetýär, hiç haçan kompýuteriňize ýa-da öý toruňyza däl; olaryň açýan zatlary siziň baglanyşygyňyzdan çykýar, şonuň üçin salgyny diňe ynanýan adamlaryňyza beriň. **Täze salgy** köne salgyny derrew bes edýär.
 - **Shroudly-ni paýlaş** (Android, Maglumat; GitHub-dan alnan APK): programmanyň özüni Bluetooth, ýakyndaky paýlaşma programmasy ýa-da messenjer arkaly başga telefona iberýär — ýükleme sahypasyna ýetip bolmaýan wagty üçin.
 - **Senzuraly ýurtlardaky adamlara kömek et** (Serwer we paýlaşmak): Bu açyk wagtynda interneti senzura edýän ýurtlardaky adamlar petikleri geçmek üçin bu kompýuteriň baglanyşygynyň az bölegini ulanýarlar. Siziň üçin howpsuz: olar bu kompýutere ýa-da ulgamyňyza ýetip bilmeýär, açýan zatlary şifrlenen galýar, açýan saýtlary bolsa siziň salgyňyzy hiç haçan görmeýär. Hiç zat ýazylmaýar, baglanyşygyňyz diňe birine kömek edilýän wagty ulanylýar. Nädip işleýär: olar Tor ulgamynyň Snowflake-i arkaly gelýärler, şonuň üçin açýan zatlary siziň däl-de, Tor-uň serwerlerinden çykýar.
-- **Senzuraly ýurtlardaky adamlara kömek et** (Android, iPhone, iPad: Maglumat): Bu telefon interneti petikleýän ýurtlardaky adamlara petikden geçmäge şol maksat bilen döredilen programma arkaly kömek edip biler: Psiphon-yň Conduit programmasy ýa-da Tor üçin Orbot-yň Kindness Mode tertibi. Olar özbaşdak işleýär; kimdir birine kömek edilýärkä birikmäňiziň bir bölegini ulanýar, kömek alýanlar bolsa telefonyňyza ýa-da ulgamyňyza hiç haçan baryp bilmeýär.
+- **Senzuraly ýurtlardaky adamlara kömek et** (Android, iPhone, iPad: Maglumat): Interneti senzura edýän ýurtlardaky adamlar petikleri geçmek üçin bu telefonyň baglanyşygynyň az bölegini ulanyp bilerler. Telefonda muny şonuň üçin döredilen mugt programma edýär, açmak-öçürmek hem şol ýerde: Psiphon-yň Conduit-i ýa-da Orbot-yň Kindness Mode-y. Siziň üçin howpsuz: olar telefonyňyza ýa-da ulgamyňyza ýetip bilmeýär, açýan saýtlary bolsa siziň salgyňyzy hiç haçan görmeýär.
 - **Shroudly-den çykyň:** goragy togtadýar we ähli sazlamalary öňki ýagdaýyna gaýtarýar.
 - **Android-de**, **Sazlamalar** içinde: **Meni onlaýn sana goşmak** (Gizlinlige serediň) we **Mahabatlary we yzarlaýjylary blokla** (Google Play nusgasynda ýok); galanlary ýokardaky Android bölüminde beýan edilýär. Programma telefonyň diline eýerýär (Android 13 we soňky wersiýalarda ulgam sazlamalaryndan diňe Shroudly üçin dil hem saýlap bilersiňiz).
 

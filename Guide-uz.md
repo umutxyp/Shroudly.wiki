@@ -67,6 +67,19 @@ Android uchun Shroudlyga Android 8 yoki undan yangisi kerak, root talab qilinmay
 - **Yangilanishlar:** GitHubdagi APK yangi versiya chiqqanda bir marta xabar beradi. **Yuklab olish va oʻrnatish** tugmasini bosing: Shroudly uni yuklab oladi, loyihaning oʻz kaliti bilan imzolanganini tekshiradi va Android tasdiqlashni soʻraydi; birinchi marta Android Shroudlyga ilova oʻrnatishga ruxsat berishni soʻraydi. Sertifikatning SHA-256 qiymati: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Google Playdan oʻrnatilgan nusxani Play yangilaydi.
 - **Androidda nima qila olmaydi:** Kengaytirilgan rejim yoʻq (buning uchun root kerak boʻlardi). Android bir vaqtda faqat bitta VPNga ruxsat beradi, shuning uchun Shroudly va boshqa VPN ilovasi birga yoqilgan boʻla olmaydi. **Faqat proksi** tanlanganda (yuqoriga qarang) Shroudly VPN’ni boshqa ilovaga qoldiradi.
 
+### iPhone va iPad
+
+iPhone va iPad uchun Shroudly iOS 16 yoki yangisini talab qiladi. App Store’ga chiqquncha har bir [nashrda](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` sifatida bor.
+
+1. `.ipa`ni **TrollStore** bilan oʻrnating (iOS 16.0–16.6.1, 16.7 RC va 17.0) yoki **pullik** Apple dasturchi hisobi bilan imzolang. Bepul Apple ID bilan imzolash (AltStore, SideStore, Sideloadly va shunga oʻxshashlar) VPN ruxsatini oʻchiradi: shunda iOS umuman soʻramaydi, Shroudly esa buni asosiy ekranda aytadi.
+2. Shroudly’ni oching va katta tugmani bosing.
+3. iOS Shroudly VPN sozlamasini qoʻshishi mumkinmi, deb soʻraydi. Ruxsat bering: VPN qurilmada qoladi, hech narsa bizning serverimizdan oʻtmaydi.
+
+- **Har bir ilova Shroudly orqali oʻtadi**, kompyuter va Android’dagi oʻsha avtomatik usullar va shifrlangan DNS bilan.
+- **Sozlamalar:** **Chetlab oʻtish strategiyasi**, **QUICʼni oʻchirish**, **IPv6ʼni oʻchirish**, **Himoyani yoqilgan holda saqlash** (himoya qayta ishga tushirish yoki uzilishdan keyin oʻzi qaytadi), **Oʻz serveringiz** (u bilan asosiy ekran saytlar koʻradigan manzilni koʻrsatadi) va **Til**.
+- **Haqida:** **Senzura bor mamlakatlardagi odamlarga yordam berish** (Psiphon’ning Conduit ilovasi), **Maxfiylik siyosati** va **Jurnalni ulashish**.
+- **iPhone va iPad’da qila olmaydiganlari:** kengaytirilgan rejim, reklamani bloklash va faqat ayrim ilovalarni Shroudly orqali oʻtkazish; iOS bunga ruxsat bermaydi.
+
 ## Birinchi ishga tushirish
 
 1. Shroudlyni oching va **Himoyani yoqish** tugmasini bosing.
@@ -99,7 +112,7 @@ Sozlamalar toʻrtta yorliqdan iborat: **Umumiy**, **Ulanish**, **Server va ulash
 - **Ulanishimni ulashish** (Server va ulashish, kompyuter; oʻzingiz yoqmaguningizcha oʻchirilgan): havolani bergan odamlaringiz **Oʻz serveringiz** yoki istalgan Shadowsocks ilovasi bilan internetingizdan Shroudly orqali foydalanadi; bir tarmoqda darhol, internet orqali esa routeringiz kirish yoʻlini ochgan joyda. Ular faqat saytlarga yetadi, hech qachon kompyuteringizga yoki uy tarmogʻingizga emas; ular ochgan narsa sizning ulanishingiz orqali chiqadi, shuning uchun havolani faqat ishonadigan odamlaringizga bering. **Yangi havola** eski havolani darhol toʻxtatadi.
 - **Shroudly’ni ulashish** (Android, Haqida; GitHub’dagi APK): ilovaning oʻzini Bluetooth, yaqin atrofda ulashish ilovasi yoki messenjer orqali boshqa telefonga yuboradi — yuklab olish sahifasiga kirib boʻlmagan holat uchun.
 - **Senzura bor mamlakatlardagi odamlarga yordam berish** (Server va ulashish): Bu yoqilgan ekan, internetni senzura qiladigan mamlakatlardagi odamlar bloklarni chetlab oʻtish uchun bu kompyuter ulanishining kichik bir qismidan foydalanadi. Siz uchun xavfsiz: ular bu kompyuterga ham, tarmogʻingizga ham yeta olmaydi, ochganlari shifrlangan holda qoladi, ochgan saytlari esa hech qachon manzilingizni koʻrmaydi. Hech narsa yozib olinmaydi, ulanishingiz faqat kimgadir yordam berilayotganda ishlatiladi. Qanday ishlaydi: ular Tor tarmogʻining Snowflake’i orqali keladi, shuning uchun ochganlari sizning emas, Tor serverlaridan chiqadi.
-- **Senzura bor mamlakatlardagi odamlarga yordam berish** (Android, iPhone, iPad: Haqida): Bu telefon internetni bloklaydigan mamlakatlardagi odamlarga blokdan o'tishga shu maqsadda yaratilgan ilova bilan yordam bera oladi: Psiphon'ning Conduit ilovasi yoki Tor uchun Orbot'ning Kindness Mode rejimi. Ular o'zi ishlaydi; kimgadir yordam berilayotganda ulanishingizning bir qismidan foydalanadi, yordam olganlar esa telefoningiz yoki tarmog'ingizga hech qachon yeta olmaydi.
+- **Senzura bor mamlakatlardagi odamlarga yordam berish** (Android, iPhone, iPad: Haqida): Internetni senzura qiladigan mamlakatlardagi odamlar bloklarni chetlab oʻtish uchun bu telefon ulanishining kichik bir qismidan foydalana oladi. Telefonda buni aynan shu maqsadda yaratilgan bepul ilova qiladi, yoqish-oʻchirish ham oʻsha yerda: Psiphon’ning Conduit ilovasi yoki Orbot’ning Kindness Mode rejimi. Siz uchun xavfsiz: ular telefoningizga ham, tarmogʻingizga ham yeta olmaydi, ochgan saytlari esa hech qachon manzilingizni koʻrmaydi.
 - **Shroudlydan chiqish:** himoyani toʻxtatadi va barcha sozlamalarni avvalgi holiga qaytaradi.
 - **Androidda**, **Sozlamalar** ichida: **Meni jonli hisobga qoʻshish** (Maxfiylikka qarang) va **Reklama va kuzatuvchilarni bloklash** (Google Play nusxasida yoʻq); qolgani yuqoridagi Android boʻlimida tasvirlangan. Ilova telefon tiliga ergashadi (Android 13 va undan keyingi versiyalarda tizim sozlamalarida faqat Shroudly uchun til tanlash ham mumkin).
 
