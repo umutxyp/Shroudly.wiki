@@ -67,6 +67,10 @@ Shroudly para Android necesita Android 8 o posterior y no requiere root. Un úni
 - **Actualizaciones:** el APK de GitHub te avisa una vez cuando sale una versión nueva. Toca **Descargar e instalar**: Shroudly la descarga, comprueba que está firmada con la clave del proyecto y Android te pide confirmar; la primera vez, Android te pide que permitas a Shroudly instalar apps. El SHA-256 del certificado es `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Una copia de Google Play la actualiza Play.
 - **Lo que no puede hacer en Android:** el modo Avanzado no está disponible (necesitaría root). Android solo permite una VPN a la vez, así que Shroudly y otra app de VPN no pueden estar activas al mismo tiempo. Con **Solo proxy** (ver arriba), Shroudly deja la VPN a la otra app.
 
+### Android TV y Google TV
+
+El mismo APK funciona en Android TV y Google TV (Android 8 o posterior, desde Shroudly 2.6.50) y cubre todas las apps del televisor: YouTube, navegadores, apps de streaming. Pasa el APK al televisor con una app de archivos o con «Send files to TV», ábrelo y permite la instalación; Shroudly aparece entonces en la fila de apps del televisor. Se usa con el mando: las flechas llevan un marco al interruptor redondo y OK activa la protección. Android pide una vez permiso para la VPN: pulsa abajo y luego ve a **OK**.
+
 ### iPhone y iPad
 
 Shroudly para iPhone y iPad necesita iOS 16 o posterior. Hasta que esté en la App Store, cada [versión](https://github.com/umutxyp/Shroudly/releases/latest) lo incluye como `Shroudly-…-iOS.ipa`.

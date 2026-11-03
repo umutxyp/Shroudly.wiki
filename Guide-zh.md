@@ -67,6 +67,10 @@ Android 版 Shroudly 需要 Android 8 或更高版本，无需 root。一个约 
 - **更新**：GitHub 上的 APK 在有新版本时会提示一次。点按 **下载并安装**：Shroudly 会下载它，检查它是否由项目自己的密钥签名，然后 Android 请你确认；第一次时，Android 会请你允许 Shroudly 安装应用。证书的 SHA-256 为 `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`。从 Google Play 安装的副本由 Play 更新。
 - **在 Android 上做不到的事**：没有高级模式（那需要 root）。Android 同一时间只允许一个 VPN，所以 Shroudly 不能和其他 VPN 应用同时开启。选择 **仅代理**（见上文）时，Shroudly 会把 VPN 留给另一个应用。
 
+### Android TV 和 Google TV
+
+同一个 APK 也能在 Android TV 和 Google TV 上运行（Android 8 或更高版本，Shroudly 2.6.50 起），覆盖电视上的所有应用：YouTube、浏览器、视频应用。用文件管理应用或“Send files to TV”把 APK 传到电视上，打开并允许安装；之后 Shroudly 就出现在电视的应用行里。用遥控器操作：方向键把一个框移到圆形开关上，按 OK 开启保护。Android 会询问一次是否允许 VPN：先按下，再移到 **OK**。
+
 ### iPhone 和 iPad
 
 iPhone 和 iPad 版 Shroudly 需要 iOS 16 或更新版本。在上架 App Store 之前，每个[版本](https://github.com/umutxyp/Shroudly/releases/latest)都附带 `Shroudly-…-iOS.ipa`。

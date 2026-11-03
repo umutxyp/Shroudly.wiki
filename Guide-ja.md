@@ -67,6 +67,10 @@ Android 版の Shroudly には Android 8 以降が必要で、root は不要で�
 - **アップデート**：GitHub の APK は新しいバージョンが出ると一度だけお知らせします。**ダウンロードしてインストール** をタップすると、Shroudly がダウンロードし、プロジェクト自身の鍵で署名されていることを確認してから、Android が確認を求めます。初回は Shroudly にアプリのインストールを許可するよう Android が求めます。証明書の SHA-256 は `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76` です。Google Play からのコピーは Play が更新します。
 - **Android でできないこと**：高度なモードはありません（root が必要になるため）。Android では同時に使える VPN はひとつだけなので、Shroudly とほかの VPN アプリを同時にオンにすることはできません。**プロキシのみ**（上記参照）を選ぶと、Shroudly は VPN をほかのアプリに任せます。
 
+### Android TV と Google TV
+
+同じ APK が Android TV と Google TV でも動き（Android 8 以降、Shroudly 2.6.50 から）、テレビのすべてのアプリを対象にします：YouTube、ブラウザ、動画配信アプリ。ファイル管理アプリや「Send files to TV」で APK をテレビに送り、開いてインストールを許可すると、Shroudly がテレビのアプリの列に入ります。リモコンで操作します：矢印キーで枠を丸いスイッチに合わせ、OK で保護をオンにします。Android が一度だけ VPN の許可を求めます：下を押してから **OK** に移動してください。
+
 ### iPhone と iPad
 
 iPhone・iPad 版 Shroudly には iOS 16 以降が必要です。App Store に並ぶまでは、各[リリース](https://github.com/umutxyp/Shroudly/releases/latest)に `Shroudly-…-iOS.ipa` として含まれています。

@@ -67,6 +67,10 @@ Linux glibc 2.28 ወይም ከዚያ በላይ ያስፈልገዋል (Debian 10�
 - **ዝማኔዎች፦** ከGitHub የተገኘው APK አዲስ ስሪት ሲወጣ አንድ ጊዜ ያሳውቅዎታል። **አውርደው ይጫኑ**ን ይንኩ፦ Shroudly ያወርደዋል፣ በፕሮጀክቱ የራሱ ቁልፍ መፈረሙን ያረጋግጣል፣ Android ደግሞ እንዲያረጋግጡ ይጠይቃል፤ በመጀመሪያው ጊዜ Android ለShroudly መተግበሪያ እንዲጭን እንዲፈቅዱ ይጠይቃል። የሰርተፊኬቱ SHA-256፦ `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`። ከGoogle Play የተጫነውን ቅጂ Play ያዘምነዋል።
 - **በAndroid ላይ ማድረግ የማይችለው:** የላቀ ሁነታ የለም (root ያስፈልገው ነበር)። Android በአንድ ጊዜ አንድ VPN ብቻ ይፈቅዳል፤ ስለዚህ Shroudly እና ሌላ የVPN መተግበሪያ አብረው ሊበሩ አይችሉም። **ፕሮክሲ ብቻ** ሲመረጥ (ከላይ ይመልከቱ) Shroudly VPNን ለሌላው መተግበሪያ ይተዋል።
 
+### Android TV እና Google TV
+
+ያው APK በAndroid TV እና Google TV ላይም ይሰራል (Android 8 ወይም አዲስ፣ ከShroudly 2.6.50 ጀምሮ) እና በቴሌቪዥኑ ላይ ያሉትን ሁሉንም መተግበሪያዎች ይሸፍናል፦ YouTube፣ አሳሾች፣ የስርጭት መተግበሪያዎች። APK ን በፋይል አስተዳዳሪ መተግበሪያ ወይም በ"Send files to TV" ወደ ቴሌቪዥኑ ያስተላልፉ፣ ይክፈቱት እና መጫንን ይፍቀዱ፤ ከዚያ Shroudly በቴሌቪዥኑ የመተግበሪያዎች ረድፍ ውስጥ ይሆናል። በሪሞት ይጠቀሙበት፦ ቀስቶቹ ክፈፍን ወደ ክብ ማብሪያው ያንቀሳቅሳሉ፣ OK ጥበቃን ያበራል። Android አንድ ጊዜ የVPN ፈቃድ ይጠይቃል፦ ወደታች ይጫኑ፣ ከዚያ ወደ **OK** ይሂዱ።
+
 ### iPhone እና iPad
 
 ለiPhone እና iPad Shroudly iOS 16 ወይም ከዚያ በላይ ያስፈልገዋል። App Store ላይ እስኪደርስ ድረስ በእያንዳንዱ [ልቀት](https://github.com/umutxyp/Shroudly/releases/latest) ውስጥ እንደ `Shroudly-…-iOS.ipa` ይገኛል።

@@ -67,6 +67,10 @@ Android üçin Shroudly-e Android 8 ýa-da ondan täzesi gerek, root talap edilm
 - **Täzelenmeler:** GitHub-dan alnan APK täze wersiýa çykanda bir gezek habar berýär. **Ýükläp alyň we gurnaň** düwmesine basyň: Shroudly ony ýükläp alýar, taslamanyň öz açary bilen gol çekilendigini barlaýar we Android tassyklamagyňyzy soraýar; ilkinji gezek Android Shroudly-e programma gurnamaga rugsat bermegi soraýar. Sertifikatyň SHA-256 bahasy: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Google Play-den gurlan nusgany Play täzeleýär.
 - **Android-de edip bilmeýän zatlary:** Giňişleýin tertip ýok (onuň üçin root gerek bolardy). Android bir wagtda diňe bir VPN-e rugsat berýär, şonuň üçin Shroudly we başga bir VPN programmasy bilelikde açyk bolup bilmeýär. **Diňe proksi** saýlananda (ýokarda serediň) Shroudly VPN-i beýleki programma galdyrýar.
 
+### Android TV we Google TV
+
+Şol bir APK Android TV we Google TV-de hem işleýär (Android 8 ýa-da täzesi, Shroudly 2.6.50-den başlap) we telewizordaky ähli programmalary öz içine alýar: YouTube, brauzerler, ýaýlym programmalary. APK-ny faýl dolandyryjy programma ýa-da "Send files to TV" bilen telewizora geçiriň, açyň we gurnamaga rugsat beriň; şondan soň Shroudly telewizoryň programmalar hatarynda bolar. Pult bilen ulanylýar: oklar çarçuwany tegelek düwmä eltýär, OK goragy açýar. Android bir gezek VPN rugsadyny soraýar: aşak basyň, soňra **OK**-a geçiň.
+
 ### iPhone we iPad
 
 iPhone we iPad üçin Shroudly iOS 16 ýa-da täzesini isleýär. App Store-a gelýänçä, her [neşirde](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` hökmünde bar.

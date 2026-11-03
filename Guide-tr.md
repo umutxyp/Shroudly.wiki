@@ -67,6 +67,10 @@ Android için Shroudly, Android 8 ve üstünü ister; root gerekmez. Yaklaşık 
 - **Güncellemeler:** GitHub'dan indirilen APK yeni sürüm çıktığında bunu bir kez söyler. **İndir ve kur** düğmesine dokun: Shroudly sürümü indirir, projenin kendi anahtarıyla imzalandığını kontrol eder ve Android onay ister; ilk seferde Android, Shroudly'nin uygulama yüklemesine izin vermeni ister. Sertifikanın SHA-256 değeri `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Google Play'den kurulan kopyayı Play günceller.
 - **Android'de yapamadıkları:** Gelişmiş mod yoktur (root gerektirirdi). Android aynı anda yalnızca bir VPN'e izin verir, bu yüzden Shroudly ile başka bir VPN uygulaması birlikte açık olamaz. **Yalnızca proxy** seçiliyken (yukarıya bak) Shroudly VPN'i diğer uygulamaya bırakır.
 
+### Android TV ve Google TV
+
+Aynı APK Android TV ve Google TV'de de çalışır (Android 8 veya üstü, Shroudly 2.6.50'den itibaren) ve TV'deki her uygulamayı kapsar: YouTube, tarayıcılar, yayın uygulamaları. APK'yı bir dosya yöneticisi uygulamasıyla ya da "Send files to TV" ile TV'ye aktarın, açın ve kuruluma izin verin; Shroudly artık TV'nin uygulama satırındadır. Kumandayla kullanılır: oklar bir çerçeveyi yuvarlak düğmeye taşır, OK korumayı açar. Android bir kez VPN izni ister: aşağı basın, sonra **OK**'e gelin.
+
 ### iPhone ve iPad
 
 iPhone ve iPad için Shroudly iOS 16 veya daha yenisini ister. App Store'a gelene kadar her [sürümde](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` olarak bulunur.

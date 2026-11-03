@@ -67,6 +67,10 @@ Android uchun Shroudlyga Android 8 yoki undan yangisi kerak, root talab qilinmay
 - **Yangilanishlar:** GitHubdagi APK yangi versiya chiqqanda bir marta xabar beradi. **Yuklab olish va oʻrnatish** tugmasini bosing: Shroudly uni yuklab oladi, loyihaning oʻz kaliti bilan imzolanganini tekshiradi va Android tasdiqlashni soʻraydi; birinchi marta Android Shroudlyga ilova oʻrnatishga ruxsat berishni soʻraydi. Sertifikatning SHA-256 qiymati: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Google Playdan oʻrnatilgan nusxani Play yangilaydi.
 - **Androidda nima qila olmaydi:** Kengaytirilgan rejim yoʻq (buning uchun root kerak boʻlardi). Android bir vaqtda faqat bitta VPNga ruxsat beradi, shuning uchun Shroudly va boshqa VPN ilovasi birga yoqilgan boʻla olmaydi. **Faqat proksi** tanlanganda (yuqoriga qarang) Shroudly VPN’ni boshqa ilovaga qoldiradi.
 
+### Android TV va Google TV
+
+Xuddi shu APK Android TV va Google TV’da ham ishlaydi (Android 8 yoki yangisi, Shroudly 2.6.50 dan boshlab) va televizordagi barcha ilovalarni qamraydi: YouTube, brauzerlar, striming ilovalari. APK’ni fayl menejeri ilovasi yoki "Send files to TV" orqali televizorga o‘tkazing, oching va o‘rnatishga ruxsat bering; shundan so‘ng Shroudly televizorning ilovalar qatorida bo‘ladi. Pult bilan ishlatiladi: o‘qlar ramkani dumaloq tugmaga olib boradi, OK himoyani yoqadi. Android bir marta VPN ruxsatini so‘raydi: pastga bosing, so‘ng **OK** ga o‘ting.
+
 ### iPhone va iPad
 
 iPhone va iPad uchun Shroudly iOS 16 yoki yangisini talab qiladi. App Store’ga chiqquncha har bir [nashrda](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` sifatida bor.

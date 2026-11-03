@@ -67,6 +67,10 @@ Shroudly ji bo Android, Android 8 an nûtir hewce dike; root ne pêwîst e. Yek 
 - **Nûkirin:** APK-ya ji GitHubê dema guhertoyeke nû derkeve carekê dibêje. Li **Daxe û saz bike** bitikîne: Shroudly wê daxe, kontrol dike ku bi mifteya projeyê ya xwe hatiye îmzekirin, û Android pejirandina te dixwaze; cara yekem Android dixwaze ku tu destûrê bidî Shroudly ku sepanan saz bike. SHA-256 ya sertîfîkayê: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Kopiya ji Google Playê Play nû dike.
 - **Tiştên ku li ser Android nikare bike:** Moda pêşketî tune ye (dê root hewce bikira). Android di heman demê de tenê destûrê dide yek VPN, ji ber vê yekê Shroudly û sepaneke din a VPN nikarin bi hev re vekirî bin. Bi **Tenê proksî** (li jor binêre) Shroudly VPN-ê ji sepana din re dihêle.
 
+### Android TV û Google TV
+
+Heman APK li ser Android TV û Google TV jî dixebite (Android 8 an nûtir, ji Shroudly 2.6.50 ve) û hemû sepanên TV-yê digire: YouTube, gerok, sepanên weşanê. APK-ê bi sepaneke rêveberiya pelan an bi "Send files to TV" bişînin TV-yê, vekin û destûra sazkirinê bidin; paşê Shroudly di rêza sepanên TV-yê de ye. Bi kontrola dûr tê bikaranîn: tîr çarçoveyekê dibin ser bişkoka girover û OK parastinê vedike. Android carekê destûra VPN-ê dixwaze: berjêr bitikînin, paşê herin ser **OK**.
+
 ### iPhone û iPad
 
 Shroudly ji bo iPhone û iPad iOS 16 an nûtir dixwaze. Heta ku bigihîje App Store, di her [weşanê](https://github.com/umutxyp/Shroudly/releases/latest) de wek `Shroudly-…-iOS.ipa` heye.

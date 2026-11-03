@@ -2,7 +2,7 @@
 
 **Open blocked websites and apps, without a VPN service.**
 
-Shroudly is a free, open-source app for **Windows, macOS, Linux and Android** that gets you past internet censorship. It runs on your own computer or phone, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your device is left exactly as it was.
+Shroudly is a free, open-source app for **Windows, macOS, Linux, Android (phones, tablets and TVs), iPhone and iPad** that gets you past internet censorship. It runs on your own computer or phone, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your device is left exactly as it was.
 
 ## Choose your language
 
@@ -36,7 +36,7 @@ When a country cuts the connection to the rest of the world and only its own net
 - **Encrypted DNS built in.** False answers that filters give to name lookups no longer reach you.
 - **Brings apps along, not only browsers.** The Discord app, Roblox, Roblox Studio and other programs that ignore the usual proxy setting get dedicated modes, and Advanced mode works on the packets themselves for networks that filter more deeply.
 - **Fixes what it can by itself.** When Shroudly sees what is in the way, such as Discord or Roblox blocked on your network, a program stuck around it, a site that needs Advanced mode or a browser that goes around Shroudly, it turns on what is needed (or names the browser) and tells you in one line. Nobody has to dig through settings.
-- **On Android too.** One small APK for Android 8 and newer, for every phone. It uses Android's VPN function only on the phone itself, so every app, Discord voice and games included, goes through the same engine, with nothing to set up and no root.
+- **On Android too.** One small APK for Android 8 and newer, for every phone, tablet and Android TV or Google TV (used with the remote). It uses Android's VPN function only on the phone itself, so every app, Discord voice and games included, goes through the same engine, with nothing to set up and no root.
 - **Leaves nothing behind.** Everything it changes is put back when you stop it, quit, log out, or even if it crashes.
 - **Light.** It runs quietly in the background with a small footprint and updates itself.
 
