@@ -66,23 +66,24 @@ Android uchun Shroudlyga Android 8 yoki undan yangisi kerak, root talab qilinmay
 - **Himoya toʻxtaganda xabar beradi:** boshqa VPN ilovasi yoki Android uni oʻchirsa yoki biror xato uni toʻxtatsa, bildirishnoma bu haqda aytadi, shunda ilovalaringiz toʻgʻridan-toʻgʻri ulanayotganini bilasiz.
 - **Yangilanishlar:** GitHubdagi APK yangi versiya chiqqanda bir marta xabar beradi. **Yuklab olish va oʻrnatish** tugmasini bosing: Shroudly uni yuklab oladi, loyihaning oʻz kaliti bilan imzolanganini tekshiradi va Android tasdiqlashni soʻraydi; birinchi marta Android Shroudlyga ilova oʻrnatishga ruxsat berishni soʻraydi. Sertifikatning SHA-256 qiymati: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Google Playdan oʻrnatilgan nusxani Play yangilaydi.
 - **Androidda nima qila olmaydi:** Kengaytirilgan rejim yoʻq (buning uchun root kerak boʻlardi). Android bir vaqtda faqat bitta VPNga ruxsat beradi, shuning uchun Shroudly va boshqa VPN ilovasi birga yoqilgan boʻla olmaydi. **Faqat proksi** tanlanganda (yuqoriga qarang) Shroudly VPN’ni boshqa ilovaga qoldiradi.
+- **2.6.52 dan boshlab:** bosh ekran vidjeti va sozlamalarda **Shu qurilma orqali yordam berish**: himoya yoqilgan va telefon Wi-Fi orqali quvvatlanayotganda Shroudly tsenzura bor mamlakatlardagi odamlarga yordam beradi.
 
 ### Android TV va Google TV
 
 Xuddi shu APK Android TV va Google TV’da ham ishlaydi (Android 8 yoki yangisi, Shroudly 2.6.50 dan boshlab) va televizordagi barcha ilovalarni qamraydi: YouTube, brauzerlar, striming ilovalari. APK’ni fayl menejeri ilovasi yoki "Send files to TV" orqali televizorga o‘tkazing, oching va o‘rnatishga ruxsat bering; shundan so‘ng Shroudly televizorning ilovalar qatorida bo‘ladi. Pult bilan ishlatiladi: o‘qlar ramkani dumaloq tugmaga olib boradi, OK himoyani yoqadi. Android bir marta VPN ruxsatini so‘raydi: pastga bosing, so‘ng **OK** ga o‘ting.
 
-### iPhone va iPad
+### iPhone, iPad, Mac va Apple TV
 
-iPhone va iPad uchun Shroudly iOS 16 yoki yangisini talab qiladi. App Store’ga chiqquncha har bir [nashrda](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` sifatida bor.
+Shroudly iPhone va iPad’da (iOS 16 yoki yangisi), Mac’da (macOS 13 yoki yangisi) va Apple TV’da (tvOS 17 yoki yangisi) ishlaydi va tez orada App Store’ga chiqadi. Ungacha har bir [relizda](https://github.com/umutxyp/Shroudly/releases/latest) iPhone va iPad uchun `Shroudly-…-iOS.ipa` bor: uni **TrollStore** bilan o‘rnating yoki **pullik** Apple dasturchi hisobi bilan imzolang (bepul Apple ID VPN ruxsatini olib tashlaydi).
 
-1. `.ipa`ni **TrollStore** bilan oʻrnating (iOS 16.0–16.6.1, 16.7 RC va 17.0) yoki **pullik** Apple dasturchi hisobi bilan imzolang. Bepul Apple ID bilan imzolash (AltStore, SideStore, Sideloadly va shunga oʻxshashlar) VPN ruxsatini oʻchiradi: shunda iOS umuman soʻramaydi, Shroudly esa buni asosiy ekranda aytadi.
-2. Shroudly’ni oching va katta tugmani bosing.
-3. iOS Shroudly VPN sozlamasini qoʻshishi mumkinmi, deb soʻraydi. Ruxsat bering: VPN qurilmada qoladi, hech narsa bizning serverimizdan oʻtmaydi.
+1. Shroudly’ni oching va katta tugmani bosing (Apple TV’da pult bilan).
+2. Tizim so‘ragan VPN konfiguratsiyasiga ruxsat bering: VPN qurilmada qoladi, hech narsa bizning serverlarimizdan o‘tmaydi.
 
-- **Har bir ilova Shroudly orqali oʻtadi**, kompyuter va Android’dagi oʻsha avtomatik usullar va shifrlangan DNS bilan.
-- **Sozlamalar:** **Chetlab oʻtish strategiyasi**, **QUICʼni oʻchirish**, **IPv6ʼni oʻchirish**, **Himoyani yoqilgan holda saqlash** (himoya qayta ishga tushirish yoki uzilishdan keyin oʻzi qaytadi), **Oʻz serveringiz** (u bilan asosiy ekran saytlar koʻradigan manzilni koʻrsatadi) va **Til**.
-- **Haqida:** **Senzura bor mamlakatlardagi odamlarga yordam berish** (Psiphon’ning Conduit ilovasi), **Maxfiylik siyosati** va **Jurnalni ulashish**.
-- **iPhone va iPad’da qila olmaydiganlari:** kengaytirilgan rejim, reklamani bloklash va faqat ayrim ilovalarni Shroudly orqali oʻtkazish; iOS bunga ruxsat bermaydi.
+- **Barcha ilovalar Shroudly orqali o‘tadi**, bosh ekranda jonli statistika bor.
+- **Sozlamalar:** usul, urg‘u rangi, QUIC va IPv6’ni o‘chirish, **Himoyani yoqilgan holda saqlash**, **Meni jonli hisobga qoʻshish**, **Reklama va kuzatuvchilarni bloklash**, o‘z **DNS server** va **Oʻz serveringiz**.
+- Bosh ekran, qulf ekrani va Mac ish stoli uchun **vidjetlar**, **Boshqaruv markazidagi** tugma (iOS 18) va ishga tushirish-to‘xtatish uchun **Tezkor buyruqlar**.
+- **Haqida → Shu qurilma orqali yordam berish:** ilova ochiq turganda (Mac’da — ishlab turganda) Shroudly Tor tarmog‘ining Snowflake’i orqali tsenzura bor mamlakatlardagi odamlarga yordam beradi.
+- **Apple qurilmalarida mumkin emas:** kengaytirilgan rejim va faqat ayrim ilovalarni Shroudly orqali o‘tkazish.
 
 ## Birinchi ishga tushirish
 
@@ -181,6 +182,8 @@ Shroudly shaxsiy maʼlumotlarni toʻplamaydi va unda hisob yoʻq. U faqat quyida
 Qaysi bloklangan sayt qaysi usul bilan ochilgani faqat kompyuteringizda, cheklangan muddat davomida eslab qolinadi va hech qayerga yuborilmaydi. Har bir xizmatning maxfiylik siyosatiga havolalar bilan toʻliq tavsif [README](https://github.com/umutxyp/Shroudly#privacy) faylida keltirilgan.
 
 **Android ilovasi** ham hech narsa toʻplamaydi. U ham xuddi shu jonli hisobga aynan shu tarzda qoʻshiladi (faqat himoya yoqilgan paytda, himoyalangan ulanish orqali; Sozlamalar → **Meni jonli hisobga qoʻshish** orqali oʻchiriladi), bundan tashqari esa u faqat siz foydalanadigan saytlar va ilovalar, shifrlangan DNS serverlari bilan hamda yangi versiya chiqqan-chiqmaganini bilish uchun koʻpi bilan olti soatda bir marta GitHub bilan bogʻlanadi (APK orqali oʻrnatilgan versiyada; oʻzi hech narsa yuklab olmaydi va oʻrnatmaydi). Uning maʼlumotlarida qaysi bloklangan saytlar ochilgani ham borligi uchun ularning hech biri zaxira nusxaga tushmaydi va boshqa qurilmaga koʻchirilmaydi. **Reklama va kuzatuvchilarni bloklash** yoqilgan boʻlsa, u haftada bir marta GitHub’dan reklama va kuzatuvchilar roʻyxatini ham yuklab oladi.
+
+**App Store ilovasi** (iPhone, iPad, Mac, Apple TV) ham hech narsa yig‘maydi. **Meni jonli hisobga qoʻshish** yoqilgan bo‘lsa, u ham xuddi shunday hisoblanadi, reklama ro‘yxatini faqat **Reklama va kuzatuvchilarni bloklash** yoqilganda haftada bir marta yuklaydi va Tor’ning Snowflake’iga faqat **Shu qurilma orqali yordam berish** yoqilganda ulanadi. To‘liq siyosat: [codeshare.me/projects/shroudly/privacy](https://codeshare.me/projects/shroudly/privacy).
 
 ## Muammo haqida xabar berish
 

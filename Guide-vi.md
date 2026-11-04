@@ -66,23 +66,24 @@ Shroudly cho Android cần Android 8 trở lên, không cần root. Một tệp 
 - **Báo cho bạn khi bảo vệ dừng:** nếu một ứng dụng VPN khác hoặc Android tắt nó, hoặc một lỗi làm nó dừng, sẽ có thông báo cho bạn biết, để bạn biết các ứng dụng đang kết nối trực tiếp.
 - **Cập nhật:** APK từ GitHub báo một lần khi có phiên bản mới. Chạm **Tải xuống và cài đặt**: Shroudly tải nó về, kiểm tra rằng nó được ký bằng khóa riêng của dự án, rồi Android hỏi bạn xác nhận; lần đầu, Android sẽ hỏi bạn cho phép Shroudly cài ứng dụng. SHA-256 của chứng chỉ là `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Bản cài từ Google Play do Play cập nhật.
 - **Những gì không làm được trên Android:** không có Chế độ nâng cao (vì cần root). Android chỉ cho phép một VPN tại một thời điểm, nên Shroudly và một ứng dụng VPN khác không thể bật cùng lúc. Với **Chỉ proxy** (xem ở trên), Shroudly để VPN cho ứng dụng kia.
+- **Từ 2.6.52:** tiện ích màn hình chính và **Giúp qua thiết bị này** trong Cài đặt: Shroudly giúp người dân ở các nước bị kiểm duyệt khi bảo vệ đang bật và điện thoại đang sạc qua Wi-Fi.
 
 ### Android TV và Google TV
 
 Cùng một APK chạy được trên Android TV và Google TV (Android 8 trở lên, từ Shroudly 2.6.50) và bao gồm mọi ứng dụng trên TV: YouTube, trình duyệt, ứng dụng xem phim. Chuyển APK sang TV bằng ứng dụng quản lý tệp hoặc "Send files to TV", mở nó và cho phép cài đặt; sau đó Shroudly nằm trong hàng ứng dụng của TV. Dùng bằng remote: các phím mũi tên đưa khung đến công tắc tròn, OK bật bảo vệ. Android hỏi một lần để cho phép VPN: nhấn xuống, rồi chuyển đến **OK**.
 
-### iPhone và iPad
+### iPhone, iPad, Mac và Apple TV
 
-Shroudly cho iPhone và iPad cần iOS 16 trở lên. Cho đến khi có trên App Store, mỗi [bản phát hành](https://github.com/umutxyp/Shroudly/releases/latest) đều kèm tệp `Shroudly-…-iOS.ipa`.
+Shroudly chạy trên iPhone và iPad (iOS 16 trở lên), Mac (macOS 13 trở lên) và Apple TV (tvOS 17 trở lên), và sắp có trên App Store. Trong lúc chờ, mỗi [bản phát hành](https://github.com/umutxyp/Shroudly/releases/latest) có `Shroudly-…-iOS.ipa` cho iPhone và iPad: cài bằng **TrollStore** hoặc ký bằng tài khoản nhà phát triển Apple **trả phí** (Apple ID miễn phí sẽ bỏ quyền VPN).
 
-1. Cài `.ipa` bằng **TrollStore** (iOS 16.0–16.6.1, 16.7 RC và 17.0), hoặc ký bằng tài khoản nhà phát triển Apple **trả phí**. Ký bằng Apple ID miễn phí (AltStore, SideStore, Sideloadly và tương tự) sẽ mất quyền VPN: khi đó iOS không bao giờ hỏi, và Shroudly báo điều đó trên màn hình chính.
-2. Mở Shroudly và chạm vào nút lớn.
-3. iOS hỏi có cho Shroudly thêm cấu hình VPN không. Hãy cho phép: VPN ở ngay trên thiết bị, không có gì đi qua máy chủ của chúng tôi.
+1. Mở Shroudly và chạm vào nút lớn (trên Apple TV, nhấn bằng điều khiển).
+2. Cho phép cấu hình VPN mà hệ thống hỏi: VPN ở lại trên thiết bị, không gì đi qua máy chủ của chúng tôi.
 
-- **Mọi ứng dụng đều đi qua Shroudly**, với cùng các kỹ thuật tự động và DNS mã hóa như trên máy tính và Android.
-- **Cài đặt:** **Chiến lược vượt chặn**, **Tắt QUIC**, **Tắt IPv6**, **Luôn giữ bảo vệ bật** (bảo vệ tự quay lại sau khi khởi động lại hoặc bị ngắt), **Máy chủ riêng** (khi dùng, màn hình chính hiển thị địa chỉ mà các trang web thấy) và **Ngôn ngữ**.
-- **Giới thiệu:** **Giúp người ở các nước bị kiểm duyệt** (Conduit của Psiphon), **Chính sách quyền riêng tư** và **Chia sẻ nhật ký**.
-- **Những gì không làm được trên iPhone và iPad:** chế độ nâng cao, chặn quảng cáo, và chỉ cho một số ứng dụng đi qua Shroudly; iOS không cho phép.
+- **Mọi ứng dụng đều đi qua Shroudly**, với thống kê trực tiếp trên màn hình chính.
+- **Cài đặt:** kỹ thuật, màu nhấn, tắt QUIC và IPv6, **Luôn giữ bảo vệ bật**, **Tính tôi vào tổng số trực tuyến**, **Chặn quảng cáo và trình theo dõi**, **Máy chủ DNS** của riêng bạn và **Máy chủ riêng**.
+- **Tiện ích** cho Màn hình chính, Màn hình khóa và màn hình nền Mac, công tắc trong **Trung tâm điều khiển** (iOS 18) và **Phím tắt** để bật tắt.
+- **Giới thiệu → Giúp qua thiết bị này:** khi ứng dụng đang mở (trên Mac, khi đang chạy), Shroudly giúp người dân ở các nước bị kiểm duyệt qua Snowflake của Tor.
+- **Không thể trên thiết bị Apple:** chế độ nâng cao và chỉ cho một số ứng dụng đi qua Shroudly.
 
 ## Lần đầu sử dụng
 
@@ -181,6 +182,8 @@ Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Nh
 Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nhớ trên máy tính của bạn, trong một thời gian có hạn, và không bao giờ được gửi đi đâu. Mô tả đầy đủ, kèm liên kết tới chính sách quyền riêng tư của từng dịch vụ, có trong [README](https://github.com/umutxyp/Shroudly#privacy).
 
 **Ứng dụng Android** cũng không thu thập gì. Ứng dụng được tính vào cùng bộ đếm trực tuyến theo đúng cách đó (chỉ trong lúc bảo vệ đang bật, qua kết nối được bảo vệ; tắt trong Cài đặt → **Tính tôi vào tổng số trực tuyến**), và ngoài ra chỉ kết nối tới các trang web và ứng dụng bạn dùng, các máy chủ DNS mã hóa, và tối đa mỗi sáu giờ một lần tới GitHub để xem có phiên bản mới không (ở bản cài từ APK; ứng dụng không bao giờ tự tải về hay cài đặt gì). Không có dữ liệu nào của ứng dụng được sao lưu hay chép sang thiết bị khác, vì dữ liệu đó có cả thông tin về những trang bị chặn đã được mở. Khi bật **Chặn quảng cáo và trình theo dõi**, ứng dụng còn tải danh sách quảng cáo và trình theo dõi từ GitHub mỗi tuần một lần.
+
+**Ứng dụng App Store** (iPhone, iPad, Mac, Apple TV) cũng không thu thập gì. Ứng dụng được đếm theo cùng cách khi **Tính tôi vào tổng số trực tuyến** bật, chỉ tải danh sách quảng cáo mỗi tuần một lần khi **Chặn quảng cáo và trình theo dõi** bật, và chỉ liên hệ Snowflake của Tor khi **Giúp qua thiết bị này** bật. Chính sách đầy đủ: [codeshare.me/projects/shroudly/privacy](https://codeshare.me/projects/shroudly/privacy).
 
 ## Báo cáo sự cố
 

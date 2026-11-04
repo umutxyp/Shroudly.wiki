@@ -66,23 +66,24 @@ Shroudly untuk Android memerlukan Android 8 atau lebih baru, tanpa perlu root. S
 - **Memberi tahu saat perlindungan berhenti:** jika aplikasi VPN lain atau Android mematikannya, atau sebuah kesalahan menghentikannya, notifikasi akan memberi tahu Anda, sehingga Anda tahu aplikasi Anda sedang terhubung langsung.
 - **Pembaruan:** APK dari GitHub memberi tahu sekali saat versi baru keluar. Ketuk **Unduh dan pasang**: Shroudly mengunduhnya, memeriksa bahwa versi itu ditandatangani dengan kunci proyek sendiri, lalu Android meminta konfirmasi Anda; pertama kali, Android meminta Anda mengizinkan Shroudly memasang aplikasi. SHA-256 sertifikatnya `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Salinan dari Google Play diperbarui oleh Play.
 - **Yang tidak bisa dilakukan di Android:** Mode Lanjutan tidak tersedia (karena memerlukan root). Android hanya mengizinkan satu VPN pada satu waktu, jadi Shroudly dan aplikasi VPN lain tidak bisa aktif bersamaan. Dengan **Hanya proxy** (lihat di atas), Shroudly menyerahkan VPN ke aplikasi lain.
+- **Sejak 2.6.52:** widget layar utama dan **Bantu lewat perangkat ini** di Pengaturan: Shroudly membantu orang di negara yang disensor selama perlindungan menyala dan ponsel mengisi daya di Wi-Fi.
 
 ### Android TV dan Google TV
 
 APK yang sama berjalan di Android TV dan Google TV (Android 8 atau lebih baru, sejak Shroudly 2.6.50) dan mencakup semua aplikasi di TV: YouTube, browser, aplikasi streaming. Pindahkan APK ke TV dengan aplikasi pengelola file atau "Send files to TV", buka, dan izinkan pemasangan; Shroudly lalu ada di deretan aplikasi TV. Gunakan dengan remote: tombol panah memindahkan bingkai ke sakelar bulat dan OK menyalakan perlindungan. Android sekali meminta izin VPN: tekan ke bawah, lalu pindah ke **OK**.
 
-### iPhone dan iPad
+### iPhone, iPad, Mac, dan Apple TV
 
-Shroudly untuk iPhone dan iPad perlu iOS 16 atau yang lebih baru. Sampai tersedia di App Store, setiap [rilis](https://github.com/umutxyp/Shroudly/releases/latest) menyertakannya sebagai `Shroudly-…-iOS.ipa`.
+Shroudly berjalan di iPhone dan iPad (iOS 16 atau lebih baru), Mac (macOS 13 atau lebih baru), dan Apple TV (tvOS 17 atau lebih baru), dan segera hadir di App Store. Sampai saat itu setiap [rilis](https://github.com/umutxyp/Shroudly/releases/latest) berisi `Shroudly-…-iOS.ipa` untuk iPhone dan iPad: pasang dengan **TrollStore** atau tanda tangani dengan akun pengembang Apple **berbayar** (Apple ID gratis menghapus izin VPN-nya).
 
-1. Pasang `.ipa` dengan **TrollStore** (iOS 16.0–16.6.1, 16.7 RC, dan 17.0), atau tandatangani dengan akun pengembang Apple **berbayar**. Menandatanganinya dengan Apple ID gratis (AltStore, SideStore, Sideloadly, dan sejenisnya) menghapus izin VPN-nya: iOS lalu tidak pernah memintanya, dan Shroudly mengatakannya di layar utama.
-2. Buka Shroudly dan ketuk tombol besar.
-3. iOS bertanya apakah Shroudly boleh menambahkan konfigurasi VPN. Izinkan: VPN tetap di perangkat, dan tidak ada yang lewat server kami.
+1. Buka Shroudly dan ketuk tombol besar (di Apple TV, tekan dengan remote).
+2. Izinkan konfigurasi VPN yang diminta sistem: VPN tetap di perangkat, dan tidak ada yang lewat server kami.
 
-- **Setiap aplikasi lewat Shroudly**, dengan teknik otomatis dan DNS terenkripsi yang sama seperti di komputer dan Android.
-- **Pengaturan:** **Strategi penembusan**, **Matikan QUIC**, **Matikan IPv6**, **Biarkan perlindungan tetap aktif** (perlindungan kembali sendiri setelah dimulai ulang atau terputus), **Server sendiri** (dengannya layar utama menampilkan alamat yang dilihat situs) dan **Bahasa**.
-- **Tentang:** **Bantu orang di negara yang disensor** (Conduit dari Psiphon), **Kebijakan privasi** dan **Bagikan log**.
-- **Yang tidak bisa di iPhone dan iPad:** mode lanjutan, memblokir iklan, dan hanya melewatkan sebagian aplikasi lewat Shroudly; iOS tidak mengizinkannya.
+- **Semua aplikasi lewat Shroudly**, dengan statistik langsung di layar utama.
+- **Pengaturan:** teknik, warna aksen, QUIC dan IPv6 mati, **Biarkan perlindungan tetap aktif**, **Hitung saya dalam jumlah pengguna online**, **Blokir iklan dan pelacak**, **Server DNS** milikmu sendiri, dan **Server sendiri**.
+- **Widget** di Layar Utama, Layar Terkunci, dan desktop Mac, tombol di **Pusat Kontrol** (iOS 18), dan **Pintasan** untuk memulai dan menghentikan.
+- **Tentang → Bantu lewat perangkat ini:** selama aplikasi terbuka (di Mac, selama berjalan), Shroudly membantu orang di negara yang disensor lewat Snowflake milik Tor.
+- **Tidak bisa di perangkat Apple:** mode lanjutan dan melewatkan hanya sebagian aplikasi lewat Shroudly.
 
 ## Pertama kali memakai
 
@@ -181,6 +182,8 @@ Shroudly tidak mengumpulkan data pribadi dan tidak memakai akun. Satu-satunya ya
 Teknik yang berhasil membuka tiap situs terblokir hanya diingat di komputer Anda, untuk waktu yang terbatas, dan tidak pernah dikirim ke mana pun. Penjelasan lengkapnya, beserta tautan ke kebijakan privasi setiap layanan, ada di [README](https://github.com/umutxyp/Shroudly#privacy).
 
 **Aplikasi Android** juga tidak mengumpulkan apa pun. Aplikasi ini dihitung dalam penghitung langsung yang sama dengan cara yang persis sama (hanya selama perlindungan aktif, melalui koneksi yang dilindungi; matikan di Pengaturan → **Hitung saya dalam jumlah pengguna online**), dan selain itu hanya menghubungi situs dan aplikasi yang Anda gunakan, server DNS terenkripsi, dan paling sering sekali setiap enam jam GitHub, untuk melihat apakah ada versi baru (pada versi yang dipasang dari APK; aplikasi ini tidak pernah mengunduh atau memasang apa pun sendiri). Tidak ada datanya yang dicadangkan atau disalin ke perangkat lain, karena data itu juga mencakup situs terblokir mana saja yang pernah dibuka. Saat **Blokir iklan dan pelacak** aktif, aplikasi juga mengunduh daftar iklan dan pelacak dari GitHub seminggu sekali.
+
+**Aplikasi App Store** (iPhone, iPad, Mac, Apple TV) juga tidak mengumpulkan apa pun. Aplikasi ini dihitung dengan cara yang sama saat **Hitung saya dalam jumlah pengguna online** menyala, mengunduh daftar iklan seminggu sekali hanya dengan **Blokir iklan dan pelacak**, dan menghubungi Snowflake milik Tor hanya dengan **Bantu lewat perangkat ini**. Kebijakan lengkap: [codeshare.me/projects/shroudly/privacy](https://codeshare.me/projects/shroudly/privacy).
 
 ## Melaporkan masalah
 

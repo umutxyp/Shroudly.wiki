@@ -66,23 +66,24 @@ Android üçün Shroudly Android 8 və ya daha yeni versiya tələb edir, root l
 - **Qoruma dayananda xəbər verir:** başqa VPN tətbiqi və ya Android onu söndürsə, yaxud bir xəta onu dayandırsa, bildiriş bunu deyir; beləliklə tətbiqlərinin birbaşa qoşulduğunu bilirsən.
 - **Yeniləmələr:** GitHub-dakı APK yeni versiya çıxanda bir dəfə xəbər verir. **Endir və quraşdır** düyməsinə toxun: Shroudly onu endirir, layihənin öz açarı ilə imzalandığını yoxlayır və Android təsdiq istəyir; ilk dəfə Android Shroudly-yə tətbiq quraşdırmağa icazə verməyini istəyir. Sertifikatın SHA-256 dəyəri: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Google Play-dən quraşdırılan nüsxəni Play yeniləyir.
 - **Android-də edə bilmədikləri:** Təkmil rejim yoxdur (root tələb edərdi). Android eyni anda yalnız bir VPN-ə icazə verir, buna görə Shroudly və başqa VPN tətbiqi birlikdə açıq ola bilməz. **Yalnız proksi** seçiləndə (yuxarıya bax) Shroudly VPN-i digər tətbiqə buraxır.
+- **2.6.52-dən:** əsas ekran vidceti və ayarlarda **Bu cihaz vasitəsilə kömək et**: qoruma açıq olanda və telefon Wi-Fi-da şarj olanda Shroudly senzura olan ölkələrdəki insanlara kömək edir.
 
 ### Android TV və Google TV
 
 Eyni APK Android TV və Google TV-də də işləyir (Android 8 və ya daha yeni, Shroudly 2.6.50-dən) və televizordakı bütün tətbiqləri əhatə edir: YouTube, brauzerlər, yayım tətbiqləri. APK-nı fayl meneceri tətbiqi və ya "Send files to TV" ilə televizora köçürün, açın və quraşdırmaya icazə verin; bundan sonra Shroudly televizorun tətbiqlər sırasındadır. Pultla istifadə olunur: oxlar çərçivəni dairəvi düyməyə aparır, OK qorumanı yandırır. Android bir dəfə VPN icazəsi istəyir: aşağı basın, sonra **OK**-yə keçin.
 
-### iPhone və iPad
+### iPhone, iPad, Mac və Apple TV
 
-iPhone və iPad üçün Shroudly iOS 16 və ya daha yenisini tələb edir. App Store-a gələnə qədər hər [buraxılışda](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` kimi var.
+Shroudly iPhone və iPad-də (iOS 16 və ya yeni), Mac-da (macOS 13 və ya yeni) və Apple TV-də (tvOS 17 və ya yeni) işləyir və tezliklə App Store-a gəlir. O vaxta qədər hər [buraxılışda](https://github.com/umutxyp/Shroudly/releases/latest) iPhone və iPad üçün `Shroudly-…-iOS.ipa` var: onu **TrollStore** ilə quraşdırın və ya **ödənişli** Apple tərtibatçı hesabı ilə imzalayın (pulsuz Apple ID VPN icazəsini silir).
 
-1. `.ipa`-nı **TrollStore** ilə quraşdırın (iOS 16.0–16.6.1, 16.7 RC və 17.0) və ya **ödənişli** Apple developer hesabı ilə imzalayın. Pulsuz Apple ID ilə imzalamaq (AltStore, SideStore, Sideloadly və bənzərləri) VPN icazəsini silir: onda iOS heç soruşmur, Shroudly da bunu əsas ekranda deyir.
-2. Shroudly-ni açın və böyük düyməyə toxunun.
-3. iOS Shroudly-nin VPN konfiqurasiyası əlavə etməsinə icazə verib-verməyəcəyinizi soruşur. İcazə verin: VPN cihazda qalır, heç nə bizim serverimizdən keçmir.
+1. Shroudly-ni açın və böyük düyməyə toxunun (Apple TV-də pultla basın).
+2. Sistemin istədiyi VPN konfiqurasiyasına icazə verin: VPN cihazda qalır, heç nə bizim serverlərimizdən keçmir.
 
-- **Hər tətbiq Shroudly-dən keçir**, kompüterdəki və Android-dəki eyni avtomatik texnikalar və şifrəli DNS ilə.
-- **Ayarlar:** **Yan keçmə strategiyası**, **QUIC-i söndür**, **IPv6-nı söndür**, **Qorumanı açıq saxla** (qorunma yenidən başlatmadan və ya qırılmadan sonra özü qayıdır), **Öz serveriniz** (onunla əsas ekran saytların gördüyü ünvanı göstərir) və **Dil**.
-- **Haqqında:** **Senzuralı ölkələrdəki insanlara kömək et** (Psiphon-un Conduit-i), **Məxfilik siyasəti** və **Qeydləri paylaş**.
-- **iPhone və iPad-də edə bilmədikləri:** Qabaqcıl rejim, reklam bloklama və yalnız bəzi tətbiqləri Shroudly-dən keçirmək; iOS buna icazə vermir.
+- **Bütün tətbiqlər Shroudly-dən keçir**, əsas ekranda canlı statistika var.
+- **Ayarlar:** texnika, vurğu rəngi, QUIC və IPv6-nı söndürmək, **Qorumanı açıq saxla**, **Məni də canlı saya əlavə et**, **Reklamları və izləyiciləri blokla**, öz **DNS serveri** və **Öz serveriniz**.
+- Əsas ekran, kilid ekranı və Mac masaüstü üçün **vidcetlər**, **İdarəetmə Mərkəzində** düymə (iOS 18) və başlatmaq-dayandırmaq üçün **Qısayollar**.
+- **Haqqında → Bu cihaz vasitəsilə kömək et:** tətbiq açıq olduqca (Mac-da işlədikcə) Shroudly Tor şəbəkəsinin Snowflake-i vasitəsilə senzura olan ölkələrdəki insanlara kömək edir.
+- **Apple cihazlarında mümkün deyil:** təkmil rejim və yalnız bəzi tətbiqləri Shroudly-dən keçirmək.
 
 ## İlk işə salma
 
@@ -181,6 +182,8 @@ Shroudly şəxsi məlumat toplamır, hesab da yoxdur. Onun əlaqə saxladığı 
 Hansı bloklanmış saytın hansı üsulla açıldığı yalnız sənin kompüterində, məhdud müddət ərzində yadda saxlanılır və heç yerə göndərilmir. Hər xidmətin məxfilik siyasətinə keçidlərlə birlikdə tam təsvir [README](https://github.com/umutxyp/Shroudly#privacy) faylındadır.
 
 **Android tətbiqi** də heç nə toplamır. O, eyni canlı saya tam eyni qaydada qoşulur (yalnız qoruma açıq olarkən, qorunan bağlantı üzərindən; Ayarlar → **Məni də canlı saya əlavə et** ilə söndürülür), bundan başqa isə yalnız istifadə etdiyin saytlar və tətbiqlər, şifrələnmiş DNS serverləri ilə və yeni versiyanın çıxıb-çıxmadığını yoxlamaq üçün ən çoxu altı saatda bir dəfə GitHub ilə əlaqə saxlayır (APK-dan quraşdırılmış versiyada; özü heç nə yükləmir və quraşdırmır). Məlumatlarında hansı bloklanmış saytların açıldığı da olduğu üçün heç biri ehtiyat nüsxəyə düşmür və başqa cihaza köçürülmür. **Reklamları və izləyiciləri blokla** açıq olanda reklam və izləyici siyahısını da həftədə bir dəfə GitHub-dan yükləyir.
+
+**App Store tətbiqi** (iPhone, iPad, Mac, Apple TV) də heç nə toplamır. **Məni də canlı saya əlavə et** açıq olanda o da eyni cür sayılır, reklam siyahısını yalnız **Reklamları və izləyiciləri blokla** açıq olanda həftədə bir dəfə endirir və Tor-un Snowflake-inə yalnız **Bu cihaz vasitəsilə kömək et** açıq olanda qoşulur. Tam siyasət: [codeshare.me/projects/shroudly/privacy](https://codeshare.me/projects/shroudly/privacy).
 
 ## Problemi bildirmək
 

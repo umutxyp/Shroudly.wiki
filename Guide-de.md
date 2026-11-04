@@ -66,23 +66,24 @@ Shroudly für Android braucht Android 8 oder neuer und kein Root. Eine einzige A
 - **Shroudly sagt dir, wenn der Schutz endet:** Wenn eine andere VPN-App oder Android ihn ausschaltet oder ein Fehler ihn beendet, meldet das eine Benachrichtigung, damit du weißt, dass deine Apps sich direkt verbinden.
 - **Updates:** Die APK von GitHub sagt einmal Bescheid, wenn eine neue Version da ist. Tippe auf **Herunterladen und installieren**: Shroudly lädt sie herunter, prüft, ob sie mit dem eigenen Schlüssel des Projekts signiert ist, und Android fragt nach deiner Bestätigung; beim ersten Mal fragt Android, ob Shroudly Apps installieren darf. Der SHA-256 des Zertifikats ist `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Eine Kopie aus Google Play wird von Play aktualisiert.
 - **Was auf Android nicht geht:** Den Erweiterten Modus gibt es nicht (er bräuchte Root). Android erlaubt nur ein VPN gleichzeitig, deshalb können Shroudly und eine andere VPN-App nicht zusammen eingeschaltet sein. Mit **Nur Proxy** (siehe oben) überlässt Shroudly das VPN der anderen App.
+- **Ab 2.6.52:** ein Widget für den Startbildschirm und **Über dieses Gerät helfen** in den Einstellungen: Shroudly hilft Menschen in zensierten Ländern, solange der Schutz an ist und das Telefon im WLAN lädt.
 
 ### Android TV und Google TV
 
 Dieselbe APK läuft auf Android TV und Google TV (Android 8 oder neuer, ab Shroudly 2.6.50) und erfasst jede App auf dem Fernseher: YouTube, Browser, Streaming-Apps. Bring die APK mit einer Dateimanager-App oder „Send files to TV“ auf den Fernseher, öffne sie und erlaube die Installation; Shroudly steht dann in der App-Reihe des Fernsehers. Bedient wird es mit der Fernbedienung: Die Pfeile bewegen einen Rahmen zum runden Schalter, OK schaltet den Schutz ein. Android fragt einmal nach der VPN-Erlaubnis: nach unten drücken, dann zu **OK** gehen.
 
-### iPhone und iPad
+### iPhone, iPad, Mac und Apple TV
 
-Shroudly für iPhone und iPad braucht iOS 16 oder neuer. Bis es im App Store ist, liegt es jedem [Release](https://github.com/umutxyp/Shroudly/releases/latest) als `Shroudly-…-iOS.ipa` bei.
+Shroudly läuft auf iPhone und iPad (iOS 16 oder neuer), dem Mac (macOS 13 oder neuer) und Apple TV (tvOS 17 oder neuer) und kommt bald in den App Store. Bis dahin liegt jedem [Release](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` für iPhone und iPad bei: mit **TrollStore** installieren oder mit einem **kostenpflichtigen** Apple-Entwicklerkonto signieren (eine kostenlose Apple-ID entfernt die VPN-Berechtigung).
 
-1. Installiere die `.ipa` mit **TrollStore** (iOS 16.0–16.6.1, 16.7 RC und 17.0) oder signiere sie mit einem **kostenpflichtigen** Apple-Entwicklerkonto. Mit einer kostenlosen Apple-ID signiert (AltStore, SideStore, Sideloadly und ähnliche) verliert sie ihre VPN-Berechtigung: iOS fragt dann nie danach, und Shroudly sagt das auf dem Hauptbildschirm.
-2. Öffne Shroudly und tippe auf den großen Knopf.
-3. iOS fragt, ob Shroudly eine VPN-Konfiguration hinzufügen darf. Erlaube es: Das VPN bleibt auf dem Gerät, nichts läuft über einen Server von uns.
+1. Öffne Shroudly und tippe auf den großen Knopf (auf Apple TV mit der Fernbedienung drücken).
+2. Erlaube die VPN-Konfiguration, nach der das System fragt: Das VPN bleibt auf dem Gerät, nichts läuft über einen Server von uns.
 
-- **Jede App läuft über Shroudly**, mit denselben automatischen Techniken und demselben verschlüsselten DNS wie am Computer und unter Android.
-- **Optionen:** **Umgehungsstrategie**, **QUIC ausschalten**, **IPv6 ausschalten**, **Schutz eingeschaltet lassen** (der Schutz kommt nach einem Neustart oder Abbruch von selbst zurück), **Eigener Server** (damit zeigt der Hauptbildschirm die Adresse, die Websites sehen) und **Sprache**.
-- **Info:** **Menschen in zensierten Ländern helfen** (Psiphons Conduit), **Datenschutzerklärung** und **Protokoll teilen**.
-- **Was auf iPhone und iPad nicht geht:** der erweiterte Modus, Werbeblocker und nur einzelne Apps über Shroudly zu leiten; iOS erlaubt das nicht.
+- **Jede App läuft über Shroudly**, mit Live-Statistiken auf dem Hauptbildschirm.
+- **Einstellungen:** die Technik, die Akzentfarbe, QUIC und IPv6 aus, **Schutz eingeschaltet lassen**, **In der Live-Zählung mitzählen**, **Werbung und Tracker blockieren**, ein eigener **DNS-Server** und **Dein eigener Server**.
+- **Widgets** auf Home-Bildschirm, Sperrbildschirm und Mac-Schreibtisch, ein Schalter im **Kontrollzentrum** (iOS 18) und **Kurzbefehle** zum Starten und Stoppen.
+- **Über → Über dieses Gerät helfen:** Solange die App geöffnet ist (auf dem Mac, solange sie läuft), hilft Shroudly Menschen in zensierten Ländern über Snowflake von Tor.
+- **Auf Apple-Geräten nicht möglich:** der erweiterte Modus und nur einzelne Apps über Shroudly zu leiten.
 
 ## Der erste Start
 
@@ -181,6 +182,8 @@ Shroudly sammelt keine personenbezogenen Daten, und es gibt kein Konto. Die einz
 Welche Technik welche gesperrte Seite geöffnet hat, wird nur auf deinem Computer und nur für begrenzte Zeit gespeichert und nie irgendwohin gesendet. Die vollständige Beschreibung mit Links zu den Datenschutzerklärungen der einzelnen Dienste steht im [README](https://github.com/umutxyp/Shroudly#privacy).
 
 **Die Android-App** sammelt ebenfalls nichts. Sie wird in derselben Live-Zahl auf genau dieselbe Weise mitgezählt (nur solange der Schutz läuft, über die geschützte Verbindung; abschalten unter Optionen → **Mich bei der Live-Zahl mitzählen**) und nimmt sonst nur Verbindung zu den Seiten und Apps auf, die du nutzt, zu den verschlüsselten DNS-Resolvern und höchstens alle sechs Stunden zu GitHub, um nachzusehen, ob es eine neue Version gibt (in der aus der APK installierten Version; sie lädt nie von selbst etwas herunter und installiert nichts). Nichts davon wird gesichert oder auf ein anderes Gerät kopiert, weil zu ihren Daten auch gehört, welche gesperrten Seiten geöffnet wurden. Mit eingeschaltetem **Werbung und Tracker blockieren** lädt sie außerdem einmal pro Woche die Liste von Werbung und Trackern von GitHub.
+
+**Die App-Store-App** (iPhone, iPad, Mac, Apple TV) sammelt ebenfalls nichts. Sie wird genauso mitgezählt, wenn **In der Live-Zählung mitzählen** an ist, lädt die Werbeliste nur bei eingeschaltetem **Werbung und Tracker blockieren** einmal pro Woche und verbindet sich nur bei **Über dieses Gerät helfen** mit Snowflake von Tor. Die vollständige Richtlinie: [codeshare.me/projects/shroudly/privacy](https://codeshare.me/projects/shroudly/privacy).
 
 ## Ein Problem melden
 

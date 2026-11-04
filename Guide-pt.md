@@ -66,23 +66,24 @@ O Shroudly para Android precisa do Android 8 ou mais recente e não exige root. 
 - **Ele avisa quando a proteção para:** se outro app de VPN ou o Android a desligar, ou se um erro a interromper, uma notificação avisa, para você saber que seus apps estão se conectando diretamente.
 - **Atualizações:** o APK do GitHub avisa uma vez quando sai uma versão nova. Toque em **Baixar e instalar**: o Shroudly a baixa, confere se está assinada com a chave do projeto e o Android pede sua confirmação; na primeira vez, o Android pede que você permita ao Shroudly instalar apps. O SHA-256 do certificado é `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Uma cópia do Google Play é atualizada pelo Play.
 - **O que ele não faz no Android:** o modo Avançado não está disponível (precisaria de root). O Android só permite uma VPN por vez, então o Shroudly e outro app de VPN não podem ficar ligados ao mesmo tempo. Com **Só proxy** (veja acima), o Shroudly deixa a VPN para o outro app.
+- **Desde a 2.6.52:** um widget para o ecrã principal e **Ajudar por este dispositivo** nas Definições: o Shroudly ajuda pessoas em países censurados enquanto a proteção está ligada e o telefone carrega no Wi-Fi.
 
 ### Android TV e Google TV
 
 O mesmo APK funciona na Android TV e na Google TV (Android 8 ou mais recente, desde o Shroudly 2.6.50) e abrange todas as apps da TV: YouTube, navegadores, apps de streaming. Passe o APK para a TV com uma app de ficheiros ou com o "Send files to TV", abra-o e permita a instalação; o Shroudly fica então na fila de apps da TV. Usa-se com o controlo remoto: as setas levam um contorno até ao botão redondo e OK liga a proteção. O Android pede uma vez para permitir a VPN: carregue para baixo e depois vá até **OK**.
 
-### iPhone e iPad
+### iPhone, iPad, Mac e Apple TV
 
-O Shroudly para iPhone e iPad precisa do iOS 16 ou mais recente. Até chegar à App Store, cada [versão](https://github.com/umutxyp/Shroudly/releases/latest) o traz como `Shroudly-…-iOS.ipa`.
+O Shroudly funciona no iPhone e no iPad (iOS 16 ou mais recente), no Mac (macOS 13 ou mais recente) e na Apple TV (tvOS 17 ou mais recente), e está a chegar à App Store. Até lá, cada [versão](https://github.com/umutxyp/Shroudly/releases/latest) traz `Shroudly-…-iOS.ipa` para iPhone e iPad: instale-o com o **TrollStore** ou assine-o com uma conta de programador Apple **paga** (um ID Apple gratuito remove a permissão de VPN).
 
-1. Instale o `.ipa` com o **TrollStore** (iOS 16.0–16.6.1, 16.7 RC e 17.0) ou assine-o com uma conta de desenvolvedor da Apple **paga**. Assiná-lo com um Apple ID gratuito (AltStore, SideStore, Sideloadly e parecidos) remove a permissão de VPN: o iOS então nunca a pede, e o Shroudly diz isso na tela principal.
-2. Abra o Shroudly e toque no botão grande.
-3. O iOS pergunta se o Shroudly pode adicionar uma configuração de VPN. Permita: a VPN fica no aparelho, e nada passa por um servidor nosso.
+1. Abra o Shroudly e toque no botão grande (na Apple TV, carregue com o comando).
+2. Permita a configuração de VPN que o sistema pede: a VPN fica no dispositivo e nada passa por um servidor nosso.
 
-- **Todo app passa pelo Shroudly**, com as mesmas técnicas automáticas e o mesmo DNS criptografado do computador e do Android.
-- **Ajustes:** **Estratégia de evasão**, **Desativar QUIC**, **Desativar IPv6**, **Manter a proteção ligada** (a proteção volta sozinha depois de reiniciar ou cair), **Seu próprio servidor** (com ele, a tela principal mostra o endereço que os sites veem) e **Idioma**.
-- **Sobre:** **Ajudar pessoas em países com censura** (o Conduit do Psiphon), **Política de privacidade** e **Compartilhar registros**.
-- **O que ele não faz no iPhone e no iPad:** o modo avançado, bloquear anúncios e passar só alguns apps pelo Shroudly; o iOS não permite.
+- **Todas as apps passam pelo Shroudly**, com estatísticas ao vivo no ecrã principal.
+- **Definições:** a técnica, a cor de destaque, QUIC e IPv6 desligados, **Manter a proteção ligada**, **Contar-me no total ao vivo**, **Bloquear anúncios e rastreadores**, o seu próprio **servidor DNS** e **O seu próprio servidor**.
+- **Widgets** no ecrã principal, no ecrã bloqueado e na secretária do Mac, um botão no **Centro de controlo** (iOS 18) e **Atalhos** para iniciar e parar.
+- **Sobre → Ajudar por este dispositivo:** enquanto a app está aberta (num Mac, enquanto está em execução), o Shroudly ajuda pessoas em países censurados através do Snowflake do Tor.
+- **Não é possível em dispositivos Apple:** o modo avançado e enviar só algumas apps pelo Shroudly.
 
 ## Primeiro uso
 
@@ -181,6 +182,8 @@ O Shroudly não coleta dados pessoais e não tem contas. Ele só se comunica com
 A técnica que abriu cada site bloqueado fica guardada só no seu computador, por um tempo limitado, e nunca é enviada para lugar nenhum. A descrição completa, com links para a política de privacidade de cada serviço, está no [README](https://github.com/umutxyp/Shroudly#privacy).
 
 **O app para Android** também não coleta nada. Ele entra na mesma contagem ao vivo exatamente do mesmo jeito (só enquanto a proteção estiver ativa, pela conexão protegida; desative em Ajustes → **Me incluir na contagem ao vivo**) e, fora isso, só se comunica com os sites e apps que você usa, com os resolvedores de DNS criptografado e, no máximo uma vez a cada seis horas, com o GitHub, para ver se saiu uma versão nova (na versão instalada pelo APK; ele nunca baixa nem instala nada sozinho). Nada dele entra em backup nem é copiado para outro aparelho, porque os dados dele incluem quais sites bloqueados foram abertos. Com **Bloquear anúncios e rastreadores** ligado, também baixa do GitHub a lista de anúncios e rastreadores uma vez por semana.
+
+**A app da App Store** (iPhone, iPad, Mac, Apple TV) também não recolhe nada. É contada da mesma forma quando **Contar-me no total ao vivo** está ligado, transfere a lista de anúncios uma vez por semana apenas com **Bloquear anúncios e rastreadores** ligado e só contacta o Snowflake do Tor com **Ajudar por este dispositivo** ligado. A política completa: [codeshare.me/projects/shroudly/privacy](https://codeshare.me/projects/shroudly/privacy).
 
 ## Como relatar um problema
 

@@ -66,23 +66,24 @@ Shroudly ji bo Android, Android 8 an nûtir hewce dike; root ne pêwîst e. Yek 
 - **Dema parastin raweste, dibêje:** heke sepaneke din a VPN an Android wê bigire, an xeletiyek wê rawestîne, agahdariyek vê yekê dibêje, da ku tu bizanî sepanên te rasterast girê didin.
 - **Nûkirin:** APK-ya ji GitHubê dema guhertoyeke nû derkeve carekê dibêje. Li **Daxe û saz bike** bitikîne: Shroudly wê daxe, kontrol dike ku bi mifteya projeyê ya xwe hatiye îmzekirin, û Android pejirandina te dixwaze; cara yekem Android dixwaze ku tu destûrê bidî Shroudly ku sepanan saz bike. SHA-256 ya sertîfîkayê: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Kopiya ji Google Playê Play nû dike.
 - **Tiştên ku li ser Android nikare bike:** Moda pêşketî tune ye (dê root hewce bikira). Android di heman demê de tenê destûrê dide yek VPN, ji ber vê yekê Shroudly û sepaneke din a VPN nikarin bi hev re vekirî bin. Bi **Tenê proksî** (li jor binêre) Shroudly VPN-ê ji sepana din re dihêle.
+- **Ji 2.6.52 ve:** wîdgeteke ekrana sereke û **Bi rêya vê amûrê alîkarî bike** di mîhengan de: dema parastin vekirî ye û telefon bi Wi-Fi tê şarjkirin, Shroudly alîkariya mirovên li welatên sansûrkirî dike.
 
 ### Android TV û Google TV
 
 Heman APK li ser Android TV û Google TV jî dixebite (Android 8 an nûtir, ji Shroudly 2.6.50 ve) û hemû sepanên TV-yê digire: YouTube, gerok, sepanên weşanê. APK-ê bi sepaneke rêveberiya pelan an bi "Send files to TV" bişînin TV-yê, vekin û destûra sazkirinê bidin; paşê Shroudly di rêza sepanên TV-yê de ye. Bi kontrola dûr tê bikaranîn: tîr çarçoveyekê dibin ser bişkoka girover û OK parastinê vedike. Android carekê destûra VPN-ê dixwaze: berjêr bitikînin, paşê herin ser **OK**.
 
-### iPhone û iPad
+### iPhone, iPad, Mac û Apple TV
 
-Shroudly ji bo iPhone û iPad iOS 16 an nûtir dixwaze. Heta ku bigihîje App Store, di her [weşanê](https://github.com/umutxyp/Shroudly/releases/latest) de wek `Shroudly-…-iOS.ipa` heye.
+Shroudly li ser iPhone û iPad (iOS 16 an nûtir), Mac (macOS 13 an nûtir) û Apple TV (tvOS 17 an nûtir) dixebite û zû tê App Store. Heta wê demê her [weşanek](https://github.com/umutxyp/Shroudly/releases/latest) ji bo iPhone û iPad `Shroudly-…-iOS.ipa` heye: wê bi **TrollStore** saz bike an bi hesabekî pêşdebirê Apple yê **bi pere** îmze bike (Apple ID-ya belaş destûra VPN radike).
 
-1. `.ipa` bi **TrollStore** saz bike (iOS 16.0–16.6.1, 16.7 RC û 17.0), an bi hesabekî pêşdebiran ê Apple yê **bi pere** îmze bike. Îmzekirin bi Apple ID-ya belaş (AltStore, SideStore, Sideloadly û yên wek wan) destûra VPN radike: wê demê iOS qet napirse, û Shroudly vê li ser ekrana sereke dibêje.
-2. Shroudly veke û li bişkoka mezin bitikîne.
-3. iOS dipirse gelo Shroudly dikare mîhengek VPN zêde bike. Destûrê bide: VPN li ser amûrê dimîne, û tiştek di ser pêşkêşkareke me re naçe.
+1. Shroudly veke û bişkoka mezin bitikîne (li ser Apple TV bi kontrola dûr).
+2. Destûrê bide mîhenga VPN ya ku pergal dixwaze: VPN li ser amûrê dimîne û tiştek di serverên me re derbas nabe.
 
-- **Her sepan di ser Shroudly re diçe**, bi heman teknîkên xweber û DNS-a şîfrekirî ya li ser komputer û Android.
-- **Mîheng:** **Stratejiya derbaskirinê**, **QUIC'ê bigire**, **IPv6'ê bigire**, **Parastinê vekirî bihêle** (parastin piştî ji nû ve destpêkirinê an qutbûnê bi xwe vedigere), **Pêşkêşkara te ya xwe** (pê re ekrana sereke navnîşana ku malper dibînin nîşan dide) û **Ziman**.
-- **Derbarê:** **Alîkariya mirovên li welatên bi sansûr bike** (Conduit ya Psiphon), **Polîtîkaya nepeniyê** û **Tomaran parve bike**.
-- **Tiştên ku li ser iPhone û iPad nikare bike:** moda pêşketî, astengkirina reklaman û tenê hin sepanan di ser Shroudly re derbas kirin; iOS destûr nade.
+- **Hemû sepan di Shroudly re derbas dibin**, bi statîstîkên zindî li ser ekrana sereke.
+- **Mîheng:** teknîk, rengê balkêş, girtina QUIC û IPv6, **Parastinê vekirî bihêle**, **Min jî têxe hejmara zindî**, **Reklam û şopîneran asteng bike**, **Pêşkêşkara DNS** ya te ya xwe û **Pêşkêşkara te ya xwe**.
+- **Wîdget** ji bo ekrana sereke, ekrana kilîtê û sermaseya Mac, bişkokek di **Navenda Kontrolê** de (iOS 18) û **Kurterê** ji bo destpêkirin û rawestandinê.
+- **Derbarê ← Bi rêya vê amûrê alîkarî bike:** heta ku sepan vekirî be (li ser Mac heta ku dixebite), Shroudly bi rêya Snowflake ya Tor alîkariya mirovên li welatên sansûrkirî dike.
+- **Li ser amûrên Apple ne gengaz e:** moda pêşketî û derbaskirina tenê hin sepanan di Shroudly re.
 
 ## Destpêka yekem
 
@@ -181,6 +182,8 @@ Shroudly daneyên kesane berhev nake û hesab jî tune. Ew tenê bi van re têki
 Kîjan rêbazê kîjan malpera astengkirî vekir, tenê li ser komputera te û ji bo demeke sînordar tê tomarkirin û ti carî ji derekê re nayê şandin. Danasîna tevahî, bi lînkên polîtîkaya nepenîtiyê ya her xizmetekê re, di [README](https://github.com/umutxyp/Shroudly#privacy) de ye.
 
 **Sepana Android** jî tiştekî berhev nake. Ew jî tam bi heman awayî di heman hejmara zindî de tê hejmartin (tenê dema parastin vekirî be, bi riya girêdana parastî; bi Mîheng → **Min jî têxe hejmara zindî** tê girtin), û ji bilî vê ew tenê bi malper û sepanên ku tu bikar tînî, bi serverên DNS-a şîfrekirî re û herî zêde her şeş saetan carekê bi GitHub re têkilî datîne, da ku bibîne ka guhertoyeke nû derketiye an na (di guhertoya ku ji APK hatiye sazkirin de; bi xwe ti tiştî danaxîne û saz nake). Ji ber ku di daneyên wê de kîjan malperên astengkirî hatine vekirin jî heye, tiştek ji wê nakeve paşkeftinê û nayê kopîkirin li cîhazeke din. Dema **Reklam û şopîneran asteng bike** vekirî be, ew her wiha hefteyê carekê lîsteya reklam û şopîneran ji GitHub-ê dadixe.
+
+**Sepana App Store** (iPhone, iPad, Mac, Apple TV) jî tiştek kom nake. Dema **Min jî têxe hejmara zindî** vekirî be bi heman awayî tê hejmartin, lîsteya reklaman tenê bi **Reklam û şopîneran asteng bike** hefteyê carekê dadixe û tenê bi **Bi rêya vê amûrê alîkarî bike** bi Snowflake ya Tor ve girê dide. Siyaseta temam: [codeshare.me/projects/shroudly/privacy](https://codeshare.me/projects/shroudly/privacy).
 
 ## Ragihandina pirsgirêkê
 

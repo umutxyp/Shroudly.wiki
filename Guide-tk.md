@@ -66,23 +66,24 @@ Android üçin Shroudly-e Android 8 ýa-da ondan täzesi gerek, root talap edilm
 - **Gorag duranda habar berýär:** başga bir VPN programmasy ýa-da Android ony öçürse ýa-da bir ýalňyşlyk ony togtatsa, bildiriş muny aýdýar, şeýlelikde programmalaryňyzyň göni birikýändigini bilýärsiňiz.
 - **Täzelenmeler:** GitHub-dan alnan APK täze wersiýa çykanda bir gezek habar berýär. **Ýükläp alyň we gurnaň** düwmesine basyň: Shroudly ony ýükläp alýar, taslamanyň öz açary bilen gol çekilendigini barlaýar we Android tassyklamagyňyzy soraýar; ilkinji gezek Android Shroudly-e programma gurnamaga rugsat bermegi soraýar. Sertifikatyň SHA-256 bahasy: `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. Google Play-den gurlan nusgany Play täzeleýär.
 - **Android-de edip bilmeýän zatlary:** Giňişleýin tertip ýok (onuň üçin root gerek bolardy). Android bir wagtda diňe bir VPN-e rugsat berýär, şonuň üçin Shroudly we başga bir VPN programmasy bilelikde açyk bolup bilmeýär. **Diňe proksi** saýlananda (ýokarda serediň) Shroudly VPN-i beýleki programma galdyrýar.
+- **2.6.52-den başlap:** esasy ekran widjeti we sazlamalarda **Şu enjam arkaly kömek et**: gorag açyk we telefon Wi-Fi arkaly zarýad alýarka Shroudly senzuraly ýurtlardaky adamlara kömek edýär.
 
 ### Android TV we Google TV
 
 Şol bir APK Android TV we Google TV-de hem işleýär (Android 8 ýa-da täzesi, Shroudly 2.6.50-den başlap) we telewizordaky ähli programmalary öz içine alýar: YouTube, brauzerler, ýaýlym programmalary. APK-ny faýl dolandyryjy programma ýa-da "Send files to TV" bilen telewizora geçiriň, açyň we gurnamaga rugsat beriň; şondan soň Shroudly telewizoryň programmalar hatarynda bolar. Pult bilen ulanylýar: oklar çarçuwany tegelek düwmä eltýär, OK goragy açýar. Android bir gezek VPN rugsadyny soraýar: aşak basyň, soňra **OK**-a geçiň.
 
-### iPhone we iPad
+### iPhone, iPad, Mac we Apple TV
 
-iPhone we iPad üçin Shroudly iOS 16 ýa-da täzesini isleýär. App Store-a gelýänçä, her [neşirde](https://github.com/umutxyp/Shroudly/releases/latest) `Shroudly-…-iOS.ipa` hökmünde bar.
+Shroudly iPhone we iPad-da (iOS 16 ýa-da täzesi), Mac-da (macOS 13 ýa-da täzesi) we Apple TV-de (tvOS 17 ýa-da täzesi) işleýär we ýakyn wagtda App Store-a çykar. Oňa çenli her [neşirde](https://github.com/umutxyp/Shroudly/releases/latest) iPhone we iPad üçin `Shroudly-…-iOS.ipa` bar: ony **TrollStore** bilen guruň ýa-da **tölegli** Apple işläp düzüji hasaby bilen gol çekiň (mugt Apple ID VPN rugsadyny aýyrýar).
 
-1. `.ipa`-ny **TrollStore** bilen guruň (iOS 16.0–16.6.1, 16.7 RC we 17.0) ýa-da **tölegli** Apple işläp düzüji hasaby bilen gol çekiň. Mugt Apple ID bilen gol çekmek (AltStore, SideStore, Sideloadly we meňzeşleri) VPN rugsadyny aýyrýar: şonda iOS hiç soramaýar, Shroudly hem muny esasy ekranda aýdýar.
-2. Shroudly-ny açyň we uly düwmä basyň.
-3. iOS Shroudly-nyň VPN sazlamasyny goşmagyna rugsat berjekdigiňizi soraýar. Rugsat beriň: VPN enjamda galýar, hiç zat biziň serwerimizden geçmeýär.
+1. Shroudly-ny açyň we uly düwmä basyň (Apple TV-de pult bilen).
+2. Ulgamyň soraýan VPN konfigurasiýasyna rugsat beriň: VPN enjamda galýar, hiç zat biziň serwerlerimizden geçmeýär.
 
-- **Her programma Shroudly-den geçýär**, kompýuterdäki we Android-däki şol bir awtomatik usullar we şifrlenen DNS bilen.
-- **Sazlamalar:** **Aýlanyp geçiş strategiýasy**, **QUIC-i öçür**, **IPv6-ny öçür**, **Goragy açyk sakla** (gorag gaýtadan işledilenden ýa-da kesilenden soň özi gaýdyp gelýär), **Öz serweriňiz** (onuň bilen esasy ekran saýtlaryň görýän salgysyny görkezýär) we **Dil**.
-- **Maglumat:** **Senzuraly ýurtlardaky adamlara kömek et** (Psiphon-yň Conduit-i), **Gizlinlik syýasaty** we **Ýazgylary paýlaş**.
-- **iPhone we iPad-de edip bilmeýänleri:** öňdebaryjy tertip, mahabatlary petiklemek we diňe käbir programmalary Shroudly-den geçirmek; iOS muňa rugsat bermeýär.
+- **Ähli programmalar Shroudly arkaly geçýär**, esasy ekranda göni statistika bar.
+- **Sazlamalar:** usul, ünsi reňki, QUIC we IPv6-ny öçürmek, **Goragy açyk sakla**, **Meni onlaýn sana goşmak**, **Mahabatlary we yzarlaýjylary blokla**, öz **DNS serweri** we **Öz serweriňiz**.
+- Esasy ekran, gulp ekrany we Mac iş stoly üçin **widjetler**, **Dolandyryş merkezindäki** düwme (iOS 18) we başlatmak-togtatmak üçin **Gysga ýollar**.
+- **Maglumat → Şu enjam arkaly kömek et:** programma açyk durka (Mac-da işläp durka) Shroudly Tor ulgamynyň Snowflake-i arkaly senzuraly ýurtlardaky adamlara kömek edýär.
+- **Apple enjamlarynda mümkin däl:** giňeldilen tertip we diňe käbir programmalary Shroudly arkaly geçirmek.
 
 ## Ilkinji gezek işletmek
 
@@ -181,6 +182,8 @@ Shroudly şahsy maglumatlary ýygnamaýar we onda hasap ýok. Onuň baglanyşýa
 Haýsy petiklenen saýtyň haýsy usul bilen açylandygy diňe siziň kompýuteriňizde, belli bir wagtlyk ýatda saklanýar we hiç ýere iberilmeýär. Her hyzmatyň gizlinlik syýasatyna salgylanmalar bilen doly düşündiriş [README](https://github.com/umutxyp/Shroudly#privacy) faýlynda berlendir.
 
 **Android programmasy** hem hiç zat ýygnamaýar. Ol şol bir onlaýn sana takyk şol bir usulda goşulýar (diňe gorag açyk wagty, goralýan baglanyşyk arkaly; Sazlamalar → **Meni onlaýn sana goşmak** arkaly öçürilýär), mundan başga ol diňe özüňiziň ulanýan saýtlaryňyz we programmalaryňyz, şifrlenen DNS serwerleri bilen hem-de täze wersiýanyň çykandygyny bilmek üçin iň köp alty sagatda bir gezek GitHub bilen baglanyşýar (APK arkaly gurnalan wersiýada; özbaşdak hiç zat ýükläp almaýar we gurnamaýar). Onuň maglumatlarynda haýsy petiklenen saýtlaryň açylandygy hem bolany üçin, olaryň hiç biri ätiýaçlyk nusgasyna düşmeýär we başga enjama göçürilmeýär. **Mahabatlary we yzarlaýjylary blokla** açyk bolsa, ol hepdede bir gezek GitHub-dan mahabat we yzarlaýjylar sanawyny hem ýükleýär.
+
+**App Store programmasy** (iPhone, iPad, Mac, Apple TV) hem hiç zat ýygnamaýar. **Meni onlaýn sana goşmak** açyk bolsa, ol hem şeýle hasaplanýar, mahabat sanawyny diňe **Mahabatlary we yzarlaýjylary blokla** açyk bolanda hepdede bir gezek ýükleýär we Tor-yň Snowflake-ine diňe **Şu enjam arkaly kömek et** açyk bolanda birikýär. Doly syýasat: [codeshare.me/projects/shroudly/privacy](https://codeshare.me/projects/shroudly/privacy).
 
 ## Mesele barada habar bermek
 

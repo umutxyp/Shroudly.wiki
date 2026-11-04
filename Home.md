@@ -2,7 +2,7 @@
 
 **Open blocked websites and apps, without a VPN service.**
 
-Shroudly is a free, open-source app for **Windows, macOS, Linux, Android (phones, tablets and TVs), iPhone and iPad** that gets you past internet censorship. It runs on your own computer or phone, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your device is left exactly as it was.
+Shroudly is a free, open-source app for **Windows, macOS, Linux, Android (phones, tablets and TVs), iPhone, iPad, Mac App Store and Apple TV** that gets you past internet censorship. It runs on your own computer or phone, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your device is left exactly as it was.
 
 ## Choose your language
 
@@ -19,10 +19,9 @@ Shroudly is a free, open-source app for **Windows, macOS, Linux, Android (phones
 
 Each guide covers installing (on Android too), the first start, every setting, what to do when something does not open, what the app's messages mean, privacy, and how to report a problem. The app itself is available in 31 languages.
 
-## iPhone and iPad
+## iPhone, iPad, Mac and Apple TV
 
-Shroudly for iPhone and iPad (iOS 16 or newer) is on each [release](https://github.com/umutxyp/Shroudly/releases/latest) as an `.ipa` until the App Store has it: install it with TrollStore (iOS 16.0–16.6.1, 16.7 RC, 17.0), or sign it with a paid Apple developer account. Signing it with a free Apple ID (AltStore, SideStore, Sideloadly) removes its VPN permission, and the app then says so. It works as a VPN on the device, with the same engine as the desktop and Android, and has **Your own server** too.
-
+Shroudly runs on iPhone and iPad (iOS 16 or newer), the Mac (macOS 13 or newer) and Apple TV (tvOS 17 or newer), and is on its way to the App Store. Until then each [release](https://github.com/umutxyp/Shroudly/releases/latest) carries an `.ipa` for iPhone and iPad: install it with TrollStore (iOS 16.0–16.6.1, 16.7 RC, 17.0), or sign it with a paid Apple developer account (a free Apple ID removes its VPN permission, and the app then says so). It works as a VPN on the device, with the same engine as the desktop and Android: live stats, **Block ads and trackers**, a **DNS server** and **Your own server**, widgets, a Control Center switch and Shortcuts, and **Help through this device**, which helps people in censored countries while the app is open.
 ## Internet shutdowns
 
 When a country cuts the connection to the rest of the world and only its own network works, Shroudly says so. What can still help (a server of your own, sharing a connection with people you trust, passing the app from phone to phone) and what to prepare beforehand:

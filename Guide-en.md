@@ -66,23 +66,24 @@ Shroudly for Android needs Android 8 or newer and no root. One APK of about 1 MB
 - **It tells you when protection stops:** if another VPN app or Android turns it off, or an error stops it, a notification says so, so you know your apps are connecting directly.
 - **Updates:** the APK from GitHub tells you once when a new version is out. Tap **Download and install**: Shroudly downloads it, checks that it is signed with the project's own key, and Android asks you to confirm; the first time, Android asks you to let Shroudly install apps. The certificate's SHA-256 is `23:AC:01:4B:72:26:34:3B:74:C7:C9:C0:A4:FD:6F:1D:ED:97:51:8A:3B:FD:35:BC:DE:65:B6:C1:EC:A8:BD:76`. A copy from Google Play is updated by Play.
 - **What it cannot do on Android:** Advanced mode is not available (it would need root). Android allows only one VPN at a time, so Shroudly and another VPN app cannot be on together. With **Proxy only** (see above), Shroudly leaves the VPN to the other app.
+- **From 2.6.52:** a home-screen widget, and **Help through this device** in Settings: Shroudly helps people in censored countries while protection is on and the phone charges on Wi-Fi.
 
 ### Android TV and Google TV
 
 The same APK runs on Android TV and Google TV (Android 8 or newer, from Shroudly 2.6.50) and covers every app on the TV: YouTube, browsers, streaming apps. Put the APK on the TV with a file manager app or "Send files to TV", open it and allow the install; Shroudly is then in the TV's row of apps. Use it with the remote: the arrows move a ring to the round switch and OK turns protection on. Android asks once to allow the VPN: press down, then move to **OK**.
 
-### iPhone and iPad
+### iPhone, iPad, Mac and Apple TV
 
-Shroudly for iPhone and iPad needs iOS 16 or newer. Until the App Store has it, each [release](https://github.com/umutxyp/Shroudly/releases/latest) carries it as `Shroudly-…-iOS.ipa`.
+Shroudly runs on iPhone and iPad (iOS 16 or newer), the Mac (macOS 13 or newer) and Apple TV (tvOS 17 or newer), and is on its way to the App Store. Until then each [release](https://github.com/umutxyp/Shroudly/releases/latest) carries `Shroudly-…-iOS.ipa` for iPhone and iPad: install it with **TrollStore** or sign it with a **paid** Apple developer account (a free Apple ID removes its VPN permission).
 
-1. Install the `.ipa` with **TrollStore** (iOS 16.0–16.6.1, 16.7 RC and 17.0), or sign it with a **paid** Apple developer account. Signing it with a free Apple ID (AltStore, SideStore, Sideloadly and the like) removes its VPN permission: iOS then never asks for it, and Shroudly says so on its main screen.
-2. Open Shroudly and tap the big button.
-3. iOS asks whether Shroudly may add a VPN configuration. Allow it: the VPN stays on the device, and nothing goes through a server of ours.
+1. Open Shroudly and tap the big button (on Apple TV, press it with the remote).
+2. Allow the VPN configuration the system asks for: the VPN stays on the device, and nothing goes through a server of ours.
 
-- **Every app goes through Shroudly**, with the same automatic techniques and encrypted DNS as on the computer and Android.
-- **Settings:** **Bypass strategy**, **Turn QUIC off**, **Turn IPv6 off**, **Keep protection on** (protection comes back by itself after a restart or a drop), **Your own server** (with it, the main screen shows the address sites see) and **Language**.
-- **About:** **Help people in censored countries** (Psiphon's Conduit), **Privacy policy** and **Share logs**.
-- **What it cannot do on iPhone and iPad:** Advanced mode, blocking ads, and sending only some apps through Shroudly; iOS does not allow these.
+- **Every app goes through Shroudly**, with live stats on the main screen.
+- **Settings:** the technique, the accent colour, QUIC and IPv6 off, **Keep protection on**, **Count me in the live total**, **Block ads and trackers**, your own **DNS server** and **Your own server**.
+- **Widgets** on the Home Screen, Lock Screen and Mac desktop, a **Control Center** switch (iOS 18) and **Shortcuts** to start and stop.
+- **About → Help through this device:** while the app is open (on a Mac, while it runs), Shroudly helps people in censored countries through Tor's Snowflake.
+- **Not possible on Apple devices:** Advanced mode and sending only some apps through Shroudly.
 
 ## First start
 
@@ -181,6 +182,8 @@ Shroudly does not collect personal data and has no account. The only things it c
 Which technique opened which blocked site is remembered on your computer only, for a limited time, and never sent anywhere. The full description, with links to each service's privacy policy, is in the [README](https://github.com/umutxyp/Shroudly#privacy).
 
 **The Android app** collects nothing either. It is counted in the same live count in exactly the same way (only while protection is on, through the protected connection; turn it off under Settings → **Count me in the live total**), and otherwise contacts only the sites and apps you use, the encrypted DNS resolvers and, at most every six hours, GitHub, to see whether a newer version is out (in the version installed from the APK; it never downloads or installs anything by itself). Nothing of it is backed up or copied to another device, because its data includes which blocked sites were opened. With **Block ads and trackers** on, it also downloads the ad and tracker list from GitHub once a week.
+
+**The App Store app** (iPhone, iPad, Mac, Apple TV) collects nothing either. It is counted in the same way when **Count me in the live total** is on, downloads the ad list once a week only with **Block ads and trackers** on, and contacts Tor's Snowflake only with **Help through this device** on. The full policy: [codeshare.me/projects/shroudly/privacy](https://codeshare.me/projects/shroudly/privacy).
 
 ## Reporting a problem
 
