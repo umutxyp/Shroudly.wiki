@@ -13,6 +13,10 @@
 - **它不会留下任何永久性更改**。保护开启期间，Shroudly 会把系统代理指向自己；当你停止保护、退出程序、注销，甚至它意外崩溃时，原来的设置都会恢复。
 - **在 Android 上，所有应用都经过它**。在手机上，Shroudly 使用 Android 的 VPN 功能，但只在手机内部运行：浏览器、Discord（包括语音通话）、Roblox 和其他游戏都经过同一个引擎，不需要开启任何模式，中间也没有服务器。
 
+## 它能打开什么
+
+Shroudly 不是为某一个网站做的：它绕过的是过滤本身，所以你的网络按名称封锁的一切都会重新打开，浏览器和应用里都一样：YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub 等等。它被用在土耳其、伊朗、俄罗斯、巴基斯坦、埃及、印度尼西亚、越南、白俄罗斯、中亚和中东等地的网络上，也用在学校、办公室和公共 Wi-Fi 上。服务本身拒绝你所在的国家（而不是你网络的过滤）时，仍然会拒绝，Shroudly 会告诉你。
+
 ## 它做不到什么
 
 - **它不会隐藏你的 IP 地址**。Shroudly 不是 VPN。如果某项服务出于自身规定或制裁，自行拒绝来自你所在国家的用户，那么它仍然会拒绝你。当网站本身拒绝你时，Shroudly 会告诉你，免得你一直白白尝试。
@@ -26,11 +30,14 @@
 | 系统 | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 或更高版本** | [安装程序 (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [安装程序 (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [安装程序 (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [安装程序 (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 或更高版本** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **任何 Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 或更高版本** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows**：运行安装程序。首次运行时，如果 Windows 显示“*Windows 已保护你的电脑*”，请选择**更多信息 → 仍要运行**。
@@ -206,3 +213,10 @@ Shroudly 由 **[Codeshare](https://codeshare.me)**（Codeshare Technology Ltd）
 它的引擎 `shroudly-core` 是用 C 语言从零写成的。它的方法借鉴了 GoodbyeDPI 和 zapret 背后的公开研究，并独立重新实现；它还借助 [OONI](https://ooni.org/) 的开放数据来识别审查方的封锁页面。项目页面：<https://codeshare.me/projects/shroudly>。
 
 *Shroudly — 隐形。不可阻挡。*
+
+## 关注 Shroudly
+
+封锁消息、新版本和绕过的方法，第一时间知道。关注和分享能让 Shroudly 找到需要它的人，而且不花一分钱。
+
+- **Codeshare，Shroudly 的开发团队:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Umut Bayraktar，Shroudly 的开发者:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

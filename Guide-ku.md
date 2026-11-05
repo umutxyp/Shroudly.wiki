@@ -13,6 +13,10 @@ Piraniya fîltreyên înternetê bi xwendina pakêta yekem a her girêdanê biry
 - **Tiştekî bi awayekî mayînde naguherîne.** Dema parastin vekirî be, Shroudly xwe dike proksiya pergalê; gava tu wê rawestînî, ji Shroudly derkevî, ji hesabê xwe derkevî, an jî heke Shroudly ji nişkê ve têk biçe jî, mîhenga berê tê vegerandin.
 - **Li ser Android hemû sepan di ser wê re derbas dibin.** Li ser telefonê Shroudly taybetmendiya VPN a Androidê bikar tîne, lê tenê di nav telefonê bi xwe de: gerok, Discord (bangên dengî jî), Roblox û lîstikên din hemû di ser heman motorê re derbas dibin; ne modeke cuda heye ku were çalakkirin, ne jî serverek di navberê de.
 
+## Çi vedike
+
+Shroudly ne ji bo malperekê tenê hatiye çêkirin: ew bi xwe ji parzûnê derbas dibe, ji ber vê yekê her tiştê ku tora we bi navê wî asteng dike dîsa vedibe, di gerokê de û di sepanan de: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub û gelekên din. Ew li torên Tirkiyê, Îranê, Rûsyayê, Pakistanê, Misrê, Endonezyayê, Vîetnamê, Belarûsê, Asyaya Navîn û Rojhilata Navîn, û li dibistan, ofîs û Wi-Fi-yên giştî tê bikaranîn. Xizmetek ku bi xwe welatê we red dike (ne parzûna tora we) dîsa red dike, û Shroudly vê ji we re dibêje.
+
 ## Çi nikare bike
 
 - **Navnîşana te ya IP venaşêre.** Shroudly ne VPN e. Xizmeteke ku bi xwe (ji ber qaîdeyên xwe an sanksiyonan) bikarhênerên welatê te red dike, dîsa jî te red dike. Gava malperek bi xwe te red bike, Shroudly vê yekê ji te re dibêje, da ku tu bêhûde hewl nedî.
@@ -26,11 +30,14 @@ Ev lînk her tim guhertoya herî nû dadixînin:
 | Pergal | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 an nûtir** | [Sazker (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Sazker (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [Sazker (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [Sazker (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 an nûtir** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Her cure Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 an nûtir** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** sazkerê bixebitîne. Heke cara yekem Windows *"Windows protected your PC"* (Windows komputera te parast) nîşan bide, bi rêzê **Zêdetir agahî (More info) → Dîsa jî bixebitîne (Run anyway)** hilbijêre.
@@ -206,3 +213,10 @@ Shroudly ji aliyê **[Codeshare](https://codeshare.me)** (Codeshare Technology L
 Motora wê, `shroudly-core`, ji sifirê bi zimanê C hatiye nivîsandin. Rêbazên wê li ser lêkolînên giştî yên li pişt GoodbyeDPI û zapret ava dibin û bi serbixwetî ji nû ve hatine pêkanîn; ew rûpelên astengkirinê yên sansûrkeran jî bi daneyên vekirî yên [OONI](https://ooni.org/) nas dike. Rûpela projeyê: <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Nayê dîtin. Nayê rawestandin.*
+
+## Shroudly bişopîne
+
+Nûçeyên li ser astengkirinan, guhertoyên nû û rêyên derbasbûnê pêşî li vir. Şopandin û parvekirin rêya gihîştina Shroudly ya bi kesên ku hewcedarê wê ne ye, û bêpere ye.
+
+- **Codeshare, ku Shroudly çêdike:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Umut Bayraktar, pêşvebirê Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

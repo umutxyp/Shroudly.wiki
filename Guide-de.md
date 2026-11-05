@@ -13,6 +13,10 @@ Die meisten Internetfilter entscheiden anhand des ersten Pakets jeder Verbindung
 - **Shroudly ändert nichts dauerhaft.** Solange der Schutz läuft, stellt Shroudly den System-Proxy auf sich selbst um; wenn du den Schutz beendest, Shroudly beendest oder dich abmeldest, und sogar nach einem Absturz, wird die vorherige Einstellung wiederhergestellt.
 - **Auf Android läuft jede App darüber.** Auf dem Handy nutzt Shroudly die VPN-Funktion von Android, aber nur auf dem Gerät selbst: Browser, Discord (auch Sprachanrufe), Roblox und andere Spiele laufen alle über dieselbe Engine, ohne Modi zum Einschalten und ohne Server dazwischen.
 
+## Was Shroudly öffnet
+
+Shroudly ist nicht für eine einzelne Seite gemacht: Es kommt am Filter selbst vorbei, deshalb öffnet sich wieder alles, was dein Netz anhand des Namens sperrt, im Browser und in Apps: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub und vieles mehr. Es wird in Netzen wie denen in der Türkei, im Iran, in Russland, Pakistan, Ägypten, Indonesien, Vietnam, Belarus, Zentralasien und im Nahen Osten genutzt, ebenso in Schulen, Büros und öffentlichem WLAN. Ein Dienst, der dein Land selbst ablehnt (nicht der Filter deines Netzes), lehnt es weiter ab, und Shroudly sagt dir das.
+
 ## Was Shroudly nicht kann
 
 - **Es verbirgt deine Adresse nicht.** Shroudly ist kein VPN. Ein Dienst, der Nutzer aus deinem Land von sich aus ablehnt (wegen eigener Regeln oder wegen Sanktionen), lehnt dich weiterhin ab. Shroudly sagt dir, wenn eine Seite dich von sich aus abweist, damit du es nicht weiter versuchst.
@@ -26,11 +30,14 @@ Diese Links laden immer die neueste Version herunter:
 | System | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 oder neuer** | [Installer (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Installer (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [Installer (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [Installer (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 oder neuer** | [Intel-Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Jede Linux-Distribution** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 oder neuer** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** Führe den Installer aus. Wenn Windows beim ersten Mal *„Der Computer wurde durch Windows geschützt“* anzeigt, wähle **Weitere Informationen → Trotzdem ausführen**.
@@ -206,3 +213,10 @@ Shroudly stammt von **[Codeshare](https://codeshare.me)** (Codeshare Technology 
 Die Engine, `shroudly-core`, ist von Grund auf in C geschrieben. Ihre Techniken stützen sich auf die öffentliche Forschung hinter GoodbyeDPI und zapret, wurden aber unabhängig neu implementiert; die Sperrseiten von Zensoren erkennt sie anhand der offenen Daten von [OONI](https://ooni.org/). Die Projektseite findest du unter <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Unsichtbar. Unaufhaltsam.*
+
+## Shroudly folgen
+
+Neuigkeiten über Sperren, neue Versionen und Wege hindurch zuerst. Folgen und Teilen bringt Shroudly zu den Menschen, die es brauchen, und kostet nichts.
+
+- **Codeshare, die Macher von Shroudly:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Umut Bayraktar, der Entwickler von Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

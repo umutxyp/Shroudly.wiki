@@ -13,6 +13,10 @@
 - **ምንም ነገር በቋሚነት አይቀይርም።** ጥበቃ በበራበት ጊዜ Shroudly የሲስተም proxyን ወደ ራሱ ያዞራል፤ ጥበቃውን ሲያቆሙ፣ ከመተግበሪያው ሲወጡ፣ ከኮምፒውተርዎ ዘግተው ሲወጡ (log out)፣ ወይም መተግበሪያው ድንገት ቢበላሽ (crash) እንኳ የቀድሞው ቅንብር ይመለሳል።
 - **በAndroid ላይ እያንዳንዱ መተግበሪያ በእሱ በኩል ያልፋል።** በስልክ ላይ Shroudly የAndroidን የVPN ተግባር ይጠቀማል፤ ነገር ግን በስልኩ ውስጥ ብቻ: አሳሾች፣ Discord (የድምፅ ጥሪዎችንም ጨምሮ)፣ Roblox እና ሌሎች ጨዋታዎች ሁሉም በአንድ ሞተር በኩል ያልፋሉ፤ የሚበራ የተለየ ሁነታም ሆነ በመሃል ያለ አገልጋይ የለም።
 
+## ምን ይከፍታል
+
+Shroudly ለአንድ ድረ-ገጽ ብቻ አልተሰራም፦ ማጣሪያውን ራሱ ያልፋል፣ ስለዚህ አውታረ መረብዎ በስም የሚያግደው ሁሉ በአሳሹም በመተግበሪያዎችም እንደገና ይከፈታል፦ YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub እና ሌሎች ብዙ። በኢትዮጵያ፣ በቱርክ፣ በኢራን፣ በሩሲያ፣ በፓኪስታን፣ በግብፅ፣ በኢንዶኔዥያ፣ በቬትናም፣ በቤላሩስ፣ በመካከለኛው እስያ እና በመካከለኛው ምሥራቅ ባሉ አውታረ መረቦች እንዲሁም በትምህርት ቤቶች፣ በቢሮዎች እና በሕዝብ Wi-Fi ላይ ይጠቀሙበታል። አገርዎን ራሱ የሚከለክል አገልግሎት (የአውታረ መረብዎ ማጣሪያ ሳይሆን) መከልከሉን ይቀጥላል፣ Shroudly ይህንን ይነግርዎታል።
+
 ## የማይችላቸው ነገሮች
 
 - **አድራሻዎን አይደብቅም።** Shroudly VPN አይደለም። በራሱ ደንቦች ወይም በማዕቀብ ምክንያት ከአገርዎ የሚመጡ ተጠቃሚዎችን ራሱ የሚከለክል አገልግሎት እርስዎንም መከልከሉን ይቀጥላል። አንድ ድረ-ገጽ ራሱ ሲከለክልዎ Shroudly ይነግርዎታል፤ በዚህም በከንቱ መሞከርዎን አይቀጥሉም።
@@ -26,11 +30,14 @@
 | ሲስተም | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 ወይም ከዚያ በላይ** | [መጫኛ (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [መጫኛ (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [መጫኛ (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [መጫኛ (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 ወይም ከዚያ በላይ** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **ማንኛውም Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ወይም ከዚያ በላይ** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** መጫኛውን ያስኪዱ። ለመጀመሪያ ጊዜ Windows *"Windows protected your PC"* (Windows ኮምፒውተርዎን ጠብቋል) የሚል መልዕክት ካሳየ **ተጨማሪ መረጃ → ለማንኛውም አስኪድ** (More info → Run anyway) የሚለውን ይምረጡ።
@@ -206,3 +213,10 @@ Shroudlyን የሰራው **[Codeshare](https://codeshare.me)** (Codeshare Techno
 የመተግበሪያው ሞተር `shroudly-core` ከባዶ ጀምሮ በC ቋንቋ የተጻፈ ነው። ዘዴዎቹ ከGoodbyeDPI እና zapret ጀርባ ባለው ለሕዝብ ክፍት ምርምር ላይ የተመሰረቱ ናቸው፣ ነገር ግን ራሳቸውን ችለው እንደገና ተጽፈዋል፤ እንዲሁም የሳንሱር አድራጊዎችን የእገዳ ገጾች በ[OONI](https://ooni.org/) ክፍት መረጃ አማካኝነት ይለያል። የፕሮጀክቱ ገጽ <https://codeshare.me/projects/shroudly> ላይ ይገኛል።
 
 *Shroudly — የማይታይ። የማይቆም።*
+
+## Shroudlyን ይከተሉ
+
+ስለ እገዳዎች፣ አዳዲስ ስሪቶች እና ማለፊያ መንገዶች ዜናዎች በቅድሚያ። መከተልና ማጋራት Shroudly የሚያስፈልጋቸው ሰዎች ጋር የሚደርስበት መንገድ ነው፣ ምንም አያስከፍልም።
+
+- **Shroudlyን የሚሰራው Codeshare:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **የShroudly ገንቢ ኡሙት ባይራክታር:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

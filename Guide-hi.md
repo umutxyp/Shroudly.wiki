@@ -13,6 +13,10 @@
 - **यह कुछ भी हमेशा के लिए नहीं बदलता।** सुरक्षा चालू रहने पर Shroudly सिस्टम प्रॉक्सी को अपनी ओर मोड़ देता है; जब आप सुरक्षा बंद करते हैं, ऐप से बाहर निकलते हैं, लॉग आउट करते हैं, या अगर यह क्रैश भी हो जाए, तो पिछली सेटिंग वापस लगा दी जाती है।
 - **Android पर हर ऐप इसी से होकर जाता है।** फ़ोन पर Shroudly, Android की VPN सुविधा इस्तेमाल करता है, लेकिन सिर्फ़ फ़ोन के अंदर ही: ब्राउज़र, Discord (वॉइस कॉल भी), Roblox और दूसरे गेम सब एक ही इंजन से होकर जाते हैं; न कोई अलग मोड चालू करना पड़ता है और न बीच में कोई सर्वर होता है।
 
+## यह क्या खोलता है
+
+Shroudly किसी एक साइट के लिए नहीं बना है: यह खुद फ़िल्टर को पार करता है, इसलिए आपका नेटवर्क जो कुछ भी नाम के आधार पर ब्लॉक करता है वह फिर से खुल जाता है, ब्राउज़र में भी और ऐप्स में भी: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub और बहुत कुछ। इसका इस्तेमाल तुर्की, ईरान, रूस, पाकिस्तान, मिस्र, इंडोनेशिया, वियतनाम, बेलारूस, मध्य एशिया और मध्य पूर्व जैसे नेटवर्क पर, और स्कूलों, दफ़्तरों और सार्वजनिक Wi-Fi पर होता है। जो सेवा खुद आपके देश को मना करती है (आपके नेटवर्क का फ़िल्टर नहीं), वह मना करती रहेगी, और Shroudly आपको यह बता देता है।
+
 ## यह क्या नहीं कर सकता
 
 - **यह आपका IP पता नहीं छिपाता।** Shroudly VPN नहीं है। जो सेवा अपने नियमों या प्रतिबंधों (sanctions) के कारण आपके देश के उपयोगकर्ताओं को खुद मना करती है, वह आपको अब भी मना करेगी। जब कोई साइट खुद आपको मना कर देती है, तो Shroudly आपको बता देता है, ताकि आप बेकार में कोशिश न करते रहें।
@@ -26,11 +30,14 @@
 | सिस्टम | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 या नया** | [इंस्टॉलर (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [इंस्टॉलर (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [इंस्टॉलर (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [इंस्टॉलर (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 या नया** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **कोई भी Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 या नया** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** इंस्टॉलर चलाएँ। पहली बार अगर Windows *"Windows ने आपके PC को सुरक्षित किया"* (Windows protected your PC) दिखाए, तो **अधिक जानकारी → फिर भी चलाएँ** (More info → Run anyway) चुनें।
@@ -206,3 +213,10 @@ Shroudly को **[Codeshare](https://codeshare.me)** (Codeshare Technology Ltd)
 इसका इंजन, `shroudly-core`, C में पूरी तरह नए सिरे से लिखा गया है। इसकी तकनीकें GoodbyeDPI और zapret के पीछे के सार्वजनिक शोध पर आधारित हैं, लेकिन इन्हें स्वतंत्र रूप से नए सिरे से लिखा गया है, और यह [OONI](https://ooni.org/) के खुले डेटा की मदद से सेंसर करने वालों के ब्लॉक पेज पहचानता है। प्रोजेक्ट पेज <https://codeshare.me/projects/shroudly> पर है।
 
 *Shroudly — अदृश्य। अजेय।*
+
+## Shroudly को फ़ॉलो करें
+
+ब्लॉक, नए वर्शन और रास्ते निकालने की ख़बरें सबसे पहले। फ़ॉलो और शेयर करने से ही Shroudly ज़रूरतमंद लोगों तक पहुँचता है, और इसमें कुछ खर्च नहीं होता।
+
+- **Codeshare, जो Shroudly बनाते हैं:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **उमुत बायरक्तार, Shroudly के डेवलपर:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

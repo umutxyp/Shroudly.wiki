@@ -13,6 +13,10 @@ Sebagian besar filter internet menentukan apa yang diblokir dengan membaca paket
 - **Tidak ada yang diubah secara permanen.** Selama perlindungan aktif, Shroudly mengarahkan proxy sistem ke dirinya sendiri; saat Anda menghentikannya, keluar dari aplikasi, log out, atau bahkan jika Shroudly mogok, pengaturan sebelumnya dikembalikan.
 - **Di Android, semua aplikasi lewat Shroudly.** Di ponsel, Shroudly memakai fitur VPN Android, tetapi hanya di dalam ponsel itu sendiri: browser, Discord (termasuk panggilan suara), Roblox, dan game lainnya semuanya lewat mesin yang sama, tanpa mode yang perlu diaktifkan dan tanpa server perantara.
 
+## Apa yang dibukanya
+
+Shroudly tidak dibuat untuk satu situs saja: ia melewati filternya sendiri, jadi apa pun yang diblokir jaringan Anda berdasarkan nama terbuka lagi, di browser maupun di aplikasi: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub dan banyak lagi. Shroudly dipakai di jaringan seperti di Indonesia, Turki, Iran, Rusia, Pakistan, Mesir, Vietnam, Belarus, Asia Tengah, dan Timur Tengah, juga di sekolah, kantor, dan Wi-Fi publik. Layanan yang menolak negara Anda sendiri (bukan filter jaringan Anda) tetap menolaknya, dan Shroudly akan memberi tahu Anda.
+
 ## Apa yang tidak bisa dilakukan
 
 - **Shroudly tidak menyembunyikan alamat IP Anda.** Shroudly bukan VPN. Layanan yang atas kemauannya sendiri menolak pengguna dari negara Anda (karena aturannya sendiri atau karena sanksi) tetap akan menolak Anda. Shroudly memberi tahu Anda jika situs itu sendiri yang menolak Anda, jadi Anda tidak perlu terus mencoba.
@@ -26,11 +30,14 @@ Tautan berikut selalu mengunduh versi terbaru:
 | Sistem | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 atau lebih baru** | [Penginstal (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Penginstal (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [Penginstal (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [Penginstal (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 atau lebih baru** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux apa pun** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 atau lebih baru** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** jalankan penginstalnya. Saat pertama kali, jika Windows menampilkan *"Windows melindungi PC Anda"* (Windows protected your PC), pilih **Info selengkapnya → Tetap jalankan** (More info → Run anyway).
@@ -206,3 +213,10 @@ Shroudly dibuat oleh **[Codeshare](https://codeshare.me)** (Codeshare Technology
 Mesinnya, `shroudly-core`, ditulis dari nol dalam bahasa C. Teknik-tekniknya mengacu pada riset publik di balik GoodbyeDPI dan zapret, yang diimplementasikan ulang secara independen, dan Shroudly mengenali halaman blokir dari pihak penyensor berdasarkan data terbuka [OONI](https://ooni.org/). Halaman proyeknya ada di <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Tak terlihat. Tak terhentikan.*
+
+## Ikuti Shroudly
+
+Kabar soal pemblokiran, versi baru, dan cara menembusnya, lebih dulu. Mengikuti dan membagikan adalah cara Shroudly menjangkau orang yang membutuhkannya, dan itu gratis.
+
+- **Codeshare, pembuat Shroudly:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Umut Bayraktar, pengembang Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

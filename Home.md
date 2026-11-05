@@ -1,8 +1,12 @@
 # Shroudly
 
-**Open blocked websites and apps, without a VPN service.**
+**Open blocked websites and apps, without a VPN service: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, news sites, Roblox, League of Legends and whatever else your network blocks.**
 
-Shroudly is a free, open-source app for **Windows, macOS, Linux, Android (phones, tablets and TVs), iPhone, iPad, Mac App Store and Apple TV** that gets you past internet censorship. It runs on your own computer or phone, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your device is left exactly as it was.
+Shroudly is a free, open-source app for **Windows (7, 8, 10 and 11; 32- and 64-bit, ARM), macOS, Linux (x64, ARM64 and 32-bit ARM), Android (phones, tablets and TVs), iPhone, iPad, Mac App Store and Apple TV** that gets you past internet censorship. It runs on your own computer or phone, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your device is left exactly as it was.
+
+## What it opens
+
+Shroudly is not made for one site: it gets past the filter itself, so whatever your network blocks by name opens again, in the browser and in apps. Video (YouTube, Twitch, Vimeo), social networks (Instagram, X, Facebook, TikTok, Reddit, Pinterest, Bluesky), messaging (Telegram, WhatsApp, Discord with voice), games (Roblox, League of Legends, VALORANT, Steam), knowledge and news (Wikipedia, Medium, Wattpad, Archive.org, BBC, Deutsche Welle, VOA, independent media) and tools (GitHub, Pastebin). It is used on networks such as those in **Turkey, Iran, Russia, Pakistan, Egypt, Indonesia, Vietnam, Belarus, Kazakhstan, Uzbekistan, Turkmenistan, Azerbaijan, Iraq, Bangladesh, Myanmar**, and in schools, offices and public Wi-Fi. When a country cuts itself off, see [Internet shutdowns](#internet-shutdowns) below.
 
 ## Choose your language
 
@@ -33,19 +37,26 @@ When a country cuts the connection to the rest of the world and only its own net
 - **Not a VPN service.** Your traffic goes straight to the real site. Nothing passes through someone else's server, so no extra party handles your traffic and nothing slows you down.
 - **Finds the way by itself.** For each blocked site it tries its techniques one after another, keeps the one that works on your network and remembers it for next time.
 - **Encrypted DNS built in.** False answers that filters give to name lookups no longer reach you.
-- **Brings apps along, not only browsers.** The Discord app, Roblox, Roblox Studio and other programs that ignore the usual proxy setting get dedicated modes, and Advanced mode works on the packets themselves for networks that filter more deeply.
-- **Fixes what it can by itself.** When Shroudly sees what is in the way, such as Discord or Roblox blocked on your network, a program stuck around it, a site that needs Advanced mode or a browser that goes around Shroudly, it turns on what is needed (or names the browser) and tells you in one line. Nobody has to dig through settings.
+- **Brings apps along, not only browsers.** The Discord app, Roblox, Roblox Studio, League of Legends, VALORANT and other programs that ignore the usual proxy setting get dedicated modes, and Advanced mode works on the packets themselves for networks that filter more deeply.
+- **Fixes what it can by itself.** When Shroudly sees what is in the way, such as Discord, Roblox or Riot Games blocked on your network, a program stuck around it, a site that needs Advanced mode or a browser that goes around Shroudly, it turns on what is needed (or names the browser) and tells you in one line. Nobody has to dig through settings.
 - **On Android too.** One small APK for Android 8 and newer, for every phone, tablet and Android TV or Google TV (used with the remote). It uses Android's VPN function only on the phone itself, so every app, Discord voice and games included, goes through the same engine, with nothing to set up and no root.
 - **Leaves nothing behind.** Everything it changes is put back when you stop it, quit, log out, or even if it crashes.
 - **Light.** It runs quietly in the background with a small footprint and updates itself.
 
 ## Quick start
 
-1. Download it: [Windows](https://shroudly.codeshare.me/dl/windows-x64) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [Android](https://shroudly.codeshare.me/dl/android) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
+1. Download it: [Windows 10/11](https://shroudly.codeshare.me/dl/windows-x64) · [Windows 7/8](https://shroudly.codeshare.me/dl/windows7) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [Android](https://shroudly.codeshare.me/dl/android) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
 2. Install and open it.
 3. Press **Start protection**. On Android, also allow the VPN request.
 
 That is all. Details for your system are in the guide for your language.
+
+## Follow Shroudly
+
+News about blocks, new versions and ways through, first. Following and sharing is how Shroudly reaches the people who need it, and it costs nothing. The app has the same links in its own **Follow** tab, on computers, phones, tablets and TVs.
+
+- **Codeshare**, who make Shroudly: [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Umut Bayraktar**, Shroudly's developer: [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)
 
 ## Support Shroudly
 

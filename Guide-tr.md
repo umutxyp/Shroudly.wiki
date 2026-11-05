@@ -13,6 +13,10 @@
 - **Kalıcı hiçbir değişiklik yapmaz.** Koruma açıkken Shroudly sistem proxy'sini kendine yönlendirir; durdurduğunda, Shroudly'den çıktığında, oturumu kapattığında, hatta çökse bile önceki ayar geri gelir.
 - **Android'de her uygulama ondan geçer.** Telefonda Shroudly, Android'in VPN özelliğini kullanır ama yalnızca telefonun içinde: tarayıcılar, Discord (sesli görüşmeler de), Roblox ve diğer oyunlar aynı motordan geçer; açılacak ayrı bir mod yoktur, arada bir sunucu da yoktur.
 
+## Neleri açar
+
+Shroudly tek bir site için yapılmadı: engelin kendisini aşar, bu yüzden ağınızın adıyla engellediği her şey yeniden açılır, tarayıcıda da uygulamalarda da: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub ve çok daha fazlası. Türkiye, İran, Rusya, Pakistan, Mısır, Endonezya, Vietnam, Belarus, Orta Asya ve Orta Doğu'daki ağlarda, okullarda, iş yerlerinde ve ortak Wi-Fi'larda kullanılıyor. Sizin ülkenizi kendisi reddeden bir hizmet (ağınızın engeli değil) yine reddeder; Shroudly bunu size söyler.
+
 ## Neleri yapamaz
 
 - **IP adresini gizlemez.** Shroudly bir VPN değildir. Kendi kuralları ya da yaptırımlar yüzünden ülkendeki kullanıcıları kendisi reddeden bir servis seni yine reddeder. Bir site seni kendisi geri çevirdiğinde Shroudly bunu söyler, boşuna denemeye devam etmezsin.
@@ -26,11 +30,14 @@ Bu bağlantılar her zaman en yeni sürümü indirir:
 | Sistem | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 ve üstü** | [Kurulum (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Kurulum (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [Kurulum (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [Kurulum (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 ve üstü** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Herhangi bir Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ve üstü** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** kurulum dosyasını çalıştır. İlk seferde Windows *"Windows bilgisayarınızı korudu"* derse **Ek bilgi → Yine de çalıştır**'ı seç.
@@ -206,3 +213,10 @@ Shroudly, çevrimiçi topluluklar için yazılım geliştiren ve bu yazılımlar
 Motoru `shroudly-core`, C dilinde sıfırdan yazılmıştır. Teknikleri GoodbyeDPI ve zapret'in arkasındaki açık araştırmalardan yararlanır ve bağımsız olarak yeniden yazılmıştır; motor, sansür kurumlarının engelleme sayfalarını [OONI](https://ooni.org/)'nin açık verileriyle tanır. Proje sayfası: <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Görünmez. Durdurulamaz.*
+
+## Shroudly'yi takip et
+
+Engeller, yeni sürümler ve aşma yolları hakkındaki haberler önce burada. Takip etmek ve paylaşmak, Shroudly'nin ona ihtiyacı olan insanlara ulaşmasının yolu ve hiçbir şeye mal olmaz.
+
+- **Shroudly'yi yapan Codeshare:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Shroudly'nin geliştiricisi Umut Bayraktar:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

@@ -13,6 +13,10 @@
 - **هیچ تغییر ماندگاری ایجاد نمی‌کند.** تا وقتی محافظت روشن است، Shroudly پراکسی سیستم را روی خودش تنظیم می‌کند؛ وقتی آن را متوقف کنید، از برنامه خارج شوید، از حساب کاربری سیستم خارج شوید یا حتی اگر برنامه از کار بیفتد، تنظیم قبلی برمی‌گردد.
 - **در Android همهٔ برنامه‌ها از آن عبور می‌کنند.** در گوشی، Shroudly از قابلیت VPN در Android استفاده می‌کند، اما فقط درون خود گوشی: مرورگرها، Discord (تماس‌های صوتی هم)، Roblox و بازی‌های دیگر همه از همان موتور عبور می‌کنند؛ نه حالت جداگانه‌ای برای روشن کردن هست و نه سروری در میان.
 
+## چه چیزهایی را باز می‌کند
+
+Shroudly برای یک سایت ساخته نشده است: از خودِ فیلتر عبور می‌کند، پس هر چیزی که شبکهٔ شما با نامش مسدود می‌کند دوباره باز می‌شود، هم در مرورگر و هم در برنامه‌ها: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub و بسیاری دیگر. در شبکه‌هایی مانند ایران، ترکیه، روسیه، پاکستان، مصر، اندونزی، ویتنام، بلاروس، آسیای مرکزی و خاورمیانه، و در مدرسه‌ها، دفترها و وای‌فای‌های عمومی استفاده می‌شود. سرویسی که خودش کشور شما را نمی‌پذیرد (نه فیلتر شبکهٔ شما) همچنان نمی‌پذیرد و Shroudly این را به شما می‌گوید.
+
 ## کارهایی که نمی‌تواند انجام دهد
 
 - **آدرس شما را پنهان نمی‌کند.** Shroudly یک VPN نیست. سرویسی که خودش کاربران کشور شما را نمی‌پذیرد (به‌خاطر قوانین خودش یا تحریم‌ها)، باز هم شما را نمی‌پذیرد. وقتی سایتی خودش شما را رد می‌کند، Shroudly به شما می‌گوید تا بیهوده به تلاش ادامه ندهید.
@@ -26,11 +30,14 @@
 | سیستم | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 یا جدیدتر** | [نصب‌کننده (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [نصب‌کننده (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [نصب‌کننده (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [نصب‌کننده (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 یا جدیدتر** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **هر توزیع Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 یا جدیدتر** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **در Windows:** نصب‌کننده را اجرا کنید. بار اول، اگر Windows پیام *«Windows از رایانهٔ شما محافظت کرد»* (Windows protected your PC) را نشان داد، **اطلاعات بیشتر ← در هر صورت اجرا شود** (More info → Run anyway) را انتخاب کنید.
@@ -206,3 +213,10 @@ Shroudly روی iPhone و iPad (iOS 16 یا جدیدتر)، Mac (macOS 13 یا �
 موتور آن، `shroudly-core`، از صفر به زبان C نوشته شده است. روش‌های آن، که به‌طور مستقل از نو پیاده‌سازی شده‌اند، بر همان پژوهش‌های عمومی‌ای تکیه دارند که GoodbyeDPI و zapret بر آن‌ها بنا شده‌اند. Shroudly صفحه‌های مسدودسازیِ سانسورگران را به کمک داده‌های باز [OONI](https://ooni.org/) تشخیص می‌دهد. صفحهٔ پروژه: <https://codeshare.me/projects/shroudly>.
 
 ‏*Shroudly — نامرئی. توقف‌ناپذیر.*
+
+## Shroudly را دنبال کنید
+
+خبرهای مربوط به فیلترها، نسخه‌های تازه و راه‌های عبور، پیش از همه. دنبال کردن و هم‌رسانی راهی است که Shroudly به کسانی که به آن نیاز دارند برسد، و هزینه‌ای ندارد.
+
+- **Codeshare، سازندهٔ Shroudly:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **اوموت بایراکتار، توسعه‌دهندهٔ Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

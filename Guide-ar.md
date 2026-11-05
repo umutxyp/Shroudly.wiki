@@ -13,6 +13,10 @@
 - **لا يغيّر شيئًا بشكل دائم.** أثناء تفعيل الحماية، يوجّه Shroudly وكيل النظام إلى نفسه؛ وعندما توقف الحماية، أو تخرج من التطبيق، أو تسجّل الخروج، بل حتى إذا توقف التطبيق عن العمل فجأة، يُعاد الإعداد السابق كما كان.
 - **على Android تمر كل التطبيقات عبره.** على الهاتف يستخدم Shroudly ميزة VPN في Android، لكن داخل الهاتف نفسه فقط: المتصفحات وDiscord (والمكالمات الصوتية أيضًا) وRoblox وغيرها من الألعاب تمر كلها عبر المحرك نفسه، دون أوضاع تحتاج إلى تفعيلها ودون خادم وسيط.
 
+## ما الذي يفتحه
+
+لم يُصنع Shroudly لموقع واحد: إنه يتجاوز المرشِّح نفسه، فيعود كل ما تحجبه شبكتك باسمه إلى العمل، في المتصفح وفي التطبيقات: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub وغيرها الكثير. يُستخدم على شبكات مثل تلك الموجودة في تركيا وإيران وروسيا وباكستان ومصر وإندونيسيا وفيتنام وبيلاروس وآسيا الوسطى والشرق الأوسط، وفي المدارس والمكاتب وشبكات Wi-Fi العامة. الخدمة التي ترفض بلدك بنفسها (لا مرشِّح شبكتك) تظل ترفضه، ويخبرك Shroudly بذلك.
+
 ## ما لا يستطيع فعله
 
 - **لا يُخفي عنوانك.** Shroudly ليس VPN. والخدمة التي ترفض من تلقاء نفسها المستخدمين القادمين من بلدك (بسبب قواعدها الخاصة أو بسبب العقوبات) ستظل ترفضك. ويخبرك Shroudly عندما يرفضك موقع ما بنفسه، حتى لا تواصل المحاولة دون جدوى.
@@ -26,11 +30,14 @@
 | النظام | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 أو أحدث** | [برنامج التثبيت (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [برنامج التثبيت (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [برنامج التثبيت (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [برنامج التثبيت (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 أو أحدث** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **أي توزيعة Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 أو أحدث** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **في Windows:** شغّل برنامج التثبيت. في المرة الأولى، إذا عرض Windows رسالة *"قام Windows بحماية الكمبيوتر الخاص بك"* (Windows protected your PC)، فاختر **مزيد من المعلومات ← تشغيل على أي حال** (More info → Run anyway).
@@ -206,3 +213,10 @@
 محرّكه، `shroudly-core`، مكتوب من الصفر بلغة C. وتستند تقنياته إلى الأبحاث العامة التي يقوم عليها GoodbyeDPI وzapret، وقد أُعيد تنفيذها بشكل مستقل، ويتعرّف على صفحات الحجب التي تعرضها جهات الرقابة بالاعتماد على البيانات المفتوحة من [OONI](https://ooni.org/). صفحة المشروع على <https://codeshare.me/projects/shroudly>.
 
 ‏*Shroudly — غير مرئي. لا يُقهر.*
+
+## تابع Shroudly
+
+أخبار الحجب والإصدارات الجديدة وطرق التجاوز، أولًا بأول. المتابعة والمشاركة هما ما يوصل Shroudly إلى من يحتاجه، ولا تكلّفان شيئًا.
+
+- **Codeshare، صانعو Shroudly:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **أوموت بيرقدار، مطوّر Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

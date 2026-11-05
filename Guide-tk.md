@@ -13,6 +13,10 @@ Internet süzgüçleriniň köpüsi nämäni petiklemelidigini her birikmäniň 
 - **Hiç zady hemişelik üýtgetmeýär.** Gorag açyk wagty Shroudly ulgam proksisini özüne gönükdirýär; ony togtadanyňyzda, Shroudly-den çykanyňyzda, ulgamdan çykanyňyzda, hatda Shroudly duýdansyz ýapylsa-da, öňki sazlama yzyna gaýtarylýar.
 - **Android-de ähli programmalar ondan geçýär.** Telefonda Shroudly Android-iň VPN mümkinçiligini ulanýar, ýöne diňe telefonyň özünde: brauzerler, Discord (sesli jaňlar hem), Roblox we beýleki oýunlar şol bir hereketlendiriji arkaly geçýär; açmaly aýratyn tertip hem, arada serwer hem ýok.
 
+## Nämeleri açýar
+
+Shroudly diňe bir saýt üçin döredilmedi: ol süzgüjiň özüni aýlanyp geçýär, şonuň üçin toruňyzyň ady boýunça petikleýän ähli zady brauzerde-de, programmalarda-da gaýtadan açylýar: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub we başgalar. Ol Türkiýe, Eýran, Russiýa, Pakistan, Müsür, Indoneziýa, Wýetnam, Belarus, Merkezi Aziýa we Ýakyn Gündogar torlarynda, mekdeplerde, ofislerde we jemgyýetçilik Wi-Fi-da ulanylýar. Ýurduňyzy özi ret edýän hyzmat (toruňyzyň süzgüji däl) ret etmegini dowam etdirýär we Shroudly muny aýdýar.
+
 ## Näme edip bilmeýär
 
 - **IP salgyňyzy gizlemeýär.** Shroudly VPN däl. Siziň ýurduňyzdaky ulanyjylary özi (öz düzgünleri ýa-da sanksiýalar sebäpli) kabul etmeýän hyzmat sizi hem barybir kabul etmeýär. Saýt sizi özi ret edende Shroudly muny size aýdýar, şeýlelikde siz biderek synanyşmagy dowam etdirmeýärsiňiz.
@@ -26,11 +30,14 @@ Bu salgylanmalar elmydama iň täze wersiýany ýükleýär:
 | Ulgam | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 ýa-da täzesi** | [Gurnama faýly (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Gurnama faýly (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [Gurnama faýly (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [Gurnama faýly (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 ýa-da täzesi** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Islendik Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ýa-da ondan täzesi** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** gurnama faýlyny işlediň. Ilkinji gezek Windows *“Windows kompýuteriňizi gorady”* (Windows protected your PC) diýip görkezse, yzly-yzyna **Goşmaça maglumat (More info) → Barybir işlet (Run anyway)** düwmelerine basyň.
@@ -206,3 +213,10 @@ Shroudly onlaýn jemgyýetler üçin programma üpjünçiligini döredýän we o
 Onuň ýadrosy `shroudly-core` C dilinde noldan ýazylan. Usullary GoodbyeDPI we zapret taslamalarynyň esasynda duran açyk barlaglara daýanýar, ýöne garaşsyz ýagdaýda täzeden ýazylan; senzura edaralarynyň petikleme sahypalaryny bolsa [OONI](https://ooni.org/) taslamasynyň açyk maglumatlary esasynda tanaýar. Taslama sahypasy: <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Görünmez. Saklanmaz.*
+
+## Shroudly-ni yzarla
+
+Petiklemeler, täze wersiýalar we aýlanyp geçmegiň ýollary barada habarlar ilki şu ýerde. Yzarlamak we paýlaşmak Shroudly-niň oňa mätäç adamlara ýetmegine kömek edýär we mugt.
+
+- **Shroudly-ni döredýän Codeshare:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Shroudly-niň işläp düzüjisi Umut Baýraktar:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

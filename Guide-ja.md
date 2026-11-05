@@ -13,6 +13,10 @@
 - **恒久的な変更は何も残しません**。保護がオンの間、Shroudly はシステムプロキシを自分自身に向けます。保護を停止したとき、終了したとき、ログアウトしたとき、さらにはクラッシュしたときでも、元の設定に戻されます。
 - **Android ではすべてのアプリが Shroudly を通ります**。スマートフォンでは Android の VPN 機能を使いますが、動作はスマートフォンの中だけで完結します。ブラウザ、Discord（音声通話も）、Roblox などのゲームはすべて同じエンジンを通り、オンにするモードも、間に入るサーバーもありません。
 
+## 何が開けるか
+
+Shroudly は特定のサイトのためのものではありません。フィルターそのものを通り抜けるので、ネットワークが名前でブロックしているものは、ブラウザでもアプリでも再び開けます：YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub など多数。トルコ、イラン、ロシア、パキスタン、エジプト、インドネシア、ベトナム、ベラルーシ、中央アジア、中東などのネットワークや、学校、職場、公共 Wi-Fi で使われています。サービス自体があなたの国を拒否している場合（ネットワークのフィルターではなく）は拒否されたままで、Shroudly はそのことを伝えます。
+
 ## できないこと
 
 - **IP アドレスは隠しません**。Shroudly は VPN ではありません。サービス側が独自の規約や制裁を理由に、あなたの国からの利用者を自ら拒否している場合は、やはり拒否されます。サイト自身があなたを拒否しているときは Shroudly がそう知らせるので、無駄に試し続けずに済みます。
@@ -26,11 +30,14 @@
 | システム | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 以降** | [インストーラー (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [インストーラー (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [インストーラー (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [インストーラー (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 以降** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux 全般** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 以降** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows**：インストーラーを実行します。初回に「*Windows によって PC が保護されました*」と表示された場合は、**詳細情報 → 実行** を選びます。
@@ -206,3 +213,10 @@ Shroudly は **[Codeshare](https://codeshare.me)**（Codeshare Technology Ltd）
 エンジンの `shroudly-core` は C 言語でゼロから書かれています。手法は GoodbyeDPI と zapret の背景にある公開研究を参考に、独自に実装し直したものです。また、[OONI](https://ooni.org/) のオープンデータをもとに、検閲機関のブロックページを見分けます。プロジェクトページは <https://codeshare.me/projects/shroudly> です。
 
 *Shroudly — 見えない。止められない。*
+
+## Shroudly をフォロー
+
+ブロック、新しいバージョン、通り抜ける方法のニュースをいち早く。フォローとシェアが、Shroudly を必要としている人に届ける方法で、費用は一切かかりません。
+
+- **Shroudly を作っている Codeshare:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Shroudly の開発者 Umut Bayraktar:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

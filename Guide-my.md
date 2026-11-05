@@ -13,6 +13,10 @@
 - **မည်သည့်အရာကိုမျှ အပြီးအပိုင် မပြောင်းလဲပါ။** ကာကွယ်မှု ဖွင့်ထားစဉ် Shroudly သည် စနစ်ပရောက်စီကို မိမိဘက်သို့ ညွှန်ထားသည်။ သင်က ကာကွယ်မှုကို ရပ်လိုက်သည့်အခါ၊ အက်ပ်မှ ထွက်လိုက်သည့်အခါ၊ ကွန်ပျူတာမှ log out လုပ်သည့်အခါ သို့မဟုတ် အက်ပ် ရုတ်တရက် ပျက်ကျသွားသည့်တိုင် ယခင် ဆက်တင်ကို ပြန်ထားပေးသည်။
 - **Android တွင် အက်ပ်တိုင်း ၎င်းကို ဖြတ်သွားသည်။** ဖုန်းပေါ်တွင် Shroudly သည် Android ၏ VPN လုပ်ဆောင်ချက်ကို အသုံးပြုသော်လည်း ဖုန်းအတွင်း၌သာ ဖြစ်သည်: ဘရောက်ဇာများ၊ Discord (အသံခေါ်ဆိုမှုပါ)၊ Roblox နှင့် အခြားဂိမ်းများ အားလုံး အင်ဂျင်တစ်ခုတည်းကို ဖြတ်သွားကြသည်။ ဖွင့်ရမည့် သီးခြားမုဒ်လည်း မရှိ၊ ကြားခံဆာဗာလည်း မရှိပါ။
 
+## ဘာတွေ ဖွင့်ပေးသလဲ
+
+Shroudly ကို ဝဘ်ဆိုက်တစ်ခုတည်းအတွက် လုပ်ထားခြင်း မဟုတ်ပါ- စစ်ထုတ်စနစ်ကိုယ်တိုင်ကို ကျော်ဖြတ်သောကြောင့် သင့်ကွန်ရက်က အမည်ဖြင့် ပိတ်ထားသမျှ ဘရောက်ဇာနှင့် အက်ပ်များတွင် ပြန်ပွင့်လာသည်- YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub နှင့် အခြားများစွာ။ မြန်မာ၊ တူရကီ၊ အီရန်၊ ရုရှား၊ ပါကစ္စတန်၊ အီဂျစ်၊ အင်ဒိုနီးရှား၊ ဗီယက်နမ်၊ ဘီလာရုစ်၊ အာရှအလယ်ပိုင်းနှင့် အရှေ့အလယ်ပိုင်းကဲ့သို့သော ကွန်ရက်များနှင့် ကျောင်းများ၊ ရုံးများ၊ အများသုံး Wi-Fi များတွင် အသုံးပြုကြသည်။ သင့်နိုင်ငံကို ကိုယ်တိုင်ငြင်းပယ်သော ဝန်ဆောင်မှု (သင့်ကွန်ရက်၏ စစ်ထုတ်စနစ် မဟုတ်) သည် ဆက်ငြင်းပယ်နေမည်ဖြစ်ပြီး Shroudly က ယင်းကို ပြောပြသည်။
+
 ## မလုပ်နိုင်သည့်အရာများ
 
 - **သင့်လိပ်စာကို မဖုံးကွယ်ပေးပါ။** Shroudly သည် VPN မဟုတ်ပါ။ ဝန်ဆောင်မှုတစ်ခုက ၎င်း၏ ကိုယ်ပိုင် စည်းမျဉ်းများ သို့မဟုတ် ပိတ်ဆို့အရေးယူမှုများ (sanctions) ကြောင့် သင့်နိုင်ငံမှ အသုံးပြုသူများကို ကိုယ်တိုင် ငြင်းပယ်ထားလျှင် ထိုဝန်ဆောင်မှုသည် သင့်ကိုလည်း ဆက်လက် ငြင်းပယ်မည်သာ ဖြစ်သည်။ ဆိုက်တစ်ခုက သင့်ကို ကိုယ်တိုင် ငြင်းပယ်သည့်အခါ Shroudly က အသိပေးသောကြောင့် အလကား ဆက်စမ်းနေရန် မလိုပါ။
@@ -26,11 +30,14 @@
 | စနစ် | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 နှင့်အထက်** | [ထည့်သွင်းဖိုင် (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [ထည့်သွင်းဖိုင် (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [ထည့်သွင်းဖိုင် (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [ထည့်သွင်းဖိုင် (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 နှင့်အထက်** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **မည်သည့် Linux မဆို** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 နှင့်အထက်** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** ထည့်သွင်းဖိုင်ကို ဖွင့်ပါ။ ပထမဆုံးအကြိမ်တွင် Windows က *"Windows protected your PC"* (Windows က သင့် PC ကို ကာကွယ်ထားသည်) ဟု ပြလျှင် **နောက်ထပ်အချက်အလက် → မည်သို့ပင်ဖြစ်စေ ဖွင့်ရန်** (More info → Run anyway) ကို ရွေးပါ။
@@ -206,3 +213,10 @@ Shroudly ကို **[Codeshare](https://codeshare.me)** (Codeshare Technology L
 ၎င်း၏ အင်ဂျင်ဖြစ်သော `shroudly-core` ကို C ဖြင့် အစမှ ရေးသားထားသည်။ ၎င်း၏ နည်းလမ်းများသည် GoodbyeDPI နှင့် zapret နောက်ကွယ်ရှိ လူသိရှင်ကြား ထုတ်ပြန်ထားသော သုတေသနများကို အခြေခံထားပြီး သီးခြား လွတ်လပ်စွာ ပြန်လည်ရေးသားထားခြင်း ဖြစ်သည်။ ထို့ပြင် [OONI](https://ooni.org/) ၏ ပွင့်လင်းဒေတာများကို အသုံးပြု၍ ဆင်ဆာဖြတ်သူများ၏ ပိတ်ဆို့ရေး စာမျက်နှာများကို မှတ်သိနိုင်သည်။ ပရောဂျက် စာမျက်နှာမှာ <https://codeshare.me/projects/shroudly> ဖြစ်သည်။
 
 *Shroudly — မမြင်ရ။ မတားဆီးနိုင်။*
+
+## Shroudly ကို ဖော်လိုလုပ်ပါ
+
+ပိတ်ဆို့မှုများ၊ ဗားရှင်းအသစ်များနှင့် ကျော်ဖြတ်နည်းများအကြောင်း သတင်းများကို ဦးစွာ ရယူပါ။ ဖော်လိုလုပ်ခြင်းနှင့် မျှဝေခြင်းသည် Shroudly ကို လိုအပ်သူများထံ ရောက်စေပြီး ကုန်ကျစရိတ် မရှိပါ။
+
+- **Shroudly ကို ဖန်တီးသော Codeshare:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Shroudly ၏ ဖန်တီးသူ Umut Bayraktar:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

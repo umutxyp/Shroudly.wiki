@@ -13,6 +13,10 @@
 - **Він нічого не змінює назавжди.** Поки захист увімкнено, Shroudly спрямовує системний проксі на себе; коли ви вимикаєте захист, виходите з Shroudly чи з облікового запису і навіть якщо програма аварійно завершиться, попереднє налаштування відновлюється.
 - **На Android через нього йдуть усі застосунки.** На телефоні Shroudly використовує функцію VPN системи Android, але лише всередині самого телефона: браузери, Discord (і голосові дзвінки теж), Roblox та інші ігри йдуть через той самий рушій, без режимів, які треба вмикати, і без сервера посередині.
 
+## Що він відкриває
+
+Shroudly зроблено не для одного сайту: він обходить сам фільтр, тож знову відкривається все, що ваша мережа блокує за назвою, у браузері й у застосунках: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub та багато іншого. Ним користуються в мережах Туреччини, Ірану, Росії, Пакистану, Єгипту, Індонезії, В'єтнаму, Білорусі, Центральної Азії та Близького Сходу, а також у школах, офісах і громадському Wi-Fi. Сервіс, який сам відмовляє вашій країні (а не фільтр вашої мережі), і далі відмовлятиме, і Shroudly про це скаже.
+
 ## Чого він не вміє
 
 - **Він не приховує вашу адресу.** Shroudly — не VPN. Сервіс, який сам не пускає користувачів із вашої країни (через власні правила чи санкції), так само відмовить і вам. Shroudly повідомляє, коли сайт відмовляє вам сам, щоб ви не пробували знову й знову.
@@ -26,11 +30,14 @@
 | Система | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 або новіша** | [Інсталятор (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Інсталятор (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [Інсталятор (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [Інсталятор (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 або новіша** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Будь-який Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 або новіший** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** запустіть інсталятор. Якщо під час першого запуску Windows покаже вікно *«Windows захистила ваш комп’ютер»*, виберіть **Докладніше → Усе одно запустити** (More info → Run anyway).
@@ -206,3 +213,10 @@ Shroudly створює **[Codeshare](https://codeshare.me)** (Codeshare Technol
 Його рушій, `shroudly-core`, написано з нуля мовою C. Його способи обходу спираються на відкриті дослідження, що лежать в основі GoodbyeDPI і zapret, але реалізовані незалежно, а сторінки блокування цензорів він розпізнає за відкритими даними [OONI](https://ooni.org/). Сторінка проєкту: <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Непомітний. Нестримний.*
+
+## Стежити за Shroudly
+
+Новини про блокування, нові версії та способи обходу — першими. Підписки й поширення допомагають Shroudly дістатися до тих, кому він потрібен, і нічого не коштують.
+
+- **Codeshare, творці Shroudly:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Умут Байрактар, розробник Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

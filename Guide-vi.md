@@ -13,6 +13,10 @@ Hầu hết các bộ lọc internet quyết định chặn cái gì bằng các
 - **Không thay đổi gì vĩnh viễn.** Khi bảo vệ đang bật, Shroudly trỏ proxy hệ thống về chính nó; khi bạn tắt bảo vệ, thoát ứng dụng, đăng xuất, hoặc thậm chí khi ứng dụng bị sập, cài đặt trước đó đều được khôi phục.
 - **Trên Android, mọi ứng dụng đều đi qua Shroudly.** Trên điện thoại, Shroudly dùng tính năng VPN của Android, nhưng chỉ chạy ngay trong điện thoại: trình duyệt, Discord (cả cuộc gọi thoại), Roblox và các trò chơi khác đều đi qua cùng một bộ máy, không có chế độ nào phải bật và không có máy chủ trung gian.
 
+## Shroudly mở được gì
+
+Shroudly không làm ra cho một trang duy nhất: nó vượt qua chính bộ lọc, nên mọi thứ mạng của bạn chặn theo tên đều mở lại, trong trình duyệt lẫn trong ứng dụng: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub và nhiều nữa. Nó được dùng trên các mạng như ở Việt Nam, Thổ Nhĩ Kỳ, Iran, Nga, Pakistan, Ai Cập, Indonesia, Belarus, Trung Á và Trung Đông, cũng như ở trường học, văn phòng và Wi-Fi công cộng. Dịch vụ tự từ chối quốc gia của bạn (không phải bộ lọc của mạng) vẫn sẽ từ chối, và Shroudly sẽ cho bạn biết.
+
 ## Những điều Shroudly không làm được
 
 - **Không ẩn địa chỉ IP của bạn.** Shroudly không phải là VPN. Một dịch vụ tự từ chối người dùng từ quốc gia của bạn (do quy định riêng của họ hoặc do lệnh trừng phạt) vẫn sẽ từ chối bạn. Shroudly sẽ cho bạn biết khi chính trang đó từ chối bạn, để bạn không phải thử mãi.
@@ -26,11 +30,14 @@ Các liên kết sau luôn tải về phiên bản mới nhất:
 | Hệ điều hành | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 trở lên** | [Trình cài đặt (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Trình cài đặt (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [Trình cài đặt (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [Trình cài đặt (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 trở lên** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Mọi bản Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 trở lên** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** chạy trình cài đặt. Ở lần đầu, nếu Windows hiện *"Windows đã bảo vệ PC của bạn"* (Windows protected your PC), hãy chọn **Thông tin thêm → Vẫn chạy** (More info → Run anyway).
@@ -206,3 +213,10 @@ Shroudly được tạo ra bởi **[Codeshare](https://codeshare.me)** (Codeshar
 Bộ máy xử lý của ứng dụng, `shroudly-core`, được viết từ đầu bằng C. Các kỹ thuật của nó dựa trên nghiên cứu công khai đứng sau GoodbyeDPI và zapret, được triển khai lại một cách độc lập, và nó nhận diện các trang chặn của bên kiểm duyệt dựa trên dữ liệu mở của [OONI](https://ooni.org/). Trang dự án nằm tại <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Vô hình. Không thể ngăn cản.*
+
+## Theo dõi Shroudly
+
+Tin về chặn mạng, phiên bản mới và cách vượt qua, sớm nhất. Theo dõi và chia sẻ là cách Shroudly đến được với những người cần nó, và hoàn toàn miễn phí.
+
+- **Codeshare, đội làm ra Shroudly:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Umut Bayraktar, nhà phát triển Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

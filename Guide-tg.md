@@ -13,6 +13,10 @@
 - **Ҳеҷ чизро ба таври доимӣ тағйир намедиҳад.** Ҳангоме ки ҳимоя фаъол аст, Shroudly проксии системавиро ба худ равона мекунад; вақте ки шумо онро қатъ мекунед, аз Shroudly мебароед, аз система мебароед ё ҳатто агар Shroudly ногаҳон аз кор монад, танзими пешина барқарор карда мешавад.
 - **Дар Android ҳамаи барномаҳо аз он мегузаранд.** Дар телефон Shroudly имконияти VPN-и Android-ро истифода мебарад, вале танҳо дар дохили худи телефон: браузерҳо, Discord (зангҳои овозӣ низ), Roblox ва дигар бозиҳо ҳама аз ҳамон муҳаррик мегузаранд; на реҷаи алоҳидае барои фаъол кардан ҳаст, на сервере дар миён.
 
+## Чиро мекушояд
+
+Shroudly барои як сайт сохта нашудааст: он худи филтрро мегузарад, бинобар ин ҳар чизе, ки шабакаи шумо аз рӯи ном мебандад, дар браузер ва дар барномаҳо боз кушода мешавад: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub ва бисёр дигар. Онро дар шабакаҳои Туркия, Эрон, Русия, Покистон, Миср, Индонезия, Ветнам, Беларус, Осиёи Марказӣ ва Шарқи Наздик, инчунин дар мактабҳо, идораҳо ва Wi-Fi-и ҷамъиятӣ истифода мебаранд. Хидмате, ки худаш кишвари шуморо рад мекунад (на филтри шабакаи шумо), боз рад мекунад ва Shroudly инро мегӯяд.
+
 ## Чӣ кор карда наметавонад
 
 - **Суроғаи IP-и шуморо пинҳон намекунад.** Shroudly VPN нест. Хидмате, ки худаш (бо сабаби қоидаҳои худ ё таҳримҳо) корбарони кишвари шуморо рад мекунад, шуморо низ ҳамчунон рад мекунад. Вақте ки сомона худаш шуморо рад мекунад, Shroudly инро ба шумо мегӯяд, то шумо беҳуда кӯшиш карданро идома надиҳед.
@@ -26,11 +30,14 @@
 | Система | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 ё навтар** | [Насбкунанда (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Насбкунанда (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [Насбкунанда (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [Насбкунанда (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 ё навтар** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Ҳар гуна Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ё навтар** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** насбкунандаро иҷро кунед. Агар бори аввал Windows паёми *«Windows компютери шуморо ҳифз кард»* (Windows protected your PC)-ро нишон диҳад, пай дар пай ин тугмаҳоро пахш кунед: **Маълумоти бештар (More info) → Ба ҳар ҳол иҷро кардан (Run anyway)**.
@@ -206,3 +213,10 @@ Shroudly маҳсули **[Codeshare](https://codeshare.me)** (Codeshare Technol
 Муҳаррики он, `shroudly-core`, аз сифр бо забони C навишта шудааст. Усулҳои он ба таҳқиқоти ошкорое, ки асоси GoodbyeDPI ва zapret-ро ташкил медиҳанд, такя мекунанд, вале мустақилона аз нав амалӣ карда шудаанд; саҳифаҳои бандкунии мақомоти сензураро бошад, аз рӯи маълумоти кушодаи [OONI](https://ooni.org/) мешиносад. Саҳифаи лоиҳа: <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Ноаён. Боздоштнашаванда.*
+
+## Shroudly-ро пайгирӣ кунед
+
+Хабарҳо дар бораи бандишҳо, версияҳои нав ва роҳҳои гузаштан аввал дар ин ҷо. Пайгирӣ ва мубодила ба Shroudly кӯмак мекунад, ки ба онҳое, ки ба он ниёз доранд, бирасад ва ройгон аст.
+
+- **Codeshare, ки Shroudly-ро месозад:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Умут Байрақтар, таҳиягари Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

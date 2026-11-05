@@ -13,6 +13,10 @@
 - **ไม่เปลี่ยนแปลงอะไรอย่างถาวร** ขณะที่การป้องกันเปิดอยู่ Shroudly จะชี้พร็อกซีของระบบมาที่ตัวเอง เมื่อคุณหยุดการป้องกัน ออกจากแอป ออกจากระบบ หรือแม้แต่แอปขัดข้องจนปิดไปเอง การตั้งค่าเดิมจะถูกคืนกลับ
 - **บน Android ทุกแอปจะผ่าน Shroudly** บนโทรศัพท์ Shroudly ใช้ฟีเจอร์ VPN ของ Android แต่ทำงานอยู่ภายในโทรศัพท์เท่านั้น เบราว์เซอร์ Discord (รวมถึงการโทรด้วยเสียง) Roblox และเกมอื่น ๆ ล้วนผ่านเอนจินเดียวกัน ไม่มีโหมดที่ต้องเปิดเพิ่ม และไม่มีเซิร์ฟเวอร์คั่นกลาง
 
+## เปิดอะไรได้บ้าง
+
+Shroudly ไม่ได้ทำมาเพื่อเว็บไซต์เดียว: มันผ่านตัวกรองเอง ดังนั้นทุกอย่างที่เครือข่ายของคุณบล็อกด้วยชื่อจะกลับมาเปิดได้ ทั้งในเบราว์เซอร์และในแอป: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub และอื่น ๆ อีกมาก ใช้กันบนเครือข่ายอย่างในตุรกี อิหร่าน รัสเซีย ปากีสถาน อียิปต์ อินโดนีเซีย เวียดนาม เบลารุส เอเชียกลาง และตะวันออกกลาง รวมถึงในโรงเรียน ที่ทำงาน และ Wi-Fi สาธารณะ บริการที่ปฏิเสธประเทศของคุณเอง (ไม่ใช่ตัวกรองของเครือข่าย) จะยังปฏิเสธต่อไป และ Shroudly จะบอกคุณ
+
 ## สิ่งที่ทำไม่ได้
 
 - **ไม่ได้ซ่อนที่อยู่ IP ของคุณ** Shroudly ไม่ใช่ VPN บริการที่ตัดสินใจเองว่าจะไม่ให้บริการผู้ใช้จากประเทศของคุณ (เพราะกฎของบริการนั้นเองหรือเพราะมาตรการคว่ำบาตร) ก็จะยังปฏิเสธคุณเช่นเดิม Shroudly จะบอกให้รู้เมื่อเว็บไซต์เป็นฝ่ายปฏิเสธคุณเอง คุณจะได้ไม่ต้องพยายามต่อไปโดยเปล่าประโยชน์
@@ -26,11 +30,14 @@
 | ระบบ | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 ขึ้นไป** | [ตัวติดตั้ง (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [ตัวติดตั้ง (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [ตัวติดตั้ง (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [ตัวติดตั้ง (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 ขึ้นไป** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ทุกรุ่น** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ขึ้นไป** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** เรียกใช้ตัวติดตั้ง ในครั้งแรก หาก Windows แสดง *"Windows ได้ปกป้องพีซีของคุณ"* (Windows protected your PC) ให้เลือก **ข้อมูลเพิ่มเติม → เรียกใช้อยู่ดี** (More info → Run anyway)
@@ -206,3 +213,10 @@ Shroudly สร้างโดย **[Codeshare](https://codeshare.me)** (Codesha
 เอนจินของแอปคือ `shroudly-core` ซึ่งเขียนขึ้นตั้งแต่ศูนย์ด้วยภาษา C เทคนิคต่าง ๆ อ้างอิงจากงานวิจัยสาธารณะเบื้องหลัง GoodbyeDPI และ zapret แต่พัฒนาขึ้นใหม่อย่างอิสระ และแอปจดจำหน้าแจ้งการบล็อกของผู้เซ็นเซอร์ได้จากข้อมูลเปิดของ [OONI](https://ooni.org/) หน้าโปรเจกต์อยู่ที่ <https://codeshare.me/projects/shroudly>
 
 *Shroudly — มองไม่เห็น ไม่มีใครหยุดได้*
+
+## ติดตาม Shroudly
+
+ข่าวเรื่องการบล็อก เวอร์ชันใหม่ และวิธีผ่าน ก่อนใคร การติดตามและแชร์คือทางที่ Shroudly จะไปถึงคนที่ต้องการ และไม่มีค่าใช้จ่าย
+
+- **Codeshare ผู้สร้าง Shroudly:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Umut Bayraktar ผู้พัฒนา Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

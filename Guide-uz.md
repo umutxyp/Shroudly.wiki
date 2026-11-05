@@ -13,6 +13,10 @@ Aksariyat internet filtrlari nimani bloklashni har bir ulanishning birinchi pake
 - **Hech narsani doimiy oʻzgartirmaydi.** Himoya yoqilganda Shroudly tizim proksisini oʻziga yoʻnaltiradi; uni toʻxtatganingizda, ilovadan chiqqaningizda, tizimdan chiqqaningizda va hatto Shroudly kutilmaganda yopilib qolsa ham, avvalgi sozlama qayta tiklanadi.
 - **Androidda barcha ilovalar u orqali oʻtadi.** Telefonda Shroudly Androidning VPN imkoniyatidan foydalanadi, lekin faqat telefonning oʻzida: brauzerlar, Discord (ovozli qoʻngʻiroqlar ham), Roblox va boshqa oʻyinlar bir xil dvigatel orqali oʻtadi; yoqiladigan alohida rejim ham, oraliqda server ham yoʻq.
 
+## Nimalarni ochadi
+
+Shroudly bitta sayt uchun yaratilmagan: u filtrning oʻzini aylanib oʻtadi, shuning uchun tarmogʻingiz nomi boʻyicha bloklagan hamma narsa brauzerda ham, ilovalarda ham yana ochiladi: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub va boshqa koʻplab xizmatlar. U Turkiya, Eron, Rossiya, Pokiston, Misr, Indoneziya, Vyetnam, Belarus, Markaziy Osiyo va Yaqin Sharq tarmoqlarida, maktablar, ofislar va jamoat Wi-Fi tarmoqlarida ishlatiladi. Mamlakatingizni oʻzi rad etadigan xizmat (tarmogʻingiz filtri emas) rad etishda davom etadi va Shroudly buni aytadi.
+
 ## Nimalarni qila olmaydi
 
 - **IP manzilingizni yashirmaydi.** Shroudly VPN emas. Mamlakatingizdagi foydalanuvchilarni oʻzi (oʻz qoidalari yoki sanksiyalar sababli) rad etadigan xizmat sizni ham baribir rad etadi. Sayt sizni oʻzi rad etganda Shroudly bu haqda aytadi, shunda siz behuda urinishda davom etmaysiz.
@@ -26,11 +30,14 @@ Bu havolalar har doim eng soʻnggi versiyani yuklab beradi:
 | Tizim | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 yoki yangiroq** | [Oʻrnatish fayli (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [Oʻrnatish fayli (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [Oʻrnatish fayli (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [Oʻrnatish fayli (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 yoki yangiroq** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Istalgan Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 yoki undan yangisi** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** oʻrnatish faylini ishga tushiring. Birinchi marta Windows *“Windows kompyuteringizni himoya qildi”* (Windows protected your PC) deb koʻrsatsa, ketma-ket **Batafsil maʼlumot (More info) → Baribir ishga tushirish (Run anyway)** tugmalarini bosing.
@@ -206,3 +213,10 @@ Shroudlyni onlayn hamjamiyatlar uchun dasturiy taʼminot yaratadigan va uning as
 Uning dvigateli `shroudly-core` C tilida noldan yozilgan. Usullari GoodbyeDPI va zapret ortidagi ochiq tadqiqotlarga asoslangan, biroq mustaqil ravishda qayta yozilgan; senzura idoralarining bloklash sahifalarini esa [OONI](https://ooni.org/)ning ochiq maʼlumotlari asosida taniydi. Loyiha sahifasi: <https://codeshare.me/projects/shroudly>.
 
 *Shroudly — Koʻrinmas. Toʻxtatib boʻlmas.*
+
+## Shroudly’ni kuzating
+
+Bloklar, yangi versiyalar va aylanib oʻtish yoʻllari haqidagi yangiliklar birinchi boʻlib shu yerda. Kuzatish va ulashish Shroudly’ga unga muhtoj odamlarga yetib borishga yordam beradi va bepul.
+
+- **Shroudly’ni yaratuvchi Codeshare:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **Shroudly dasturchisi Umut Bayraktar:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)

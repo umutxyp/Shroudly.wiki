@@ -13,6 +13,10 @@
 - **هېڅ شی د تل لپاره نه بدلوي.** کله چې ساتنه فعاله وي، Shroudly د سیسټم پراکسي ځان ته برابروي؛ کله چې یې ودروئ، له اپ څخه ووځئ، له سیسټم څخه ووځئ (log out)، یا حتی که اپ کرش هم وکړي، پخوانۍ امستنه بېرته راګرځي.
 - **په Android کې ټول اپونه له همدې لارې تېرېږي.** په ټیلیفون کې Shroudly د Android د VPN اسانتیا کاروي، خو یوازې د ټیلیفون دننه: براوزرونه، Discord (غږیز کالونه هم)، Roblox او نورې لوبې ټول د همدې انجن له لارې تېرېږي؛ نه کوم جلا حالت فعالول پکار دي او نه په منځ کې سرور شته.
 
+## څه پرانیزي
+
+Shroudly د یوې ویبپاڼې لپاره نه دی جوړ شوی: دا پخپله له فلټر څخه تېرېږي، نو هر هغه څه چې ستاسو شبکه یې د نوم له مخې بندوي بیا پرانیستل کېږي، په براوزر کې هم او په اپونو کې هم: YouTube, Instagram, X (Twitter), Facebook, TikTok, Reddit, Telegram, WhatsApp, Discord, Twitch, Wikipedia, Medium, Wattpad, BBC, Deutsche Welle, VOA, Roblox, League of Legends, VALORANT, GitHub او نور ډېر. دا د افغانستان، پاکستان، ترکیې، ایران، روسیې، مصر، اندونیزیا، ویتنام، بېلاروس، منځنۍ اسیا او منځني ختیځ په شبکو، او په ښوونځیو، دفترونو او عامه Wi-Fi کې کارول کېږي. هغه خدمت چې پخپله ستاسو هېواد ردوي (نه ستاسو د شبکې فلټر) بیا هم ردوي، او Shroudly تاسو ته دا وايي.
+
 ## څه نشي کولی
 
 - **ستاسو پته نه پټوي.** Shroudly VPN نه دی. هغه خدمت چې پخپله (د خپلو قواعدو یا تحریمونو له امله) ستاسو د هېواد کاروونکي نه مني، تاسو به هم نه مني. کله چې یو سایټ پخپله تاسو رد کړي، Shroudly درته وايي، څو بې ګټې هڅو ته دوام ورنکړئ.
@@ -26,11 +30,14 @@
 | سیسټم | Intel / AMD (x64) | ARM |
 |----|----|----|
 | **Windows 10 او وروسته** | [نصبوونکی (.exe)](https://shroudly.codeshare.me/dl/windows-x64) | [نصبوونکی (.exe)](https://shroudly.codeshare.me/dl/windows-arm64) |
+| **Windows 10 / 11 (32-bit)** | [نصبوونکی (.exe)](https://shroudly.codeshare.me/dl/windows-ia32) | |
+| **Windows 7 / 8 / 8.1** | [نصبوونکی (.exe)](https://shroudly.codeshare.me/dl/windows7) (32/64-bit) | |
 | **macOS 12 او وروسته** | [Intel Mac (.dmg)](https://shroudly.codeshare.me/dl/macos-x64) | [Apple Silicon (.dmg)](https://shroudly.codeshare.me/dl/macos-arm64) |
 | **Debian / Ubuntu / Mint** | [.deb](https://shroudly.codeshare.me/dl/linux-deb) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Arch / Manjaro** | [.pacman](https://shroudly.codeshare.me/dl/linux-pacman) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **هر Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
+| **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 یا نوی** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **په Windows کې:** نصبوونکی وچلوئ. په لومړي ځل، که Windows د *"Windows protected your PC"* (Windows ستاسو کمپیوټر وساته) پیغام وښود، **نور معلومات ← بیا هم چلول** (More info → Run anyway) وټاکئ.
@@ -206,3 +213,10 @@ Shroudly په iPhone او iPad (iOS 16 یا نوی)، Mac (macOS 13 یا نوی)
 انجن یې، `shroudly-core`، له سره په C ژبه لیکل شوی. تخنیکونه یې له هغو عامه څېړنو ګټه اخلي چې د GoodbyeDPI او zapret تر شا دي، او په خپلواکه توګه له سره جوړ شوي دي، او Shroudly د سانسور کوونکو د بندیز پاڼې د [OONI](https://ooni.org/) د خلاصو معلوماتو په مرسته پېژني. د پروژې پاڼه: <https://codeshare.me/projects/shroudly>.
 
 ‏*Shroudly — نالیدلی. نه درېدونکی.*
+
+## Shroudly تعقیب کړئ
+
+د بندیزونو، نویو نسخو او د تېرېدو د لارو خبرونه تر ټولو مخکې. تعقیبول او شریکول هغه لار ده چې Shroudly اړو خلکو ته رسوي، او هېڅ لګښت نه لري.
+
+- **Codeshare، چې Shroudly جوړوي:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
+- **اوموت بیرقدار، د Shroudly جوړونکی:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)
