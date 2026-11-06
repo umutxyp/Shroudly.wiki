@@ -218,5 +218,5 @@ Motoru `shroudly-core`, C dilinde sıfırdan yazılmıştır. Teknikleri Goodbye
 
 Engeller, yeni sürümler ve aşma yolları hakkındaki haberler önce burada. Takip etmek ve paylaşmak, Shroudly'nin ona ihtiyacı olan insanlara ulaşmasının yolu ve hiçbir şeye mal olmaz.
 
-- **Shroudly'yi yapan Codeshare:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
 - **Shroudly'nin geliştiricisi Umut Bayraktar:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)
+- **Shroudly'yi yapan Codeshare:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)

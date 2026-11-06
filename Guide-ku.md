@@ -218,5 +218,5 @@ Motora wê, `shroudly-core`, ji sifirê bi zimanê C hatiye nivîsandin. Rêbaz�
 
 Nûçeyên li ser astengkirinan, guhertoyên nû û rêyên derbasbûnê pêşî li vir. Şopandin û parvekirin rêya gihîştina Shroudly ya bi kesên ku hewcedarê wê ne ye, û bêpere ye.
 
-- **Codeshare, ku Shroudly çêdike:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
 - **Umut Bayraktar, pêşvebirê Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)
+- **Codeshare, ku Shroudly çêdike:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)

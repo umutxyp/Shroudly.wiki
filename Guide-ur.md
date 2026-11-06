@@ -218,5 +218,5 @@ Shroudly iPhone اور iPad (iOS 16 یا نیا)، Mac (macOS 13 یا نیا) ا
 
 پابندیوں، نئے ورژنز اور گزرنے کے طریقوں کی خبریں سب سے پہلے۔ فالو اور شیئر کرنا ہی Shroudly کو ضرورت مندوں تک پہنچاتا ہے، اور اس پر کچھ خرچ نہیں ہوتا۔
 
-- **Codeshare، جو Shroudly بناتے ہیں:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
 - **اُمت بیرقدار، Shroudly کے ڈویلپر:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)
+- **Codeshare، جو Shroudly بناتے ہیں:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)

@@ -218,5 +218,5 @@ Shroudly په iPhone او iPad (iOS 16 یا نوی)، Mac (macOS 13 یا نوی)
 
 د بندیزونو، نویو نسخو او د تېرېدو د لارو خبرونه تر ټولو مخکې. تعقیبول او شریکول هغه لار ده چې Shroudly اړو خلکو ته رسوي، او هېڅ لګښت نه لري.
 
-- **Codeshare، چې Shroudly جوړوي:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
 - **اوموت بیرقدار، د Shroudly جوړونکی:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)
+- **Codeshare، چې Shroudly جوړوي:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)

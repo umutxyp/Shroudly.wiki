@@ -218,5 +218,5 @@ Shroudly маҳсули **[Codeshare](https://codeshare.me)** (Codeshare Technol
 
 Хабарҳо дар бораи бандишҳо, версияҳои нав ва роҳҳои гузаштан аввал дар ин ҷо. Пайгирӣ ва мубодила ба Shroudly кӯмак мекунад, ки ба онҳое, ки ба он ниёз доранд, бирасад ва ройгон аст.
 
-- **Codeshare, ки Shroudly-ро месозад:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
 - **Умут Байрақтар, таҳиягари Shroudly:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)
+- **Codeshare, ки Shroudly-ро месозад:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)

@@ -218,5 +218,5 @@ Shroudly তৈরি করেছে **[Codeshare](https://codeshare.me)** (Cod
 
 ব্লক, নতুন সংস্করণ আর পার হওয়ার উপায়ের খবর সবার আগে। ফলো ও শেয়ার করলেই Shroudly যাদের দরকার তাদের কাছে পৌঁছায়, আর এতে কোনো খরচ নেই।
 
-- **Codeshare, যারা Shroudly তৈরি করে:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
 - **উমুত বায়রাকতার, Shroudly-র ডেভেলপার:** [Instagram](https://instagram.com/umutxyp) · [YouTube](https://youtube.com/@umutxyp) · [TikTok](https://tiktok.com/@umutxyp) · [X](https://x.com/devbayraktar) · [Telegram](https://t.me/umutxyp) · [GitHub](https://github.com/umutxyp) · [LinkedIn](https://linkedin.com/in/umutxyp) · [Facebook](https://facebook.com/umutxyp)
+- **Codeshare, যারা Shroudly তৈরি করে:** [Instagram](https://instagram.com/codeshareme) · [X](https://x.com/codeshareme) · [Discord](https://discord.gg/BhdgVfsFVC) · [LinkedIn](https://www.linkedin.com/company/codeshareme) · [Facebook](https://www.facebook.com/codeshareme) · [GitHub](https://github.com/codeshareme) · [codeshare.me](https://codeshare.me)
