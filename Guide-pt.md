@@ -202,7 +202,7 @@ A técnica que abriu cada site bloqueado fica guardada só no seu computador, po
 
 ## Segurança e fontes oficiais
 
-O Shroudly é publicado somente na [página de Releases](https://github.com/umutxyp/Shroudly/releases) deste projeto e em <https://shroudly.codeshare.me>. Cada versão é compilada a partir do código-fonte público pelo GitHub Actions, e cada pacote é instalado e iniciado no sistema ao qual se destina antes de ser publicado. Nunca baixe o Shroudly de nenhum outro lugar. Ninguém do projeto jamais vai pedir uma senha ou um token a você, nem que você execute um arquivo enviado por ele.
+O Shroudly é publicado somente na [página de Releases](https://github.com/umutxyp/Shroudly/releases) deste projeto e em <https://codeshare.me/projects/shroudly>. Cada versão é compilada a partir do código-fonte público pelo GitHub Actions, e cada pacote é instalado e iniciado no sistema ao qual se destina antes de ser publicado. Nunca baixe o Shroudly de nenhum outro lugar. Ninguém do projeto jamais vai pedir uma senha ou um token a você, nem que você execute um arquivo enviado por ele.
 
 O APK para Android é sempre assinado com a mesma chave do projeto; a impressão digital dela está na seção Android, mais acima, e a [política de assinatura de código](https://github.com/umutxyp/Shroudly#code-signing-policy) explica como as versões são assinadas.
 

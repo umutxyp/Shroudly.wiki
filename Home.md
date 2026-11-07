@@ -66,7 +66,7 @@ Shroudly is free, with no ads and no tracking, and it will stay that way. Donati
 
 - **Open source** under the MIT license: every line is public at <https://github.com/umutxyp/Shroudly>.
 - **Built in the open:** every release is built from that source by GitHub Actions, and every package is installed and started on its own system before it is published.
-- **Official sources only:** Shroudly is published on the [Releases page](https://github.com/umutxyp/Shroudly/releases) and at <https://shroudly.codeshare.me>, nowhere else. Nobody from the project will ever ask you for a password, a token, or to run a file they send you.
+- **Official sources only:** Shroudly is published on the [Releases page](https://github.com/umutxyp/Shroudly/releases) and at <https://codeshare.me/projects/shroudly>, nowhere else. Nobody from the project will ever ask you for a password, a token, or to run a file they send you.
 - **Security problems** can be reported privately: <https://github.com/umutxyp/Shroudly/security/advisories/new>.
 - **First install:** if Windows shows *"Windows protected your PC"*, choose **More info → Run anyway**; if macOS will not open Shroudly, go to **System Settings → Privacy & Security → Open Anyway**. This is needed only once. The Android APK is always signed with the project's own key. See the [code signing policy](https://github.com/umutxyp/Shroudly#code-signing-policy).
 

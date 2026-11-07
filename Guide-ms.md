@@ -202,7 +202,7 @@ Maklumat tentang teknik yang membuka setiap laman yang disekat hanya disimpan pa
 
 ## Keselamatan dan sumber rasmi
 
-Shroudly hanya diterbitkan di [halaman Releases](https://github.com/umutxyp/Shroudly/releases) projek ini dan di <https://shroudly.codeshare.me>. Setiap keluaran dibina daripada kod sumber awam oleh GitHub Actions, dan setiap pakej dipasang dan dijalankan pada sistemnya sendiri sebelum diterbitkan. Jangan sekali-kali memuat turun Shroudly dari tempat lain. Tiada sesiapa daripada projek ini akan meminta kata laluan atau token anda, atau meminta anda menjalankan fail yang mereka hantar.
+Shroudly hanya diterbitkan di [halaman Releases](https://github.com/umutxyp/Shroudly/releases) projek ini dan di <https://codeshare.me/projects/shroudly>. Setiap keluaran dibina daripada kod sumber awam oleh GitHub Actions, dan setiap pakej dipasang dan dijalankan pada sistemnya sendiri sebelum diterbitkan. Jangan sekali-kali memuat turun Shroudly dari tempat lain. Tiada sesiapa daripada projek ini akan meminta kata laluan atau token anda, atau meminta anda menjalankan fail yang mereka hantar.
 
 APK Android sentiasa ditandatangani dengan kunci projek yang sama; cap jarinya ada dalam bahagian Android di atas, dan [dasar tandatangan kod](https://github.com/umutxyp/Shroudly#code-signing-policy) menerangkan cara keluaran ditandatangani.
 

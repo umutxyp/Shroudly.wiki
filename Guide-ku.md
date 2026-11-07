@@ -202,7 +202,7 @@ Kîjan rêbazê kîjan malpera astengkirî vekir, tenê li ser komputera te û j
 
 ## Ewlehî û çavkaniyên fermî
 
-Shroudly tenê li ser [rûpela weşanan a vê projeyê](https://github.com/umutxyp/Shroudly/releases) û li <https://shroudly.codeshare.me> tê weşandin. Her weşan bi GitHub Actions ji koda çavkaniyê ya vekirî tê çêkirin, û her pakêt berî weşandinê li ser pergala xwe tê sazkirin û destpêkirin. Ji bo daxistina Shroudly ti carî çavkaniyeke din bikar neyne. Ti kes ji projeyê ti carî şîfre, token an jî xebitandina pelekî ku ew dişîne ji te naxwaze.
+Shroudly tenê li ser [rûpela weşanan a vê projeyê](https://github.com/umutxyp/Shroudly/releases) û li <https://codeshare.me/projects/shroudly> tê weşandin. Her weşan bi GitHub Actions ji koda çavkaniyê ya vekirî tê çêkirin, û her pakêt berî weşandinê li ser pergala xwe tê sazkirin û destpêkirin. Ji bo daxistina Shroudly ti carî çavkaniyeke din bikar neyne. Ti kes ji projeyê ti carî şîfre, token an jî xebitandina pelekî ku ew dişîne ji te naxwaze.
 
 APK a Android her tim bi heman mifteya projeyê tê îmzekirin; şopa wê ya tiliyê li beşa Android a li jor e, û [polîtîkaya îmzekirina kodê](https://github.com/umutxyp/Shroudly#code-signing-policy) rave dike ka weşan çawa têne îmzekirin.
 

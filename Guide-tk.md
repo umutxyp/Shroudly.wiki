@@ -202,7 +202,7 @@ Haýsy petiklenen saýtyň haýsy usul bilen açylandygy diňe siziň kompýuter
 
 ## Howpsuzlyk we resmi çeşmeler
 
-Shroudly diňe şu taslamanyň [Wersiýalar sahypasynda](https://github.com/umutxyp/Shroudly/releases) we <https://shroudly.codeshare.me> salgysynda neşir edilýär. Her wersiýa açyk çeşme kodundan GitHub Actions arkaly ýygnalýar we her paket neşir edilmezden öň öz ulgamynda gurnalyp, işledilip görülýär. Shroudly-ni hiç haçan başga ýerden ýükläp almaň. Taslamadan hiç kim sizden hiç haçan parol, token soramaz ýa-da iberen faýlyny işletmegiňizi talap etmez.
+Shroudly diňe şu taslamanyň [Wersiýalar sahypasynda](https://github.com/umutxyp/Shroudly/releases) we <https://codeshare.me/projects/shroudly> salgysynda neşir edilýär. Her wersiýa açyk çeşme kodundan GitHub Actions arkaly ýygnalýar we her paket neşir edilmezden öň öz ulgamynda gurnalyp, işledilip görülýär. Shroudly-ni hiç haçan başga ýerden ýükläp almaň. Taslamadan hiç kim sizden hiç haçan parol, token soramaz ýa-da iberen faýlyny işletmegiňizi talap etmez.
 
 Android APK-sy elmydama taslamanyň şol bir açary bilen gol çekilýär; onuň barmak yzy ýokardaky “Android” bölüminde, wersiýalaryň nähili gol çekilýändigi bolsa [kod gol çekiş syýasatynda](https://github.com/umutxyp/Shroudly#code-signing-policy) düşündirilýär.
 

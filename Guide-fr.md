@@ -202,7 +202,7 @@ La technique qui a permis d'ouvrir chaque site bloqué est mémorisée uniquemen
 
 ## Sécurité et sources officielles
 
-Shroudly est publié uniquement sur la [page Releases](https://github.com/umutxyp/Shroudly/releases) de ce projet et sur <https://shroudly.codeshare.me>. Chaque version est compilée à partir du code source public par GitHub Actions, et chaque paquet est installé et lancé sur le système auquel il est destiné avant d'être publié. Ne téléchargez jamais Shroudly ailleurs. Aucun membre du projet ne vous demandera jamais de mot de passe ou de jeton, ni d'exécuter un fichier qu'il vous aurait envoyé.
+Shroudly est publié uniquement sur la [page Releases](https://github.com/umutxyp/Shroudly/releases) de ce projet et sur <https://codeshare.me/projects/shroudly>. Chaque version est compilée à partir du code source public par GitHub Actions, et chaque paquet est installé et lancé sur le système auquel il est destiné avant d'être publié. Ne téléchargez jamais Shroudly ailleurs. Aucun membre du projet ne vous demandera jamais de mot de passe ou de jeton, ni d'exécuter un fichier qu'il vous aurait envoyé.
 
 L'APK Android est toujours signé avec la même clé du projet ; son empreinte figure plus haut dans la section Android, et la [politique de signature du code](https://github.com/umutxyp/Shroudly#code-signing-policy) décrit comment les versions sont signées.
 

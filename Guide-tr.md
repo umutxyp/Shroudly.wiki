@@ -202,7 +202,7 @@ Hangi engelli sitenin hangi teknikle açıldığı yalnızca senin bilgisayarın
 
 ## Güvenlik ve resmi kaynaklar
 
-Shroudly yalnızca bu projenin [Sürümler sayfasında](https://github.com/umutxyp/Shroudly/releases) ve <https://shroudly.codeshare.me> adresinde yayınlanır. Her sürüm, herkese açık kaynak koddan GitHub Actions ile derlenir ve her paket yayınlanmadan önce ait olduğu sistemde kurulup çalıştırılarak denenir. Shroudly'yi asla başka bir yerden indirme. Projeden hiç kimse senden şifre, token ya da gönderdiği bir dosyayı çalıştırmanı istemez.
+Shroudly yalnızca bu projenin [Sürümler sayfasında](https://github.com/umutxyp/Shroudly/releases) ve <https://codeshare.me/projects/shroudly> adresinde yayınlanır. Her sürüm, herkese açık kaynak koddan GitHub Actions ile derlenir ve her paket yayınlanmadan önce ait olduğu sistemde kurulup çalıştırılarak denenir. Shroudly'yi asla başka bir yerden indirme. Projeden hiç kimse senden şifre, token ya da gönderdiği bir dosyayı çalıştırmanı istemez.
 
 Android APK'sı her zaman aynı proje anahtarıyla imzalanır; parmak izi yukarıdaki Android bölümünde, sürümlerin nasıl imzalandığı ise [kod imzalama politikasında](https://github.com/umutxyp/Shroudly#code-signing-policy).
 

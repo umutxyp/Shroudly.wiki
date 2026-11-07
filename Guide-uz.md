@@ -202,7 +202,7 @@ Qaysi bloklangan sayt qaysi usul bilan ochilgani faqat kompyuteringizda, cheklan
 
 ## Xavfsizlik va rasmiy manbalar
 
-Shroudly faqat ushbu loyihaning [Relizlar sahifasida](https://github.com/umutxyp/Shroudly/releases) va <https://shroudly.codeshare.me> saytida eʼlon qilinadi. Har bir reliz ochiq manba kodidan GitHub Actions yordamida yigʻiladi va har bir paket eʼlon qilinishidan oldin oʻz tizimida oʻrnatilib, ishga tushirib koʻriladi. Shroudlyni hech qachon boshqa joydan yuklab olmang. Loyiha nomidan hech kim sizdan hech qachon parol, token soʻramaydi yoki oʻzi yuborgan faylni ishga tushirishingizni talab qilmaydi.
+Shroudly faqat ushbu loyihaning [Relizlar sahifasida](https://github.com/umutxyp/Shroudly/releases) va <https://codeshare.me/projects/shroudly> saytida eʼlon qilinadi. Har bir reliz ochiq manba kodidan GitHub Actions yordamida yigʻiladi va har bir paket eʼlon qilinishidan oldin oʻz tizimida oʻrnatilib, ishga tushirib koʻriladi. Shroudlyni hech qachon boshqa joydan yuklab olmang. Loyiha nomidan hech kim sizdan hech qachon parol, token soʻramaydi yoki oʻzi yuborgan faylni ishga tushirishingizni talab qilmaydi.
 
 Android APK fayli har doim loyihaning bitta kaliti bilan imzolanadi; uning barmoq izi yuqoridagi “Android” boʻlimida, relizlar qanday imzolanishi esa [kodni imzolash siyosatida](https://github.com/umutxyp/Shroudly#code-signing-policy) yozilgan.
 

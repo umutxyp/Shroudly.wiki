@@ -202,7 +202,7 @@ Which technique opened which blocked site is remembered on your computer only, f
 
 ## Safety and official sources
 
-Shroudly is published only on this project's [Releases page](https://github.com/umutxyp/Shroudly/releases) and at <https://shroudly.codeshare.me>. Every release is built from the public source code by GitHub Actions, and every package is installed and started on its own system before it is published. Never download Shroudly from anywhere else. Nobody from the project will ever ask you for a password, a token, or to run a file they send you.
+Shroudly is published only on this project's [Releases page](https://github.com/umutxyp/Shroudly/releases) and at <https://codeshare.me/projects/shroudly>. Every release is built from the public source code by GitHub Actions, and every package is installed and started on its own system before it is published. Never download Shroudly from anywhere else. Nobody from the project will ever ask you for a password, a token, or to run a file they send you.
 
 The Android APK is always signed with the same project key; its fingerprint is in the Android section above, and the [code signing policy](https://github.com/umutxyp/Shroudly#code-signing-policy) describes how releases are signed.
 

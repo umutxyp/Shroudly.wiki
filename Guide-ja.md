@@ -202,7 +202,7 @@ Shroudly は個人データを収集せず、アカウントもありません�
 
 ## 安全性と公式の入手先
 
-Shroudly は、このプロジェクトの [Releases ページ](https://github.com/umutxyp/Shroudly/releases) と <https://shroudly.codeshare.me> でのみ公開されています。すべてのリリースは公開されているソースコードから GitHub Actions でビルドされ、すべてのパッケージは公開前に、それぞれ対応する OS 上で実際にインストールして起動されています。Shroudly をそれ以外の場所からダウンロードしないでください。プロジェクトの関係者が、パスワードやトークンを求めたり、送ったファイルを実行するよう頼んだりすることは決してありません。
+Shroudly は、このプロジェクトの [Releases ページ](https://github.com/umutxyp/Shroudly/releases) と <https://codeshare.me/projects/shroudly> でのみ公開されています。すべてのリリースは公開されているソースコードから GitHub Actions でビルドされ、すべてのパッケージは公開前に、それぞれ対応する OS 上で実際にインストールして起動されています。Shroudly をそれ以外の場所からダウンロードしないでください。プロジェクトの関係者が、パスワードやトークンを求めたり、送ったファイルを実行するよう頼んだりすることは決してありません。
 
 Android の APK は常にプロジェクトの同じ鍵で署名されています。そのフィンガープリントは上の「Android」の節にあり、リリースへの署名方法は [コード署名ポリシー](https://github.com/umutxyp/Shroudly#code-signing-policy) で説明しています。
 

@@ -202,7 +202,7 @@ Welche Technik welche gesperrte Seite geöffnet hat, wird nur auf deinem Compute
 
 ## Sicherheit und offizielle Quellen
 
-Shroudly wird ausschließlich auf der [Releases-Seite](https://github.com/umutxyp/Shroudly/releases) dieses Projekts und unter <https://shroudly.codeshare.me> veröffentlicht. Jede Version wird von GitHub Actions aus dem öffentlichen Quellcode gebaut, und jedes Paket wird vor der Veröffentlichung auf seinem jeweiligen System installiert und gestartet. Lade Shroudly niemals woanders herunter. Niemand aus dem Projekt wird dich jemals nach einem Passwort oder einem Token fragen oder dich bitten, eine Datei auszuführen, die er dir schickt.
+Shroudly wird ausschließlich auf der [Releases-Seite](https://github.com/umutxyp/Shroudly/releases) dieses Projekts und unter <https://codeshare.me/projects/shroudly> veröffentlicht. Jede Version wird von GitHub Actions aus dem öffentlichen Quellcode gebaut, und jedes Paket wird vor der Veröffentlichung auf seinem jeweiligen System installiert und gestartet. Lade Shroudly niemals woanders herunter. Niemand aus dem Projekt wird dich jemals nach einem Passwort oder einem Token fragen oder dich bitten, eine Datei auszuführen, die er dir schickt.
 
 Die Android-APK wird immer mit demselben Schlüssel des Projekts signiert; ihr Fingerabdruck steht oben im Abschnitt Android, und die [Richtlinie zur Codesignierung](https://github.com/umutxyp/Shroudly#code-signing-policy) beschreibt, wie die Versionen signiert werden.
 

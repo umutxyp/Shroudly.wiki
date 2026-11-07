@@ -202,7 +202,7 @@ Hansı bloklanmış saytın hansı üsulla açıldığı yalnız sənin kompüte
 
 ## Təhlükəsizlik və rəsmi mənbələr
 
-Shroudly yalnız bu layihənin [Buraxılışlar səhifəsində](https://github.com/umutxyp/Shroudly/releases) və <https://shroudly.codeshare.me> ünvanında dərc olunur. Hər buraxılış açıq mənbə kodundan GitHub Actions ilə yığılır və hər paket dərc olunmazdan əvvəl öz sistemində quraşdırılıb işə salınır. Shroudly-ni heç vaxt başqa yerdən yükləmə. Layihədən heç kim heç vaxt səndən parol, token istəməyəcək və ya göndərdiyi faylı işə salmağını xahiş etməyəcək.
+Shroudly yalnız bu layihənin [Buraxılışlar səhifəsində](https://github.com/umutxyp/Shroudly/releases) və <https://codeshare.me/projects/shroudly> ünvanında dərc olunur. Hər buraxılış açıq mənbə kodundan GitHub Actions ilə yığılır və hər paket dərc olunmazdan əvvəl öz sistemində quraşdırılıb işə salınır. Shroudly-ni heç vaxt başqa yerdən yükləmə. Layihədən heç kim heç vaxt səndən parol, token istəməyəcək və ya göndərdiyi faylı işə salmağını xahiş etməyəcək.
 
 Android APK-sı həmişə layihənin eyni açarı ilə imzalanır; onun barmaq izi yuxarıdakı Android bölməsində, buraxılışların necə imzalandığı isə [kod imzalama siyasətində](https://github.com/umutxyp/Shroudly#code-signing-policy) izah olunur.
 

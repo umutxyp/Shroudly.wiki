@@ -202,7 +202,7 @@ Việc kỹ thuật nào đã mở trang bị chặn nào chỉ được ghi nh�
 
 ## An toàn và nguồn chính thức
 
-Shroudly chỉ được phát hành trên [trang Releases](https://github.com/umutxyp/Shroudly/releases) của dự án này và tại <https://shroudly.codeshare.me>. Mọi bản phát hành đều được GitHub Actions xây dựng từ mã nguồn công khai, và mọi gói đều được cài đặt và khởi chạy thử trên chính hệ điều hành của nó trước khi phát hành. Đừng bao giờ tải Shroudly từ bất kỳ nơi nào khác. Người của dự án sẽ không bao giờ yêu cầu bạn cung cấp mật khẩu, token, hay chạy một tệp do họ gửi.
+Shroudly chỉ được phát hành trên [trang Releases](https://github.com/umutxyp/Shroudly/releases) của dự án này và tại <https://codeshare.me/projects/shroudly>. Mọi bản phát hành đều được GitHub Actions xây dựng từ mã nguồn công khai, và mọi gói đều được cài đặt và khởi chạy thử trên chính hệ điều hành của nó trước khi phát hành. Đừng bao giờ tải Shroudly từ bất kỳ nơi nào khác. Người của dự án sẽ không bao giờ yêu cầu bạn cung cấp mật khẩu, token, hay chạy một tệp do họ gửi.
 
 APK Android luôn được ký bằng cùng một khóa của dự án; dấu vân tay của nó nằm ở phần Android phía trên, và [chính sách ký mã](https://github.com/umutxyp/Shroudly#code-signing-policy) mô tả cách các bản phát hành được ký.
 

@@ -202,7 +202,7 @@ Shroudly 不收集个人数据，也没有账号。它只会联系以下对象�
 
 ## 安全与官方来源
 
-Shroudly 只在本项目的 [Releases 页面](https://github.com/umutxyp/Shroudly/releases)和 <https://shroudly.codeshare.me> 上发布。每个版本都由 GitHub Actions 从公开的源代码构建，每个安装包在发布前都会在对应的系统上实际安装并启动一遍。切勿从其他任何地方下载 Shroudly。项目中的任何人都绝不会向你索要密码或令牌（token），也不会让你运行他们发来的文件。
+Shroudly 只在本项目的 [Releases 页面](https://github.com/umutxyp/Shroudly/releases)和 <https://codeshare.me/projects/shroudly> 上发布。每个版本都由 GitHub Actions 从公开的源代码构建，每个安装包在发布前都会在对应的系统上实际安装并启动一遍。切勿从其他任何地方下载 Shroudly。项目中的任何人都绝不会向你索要密码或令牌（token），也不会让你运行他们发来的文件。
 
 Android APK 始终使用同一个项目密钥签名；它的指纹见上方的 Android 一节，各版本如何签名请见[代码签名政策](https://github.com/umutxyp/Shroudly#code-signing-policy)。
 

@@ -202,7 +202,7 @@ Shroudly የግል መረጃ አይሰበስብም፣ መለያም የለውም�
 
 ## ደህንነትና ይፋዊ ምንጮች
 
-Shroudly የሚታተመው በዚህ ፕሮጀክት [የልቀቶች (Releases) ገጽ](https://github.com/umutxyp/Shroudly/releases) ላይ እና በ<https://shroudly.codeshare.me> ብቻ ነው። እያንዳንዱ ልቀት በGitHub Actions አማካኝነት ለሕዝብ ክፍት ከሆነው የምንጭ ኮድ ይገነባል፤ እያንዳንዱ ጥቅልም ከመታተሙ በፊት በራሱ ሲስተም ላይ ተጭኖና ተጀምሮ ይሞከራል። Shroudlyን በፍጹም ከሌላ ቦታ አያውርዱ። ከፕሮጀክቱ ማንም ሰው የይለፍ ቃል ወይም token አይጠይቅዎትም፤ የላከልዎትን ፋይል እንዲያስኪዱም በፍጹም አይጠይቅዎትም።
+Shroudly የሚታተመው በዚህ ፕሮጀክት [የልቀቶች (Releases) ገጽ](https://github.com/umutxyp/Shroudly/releases) ላይ እና በ<https://codeshare.me/projects/shroudly> ብቻ ነው። እያንዳንዱ ልቀት በGitHub Actions አማካኝነት ለሕዝብ ክፍት ከሆነው የምንጭ ኮድ ይገነባል፤ እያንዳንዱ ጥቅልም ከመታተሙ በፊት በራሱ ሲስተም ላይ ተጭኖና ተጀምሮ ይሞከራል። Shroudlyን በፍጹም ከሌላ ቦታ አያውርዱ። ከፕሮጀክቱ ማንም ሰው የይለፍ ቃል ወይም token አይጠይቅዎትም፤ የላከልዎትን ፋይል እንዲያስኪዱም በፍጹም አይጠይቅዎትም።
 
 የAndroid APK ሁልጊዜ በፕሮጀክቱ ተመሳሳይ ቁልፍ ይፈረማል፤ የጣት አሻራው ከላይ ባለው የAndroid ክፍል ውስጥ አለ፣ ልቀቶች እንዴት እንደሚፈረሙም [የኮድ ፊርማ ፖሊሲው](https://github.com/umutxyp/Shroudly#code-signing-policy) ይገልጻል።
 

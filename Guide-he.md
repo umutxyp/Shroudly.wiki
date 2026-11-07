@@ -202,7 +202,7 @@ Shroudly פועל ב-iPhone וב-iPad (iOS 16 ומעלה), ב-Mac (macOS 13 ומ
 
 ## בטיחות ומקורות רשמיים
 
-את Shroudly מפרסמים רק ב[דף הגרסאות](https://github.com/umutxyp/Shroudly/releases) של הפרויקט הזה ובכתובת <https://shroudly.codeshare.me>. כל גרסה נבנית מקוד המקור הציבורי באמצעות GitHub Actions, וכל חבילה מותקנת ומופעלת במערכת המתאימה לה לפני שהיא מתפרסמת. לעולם אין להוריד את Shroudly ממקום אחר. אף אחד מהפרויקט לא יבקש ממך אף פעם סיסמה, טוקן, או להריץ קובץ שהוא שולח לך.
+את Shroudly מפרסמים רק ב[דף הגרסאות](https://github.com/umutxyp/Shroudly/releases) של הפרויקט הזה ובכתובת <https://codeshare.me/projects/shroudly>. כל גרסה נבנית מקוד המקור הציבורי באמצעות GitHub Actions, וכל חבילה מותקנת ומופעלת במערכת המתאימה לה לפני שהיא מתפרסמת. לעולם אין להוריד את Shroudly ממקום אחר. אף אחד מהפרויקט לא יבקש ממך אף פעם סיסמה, טוקן, או להריץ קובץ שהוא שולח לך.
 
 קובץ ה-APK של Android תמיד נחתם באותו מפתח של הפרויקט; טביעת האצבע שלו מופיעה למעלה בסעיף Android, ו[מדיניות חתימת הקוד](https://github.com/umutxyp/Shroudly#code-signing-policy) מתארת איך הגרסאות נחתמות.
 
