@@ -38,7 +38,7 @@ Shroudly برای یک سایت ساخته نشده است: از خودِ فیل
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **هر توزیع Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 یا جدیدتر** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 یا جدیدتر** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **در Windows:** نصب‌کننده را اجرا کنید. بار اول، اگر Windows پیام *«Windows از رایانهٔ شما محافظت کرد»* (Windows protected your PC) را نشان داد، **اطلاعات بیشتر ← در هر صورت اجرا شود** (More info → Run anyway) را انتخاب کنید.
 - **در macOS:** فایل `.dmg` را باز کنید و Shroudly را به پوشهٔ Applications بکشید. بار اول، اگر macOS آن را باز نکرد، یک بار امتحان کنید، سپس به **تنظیمات سیستم ← حریم خصوصی و امنیت** (System Settings → Privacy & Security) بروید و **در هر صورت باز شود** (Open Anyway) را انتخاب کنید.
@@ -57,7 +57,7 @@ Shroudly برای یک سایت ساخته نشده است: از خودِ فیل
 
 ### Android
 
-نسخهٔ Android برنامهٔ Shroudly به Android 8 یا جدیدتر نیاز دارد و روت (root) لازم ندارد. یک فایل APK حدوداً ۱ مگابایتی روی همهٔ گوشی‌ها و تبلت‌ها کار می‌کند (ARM ۶۴ بیتی، ARM ۳۲ بیتی و x86_64). این برنامه هنوز در Google Play نیست: [این پیوند](https://shroudly.codeshare.me/dl/android) همیشه جدیدترین APK را می‌دهد.
+نسخهٔ Android برنامهٔ Shroudly به Android 8 یا جدیدتر نیاز دارد و روت (root) لازم ندارد. یک فایل APK حدوداً ۱ مگابایتی روی همهٔ گوشی‌ها و تبلت‌ها کار می‌کند (ARM ۶۴ بیتی، ARM ۳۲ بیتی و x86_64). این برنامه در [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) هم هست که خودش آن را به‌روز نگه می‌دارد؛ [این پیوند](https://shroudly.codeshare.me/dl/android) همیشه جدیدترین APK را می‌دهد.
 
 1. پیوند را روی گوشی باز کنید و فایل دانلودشدهٔ `Shroudly-…-Android.apk` را باز کنید.
 2. بار اول، Android از شما می‌خواهد نصب از این منبع (مرورگرتان) را مجاز کنید. یک بار اجازه دهید، برگردید و **نصب** را بزنید.

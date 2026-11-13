@@ -38,7 +38,7 @@ Shroudly কোনো একটি সাইটের জন্য তৈরি 
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **যেকোনো Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 বা নতুন** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 বা নতুন** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** ইনস্টলারটি চালান। প্রথমবার Windows যদি *"Windows আপনার PC সুরক্ষিত করেছে"* (Windows protected your PC) দেখায়, তাহলে **আরও তথ্য → তবুও চালান** (More info → Run anyway) বেছে নিন।
 - **macOS:** `.dmg` ফাইলটি খুলুন এবং Shroudly-কে Applications ফোল্ডারে টেনে নিয়ে যান। প্রথমবার macOS যদি এটি খুলতে না দেয়, একবার খোলার চেষ্টা করুন, তারপর **সিস্টেম সেটিংস → গোপনীয়তা ও নিরাপত্তা** (System Settings → Privacy & Security) খুলে **তবুও খুলুন** (Open Anyway) বেছে নিন।
@@ -57,7 +57,7 @@ Linux-এ glibc 2.28 বা পরবর্তী সংস্করণ লা�
 
 ### Android
 
-Android-এর জন্য Shroudly চালাতে Android 8 বা নতুন সংস্করণ লাগে, রুট (root) লাগে না। প্রায় 1 MB-এর একটিমাত্র APK যেকোনো ফোন ও ট্যাবলেটে চলে (ARM 64-বিট, ARM 32-বিট ও x86_64)। এটি এখনো Google Play-তে নেই: [এই লিংক](https://shroudly.codeshare.me/dl/android) সবসময় সবচেয়ে নতুন APK দেয়।
+Android-এর জন্য Shroudly চালাতে Android 8 বা নতুন সংস্করণ লাগে, রুট (root) লাগে না। প্রায় 1 MB-এর একটিমাত্র APK যেকোনো ফোন ও ট্যাবলেটে চলে (ARM 64-বিট, ARM 32-বিট ও x86_64)। এটি [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly)-তেও আছে, যেখান থেকে Play নিজেই আপডেট করে; [এই লিংক](https://shroudly.codeshare.me/dl/android) সবসময় সবচেয়ে নতুন APK দেয়।
 
 1. লিংকটি আপনার ফোনে খুলুন এবং ডাউনলোড হওয়া `Shroudly-…-Android.apk` ফাইলটি খুলুন।
 2. প্রথমবার Android আপনাকে এই উৎস (আপনার ব্রাউজার) থেকে ইনস্টলের অনুমতি দিতে বলবে। একবার অনুমতি দিন, ফিরে যান এবং **ইনস্টল করুন** ট্যাপ করুন।

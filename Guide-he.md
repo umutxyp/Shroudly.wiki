@@ -38,7 +38,7 @@ Shroudly לא נבנתה בשביל אתר אחד: היא עוקפת את המס
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **כל הפצת Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 ומעלה** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 ומעלה** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **ב-Windows:** מריצים את תוכנת ההתקנה. בפעם הראשונה, אם Windows מציגה *"Windows הגן על המחשב שלך"* (Windows protected your PC), בוחרים **מידע נוסף ← הפעל בכל זאת** (More info → Run anyway).
 - **ב-macOS:** פותחים את קובץ ה-`.dmg` וגוררים את Shroudly לתיקיית היישומים (Applications). בפעם הראשונה, אם macOS לא פותחת אותה, מנסים פעם אחת, ואז נכנסים אל **הגדרות המערכת ← פרטיות ואבטחה** (System Settings → Privacy & Security) ובוחרים **לפתוח בכל זאת** (Open Anyway).
@@ -57,7 +57,7 @@ Shroudly לא נבנתה בשביל אתר אחד: היא עוקפת את המס
 
 ### Android
 
-גרסת Android של Shroudly דורשת Android 8 ומעלה, בלי צורך בהרשאות root. קובץ APK אחד בגודל של כ-1 MB מתאים לכל טלפון וטאבלט (ARM של 64 ביט, ARM של 32 ביט ו-x86_64). היא עדיין לא ב-Google Play: [הקישור הזה](https://shroudly.codeshare.me/dl/android) תמיד נותן את ה-APK החדש ביותר.
+גרסת Android של Shroudly דורשת Android 8 ומעלה, בלי צורך בהרשאות root. קובץ APK אחד בגודל של כ-1 MB מתאים לכל טלפון וטאבלט (ARM של 64 ביט, ARM של 32 ביט ו-x86_64). היא נמצאת גם ב-[Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly), שמעדכן אותה בעצמו; [הקישור הזה](https://shroudly.codeshare.me/dl/android) תמיד נותן את ה-APK החדש ביותר.
 
 1. פותחים את הקישור בטלפון ופותחים את הקובץ שהורד, `Shroudly-…-Android.apk`.
 2. בפעם הראשונה Android מבקשת לאשר התקנות מהמקור הזה (הדפדפן שלך). מאשרים פעם אחת, חוזרים אחורה ולוחצים על **התקנה**.

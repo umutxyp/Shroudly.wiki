@@ -38,7 +38,7 @@ Shroudly ကို ဝဘ်ဆိုက်တစ်ခုတည်းအတွ�
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **မည်သည့် Linux မဆို** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 နှင့်အထက်** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 နှင့်အထက်** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** ထည့်သွင်းဖိုင်ကို ဖွင့်ပါ။ ပထမဆုံးအကြိမ်တွင် Windows က *"Windows protected your PC"* (Windows က သင့် PC ကို ကာကွယ်ထားသည်) ဟု ပြလျှင် **နောက်ထပ်အချက်အလက် → မည်သို့ပင်ဖြစ်စေ ဖွင့်ရန်** (More info → Run anyway) ကို ရွေးပါ။
 - **macOS:** `.dmg` ကို ဖွင့်ပြီး Shroudly ကို Applications ဖိုင်တွဲထဲသို့ ဆွဲထည့်ပါ။ ပထမဆုံးအကြိမ်တွင် macOS က ဖွင့်မပေးလျှင် တစ်ကြိမ် ဖွင့်ကြည့်ပြီးနောက် **စနစ်ဆက်တင်များ → ကိုယ်ရေးကိုယ်တာနှင့် လုံခြုံရေး** (System Settings → Privacy & Security) သို့ သွားကာ **မည်သို့ပင်ဖြစ်စေ ဖွင့်ရန်** (Open Anyway) ကို ရွေးပါ။
@@ -57,7 +57,7 @@ Linux တွင် glibc 2.28 နှင့်အထက် လိုအပ်သ�
 
 ### Android
 
-Android အတွက် Shroudly သည် Android 8 နှင့်အထက် လိုအပ်ပြီး root မလိုပါ။ 1 MB ခန့်ရှိသော APK တစ်ခုတည်းသည် ဖုန်းနှင့် တက်ဘလက် အားလုံးတွင် အသုံးပြုနိုင်သည် (ARM 64-bit၊ ARM 32-bit နှင့် x86_64)။ ၎င်းကို Google Play တွင် မရသေးပါ: [ဤလင့်ခ်](https://shroudly.codeshare.me/dl/android) သည် နောက်ဆုံး APK ကို အမြဲ ပေးသည်။
+Android အတွက် Shroudly သည် Android 8 နှင့်အထက် လိုအပ်ပြီး root မလိုပါ။ 1 MB ခန့်ရှိသော APK တစ်ခုတည်းသည် ဖုန်းနှင့် တက်ဘလက် အားလုံးတွင် အသုံးပြုနိုင်သည် (ARM 64-bit၊ ARM 32-bit နှင့် x86_64)။ ၎င်းကို [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) တွင်လည်း ရနိုင်ပြီး Play က အလိုအလျောက် အပ်ဒိတ်လုပ်ပေးသည်။ [ဤလင့်ခ်](https://shroudly.codeshare.me/dl/android) သည် နောက်ဆုံး APK ကို အမြဲ ပေးသည်။
 
 1. လင့်ခ်ကို သင့်ဖုန်းတွင် ဖွင့်ပြီး ဒေါင်းလုဒ်လုပ်ထားသော `Shroudly-…-Android.apk` ဖိုင်ကို ဖွင့်ပါ။
 2. ပထမဆုံးအကြိမ်တွင် Android က ဤရင်းမြစ် (သင့်ဘရောက်ဇာ) မှ ထည့်သွင်းခွင့်ပြုရန် တောင်းမည်။ တစ်ကြိမ် ခွင့်ပြုပြီး နောက်သို့ ပြန်သွားကာ **ထည့်သွင်းရန်** ကို တို့ပါ။

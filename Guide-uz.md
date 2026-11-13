@@ -38,7 +38,7 @@ Bu havolalar har doim eng soʻnggi versiyani yuklab beradi:
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Istalgan Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 yoki undan yangisi** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 yoki undan yangisi** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** oʻrnatish faylini ishga tushiring. Birinchi marta Windows *“Windows kompyuteringizni himoya qildi”* (Windows protected your PC) deb koʻrsatsa, ketma-ket **Batafsil maʼlumot (More info) → Baribir ishga tushirish (Run anyway)** tugmalarini bosing.
 - **macOS:** `.dmg` faylini oching va Shroudlyni Applications jildiga sudrab oʻtkazing. Birinchi marta macOS uni ochmasa, bir marta ochib koʻring, soʻng **Tizim sozlamalari (System Settings) → Maxfiylik va xavfsizlik (Privacy & Security)** boʻlimiga oʻting va **Baribir ochish (Open Anyway)** tugmasini bosing.
@@ -57,7 +57,7 @@ Linux uchun glibc 2.28 yoki undan yangisi kerak (Debian 10, Ubuntu 18.04, Fedora
 
 ### Android
 
-Android uchun Shroudlyga Android 8 yoki undan yangisi kerak, root talab qilinmaydi. Taxminan 1 MB hajmli bitta APK istalgan telefon va planshetga mos keladi (ARM 64-bit, ARM 32-bit va x86_64). U hozircha Google Playda yoʻq: [bu havola](https://shroudly.codeshare.me/dl/android) har doim eng soʻnggi APKni beradi.
+Android uchun Shroudlyga Android 8 yoki undan yangisi kerak, root talab qilinmaydi. Taxminan 1 MB hajmli bitta APK istalgan telefon va planshetga mos keladi (ARM 64-bit, ARM 32-bit va x86_64). U [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly)da ham bor, u yerdagisini Play oʻzi yangilaydi; [bu havola](https://shroudly.codeshare.me/dl/android) har doim eng soʻnggi APKni beradi.
 
 1. Havolani telefoningizda oching va yuklab olingan `Shroudly-…-Android.apk` faylini oching.
 2. Birinchi marta Android shu manbadan (brauzeringizdan) oʻrnatishga ruxsat berishingizni soʻraydi. Bir marta ruxsat bering, orqaga qayting va **Oʻrnatish** tugmasini bosing.

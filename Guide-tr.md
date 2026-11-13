@@ -38,7 +38,7 @@ Bu bağlantılar her zaman en yeni sürümü indirir:
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Herhangi bir Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 ve üstü** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 ve üstü** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** kurulum dosyasını çalıştır. İlk seferde Windows *"Windows bilgisayarınızı korudu"* derse **Ek bilgi → Yine de çalıştır**'ı seç.
 - **macOS:** `.dmg` dosyasını aç ve Shroudly'yi Uygulamalar klasörüne sürükle. İlk seferde macOS açmazsa bir kez dene, sonra **Sistem Ayarları → Gizlilik ve Güvenlik**'e gidip **Yine de Aç**'ı seç.
@@ -57,7 +57,7 @@ Linux için glibc 2.28 ve üstü gerekir (Debian 10, Ubuntu 18.04, Fedora 29 ve 
 
 ### Android
 
-Android için Shroudly, Android 8 ve üstünü ister; root gerekmez. Yaklaşık 1 MB'lık tek bir APK her telefona ve tablete uyar (ARM 64 bit, ARM 32 bit ve x86_64). Henüz Google Play'de değil: [bu bağlantı](https://shroudly.codeshare.me/dl/android) her zaman en yeni APK'yı verir.
+Android için Shroudly, Android 8 ve üstünü ister; root gerekmez. Yaklaşık 1 MB'lık tek bir APK her telefona ve tablete uyar (ARM 64 bit, ARM 32 bit ve x86_64). [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly)'de de var; oradan kurulanı Play kendisi günceller; [bu bağlantı](https://shroudly.codeshare.me/dl/android) her zaman en yeni APK'yı verir.
 
 1. Bağlantıyı telefonunda aç ve inen `Shroudly-…-Android.apk` dosyasını aç.
 2. İlk seferde Android, bu kaynaktan (tarayıcından) yüklemeye izin vermeni ister. Bir kez izin ver, geri dön ve **Yükle**'ye dokun.

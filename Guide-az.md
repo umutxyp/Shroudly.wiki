@@ -38,7 +38,7 @@ Bu keçidlər həmişə ən yeni versiyanı yükləyir:
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **İstənilən Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 və ya daha yeni** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 və ya daha yeni** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** quraşdırıcını işə sal. İlk dəfə Windows *"Windows kompüterinizi qorudu"* (Windows protected your PC) göstərsə, ardıcıl olaraq **Ətraflı məlumat (More info) → Hər halda işə sal (Run anyway)** üzərinə klik et.
 - **macOS:** `.dmg` faylını aç və Shroudly-ni Applications qovluğuna sürüklə. İlk dəfə macOS onu açmasa, bir dəfə açmağa cəhd et, sonra **Sistem Ayarları (System Settings) → Məxfilik və Təhlükəsizlik (Privacy & Security)** bölməsinə keç və **Hər halda aç (Open Anyway)** düyməsini bas.
@@ -57,7 +57,7 @@ Linux üçün glibc 2.28 və ya daha yeni versiya lazımdır (Debian 10, Ubuntu 
 
 ### Android
 
-Android üçün Shroudly Android 8 və ya daha yeni versiya tələb edir, root lazım deyil. Təxminən 1 MB-lıq tək APK istənilən telefona və planşetə uyğundur (ARM 64 bit, ARM 32 bit və x86_64). Hələ Google Play-də yoxdur: [bu keçid](https://shroudly.codeshare.me/dl/android) həmişə ən yeni APK-nı verir.
+Android üçün Shroudly Android 8 və ya daha yeni versiya tələb edir, root lazım deyil. Təxminən 1 MB-lıq tək APK istənilən telefona və planşetə uyğundur (ARM 64 bit, ARM 32 bit və x86_64). [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly)-də də var, oradan quraşdırılanı Play özü yeniləyir; [bu keçid](https://shroudly.codeshare.me/dl/android) həmişə ən yeni APK-nı verir.
 
 1. Keçidi telefonunda aç və yüklənmiş `Shroudly-…-Android.apk` faylını aç.
 2. İlk dəfə Android bu mənbədən (brauzerindən) quraşdırmağa icazə verməyini istəyir. Bir dəfə icazə ver, geri qayıt və **Quraşdır** düyməsinə toxun.

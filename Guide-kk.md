@@ -38,7 +38,7 @@ Shroudly бір ғана сайт үшін жасалмаған: ол сүзгі
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Кез келген Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 немесе одан жаңасы** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 немесе одан жаңасы** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** орнатқышты іске қосыңыз. Алғаш рет Windows *«Windows компьютеріңізді қорғады»* (Windows protected your PC) деп көрсетсе, **Толығырақ → Бәрібір іске қосу** (More info → Run anyway) дегенді таңдаңыз.
 - **macOS:** `.dmg` файлын ашып, Shroudly қолданбасын «Қолданбалар» (Applications) қалтасына сүйреп апарыңыз. Алғаш рет macOS оны ашпаса, бір рет ашып көріңіз, содан кейін **Жүйе баптаулары → Құпиялылық және қауіпсіздік** (System Settings → Privacy & Security) бөліміне өтіп, **Бәрібір ашу** (Open Anyway) түймесін басыңыз.
@@ -57,7 +57,7 @@ Linux үшін glibc 2.28 немесе одан жаңасы қажет (Debian 
 
 ### Android
 
-Android-ке арналған Shroudly үшін Android 8 немесе одан жаңасы қажет, root керек емес. Шамамен 1 МБ болатын бір APK кез келген телефон мен планшетке жарайды (ARM 64 бит, ARM 32 бит және x86_64). Ол әзірге Google Play-де жоқ: [бұл сілтеме](https://shroudly.codeshare.me/dl/android) әрқашан ең жаңа APK-ны береді.
+Android-ке арналған Shroudly үшін Android 8 немесе одан жаңасы қажет, root керек емес. Шамамен 1 МБ болатын бір APK кез келген телефон мен планшетке жарайды (ARM 64 бит, ARM 32 бит және x86_64). Ол [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly)-де де бар, ол жақтағы көшірмені Play өзі жаңартады; [бұл сілтеме](https://shroudly.codeshare.me/dl/android) әрқашан ең жаңа APK-ны береді.
 
 1. Сілтемені телефоныңызда ашып, жүктелген `Shroudly-…-Android.apk` файлын ашыңыз.
 2. Алғаш рет Android осы көзден (браузеріңізден) орнатуға рұқсат беруді сұрайды. Бір рет рұқсат беріп, артқа оралыңыз да, **Орнату** түймесін түртіңіз.

@@ -38,7 +38,7 @@ Shroudly зроблены не для аднаго сайта: ён абыход
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Любы Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 або навейшы** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 або навейшы** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** запусціце ўсталёўшчык. Калі пры першым запуску Windows пакажа акно *«Windows абараніла ваш камп’ютар»* (Windows protected your PC), выберыце **Падрабязней → Усё роўна запусціць** (More info → Run anyway).
 - **macOS:** адкрыйце `.dmg` і перацягніце Shroudly ў папку «Праграмы» (Applications). Калі пры першым запуску macOS не дае яго адкрыць, паспрабуйце адкрыць адзін раз, потым перайдзіце ў **Сістэмныя налады → Прыватнасць і бяспека** (System Settings → Privacy & Security) і націсніце **Усё роўна адкрыць** (Open Anyway).
@@ -57,7 +57,7 @@ Shroudly зроблены не для аднаго сайта: ён абыход
 
 ### Android
 
-Shroudly для Android працуе на Android 8 і навейшых, root не патрэбны. Адзін APK памерам каля 1 МБ падыходзіць для любога тэлефона і планшэта (ARM 64-біт, ARM 32-біт і x86_64). У Google Play праграмы пакуль няма: [па гэтай спасылцы](https://shroudly.codeshare.me/dl/android) заўсёды спампоўваецца найноўшы APK.
+Shroudly для Android працуе на Android 8 і навейшых, root не патрэбны. Адзін APK памерам каля 1 МБ падыходзіць для любога тэлефона і планшэта (ARM 64-біт, ARM 32-біт і x86_64). Праграма ёсць і ў [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly), які сам яе абнаўляе; [па гэтай спасылцы](https://shroudly.codeshare.me/dl/android) заўсёды спампоўваецца найноўшы APK.
 
 1. Адкрыйце спасылку на тэлефоне і адкрыйце спампаваны файл `Shroudly-…-Android.apk`.
 2. Першы раз Android папросіць дазволіць усталяванне з гэтай крыніцы (вашага браўзера). Дазвольце адзін раз, вярніцеся назад і націсніце **Усталяваць**.

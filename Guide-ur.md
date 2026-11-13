@@ -38,7 +38,7 @@ Shroudly کسی ایک سائٹ کے لیے نہیں بنا: یہ خود فلٹ�
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **کوئی بھی Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 یا اس سے نیا** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 یا اس سے نیا** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **برائے Windows:** انسٹالر چلائیں۔ پہلی بار اگر Windows پیغام *"Windows protected your PC"* (Windows نے آپ کے PC کو محفوظ رکھا) دکھائے تو **مزید معلومات ← بہرحال چلائیں** (More info → Run anyway) منتخب کریں۔
 - **برائے macOS:** `.dmg` فائل کھولیں اور Shroudly کو Applications فولڈر میں گھسیٹ دیں۔ پہلی بار اگر macOS اسے نہ کھولے تو ایک بار کھولنے کی کوشش کریں، پھر **سسٹم سیٹنگز ← پرائیویسی اور سیکیورٹی** (System Settings → Privacy & Security) میں جائیں اور **بہرحال کھولیں** (Open Anyway) منتخب کریں۔
@@ -57,7 +57,7 @@ Shroudly کسی ایک سائٹ کے لیے نہیں بنا: یہ خود فلٹ�
 
 ### Android
 
-‏Android کے لیے Shroudly کو Android 8 یا اس سے نیا ورژن چاہیے، روٹ (root) کی ضرورت نہیں۔ تقریباً 1 MB کی ایک ہی APK ہر فون اور ٹیبلٹ پر چلتی ہے (ARM 64 بٹ، ARM 32 بٹ اور x86_64)۔ یہ ابھی Google Play پر نہیں ہے: [یہ لنک](https://shroudly.codeshare.me/dl/android) ہمیشہ تازہ ترین APK دیتا ہے۔
+‏Android کے لیے Shroudly کو Android 8 یا اس سے نیا ورژن چاہیے، روٹ (root) کی ضرورت نہیں۔ تقریباً 1 MB کی ایک ہی APK ہر فون اور ٹیبلٹ پر چلتی ہے (ARM 64 بٹ، ARM 32 بٹ اور x86_64)۔ یہ [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) پر بھی ہے، جو اسے خود اپ ڈیٹ رکھتا ہے؛ [یہ لنک](https://shroudly.codeshare.me/dl/android) ہمیشہ تازہ ترین APK دیتا ہے۔
 
 1. لنک اپنے فون پر کھولیں اور ڈاؤن لوڈ شدہ فائل `Shroudly-…-Android.apk` کھولیں۔
 2. پہلی بار Android آپ سے اس ماخذ (آپ کے براؤزر) سے انسٹال کرنے کی اجازت مانگتا ہے۔ ایک بار اجازت دیں، واپس جائیں اور **انسٹال کریں** پر ٹیپ کریں۔

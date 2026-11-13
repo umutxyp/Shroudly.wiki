@@ -45,7 +45,7 @@ When a country cuts the connection to the rest of the world and only its own net
 
 ## Quick start
 
-1. Download it: [Windows 10/11](https://shroudly.codeshare.me/dl/windows-x64) · [Windows 7/8](https://shroudly.codeshare.me/dl/windows7) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [Android](https://shroudly.codeshare.me/dl/android) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
+1. Download it: [Windows 10/11](https://shroudly.codeshare.me/dl/windows-x64) · [Windows 7/8](https://shroudly.codeshare.me/dl/windows7) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [Android](https://shroudly.codeshare.me/dl/android) · [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
 2. Install and open it.
 3. Press **Start protection**. On Android, also allow the VPN request.
 

@@ -38,7 +38,7 @@ Các liên kết sau luôn tải về phiên bản mới nhất:
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Mọi bản Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 trở lên** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 trở lên** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** chạy trình cài đặt. Ở lần đầu, nếu Windows hiện *"Windows đã bảo vệ PC của bạn"* (Windows protected your PC), hãy chọn **Thông tin thêm → Vẫn chạy** (More info → Run anyway).
 - **macOS:** mở tệp `.dmg` và kéo Shroudly vào thư mục Ứng dụng. Ở lần đầu, nếu macOS không cho mở, hãy thử mở một lần, sau đó vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật** (System Settings → Privacy & Security) và chọn **Vẫn mở** (Open Anyway).
@@ -57,7 +57,7 @@ Linux cần glibc 2.28 trở lên (Debian 10, Ubuntu 18.04, Fedora 29 hoặc m�
 
 ### Android
 
-Shroudly cho Android cần Android 8 trở lên, không cần root. Một tệp APK khoảng 1 MB dùng được cho mọi điện thoại và máy tính bảng (ARM 64-bit, ARM 32-bit và x86_64). Ứng dụng chưa có trên Google Play: [liên kết này](https://shroudly.codeshare.me/dl/android) luôn cho bạn APK mới nhất.
+Shroudly cho Android cần Android 8 trở lên, không cần root. Một tệp APK khoảng 1 MB dùng được cho mọi điện thoại và máy tính bảng (ARM 64-bit, ARM 32-bit và x86_64). Ứng dụng cũng có trên [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly), nơi tự cập nhật cho bạn; [liên kết này](https://shroudly.codeshare.me/dl/android) luôn cho bạn APK mới nhất.
 
 1. Mở liên kết trên điện thoại và mở tệp `Shroudly-…-Android.apk` vừa tải về.
 2. Ở lần đầu, Android sẽ yêu cầu bạn cho phép cài đặt từ nguồn này (trình duyệt của bạn). Cho phép một lần, quay lại và nhấn **Cài đặt**.

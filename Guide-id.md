@@ -38,7 +38,7 @@ Tautan berikut selalu mengunduh versi terbaru:
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux apa pun** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 atau lebih baru** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 atau lebih baru** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** jalankan penginstalnya. Saat pertama kali, jika Windows menampilkan *"Windows melindungi PC Anda"* (Windows protected your PC), pilih **Info selengkapnya → Tetap jalankan** (More info → Run anyway).
 - **macOS:** buka file `.dmg` lalu seret Shroudly ke folder Aplikasi. Saat pertama kali, jika macOS tidak mau membukanya, coba buka sekali, lalu buka **Pengaturan Sistem → Privasi & Keamanan** (System Settings → Privacy & Security) dan pilih **Tetap Buka** (Open Anyway).
@@ -57,7 +57,7 @@ Linux memerlukan glibc 2.28 atau lebih baru (Debian 10, Ubuntu 18.04, Fedora 29,
 
 ### Android
 
-Shroudly untuk Android memerlukan Android 8 atau lebih baru, tanpa perlu root. Satu APK berukuran sekitar 1 MB cocok untuk semua ponsel dan tablet (ARM 64-bit, ARM 32-bit, dan x86_64). Aplikasi ini belum ada di Google Play: [tautan ini](https://shroudly.codeshare.me/dl/android) selalu memberikan APK terbaru.
+Shroudly untuk Android memerlukan Android 8 atau lebih baru, tanpa perlu root. Satu APK berukuran sekitar 1 MB cocok untuk semua ponsel dan tablet (ARM 64-bit, ARM 32-bit, dan x86_64). Aplikasi ini juga ada di [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly), yang memperbaruinya sendiri; [tautan ini](https://shroudly.codeshare.me/dl/android) selalu memberikan APK terbaru.
 
 1. Buka tautan di ponsel Anda, lalu buka file `Shroudly-…-Android.apk` yang sudah diunduh.
 2. Saat pertama kali, Android meminta Anda mengizinkan pemasangan dari sumber ini (browser Anda). Izinkan sekali, kembali, lalu ketuk **Instal**.

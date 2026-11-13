@@ -38,7 +38,7 @@ Shroudly ለአንድ ድረ-ገጽ ብቻ አልተሰራም፦ ማጣሪያው
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **ማንኛውም Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 ወይም ከዚያ በላይ** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 ወይም ከዚያ በላይ** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** መጫኛውን ያስኪዱ። ለመጀመሪያ ጊዜ Windows *"Windows protected your PC"* (Windows ኮምፒውተርዎን ጠብቋል) የሚል መልዕክት ካሳየ **ተጨማሪ መረጃ → ለማንኛውም አስኪድ** (More info → Run anyway) የሚለውን ይምረጡ።
 - **macOS:** `.dmg` ፋይሉን ይክፈቱና Shroudlyን ወደ Applications አቃፊ ይጎትቱት። ለመጀመሪያ ጊዜ macOS ሊከፍተው ካልፈቀደ አንድ ጊዜ ለመክፈት ይሞክሩ፤ ከዚያ ወደ **የሲስተም ቅንብሮች → ግላዊነት እና ደህንነት** (System Settings → Privacy & Security) ሄደው **ለማንኛውም ክፈት** (Open Anyway) የሚለውን ይምረጡ።
@@ -57,7 +57,7 @@ Linux glibc 2.28 ወይም ከዚያ በላይ ያስፈልገዋል (Debian 10�
 
 ### Android
 
-የAndroid Shroudly Android 8 ወይም ከዚያ በላይ ያስፈልገዋል፤ root አያስፈልግም። ወደ 1 MB የሚሆን አንድ APK ለሁሉም ስልኮችና ታብሌቶች ይሰራል (ARM 64-ቢት፣ ARM 32-ቢት እና x86_64)። እስካሁን በGoogle Play ላይ የለም: [ይህ ሊንክ](https://shroudly.codeshare.me/dl/android) ሁልጊዜ አዲሱን APK ይሰጣል።
+የAndroid Shroudly Android 8 ወይም ከዚያ በላይ ያስፈልገዋል፤ root አያስፈልግም። ወደ 1 MB የሚሆን አንድ APK ለሁሉም ስልኮችና ታብሌቶች ይሰራል (ARM 64-ቢት፣ ARM 32-ቢት እና x86_64)። በ[Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) ላይም አለ፤ እዚያ የተጫነውን Play ራሱ ያዘምነዋል። [ይህ ሊንክ](https://shroudly.codeshare.me/dl/android) ሁልጊዜ አዲሱን APK ይሰጣል።
 
 1. ሊንኩን በስልክዎ ይክፈቱና የወረደውን `Shroudly-…-Android.apk` ፋይል ይክፈቱ።
 2. ለመጀመሪያ ጊዜ Android ከዚህ ምንጭ (ከአሳሽዎ) መጫንን እንዲፈቅዱ ይጠይቅዎታል። አንድ ጊዜ ይፍቀዱ፣ ወደ ኋላ ይመለሱና **ጫን** የሚለውን ይንኩ።

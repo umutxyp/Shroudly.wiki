@@ -38,7 +38,7 @@ Diese Links laden immer die neueste Version herunter:
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Jede Linux-Distribution** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 oder neuer** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 oder neuer** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** Führe den Installer aus. Wenn Windows beim ersten Mal *„Der Computer wurde durch Windows geschützt“* anzeigt, wähle **Weitere Informationen → Trotzdem ausführen**.
 - **macOS:** Öffne die `.dmg`-Datei und ziehe Shroudly in den Ordner „Programme“. Wenn macOS die App beim ersten Mal nicht öffnet, versuche es einmal, gehe dann zu **Systemeinstellungen → Datenschutz & Sicherheit** und wähle **Dennoch öffnen**.
@@ -57,7 +57,7 @@ Linux benötigt glibc 2.28 oder neuer (Debian 10, Ubuntu 18.04, Fedora 29 oder n
 
 ### Android
 
-Shroudly für Android braucht Android 8 oder neuer und kein Root. Eine einzige APK von etwa 1 MB passt auf jedes Handy und Tablet (ARM 64 Bit, ARM 32 Bit und x86_64). Bei Google Play gibt es die App noch nicht: [Dieser Link](https://shroudly.codeshare.me/dl/android) liefert immer die neueste APK.
+Shroudly für Android braucht Android 8 oder neuer und kein Root. Eine einzige APK von etwa 1 MB passt auf jedes Handy und Tablet (ARM 64 Bit, ARM 32 Bit und x86_64). Die App gibt es auch bei [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly), das sie selbst aktuell hält; [Dieser Link](https://shroudly.codeshare.me/dl/android) liefert immer die neueste APK.
 
 1. Öffne den Link auf deinem Handy und öffne die heruntergeladene Datei `Shroudly-…-Android.apk`.
 2. Beim ersten Mal bittet Android dich, Installationen aus dieser Quelle (deinem Browser) zuzulassen. Erlaube es einmal, geh zurück und tippe auf **Installieren**.

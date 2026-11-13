@@ -38,7 +38,7 @@ Shroudly зроблено не для одного сайту: він обход
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Будь-який Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 або новіший** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 або новіший** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** запустіть інсталятор. Якщо під час першого запуску Windows покаже вікно *«Windows захистила ваш комп’ютер»*, виберіть **Докладніше → Усе одно запустити** (More info → Run anyway).
 - **macOS:** відкрийте `.dmg` і перетягніть Shroudly в папку «Програми». Якщо під час першого запуску macOS не дає його відкрити, спробуйте відкрити один раз, потім перейдіть у **Системні параметри → Приватність і безпека** та натисніть **Все одно відкрити**.
@@ -57,7 +57,7 @@ Shroudly зроблено не для одного сайту: він обход
 
 ### Android
 
-Shroudly для Android працює на Android 8 і новіших, root не потрібен. Один APK розміром близько 1 МБ підходить для будь-якого телефона й планшета (ARM 64-біт, ARM 32-біт і x86_64). У Google Play застосунку поки немає: [за цим посиланням](https://shroudly.codeshare.me/dl/android) завжди завантажується найновіший APK.
+Shroudly для Android працює на Android 8 і новіших, root не потрібен. Один APK розміром близько 1 МБ підходить для будь-якого телефона й планшета (ARM 64-біт, ARM 32-біт і x86_64). Застосунок є і в [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly), який сам його оновлює; [за цим посиланням](https://shroudly.codeshare.me/dl/android) завжди завантажується найновіший APK.
 
 1. Відкрийте посилання на телефоні й відкрийте завантажений файл `Shroudly-…-Android.apk`.
 2. Першого разу Android попросить дозволити встановлення з цього джерела (вашого браузера). Дозвольте один раз, поверніться назад і натисніть **Установити**.

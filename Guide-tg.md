@@ -38,7 +38,7 @@ Shroudly барои як сайт сохта нашудааст: он худи �
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Ҳар гуна Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 ё навтар** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 ё навтар** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** насбкунандаро иҷро кунед. Агар бори аввал Windows паёми *«Windows компютери шуморо ҳифз кард»* (Windows protected your PC)-ро нишон диҳад, пай дар пай ин тугмаҳоро пахш кунед: **Маълумоти бештар (More info) → Ба ҳар ҳол иҷро кардан (Run anyway)**.
 - **macOS:** файли `.dmg`-ро кушоед ва Shroudly-ро ба ҷузвдони Applications кашед. Агар бори аввал macOS онро накушояд, як бор кушоданро кӯшиш кунед, сипас ба **Танзимоти система (System Settings) → Махфият ва амният (Privacy & Security)** гузаред ва тугмаи **Ба ҳар ҳол кушодан (Open Anyway)**-ро пахш кунед.
@@ -57,7 +57,7 @@ Linux ба glibc 2.28 ё навтар ниёз дорад (Debian 10, Ubuntu 18.
 
 ### Android
 
-Shroudly барои Android ба Android 8 ё навтар ниёз дорад ва root лозим нест. Як APK-и тақрибан 1 МБ ба ҳар гуна телефон ва планшет мувофиқ аст (ARM 64-битӣ, ARM 32-битӣ ва x86_64). Он ҳоло дар Google Play нест: [ин пайванд](https://shroudly.codeshare.me/dl/android) ҳамеша APK-и навтаринро медиҳад.
+Shroudly барои Android ба Android 8 ё навтар ниёз дорад ва root лозим нест. Як APK-и тақрибан 1 МБ ба ҳар гуна телефон ва планшет мувофиқ аст (ARM 64-битӣ, ARM 32-битӣ ва x86_64). Он дар [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) низ ҳаст, ки худаш онро нав мекунад; [ин пайванд](https://shroudly.codeshare.me/dl/android) ҳамеша APK-и навтаринро медиҳад.
 
 1. Пайвандро дар телефон кушоед ва файли боргиришудаи `Shroudly-…-Android.apk`-ро кушоед.
 2. Бори аввал Android хоҳиш мекунад, ки насб аз ин манбаъ (браузери шумо)-ро иҷозат диҳед. Як бор иҷозат диҳед, ба қафо баргардед ва **Насб**-ро пахш кунед.

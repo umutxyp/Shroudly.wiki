@@ -38,7 +38,7 @@ Bu salgylanmalar elmydama iň täze wersiýany ýükleýär:
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Islendik Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 ýa-da ondan täzesi** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 ýa-da ondan täzesi** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** gurnama faýlyny işlediň. Ilkinji gezek Windows *“Windows kompýuteriňizi gorady”* (Windows protected your PC) diýip görkezse, yzly-yzyna **Goşmaça maglumat (More info) → Barybir işlet (Run anyway)** düwmelerine basyň.
 - **macOS:** `.dmg` faýlyny açyň we Shroudly-ni Applications bukjasyna süýşüriň. Ilkinji gezek macOS ony açmasa, bir gezek açyp görüň, soňra **Ulgam sazlamalary (System Settings) → Gizlinlik we howpsuzlyk (Privacy & Security)** bölümine geçiň we **Barybir aç (Open Anyway)** düwmesine basyň.
@@ -57,7 +57,7 @@ Linux üçin glibc 2.28 ýa-da ondan täzesi gerek (Debian 10, Ubuntu 18.04, Fed
 
 ### Android
 
-Android üçin Shroudly-e Android 8 ýa-da ondan täzesi gerek, root talap edilmeýär. Takmynan 1 MB bolan bir APK islendik telefona we planşete gabat gelýär (ARM 64 bit, ARM 32 bit we x86_64). Ol entek Google Play-de ýok: [bu salgylanma](https://shroudly.codeshare.me/dl/android) elmydama iň täze APK-ny berýär.
+Android üçin Shroudly-e Android 8 ýa-da ondan täzesi gerek, root talap edilmeýär. Takmynan 1 MB bolan bir APK islendik telefona we planşete gabat gelýär (ARM 64 bit, ARM 32 bit we x86_64). Ol [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly)-de hem bar, ol ýerdäkini Play özi täzeleýär; [bu salgylanma](https://shroudly.codeshare.me/dl/android) elmydama iň täze APK-ny berýär.
 
 1. Salgylanmany telefonyňyzda açyň we ýüklenen `Shroudly-…-Android.apk` faýlyny açyň.
 2. Ilkinji gezek Android bu çeşmeden (brauzeriňizden) gurnamaga rugsat bermegiňizi soraýar. Bir gezek rugsat beriň, yza gaýdyň we **Gurnamak** düwmesine basyň.

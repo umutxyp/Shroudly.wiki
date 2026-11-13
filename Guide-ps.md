@@ -38,7 +38,7 @@ Shroudly د یوې ویبپاڼې لپاره نه دی جوړ شوی: دا پخ�
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **هر Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 یا نوی** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 یا نوی** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **په Windows کې:** نصبوونکی وچلوئ. په لومړي ځل، که Windows د *"Windows protected your PC"* (Windows ستاسو کمپیوټر وساته) پیغام وښود، **نور معلومات ← بیا هم چلول** (More info → Run anyway) وټاکئ.
 - **په macOS کې:** د `.dmg` فایل پرانیزئ او Shroudly د Applications فولډر ته کش کړئ. په لومړي ځل، که macOS یې پرانیستلو ته پرې نه ږدي، یو ځل یې وازمویئ، بیا **د سیسټم امستنې ← محرمیت او امنیت** (System Settings → Privacy & Security) ته لاړ شئ او **بیا هم پرانیستل** (Open Anyway) وټاکئ.
@@ -57,7 +57,7 @@ Shroudly د یوې ویبپاڼې لپاره نه دی جوړ شوی: دا پخ�
 
 ### Android
 
-د Android لپاره Shroudly ته Android 8 یا نوې نسخه پکار ده، روټ (root) ته اړتیا نشته. یو APK چې شاوخوا 1 MB دی، په هر ټیلیفون او ټابلېټ کار کوي (ARM 64 بټه، ARM 32 بټه او x86_64). دا لا په Google Play کې نشته: [دا لینک](https://shroudly.codeshare.me/dl/android) تل تر ټولو نوی APK درکوي.
+د Android لپاره Shroudly ته Android 8 یا نوې نسخه پکار ده، روټ (root) ته اړتیا نشته. یو APK چې شاوخوا 1 MB دی، په هر ټیلیفون او ټابلېټ کار کوي (ARM 64 بټه، ARM 32 بټه او x86_64). دا په [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) کې هم شته، چې پخپله یې تازه ساتي؛ [دا لینک](https://shroudly.codeshare.me/dl/android) تل تر ټولو نوی APK درکوي.
 
 1. لینک په خپل ټیلیفون کې پرانیزئ او ډاونلوډ شوی فایل `Shroudly-…-Android.apk` پرانیزئ.
 2. په لومړي ځل Android درنه غواړي چې له دې سرچینې (ستاسو براوزر) څخه نصب ته اجازه ورکړئ. یو ځل اجازه ورکړئ، بېرته لاړ شئ او **نصب** کېکاږئ.

@@ -38,7 +38,7 @@ These links always download the newest version:
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Any Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 or newer** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 or newer** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** run the installer. The first time, if Windows shows *"Windows protected your PC"*, choose **More info → Run anyway**.
 - **macOS:** open the `.dmg` and drag Shroudly into Applications. The first time, if macOS will not open it, try once, then go to **System Settings → Privacy & Security** and choose **Open Anyway**.
@@ -57,7 +57,7 @@ Linux needs glibc 2.28 or newer (Debian 10, Ubuntu 18.04, Fedora 29 or later). N
 
 ### Android
 
-Shroudly for Android needs Android 8 or newer and no root. One APK of about 1 MB fits every phone and tablet (ARM 64-bit, ARM 32-bit and x86_64). It is not on Google Play yet: [this link](https://shroudly.codeshare.me/dl/android) always gives the newest APK.
+Shroudly for Android needs Android 8 or newer and no root. One APK of about 1 MB fits every phone and tablet (ARM 64-bit, ARM 32-bit and x86_64). It is also on [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly), which keeps it updated; [this link](https://shroudly.codeshare.me/dl/android) always gives the newest APK.
 
 1. Open the link on your phone and open the downloaded `Shroudly-…-Android.apk`.
 2. The first time, Android asks you to allow installs from this source (your browser). Allow it once, go back and tap **Install**.

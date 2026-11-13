@@ -38,7 +38,7 @@ Shroudly は特定のサイトのためのものではありません。フィ�
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux 全般** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 以降** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 以降** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows**：インストーラーを実行します。初回に「*Windows によって PC が保護されました*」と表示された場合は、**詳細情報 → 実行** を選びます。
 - **macOS**：`.dmg` を開き、Shroudly を「アプリケーション」フォルダにドラッグします。初回に macOS で開けない場合は、一度開こうとしてから **システム設定 → プライバシーとセキュリティ** に進み、**このまま開く** を選びます。
@@ -57,7 +57,7 @@ Linux では glibc 2.28 以降が必要です（Debian 10、Ubuntu 18.04、Fedor
 
 ### Android
 
-Android 版の Shroudly には Android 8 以降が必要で、root は不要です。約 1 MB の APK ひとつで、すべてのスマートフォンとタブレットに対応します（ARM 64 ビット、ARM 32 ビット、x86_64）。まだ Google Play では配信していません。[このリンク](https://shroudly.codeshare.me/dl/android) からは常に最新の APK がダウンロードされます。
+Android 版の Shroudly には Android 8 以降が必要で、root は不要です。約 1 MB の APK ひとつで、すべてのスマートフォンとタブレットに対応します（ARM 64 ビット、ARM 32 ビット、x86_64）。[Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) でも配信しており、そちらは Play が自動で更新します。[このリンク](https://shroudly.codeshare.me/dl/android) からは常に最新の APK がダウンロードされます。
 
 1. スマートフォンでリンクを開き、ダウンロードした `Shroudly-…-Android.apk` を開きます。
 2. 初回は、この提供元（お使いのブラウザ）からのインストールを許可するよう Android に求められます。一度許可して前の画面に戻り、**インストール** をタップします。

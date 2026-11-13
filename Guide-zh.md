@@ -38,7 +38,7 @@ Shroudly 不是为某一个网站做的：它绕过的是过滤本身，所以�
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **任何 Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 或更高版本** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 或更高版本** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows**：运行安装程序。首次运行时，如果 Windows 显示“*Windows 已保护你的电脑*”，请选择**更多信息 → 仍要运行**。
 - **macOS**：打开 `.dmg`，把 Shroudly 拖进“应用程序”文件夹。首次打开时，如果 macOS 不让打开，先尝试打开一次，然后前往**系统设置 → 隐私与安全性**，选择**仍要打开**。
@@ -57,7 +57,7 @@ Linux 需要 glibc 2.28 或更高版本（Debian 10、Ubuntu 18.04、Fedora 29 �
 
 ### Android
 
-Android 版 Shroudly 需要 Android 8 或更高版本，无需 root。一个约 1 MB 的 APK 适用于所有手机和平板（ARM 64 位、ARM 32 位和 x86_64）。它目前还没有上架 Google Play：[这个链接](https://shroudly.codeshare.me/dl/android)始终提供最新的 APK。
+Android 版 Shroudly 需要 Android 8 或更高版本，无需 root。一个约 1 MB 的 APK 适用于所有手机和平板（ARM 64 位、ARM 32 位和 x86_64）。它也已上架 [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly)，Play 会自动更新；[这个链接](https://shroudly.codeshare.me/dl/android)始终提供最新的 APK。
 
 1. 在手机上打开链接，然后打开下载好的 `Shroudly-…-Android.apk`。
 2. 首次安装时，Android 会请你允许从此来源（你的浏览器）安装应用。允许一次，返回后点击**安装**。

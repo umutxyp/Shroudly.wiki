@@ -38,7 +38,7 @@ Ev lînk her tim guhertoya herî nû dadixînin:
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Her cure Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 an nûtir** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 an nûtir** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **Windows:** sazkerê bixebitîne. Heke cara yekem Windows *"Windows protected your PC"* (Windows komputera te parast) nîşan bide, bi rêzê **Zêdetir agahî (More info) → Dîsa jî bixebitîne (Run anyway)** hilbijêre.
 - **macOS:** pelê `.dmg` veke û Shroudly bikişîne nav peldanka Applications. Heke cara yekem macOS wê venake, carekê biceribîne, paşê here **Mîhengên Pergalê (System Settings) → Nepenîtî û Ewlehî (Privacy & Security)** û **Dîsa jî Veke (Open Anyway)** hilbijêre.
@@ -57,7 +57,7 @@ Linux glibc 2.28 an nûtir hewce dike (Debian 10, Ubuntu 18.04, Fedora 29 an nû
 
 ### Android
 
-Shroudly ji bo Android, Android 8 an nûtir hewce dike; root ne pêwîst e. Yek APK a nêzîkî 1 MB ji bo her telefon û tabletê dibe (ARM 64-bit, ARM 32-bit û x86_64). Ew hîn ne li ser Google Play e: [ev lînk](https://shroudly.codeshare.me/dl/android) her tim APK a herî nû dide.
+Shroudly ji bo Android, Android 8 an nûtir hewce dike; root ne pêwîst e. Yek APK a nêzîkî 1 MB ji bo her telefon û tabletê dibe (ARM 64-bit, ARM 32-bit û x86_64). Ew li ser [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) jî heye, ku wê bixwe nû dike; [ev lînk](https://shroudly.codeshare.me/dl/android) her tim APK a herî nû dide.
 
 1. Lînkê li ser telefona xwe veke û pelê daxistî `Shroudly-…-Android.apk` veke.
 2. Cara yekem Android ji te dixwaze ku tu destûrê bidî sazkirinê ji vê çavkaniyê (geroka te). Carekê destûr bide, vegere û li ser **Saz bike** bitikîne.

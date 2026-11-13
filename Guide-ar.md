@@ -38,7 +38,7 @@
 | **Fedora / openSUSE / RHEL** | [.rpm](https://shroudly.codeshare.me/dl/linux-rpm) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **أي توزيعة Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
-| **Android 8 أو أحدث** | [APK](https://shroudly.codeshare.me/dl/android) | [APK](https://shroudly.codeshare.me/dl/android) |
+| **Android 8 أو أحدث** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
 
 - **في Windows:** شغّل برنامج التثبيت. في المرة الأولى، إذا عرض Windows رسالة *"قام Windows بحماية الكمبيوتر الخاص بك"* (Windows protected your PC)، فاختر **مزيد من المعلومات ← تشغيل على أي حال** (More info → Run anyway).
 - **في macOS:** افتح ملف `.dmg` واسحب Shroudly إلى مجلد التطبيقات (Applications). في المرة الأولى، إذا رفض macOS فتحه، فحاول فتحه مرة واحدة، ثم انتقل إلى **إعدادات النظام ← الخصوصية والأمن** (System Settings → Privacy & Security) واختر **فتح على أي حال** (Open Anyway).
@@ -57,7 +57,7 @@
 
 ### Android
 
-يتطلب Shroudly لـ Android الإصدار 8 أو أحدث، ولا يحتاج إلى صلاحيات الجذر (root). ملف APK واحد بحجم 1 ميغابايت تقريبًا يناسب كل الهواتف والأجهزة اللوحية (ARM بـ 64 بت وARM بـ 32 بت وx86_64). وهو غير متوفر على Google Play بعد: [هذا الرابط](https://shroudly.codeshare.me/dl/android) يعطيك دائمًا أحدث ملف APK.
+يتطلب Shroudly لـ Android الإصدار 8 أو أحدث، ولا يحتاج إلى صلاحيات الجذر (root). ملف APK واحد بحجم 1 ميغابايت تقريبًا يناسب كل الهواتف والأجهزة اللوحية (ARM بـ 64 بت وARM بـ 32 بت وx86_64). وهو متوفر أيضًا على [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) الذي يحدّثه تلقائيًا؛ [هذا الرابط](https://shroudly.codeshare.me/dl/android) يعطيك دائمًا أحدث ملف APK.
 
 1. افتح الرابط على هاتفك، ثم افتح الملف الذي نُزِّل `Shroudly-…-Android.apk`.
 2. في المرة الأولى يطلب منك Android السماح بالتثبيت من هذا المصدر (متصفحك). اسمح بذلك مرة واحدة، ثم عُد واضغط **تثبيت**.

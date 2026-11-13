@@ -32,7 +32,7 @@
 - [Bahasa Melayu](Guide-ms)
 - [Tiếng Việt](Guide-vi)
 
-[Download](https://github.com/umutxyp/Shroudly/releases/latest) · [Android](https://shroudly.codeshare.me/dl/android) · [iPhone, iPad](https://github.com/umutxyp/Shroudly#iphone-and-ipad) · [Source](https://github.com/umutxyp/Shroudly) · [Codeshare](https://codeshare.me)
+[Download](https://github.com/umutxyp/Shroudly/releases/latest) · [Android](https://shroudly.codeshare.me/dl/android) · [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [iPhone, iPad](https://github.com/umutxyp/Shroudly#iphone-and-ipad) · [Source](https://github.com/umutxyp/Shroudly) · [Codeshare](https://codeshare.me)
 
 ♥ [Support Shroudly](https://github.com/umutxyp/Shroudly#support-shroudly)
 
