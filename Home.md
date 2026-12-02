@@ -25,7 +25,7 @@ Each guide covers installing (on Android too), the first start, every setting, w
 
 ## iPhone, iPad, Mac and Apple TV
 
-Shroudly runs on iPhone and iPad (iOS 16 or newer), the Mac (macOS 13 or newer) and Apple TV (tvOS 17 or newer), and is on its way to the App Store. Until then each [release](https://github.com/umutxyp/Shroudly/releases/latest) carries an `.ipa` for iPhone and iPad: install it with TrollStore (iOS 16.0–16.6.1, 16.7 RC, 17.0), or sign it with a paid Apple developer account (a free Apple ID removes its VPN permission, and the app then says so). It works as a VPN on the device, with the same engine as the desktop and Android: live stats, **Block ads and trackers**, a **DNS server** and **Your own server**, widgets, a Control Center switch and Shortcuts, and **Help through this device**, which helps people in censored countries while the app is open.
+Shroudly runs on iPhone and iPad (iOS 16 or newer), the Mac (macOS 13 or newer) and Apple TV (tvOS 17 or newer), and is on the **[App Store](https://apps.apple.com/app/id6830329471)** for iPhone, iPad and Mac, which keeps it updated (Apple TV is not on the App Store yet). Without the App Store, each [release](https://github.com/umutxyp/Shroudly/releases/latest) carries an `.ipa` for iPhone and iPad: install it with TrollStore (iOS 16.0–16.6.1, 16.7 RC, 17.0), or sign it with a paid Apple developer account (a free Apple ID removes its VPN permission, and the app then says so). It works as a VPN on the device, with the same engine as the desktop and Android: live stats, **Block ads and trackers**, a **DNS server** and **Your own server**, widgets, a Control Center switch and Shortcuts, and **Help through this device**, which helps people in censored countries while the app is open.
 ## Internet shutdowns
 
 When a country cuts the connection to the rest of the world and only its own network works, Shroudly says so. What can still help (a server of your own, sharing a connection with people you trust, passing the app from phone to phone) and what to prepare beforehand:
@@ -45,7 +45,7 @@ When a country cuts the connection to the rest of the world and only its own net
 
 ## Quick start
 
-1. Download it: [Windows 10/11](https://shroudly.codeshare.me/dl/windows-x64) · [Windows 7/8](https://shroudly.codeshare.me/dl/windows7) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [Android](https://shroudly.codeshare.me/dl/android) · [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
+1. Download it: [Windows 10/11](https://shroudly.codeshare.me/dl/windows-x64) · [Windows 7/8](https://shroudly.codeshare.me/dl/windows7) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [Android](https://shroudly.codeshare.me/dl/android) · [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [App Store](https://apps.apple.com/app/id6830329471) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
 2. Install and open it.
 3. Press **Start protection**. On Android, also allow the VPN request.
 

@@ -39,6 +39,7 @@ Shroudly ကို ဝဘ်ဆိုက်တစ်ခုတည်းအတွ�
 | **မည်သည့် Linux မဆို** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 နှင့်အထက်** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows:** ထည့်သွင်းဖိုင်ကို ဖွင့်ပါ။ ပထမဆုံးအကြိမ်တွင် Windows က *"Windows protected your PC"* (Windows က သင့် PC ကို ကာကွယ်ထားသည်) ဟု ပြလျှင် **နောက်ထပ်အချက်အလက် → မည်သို့ပင်ဖြစ်စေ ဖွင့်ရန်** (More info → Run anyway) ကို ရွေးပါ။
 - **macOS:** `.dmg` ကို ဖွင့်ပြီး Shroudly ကို Applications ဖိုင်တွဲထဲသို့ ဆွဲထည့်ပါ။ ပထမဆုံးအကြိမ်တွင် macOS က ဖွင့်မပေးလျှင် တစ်ကြိမ် ဖွင့်ကြည့်ပြီးနောက် **စနစ်ဆက်တင်များ → ကိုယ်ရေးကိုယ်တာနှင့် လုံခြုံရေး** (System Settings → Privacy & Security) သို့ သွားကာ **မည်သို့ပင်ဖြစ်စေ ဖွင့်ရန်** (Open Anyway) ကို ရွေးပါ။
@@ -81,7 +82,7 @@ APK တစ်ခုတည်းသည် Android TV နှင့် Google TV �
 
 ### iPhone, iPad, Mac နှင့် Apple TV
 
-Shroudly သည် iPhone နှင့် iPad (iOS 16 သို့မဟုတ် ပိုသစ်)၊ Mac (macOS 13 သို့မဟုတ် ပိုသစ်) နှင့် Apple TV (tvOS 17 သို့မဟုတ် ပိုသစ်) တွင် အလုပ်လုပ်ပြီး App Store သို့ မကြာမီ ရောက်လာမည်။ ထိုအချိန်အထိ [ထုတ်ဝေမှု](https://github.com/umutxyp/Shroudly/releases/latest) တိုင်းတွင် iPhone နှင့် iPad အတွက် `Shroudly-…-iOS.ipa` ပါသည်- **TrollStore** ဖြင့် ထည့်သွင်းပါ သို့မဟုတ် **ငွေပေးရသော** Apple developer အကောင့်ဖြင့် လက်မှတ်ထိုးပါ (အခမဲ့ Apple ID သည် VPN ခွင့်ပြုချက်ကို ဖယ်ရှားသည်)။
+Shroudly သည် iPhone နှင့် iPad (iOS 16 နှင့်အထက်)၊ Mac (macOS 13 နှင့်အထက်) နှင့် Apple TV (tvOS 17 နှင့်အထက်) တွင် အလုပ်လုပ်သည်။ iPhone၊ iPad နှင့် Mac အတွက် **[App Store](https://apps.apple.com/app/id6830329471)** မှ ရယူပါ၊ App Store က ကိုယ်တိုင် အပ်ဒိတ်လုပ်ပေးသည် (Apple TV သည် App Store တွင် မရှိသေးပါ)။ App Store မသုံးနိုင်လျှင်- [ထုတ်ဝေမှု](https://github.com/umutxyp/Shroudly/releases/latest) တိုင်းတွင် iPhone နှင့် iPad အတွက် `Shroudly-…-iOS.ipa` ပါသည်။ **TrollStore** ဖြင့် ထည့်သွင်းပါ သို့မဟုတ် **ငွေပေး** Apple developer အကောင့်ဖြင့် လက်မှတ်ထိုးပါ (အခမဲ့ Apple ID က VPN ခွင့်ပြုချက်ကို ဖယ်ရှားသည်)။
 
 1. Shroudly ကိုဖွင့်ပြီး ခလုတ်ကြီးကို နှိပ်ပါ (Apple TV တွင် အဝေးထိန်းဖြင့်)။
 2. စနစ်က တောင်းသော VPN ဖွဲ့စည်းမှုကို ခွင့်ပြုပါ- VPN သည် စက်ပေါ်တွင်သာ ရှိပြီး မည်သည့်အရာမျှ ကျွန်ုပ်တို့၏ ဆာဗာမှ မဖြတ်ပါ။

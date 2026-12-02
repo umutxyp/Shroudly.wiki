@@ -39,6 +39,7 @@ Bu salgylanmalar elmydama iň täze wersiýany ýükleýär:
 | **Islendik Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ýa-da ondan täzesi** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows:** gurnama faýlyny işlediň. Ilkinji gezek Windows *“Windows kompýuteriňizi gorady”* (Windows protected your PC) diýip görkezse, yzly-yzyna **Goşmaça maglumat (More info) → Barybir işlet (Run anyway)** düwmelerine basyň.
 - **macOS:** `.dmg` faýlyny açyň we Shroudly-ni Applications bukjasyna süýşüriň. Ilkinji gezek macOS ony açmasa, bir gezek açyp görüň, soňra **Ulgam sazlamalary (System Settings) → Gizlinlik we howpsuzlyk (Privacy & Security)** bölümine geçiň we **Barybir aç (Open Anyway)** düwmesine basyň.
@@ -81,7 +82,7 @@ Android üçin Shroudly-e Android 8 ýa-da ondan täzesi gerek, root talap edilm
 
 ### iPhone, iPad, Mac we Apple TV
 
-Shroudly iPhone we iPad-da (iOS 16 ýa-da täzesi), Mac-da (macOS 13 ýa-da täzesi) we Apple TV-de (tvOS 17 ýa-da täzesi) işleýär we ýakyn wagtda App Store-a çykar. Oňa çenli her [neşirde](https://github.com/umutxyp/Shroudly/releases/latest) iPhone we iPad üçin `Shroudly-…-iOS.ipa` bar: ony **TrollStore** bilen guruň ýa-da **tölegli** Apple işläp düzüji hasaby bilen gol çekiň (mugt Apple ID VPN rugsadyny aýyrýar).
+Shroudly iPhone we iPad-da (iOS 16 ýa-da täzesi), Mac-da (macOS 13 ýa-da täzesi) we Apple TV-de (tvOS 17 ýa-da täzesi) işleýär. iPhone, iPad we Mac üçin ony **[App Store](https://apps.apple.com/app/id6830329471)**-dan guruň — App Store ony özi täzeleýär (Apple TV entek App Store-da ýok). App Store bolmasa: her [neşirde](https://github.com/umutxyp/Shroudly/releases/latest) iPhone we iPad üçin `Shroudly-…-iOS.ipa` bar — ony **TrollStore** bilen guruň ýa-da Apple-yň **tölegli** işläp düzüji hasaby bilen gol çekiň (mugt Apple ID VPN rugsadyny aýyrýar).
 
 1. Shroudly-ny açyň we uly düwmä basyň (Apple TV-de pult bilen).
 2. Ulgamyň soraýan VPN konfigurasiýasyna rugsat beriň: VPN enjamda galýar, hiç zat biziň serwerlerimizden geçmeýär.

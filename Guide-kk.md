@@ -39,6 +39,7 @@ Shroudly бір ғана сайт үшін жасалмаған: ол сүзгі
 | **Кез келген Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 немесе одан жаңасы** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows:** орнатқышты іске қосыңыз. Алғаш рет Windows *«Windows компьютеріңізді қорғады»* (Windows protected your PC) деп көрсетсе, **Толығырақ → Бәрібір іске қосу** (More info → Run anyway) дегенді таңдаңыз.
 - **macOS:** `.dmg` файлын ашып, Shroudly қолданбасын «Қолданбалар» (Applications) қалтасына сүйреп апарыңыз. Алғаш рет macOS оны ашпаса, бір рет ашып көріңіз, содан кейін **Жүйе баптаулары → Құпиялылық және қауіпсіздік** (System Settings → Privacy & Security) бөліміне өтіп, **Бәрібір ашу** (Open Anyway) түймесін басыңыз.
@@ -81,7 +82,7 @@ Android-ке арналған Shroudly үшін Android 8 немесе одан 
 
 ### iPhone, iPad, Mac және Apple TV
 
-Shroudly iPhone мен iPad-та (iOS 16 немесе жаңасы), Mac-та (macOS 13 немесе жаңасы) және Apple TV-де (tvOS 17 немесе жаңасы) жұмыс істейді және жақында App Store-ға шығады. Оған дейін әр [шығарылымда](https://github.com/umutxyp/Shroudly/releases/latest) iPhone мен iPad үшін `Shroudly-…-iOS.ipa` бар: оны **TrollStore** арқылы орнатыңыз немесе **ақылы** Apple әзірлеуші аккаунтымен қол қойыңыз (тегін Apple ID VPN рұқсатын алып тастайды).
+Shroudly iPhone мен iPad-та (iOS 16 немесе жаңарақ), Mac-та (macOS 13 немесе жаңарақ) және Apple TV-де (tvOS 17 немесе жаңарақ) жұмыс істейді. iPhone, iPad және Mac үшін оны **[App Store](https://apps.apple.com/app/id6830329471)**-дан орнатыңыз — App Store оны өзі жаңартады (Apple TV әзірге App Store-да жоқ). App Store-сыз: әр [шығарылымда](https://github.com/umutxyp/Shroudly/releases/latest) iPhone мен iPad үшін `Shroudly-…-iOS.ipa` бар — оны **TrollStore** арқылы орнатыңыз немесе Apple әзірлеушісінің **ақылы** аккаунтымен қол қойыңыз (тегін Apple ID VPN рұқсатын алып тастайды).
 
 1. Shroudly-ді ашып, үлкен түймені басыңыз (Apple TV-де пультпен).
 2. Жүйе сұрайтын VPN конфигурациясына рұқсат беріңіз: VPN құрылғыда қалады, ештеңе біздің серверлерімізден өтпейді.

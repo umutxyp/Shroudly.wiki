@@ -39,6 +39,7 @@ Shroudly کسی ایک سائٹ کے لیے نہیں بنا: یہ خود فلٹ�
 | **کوئی بھی Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 یا اس سے نیا** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **برائے Windows:** انسٹالر چلائیں۔ پہلی بار اگر Windows پیغام *"Windows protected your PC"* (Windows نے آپ کے PC کو محفوظ رکھا) دکھائے تو **مزید معلومات ← بہرحال چلائیں** (More info → Run anyway) منتخب کریں۔
 - **برائے macOS:** `.dmg` فائل کھولیں اور Shroudly کو Applications فولڈر میں گھسیٹ دیں۔ پہلی بار اگر macOS اسے نہ کھولے تو ایک بار کھولنے کی کوشش کریں، پھر **سسٹم سیٹنگز ← پرائیویسی اور سیکیورٹی** (System Settings → Privacy & Security) میں جائیں اور **بہرحال کھولیں** (Open Anyway) منتخب کریں۔
@@ -81,7 +82,7 @@ Shroudly کسی ایک سائٹ کے لیے نہیں بنا: یہ خود فلٹ�
 
 ### iPhone، iPad، Mac اور Apple TV
 
-Shroudly iPhone اور iPad (iOS 16 یا نیا)، Mac (macOS 13 یا نیا) اور Apple TV (tvOS 17 یا نیا) پر چلتا ہے اور جلد App Store پر آ رہا ہے۔ تب تک ہر [ریلیز](https://github.com/umutxyp/Shroudly/releases/latest) میں iPhone اور iPad کے لیے `Shroudly-…-iOS.ipa` ہے: اسے **TrollStore** سے انسٹال کریں یا **ادائیگی والے** Apple ڈویلپر اکاؤنٹ سے سائن کریں (مفت Apple ID اس کی VPN اجازت ہٹا دیتی ہے)۔
+Shroudly آئی فون اور آئی پیڈ (iOS 16 یا نیا)، Mac (macOS 13 یا نیا) اور Apple TV (tvOS 17 یا نیا) پر چلتا ہے۔ iPhone، iPad اور Mac کے لیے اسے **[App Store](https://apps.apple.com/app/id6830329471)** سے حاصل کریں، جو اسے خود اپ ڈیٹ رکھتا ہے (Apple TV ابھی App Store پر نہیں ہے)۔ App Store کے بغیر: ہر [ریلیز](https://github.com/umutxyp/Shroudly/releases/latest) میں iPhone اور iPad کے لیے `Shroudly-…-iOS.ipa` ہوتی ہے؛ اسے **TrollStore** سے انسٹال کریں یا Apple کے **ادائیگی والے** ڈیولپر اکاؤنٹ سے سائن کریں (مفت Apple ID اس کی VPN اجازت ہٹا دیتی ہے)۔
 
 1. Shroudly کھولیں اور بڑا بٹن دبائیں (Apple TV پر ریموٹ سے)۔
 2. سسٹم جو VPN کنفیگریشن مانگے اس کی اجازت دیں: VPN ڈیوائس پر رہتا ہے اور کچھ بھی ہمارے سرور سے نہیں گزرتا۔

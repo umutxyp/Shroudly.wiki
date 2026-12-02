@@ -39,6 +39,7 @@ Shroudly сделан не для одного сайта: он обходит �
 | **Любой Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 или новее** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows:** запустите установщик. Если при первом запуске Windows покажет окно *«Система Windows защитила ваш компьютер»*, выберите **Подробнее → Выполнить в любом случае** (More info → Run anyway).
 - **macOS:** откройте `.dmg` и перетащите Shroudly в папку «Программы». Если при первом запуске macOS не даёт его открыть, попробуйте открыть его один раз, затем перейдите в **Системные настройки → Конфиденциальность и безопасность** и нажмите **Все равно открыть**.
@@ -81,7 +82,7 @@ Shroudly для Android работает на Android 8 и новее, root не
 
 ### iPhone, iPad, Mac и Apple TV
 
-Shroudly работает на iPhone и iPad (iOS 16 или новее), Mac (macOS 13 или новее) и Apple TV (tvOS 17 или новее) и скоро появится в App Store. До тех пор в каждом [выпуске](https://github.com/umutxyp/Shroudly/releases/latest) есть `Shroudly-…-iOS.ipa` для iPhone и iPad: установите его через **TrollStore** или подпишите **платным** аккаунтом разработчика Apple (бесплатный Apple ID убирает разрешение на VPN).
+Shroudly работает на iPhone и iPad (iOS 16 или новее), на Mac (macOS 13 или новее) и на Apple TV (tvOS 17 или новее). Для iPhone, iPad и Mac установите его из **[App Store](https://apps.apple.com/app/id6830329471)** — App Store сам его обновляет (Apple TV в App Store пока нет). Без App Store: в каждом [выпуске](https://github.com/umutxyp/Shroudly/releases/latest) есть `Shroudly-…-iOS.ipa` для iPhone и iPad — установите его через **TrollStore** или подпишите **платным** аккаунтом разработчика Apple (бесплатный Apple ID убирает разрешение VPN).
 
 1. Откройте Shroudly и нажмите большую кнопку (на Apple TV — пультом).
 2. Разрешите конфигурацию VPN, которую запросит система: VPN остаётся на устройстве, ничего не идёт через наши серверы.

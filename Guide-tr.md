@@ -39,6 +39,7 @@ Bu bağlantılar her zaman en yeni sürümü indirir:
 | **Herhangi bir Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ve üstü** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows:** kurulum dosyasını çalıştır. İlk seferde Windows *"Windows bilgisayarınızı korudu"* derse **Ek bilgi → Yine de çalıştır**'ı seç.
 - **macOS:** `.dmg` dosyasını aç ve Shroudly'yi Uygulamalar klasörüne sürükle. İlk seferde macOS açmazsa bir kez dene, sonra **Sistem Ayarları → Gizlilik ve Güvenlik**'e gidip **Yine de Aç**'ı seç.
@@ -81,7 +82,7 @@ Aynı APK Android TV ve Google TV'de de çalışır (Android 8 veya üstü, Shro
 
 ### iPhone, iPad, Mac ve Apple TV
 
-Shroudly iPhone ve iPad'de (iOS 16 veya üstü), Mac'te (macOS 13 veya üstü) ve Apple TV'de (tvOS 17 veya üstü) çalışır ve App Store'a gelmek üzere. O zamana kadar her [sürümde](https://github.com/umutxyp/Shroudly/releases/latest) iPhone ve iPad için `Shroudly-…-iOS.ipa` bulunur: **TrollStore** ile kurun ya da **ücretli** bir Apple geliştirici hesabıyla imzalayın (ücretsiz bir Apple kimliği VPN iznini kaldırır).
+Shroudly iPhone ve iPad'de (iOS 16 ve üstü), Mac'te (macOS 13 ve üstü) ve Apple TV'de (tvOS 17 ve üstü) çalışır. iPhone, iPad ve Mac için **[App Store](https://apps.apple.com/app/id6830329471)**'dan indir; App Store onu kendisi günceller (Apple TV henüz App Store'da değil). App Store olmadan: her [sürüm](https://github.com/umutxyp/Shroudly/releases/latest) iPhone ve iPad için `Shroudly-…-iOS.ipa` dosyasını taşır; onu **TrollStore** ile kur ya da **ücretli** bir Apple geliştirici hesabıyla imzala (ücretsiz Apple Kimliği VPN iznini kaldırır).
 
 1. Shroudly'yi açın ve büyük düğmeye dokunun (Apple TV'de kumandayla basın).
 2. Sistemin istediği VPN yapılandırmasına izin verin: VPN cihazda kalır, hiçbir şey bizim bir sunucumuzdan geçmez.

@@ -39,6 +39,7 @@ Shroudly ለአንድ ድረ-ገጽ ብቻ አልተሰራም፦ ማጣሪያው
 | **ማንኛውም Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ወይም ከዚያ በላይ** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows:** መጫኛውን ያስኪዱ። ለመጀመሪያ ጊዜ Windows *"Windows protected your PC"* (Windows ኮምፒውተርዎን ጠብቋል) የሚል መልዕክት ካሳየ **ተጨማሪ መረጃ → ለማንኛውም አስኪድ** (More info → Run anyway) የሚለውን ይምረጡ።
 - **macOS:** `.dmg` ፋይሉን ይክፈቱና Shroudlyን ወደ Applications አቃፊ ይጎትቱት። ለመጀመሪያ ጊዜ macOS ሊከፍተው ካልፈቀደ አንድ ጊዜ ለመክፈት ይሞክሩ፤ ከዚያ ወደ **የሲስተም ቅንብሮች → ግላዊነት እና ደህንነት** (System Settings → Privacy & Security) ሄደው **ለማንኛውም ክፈት** (Open Anyway) የሚለውን ይምረጡ።
@@ -81,7 +82,7 @@ Linux glibc 2.28 ወይም ከዚያ በላይ ያስፈልገዋል (Debian 10�
 
 ### iPhone፣ iPad፣ Mac እና Apple TV
 
-Shroudly በiPhone እና iPad (iOS 16 ወይም አዲስ)፣ በMac (macOS 13 ወይም አዲስ) እና በApple TV (tvOS 17 ወይም አዲስ) ላይ ይሠራል፣ በቅርቡም ወደ App Store ይመጣል። እስከዚያው እያንዳንዱ [ልቀት](https://github.com/umutxyp/Shroudly/releases/latest) ለiPhone እና iPad `Shroudly-…-iOS.ipa` ይዟል፦ በ**TrollStore** ይጫኑት ወይም **በሚከፈልበት** የApple ገንቢ መለያ ይፈርሙት (ነጻ Apple ID የVPN ፈቃዱን ያስወግዳል)።
+Shroudly በiPhone እና iPad (iOS 16 ወይም አዲስ)፣ በMac (macOS 13 ወይም አዲስ) እና በApple TV (tvOS 17 ወይም አዲስ) ላይ ይሰራል። ለiPhone፣ iPad እና Mac ከ**[App Store](https://apps.apple.com/app/id6830329471)** ያውርዱት፤ App Store ራሱ ያዘምነዋል (Apple TV ገና በApp Store ላይ የለም)። ያለ App Store፦ እያንዳንዱ [ልቀት](https://github.com/umutxyp/Shroudly/releases/latest) ለiPhone እና iPad `Shroudly-…-iOS.ipa` ይይዛል፤ በ**TrollStore** ይጫኑት ወይም **በሚከፈልበት** የApple ገንቢ መለያ ይፈርሙት (ነጻ Apple ID የVPN ፈቃዱን ያስወግዳል)።
 
 1. Shroudlyን ይክፈቱና ትልቁን አዝራር ይንኩ (በApple TV በሪሞት ይጫኑት)።
 2. ሥርዓቱ ለሚጠይቀው የVPN ውቅረት ይፍቀዱ፦ VPNው በመሣሪያው ላይ ይቆያል፣ ምንም ነገር በእኛ አገልጋይ በኩል አያልፍም።

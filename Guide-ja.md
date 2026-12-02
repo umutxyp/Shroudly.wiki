@@ -39,6 +39,7 @@ Shroudly は特定のサイトのためのものではありません。フィ�
 | **Linux 全般** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 以降** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows**：インストーラーを実行します。初回に「*Windows によって PC が保護されました*」と表示された場合は、**詳細情報 → 実行** を選びます。
 - **macOS**：`.dmg` を開き、Shroudly を「アプリケーション」フォルダにドラッグします。初回に macOS で開けない場合は、一度開こうとしてから **システム設定 → プライバシーとセキュリティ** に進み、**このまま開く** を選びます。
@@ -81,7 +82,7 @@ Android 版の Shroudly には Android 8 以降が必要で、root は不要で�
 
 ### iPhone・iPad・Mac・Apple TV
 
-Shroudly は iPhone と iPad（iOS 16 以降）、Mac（macOS 13 以降）、Apple TV（tvOS 17 以降）で動き、まもなく App Store に並びます。それまでは各[リリース](https://github.com/umutxyp/Shroudly/releases/latest)に iPhone・iPad 用の `Shroudly-…-iOS.ipa` があります。**TrollStore** でインストールするか、**有料**の Apple 開発者アカウントで署名してください（無料の Apple ID では VPN の権限が外れます）。
+Shroudly は iPhone と iPad(iOS 16 以降)、Mac(macOS 13 以降)、Apple TV(tvOS 17 以降)で動きます。iPhone・iPad・Mac では **[App Store](https://apps.apple.com/app/id6830329471)** から入手できます(App Store が自動で更新します。Apple TV はまだ App Store にありません)。App Store を使えない場合は、各[リリース](https://github.com/umutxyp/Shroudly/releases/latest)に iPhone・iPad 用の `Shroudly-…-iOS.ipa` があります。**TrollStore** でインストールするか、**有料**の Apple デベロッパーアカウントで署名してください(無料の Apple ID では VPN の権限が外れます)。
 
 1. Shroudly を開き、大きなボタンをタップします（Apple TV ではリモコンで押します）。
 2. システムが求める VPN 構成を許可します。VPN はデバイス上にとどまり、私たちのサーバーを通るものはありません。

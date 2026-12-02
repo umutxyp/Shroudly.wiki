@@ -39,6 +39,7 @@ Shroudly לא נבנתה בשביל אתר אחד: היא עוקפת את המס
 | **כל הפצת Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ומעלה** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **ב-Windows:** מריצים את תוכנת ההתקנה. בפעם הראשונה, אם Windows מציגה *"Windows הגן על המחשב שלך"* (Windows protected your PC), בוחרים **מידע נוסף ← הפעל בכל זאת** (More info → Run anyway).
 - **ב-macOS:** פותחים את קובץ ה-`.dmg` וגוררים את Shroudly לתיקיית היישומים (Applications). בפעם הראשונה, אם macOS לא פותחת אותה, מנסים פעם אחת, ואז נכנסים אל **הגדרות המערכת ← פרטיות ואבטחה** (System Settings → Privacy & Security) ובוחרים **לפתוח בכל זאת** (Open Anyway).
@@ -81,7 +82,7 @@ Shroudly לא נבנתה בשביל אתר אחד: היא עוקפת את המס
 
 ### iPhone, iPad, Mac ו-Apple TV
 
-Shroudly פועל ב-iPhone וב-iPad (iOS 16 ומעלה), ב-Mac (macOS 13 ומעלה) וב-Apple TV (tvOS 17 ומעלה), ובקרוב יגיע ל-App Store. עד אז כל [גרסה](https://github.com/umutxyp/Shroudly/releases/latest) כוללת `Shroudly-…-iOS.ipa` ל-iPhone ול-iPad: התקינו אותו עם **TrollStore** או חתמו עליו בחשבון מפתחים **בתשלום** של Apple (Apple ID חינמי מסיר את הרשאת ה-VPN).
+Shroudly פועל ב-iPhone וב-iPad‏ (iOS 16 ומעלה), ב-Mac‏ (macOS 13 ומעלה) וב-Apple TV‏ (tvOS 17 ומעלה). ב-iPhone, ב-iPad וב-Mac, הורידו אותו מ-**[App Store](https://apps.apple.com/app/id6830329471)**, שמעדכן אותו בעצמו (Apple TV עדיין לא ב-App Store). בלי App Store: כל [גרסה](https://github.com/umutxyp/Shroudly/releases/latest) כוללת את `Shroudly-…-iOS.ipa` ל-iPhone ול-iPad; התקינו אותו עם **TrollStore** או חתמו עליו בחשבון מפתח Apple **בתשלום** (Apple ID חינמי מסיר את הרשאת ה-VPN).
 
 1. פתחו את Shroudly והקישו על הכפתור הגדול (ב-Apple TV לחצו עליו עם השלט).
 2. אשרו את תצורת ה-VPN שהמערכת מבקשת: ה-VPN נשאר במכשיר, ושום דבר לא עובר דרך שרת שלנו.

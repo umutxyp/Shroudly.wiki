@@ -39,6 +39,7 @@ Shroudly 不是为某一个网站做的：它绕过的是过滤本身，所以�
 | **任何 Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 或更高版本** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows**：运行安装程序。首次运行时，如果 Windows 显示“*Windows 已保护你的电脑*”，请选择**更多信息 → 仍要运行**。
 - **macOS**：打开 `.dmg`，把 Shroudly 拖进“应用程序”文件夹。首次打开时，如果 macOS 不让打开，先尝试打开一次，然后前往**系统设置 → 隐私与安全性**，选择**仍要打开**。
@@ -81,7 +82,7 @@ Android 版 Shroudly 需要 Android 8 或更高版本，无需 root。一个约 
 
 ### iPhone、iPad、Mac 和 Apple TV
 
-Shroudly 可在 iPhone 和 iPad（iOS 16 或更高版本）、Mac（macOS 13 或更高版本）和 Apple TV（tvOS 17 或更高版本）上运行，即将上架 App Store。在此之前，每个[版本](https://github.com/umutxyp/Shroudly/releases/latest)都附带适用于 iPhone 和 iPad 的 `Shroudly-…-iOS.ipa`：用 **TrollStore** 安装，或用**付费**的 Apple 开发者账号签名（免费 Apple ID 会去掉它的 VPN 权限）。
+Shroudly 可在 iPhone 和 iPad(iOS 16 或更高版本)、Mac(macOS 13 或更高版本)和 Apple TV(tvOS 17 或更高版本)上运行。iPhone、iPad 和 Mac 可从 **[App Store](https://apps.apple.com/app/id6830329471)** 获取,由 App Store 自动更新(Apple TV 尚未上架 App Store;中国大陆 App Store 未上架)。不使用 App Store 时:每个[版本](https://github.com/umutxyp/Shroudly/releases/latest)都附带适用于 iPhone 和 iPad 的 `Shroudly-…-iOS.ipa`,可用 **TrollStore** 安装,或用**付费** Apple 开发者账号签名(免费 Apple ID 会去掉 VPN 权限)。
 
 1. 打开 Shroudly，点按大按钮（在 Apple TV 上用遥控器按）。
 2. 允许系统请求的 VPN 配置：VPN 留在设备上，不经过我们的任何服务器。

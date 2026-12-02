@@ -39,6 +39,7 @@ Shroudly барои як сайт сохта нашудааст: он худи �
 | **Ҳар гуна Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 ё навтар** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows:** насбкунандаро иҷро кунед. Агар бори аввал Windows паёми *«Windows компютери шуморо ҳифз кард»* (Windows protected your PC)-ро нишон диҳад, пай дар пай ин тугмаҳоро пахш кунед: **Маълумоти бештар (More info) → Ба ҳар ҳол иҷро кардан (Run anyway)**.
 - **macOS:** файли `.dmg`-ро кушоед ва Shroudly-ро ба ҷузвдони Applications кашед. Агар бори аввал macOS онро накушояд, як бор кушоданро кӯшиш кунед, сипас ба **Танзимоти система (System Settings) → Махфият ва амният (Privacy & Security)** гузаред ва тугмаи **Ба ҳар ҳол кушодан (Open Anyway)**-ро пахш кунед.
@@ -81,7 +82,7 @@ Shroudly барои Android ба Android 8 ё навтар ниёз дорад �
 
 ### iPhone, iPad, Mac ва Apple TV
 
-Shroudly дар iPhone ва iPad (iOS 16 ё навтар), Mac (macOS 13 ё навтар) ва Apple TV (tvOS 17 ё навтар) кор мекунад ва ба наздикӣ дар App Store мебарояд. То он вақт ҳар [нашр](https://github.com/umutxyp/Shroudly/releases/latest) барои iPhone ва iPad `Shroudly-…-iOS.ipa` дорад: онро бо **TrollStore** насб кунед ё бо ҳисоби **пулакии** таҳиягари Apple имзо гузоред (Apple ID-и ройгон иҷозати VPN-ро бармедорад).
+Shroudly дар iPhone ва iPad (iOS 16 ё навтар), дар Mac (macOS 13 ё навтар) ва дар Apple TV (tvOS 17 ё навтар) кор мекунад. Барои iPhone, iPad ва Mac онро аз **[App Store](https://apps.apple.com/app/id6830329471)** насб кунед — App Store худаш онро нав мекунад (Apple TV ҳоло дар App Store нест). Бе App Store: ҳар [нашр](https://github.com/umutxyp/Shroudly/releases/latest) барои iPhone ва iPad `Shroudly-…-iOS.ipa` дорад — онро бо **TrollStore** насб кунед ё бо ҳисоби **пулакии** таҳиягари Apple имзо гузоред (Apple ID-и ройгон иҷозати VPN-ро мегирад).
 
 1. Shroudly-ро кушоед ва тугмаи калонро пахш кунед (дар Apple TV бо пулт).
 2. Ба танзимоти VPN, ки система мепурсад, иҷозат диҳед: VPN дар дастгоҳ мемонад, ҳеҷ чиз аз серверҳои мо намегузарад.

@@ -39,6 +39,7 @@ Ev lînk her tim guhertoya herî nû dadixînin:
 | **Her cure Linux** | [AppImage](https://shroudly.codeshare.me/dl/linux-x64) | [AppImage](https://shroudly.codeshare.me/dl/linux-arm64) |
 | **Linux ARM 32-bit (armhf, Raspberry Pi OS 32-bit)** | | [AppImage](https://shroudly.codeshare.me/dl/linux-armv7l) · [.deb](https://shroudly.codeshare.me/dl/linux-armhf-deb) |
 | **Android 8 an nûtir** | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) | [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [APK](https://shroudly.codeshare.me/dl/android) |
+| **App Store** (iPhone, iPad: iOS 16+ · Mac: macOS 13+) | [App Store](https://apps.apple.com/app/id6830329471) | [App Store](https://apps.apple.com/app/id6830329471) |
 
 - **Windows:** sazkerê bixebitîne. Heke cara yekem Windows *"Windows protected your PC"* (Windows komputera te parast) nîşan bide, bi rêzê **Zêdetir agahî (More info) → Dîsa jî bixebitîne (Run anyway)** hilbijêre.
 - **macOS:** pelê `.dmg` veke û Shroudly bikişîne nav peldanka Applications. Heke cara yekem macOS wê venake, carekê biceribîne, paşê here **Mîhengên Pergalê (System Settings) → Nepenîtî û Ewlehî (Privacy & Security)** û **Dîsa jî Veke (Open Anyway)** hilbijêre.
@@ -81,7 +82,7 @@ Heman APK li ser Android TV û Google TV jî dixebite (Android 8 an nûtir, ji S
 
 ### iPhone, iPad, Mac û Apple TV
 
-Shroudly li ser iPhone û iPad (iOS 16 an nûtir), Mac (macOS 13 an nûtir) û Apple TV (tvOS 17 an nûtir) dixebite û zû tê App Store. Heta wê demê her [weşanek](https://github.com/umutxyp/Shroudly/releases/latest) ji bo iPhone û iPad `Shroudly-…-iOS.ipa` heye: wê bi **TrollStore** saz bike an bi hesabekî pêşdebirê Apple yê **bi pere** îmze bike (Apple ID-ya belaş destûra VPN radike).
+Shroudly li ser iPhone û iPad (iOS 16 an nûtir), Mac (macOS 13 an nûtir) û Apple TV (tvOS 17 an nûtir) dixebite. Ji bo iPhone, iPad û Mac wê ji **[App Store](https://apps.apple.com/app/id6830329471)** bistîne; App Store bi xwe wê nû dike (Apple TV hîn ne li App Store e). Bê App Store: her [weşan](https://github.com/umutxyp/Shroudly/releases/latest) ji bo iPhone û iPad `Shroudly-…-iOS.ipa` digire; wê bi **TrollStore** saz bike an bi hesabekî pêşdebirê Apple yê **bi pere** îmze bike (Apple ID-ya belaş destûra VPN radike).
 
 1. Shroudly veke û bişkoka mezin bitikîne (li ser Apple TV bi kontrola dûr).
 2. Destûrê bide mîhenga VPN ya ku pergal dixwaze: VPN li ser amûrê dimîne û tiştek di serverên me re derbas nabe.
