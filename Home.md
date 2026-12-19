@@ -60,7 +60,7 @@ News about blocks, new versions and ways through, first. Following and sharing i
 
 ## Support Shroudly
 
-Shroudly is free, with no ads and no tracking, and it will stay that way. Donations pay for its servers, code signing and the work of keeping up with new blocks. You can give with [PayPal](https://www.paypal.com/donate?campaign_id=BV7WTVT9VJQQ6) or by a bank transfer from your own country: [every account](https://github.com/umutxyp/Shroudly#support-shroudly). In the app it is under **About → Support Shroudly**.
+Shroudly is free, with no ads and no tracking, and it will stay that way. Donations pay for its servers, code signing and the work of keeping up with new blocks. You can give with [PayPal](https://www.paypal.com/donate?campaign_id=BV7WTVT9VJQQ6). In the app it is under **About → Support Shroudly**.
 
 ## Open, transparent, safe
 
