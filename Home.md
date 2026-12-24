@@ -4,6 +4,8 @@
 
 Shroudly is a free, open-source app for **Windows (7, 8, 10 and 11; 32- and 64-bit, ARM), macOS, Linux (x64, ARM64 and 32-bit ARM), Android (phones, tablets and TVs), iPhone, iPad, Mac App Store and Apple TV** that gets you past internet censorship. It runs on your own computer or phone, reshapes the first packets that internet filters inspect, and looks names up over encrypted DNS, so blocked sites and apps load again. There is no server in between, no account, no subscription and nothing to configure, and when you close it your device is left exactly as it was.
 
+![Shroudly: the map, the site list and the menu](images/app-en.webp)
+
 ## What it opens
 
 Shroudly is not made for one site: it gets past the filter itself, so whatever your network blocks by name opens again, in the browser and in apps. Video (YouTube, Twitch, Vimeo), social networks (Instagram, X, Facebook, TikTok, Reddit, Pinterest, Bluesky), messaging (Telegram, WhatsApp, Discord with voice), games (Roblox, League of Legends, VALORANT, Steam), knowledge and news (Wikipedia, Medium, Wattpad, Archive.org, BBC, Deutsche Welle, VOA, independent media) and tools (GitHub, Pastebin). It is used on networks such as those in **Turkey, Iran, Russia, Pakistan, Egypt, Indonesia, Vietnam, Belarus, Kazakhstan, Uzbekistan, Turkmenistan, Azerbaijan, Iraq, Bangladesh, Myanmar**, and in schools, offices and public Wi-Fi. When a country cuts itself off, see [Internet shutdowns](#internet-shutdowns) below.
@@ -47,7 +49,7 @@ When a country cuts the connection to the rest of the world and only its own net
 
 1. Download it: [Windows 10/11](https://shroudly.codeshare.me/dl/windows-x64) · [Windows 7/8](https://shroudly.codeshare.me/dl/windows7) · [macOS (Apple Silicon)](https://shroudly.codeshare.me/dl/macos-arm64) · [macOS (Intel)](https://shroudly.codeshare.me/dl/macos-x64) · [Linux](https://shroudly.codeshare.me/dl/linux-x64) · [Android](https://shroudly.codeshare.me/dl/android) · [Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) · [App Store](https://apps.apple.com/app/id6830329471) · [every package](https://github.com/umutxyp/Shroudly/releases/latest)
 2. Install and open it.
-3. Press **Start protection**. On Android, also allow the VPN request.
+3. Press **Start**. On Android, also allow the VPN request.
 
 That is all. Details for your system are in the guide for your language.
 

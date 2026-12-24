@@ -2,6 +2,8 @@
 
 **Shroudly** — internet senzurasy sebäpli petiklenen saýtlary we programmalary açýan, Windows, macOS, Linux we Android üçin mugt we açyk çeşmeli programma. Ol VPN hyzmaty däl: hiç zat aradaky serwer arkaly geçmeýär, hasap açmak hem, bir zady sazlamak hem gerek däl. Ony ýapanyňyzda kompýuteriňiz ýa-da telefonyňyz edil öňki ýagdaýynda galýar.
 
+![Shroudly](images/app-tk.webp)
+
 ## Shroudly näme edýär
 
 Internet süzgüçleriniň köpüsi nämäni petiklemelidigini her birikmäniň ilkinji paketini okap kesgitleýär. Bu paketde siziň açýan saýtyňyzyň ady bolýar (TLS "SNI" ýa-da HTTP "Host"). Shroudly siziň öz kompýuteriňizde kiçi proksi işledýär we şol ilkinji paketi süzgüjiň okap bilmejek görnüşinde iberýär, hakyky saýt bolsa ony üýtgewsiz alýar. Köp süzgüçler mundan başga-da at soraglaryna (DNS) ýalan salgylar bilen jogap berýär; Shroudly atlary şifrlenen DNS arkaly soraýar, şonuň üçin şol ýalan jogaplar indi size ýetmeýär.
@@ -62,13 +64,13 @@ Android üçin Shroudly-e Android 8 ýa-da ondan täzesi gerek, root talap edilm
 
 1. Salgylanmany telefonyňyzda açyň we ýüklenen `Shroudly-…-Android.apk` faýlyny açyň.
 2. Ilkinji gezek Android bu çeşmeden (brauzeriňizden) gurnamaga rugsat bermegiňizi soraýar. Bir gezek rugsat beriň, yza gaýdyň we **Gurnamak** düwmesine basyň.
-3. Shroudly-ni açyň we uly **Goragy işlediň** düwmesine basyň.
+3. Shroudly-ni açyň we uly **Başlat** düwmesine basyň.
 4. Android Shroudly-e VPN birikmesini gurmaga rugsat berýärsiňizmi diýip soraýar. Rugsat beriň: Android bir programma beýleki programmalaryň birikmelerini geçirmäge diňe şu ýol bilen ýol berýär. VPN telefonyň içinde galýar; hiç zat serwer arkaly geçmeýär.
 
 - **Ähli programmalar Shroudly arkaly geçýär:** brauzerler, Discord (sesli jaňlar hem), Roblox we beýleki oýunlar. Aýratyn tertipler ýok; kompýuterdäki ýaly awtomatik usullar we şifrlenen DNS ulanylýar, programmalaryň özleriniň iberýän şifrlenmedik DNS soraglary hem şifrlenýär.
 - **Çalt sazlamalar plitkasy:** programmany açman goragy açyp-öçürmek üçin ekranyň ýokarsyndan aşak çekýän paneliňize Shroudly plitkasyny goşuň. Shroudly-ni açmak üçin plitkany basyp saklaň. **Sazlamalar → Çalt sazlamalar plitkasy** ony siziň ýerňize goşýar (Android 13 we soňkylarda bir basmak bilen).
 - **Hemişe açyk VPN:** Android-iň VPN sazlamalarynda Shroudly-ni açyň we hemişe açyk VPN-i (Always-on VPN) açyň; şonda telefon täzeden açylandan soň gorag özbaşdak yzyna gelýär.
-- **Sazlamalar** (esasy ekranyň ýokarsyndaky dişli tigir): **Dil** (telefonyň dili ýa-da Shroudly-niň 31 diliniň biri), **Nygtaw reňki**, **Shroudly-dan aýlanyp geçýän programmalar** (ýa-da tersine: Shroudly-den diňe saýlan programmalaryňyz geçýär), **Çalt sazlamalar plitkasy**, **Telefon açylanda başla**, **Meni onlaýn sana goşmak** we **Mahabatlary we yzarlaýjylary blokla**. Režim, usul (adaty ýagdaýda awtomatik), DNS serweri, QUIC we IPv6 hem-de awtomatlaşdyryş programmalary **Giňişleýin** bölüminde; ol ýerde bir zat sazlanan bolsa, özi açylýar.
+- **Sazlamalar** (menýudaky soňky nyşan): **Dil** (telefonyň dili ýa-da Shroudly-niň 31 diliniň biri), **Nygtaw reňki**, **Shroudly-dan aýlanyp geçýän programmalar** (ýa-da tersine: Shroudly-den diňe saýlan programmalaryňyz geçýär), **Çalt sazlamalar plitkasy**, **Telefon açylanda başla**, **Meni onlaýn sana goşmak** we **Mahabatlary we yzarlaýjylary blokla**. Režim, usul (adaty ýagdaýda awtomatik), DNS serweri, QUIC we IPv6 hem-de awtomatlaşdyryş programmalary **Giňişleýin** bölüminde; ol ýerde bir zat sazlanan bolsa, özi açylýar.
 - **Diňe proksi** (Sazlamalar → Giňişleýin → Režim): VPN-iň deregine Shroudly `127.0.0.1:10808` salgysynda proksi hökmünde işleýär (SOCKS5 we HTTP), şonuň üçin başga VPN programmasy birikdirilen ýagdaýda galyp bilýär. Shroudly-dan diňe ony ulanmaga sazlanan programmalar geçýär: Wi-Fi toruň sazlamalarynda proksini el bilen, host `127.0.0.1` we port `10808` edip goýuň ýa-da programmanyň öz proksi sazlamasyny ulanyň. VPN rugsady soralmaýar.
 - **Awtomatlaşdyryş programmalaryna rugsat ber** (Sazlamalar → Giňişleýin, adatça öçük): Tasker, MacroDroid we meňzeş programmalar goragy açyp-öçürip bilýär, meselem, oýun açylanda açýar, ýapylanda öçürýär. Olar `me.codeshare.shroudly` paketine `me.codeshare.shroudly.action.START`, `STOP` ýa-da `TOGGLE` hereketi bilen ýaýlym iberýär. Android goragyň fonda açylmagyna rugsat bermese, habarnama ony bir basyşda açýar; Shroudly-nyň batareýa ulanylyşy çäklendirilmese, basmazdan açylýar.
 - **Gorag duranda habar berýär:** başga bir VPN programmasy ýa-da Android ony öçürse ýa-da bir ýalňyşlyk ony togtatsa, bildiriş muny aýdýar, şeýlelikde programmalaryňyzyň göni birikýändigini bilýärsiňiz.
@@ -78,7 +80,7 @@ Android üçin Shroudly-e Android 8 ýa-da ondan täzesi gerek, root talap edilm
 
 ### Android TV we Google TV
 
-Şol bir APK Android TV we Google TV-de hem işleýär (Android 8 ýa-da täzesi, Shroudly 2.6.50-den başlap) we telewizordaky ähli programmalary öz içine alýar: YouTube, brauzerler, ýaýlym programmalary. APK-ny faýl dolandyryjy programma ýa-da "Send files to TV" bilen telewizora geçiriň, açyň we gurnamaga rugsat beriň; şondan soň Shroudly telewizoryň programmalar hatarynda bolar. Pult bilen ulanylýar: oklar çarçuwany tegelek düwmä eltýär, OK goragy açýar. Android bir gezek VPN rugsadyny soraýar: aşak basyň, soňra **OK**-a geçiň.
+Şol bir APK Android TV we Google TV-de hem işleýär (Android 8 ýa-da täzesi, Shroudly 2.6.50-den başlap) we telewizordaky ähli programmalary öz içine alýar: YouTube, brauzerler, ýaýlym programmalary. APK-ny faýl dolandyryjy programma ýa-da "Send files to TV" bilen telewizora geçiriň, açyň we gurnamaga rugsat beriň; şondan soň Shroudly telewizoryň programmalar hatarynda bolar. Pult bilen ulanylýar: oklar çarçuwany **Başlat** düwmesine eltýär, OK goragy açýar. Android bir gezek VPN rugsadyny soraýar: aşak basyň, soňra **OK**-a geçiň.
 
 ### iPhone, iPad, Mac we Apple TV
 
@@ -95,10 +97,10 @@ Shroudly iPhone we iPad-da (iOS 16 ýa-da täzesi), Mac-da (macOS 13 ýa-da täz
 
 ## Ilkinji gezek işletmek
 
-1. Shroudly-ni açyň we **Goragy işlediň** düwmesine basyň.
+1. Shroudly-ni açyň we **Başlat** düwmesine basyň.
 2. Petiklenen saýty açyň. Ilkinji gezek Shroudly toruňyza gerek bolan usuly tapýança birneme wagt geçip biler; şondan soň saýt derrew açylýar.
 3. Shroudly özüniň açan ýa-da täzeden işleden zady barada gysga setir görkezse, mesele şonuň bilen çözüldi: başga hiç zat etmek gerek däl.
-4. Togtatmak üçin **Goragy togtadyň** düwmesine basyň. Hemme zat öňki ýagdaýyna gaýdyp gelýär.
+4. Togtatmak üçin **Duruz** düwmesine basyň. Hemme zat öňki ýagdaýyna gaýdyp gelýär.
 
 Penjiresini ýapanyňyzda Shroudly fonda işlemegini dowam etdirýär, nyşany bolsa bildiriş meýdançasynda (macOS-da menýu setirinde) durýar. Goragy açyk goýandygyňyzy ýa-da goýmandygyňyzy ýatda saklaýar, şonuň üçin täzeden açylandan soň hem şol ýagdaýda gaýdyp gelýär. **Ulgama girende işletmek** ony kompýuteriňiz bilen bilelikde işledýär.
 
@@ -178,7 +180,7 @@ Sazlamalar dört bölümden ybarat: **Umumy**, **Baglanyşyk**, **Serwer we paý
 
 Shroudly şahsy maglumatlary ýygnamaýar we onda hasap ýok. Onuň baglanyşýan ýerleri diňe şulardyr:
 
-- **Onlaýn san**, diňe **Meni onlaýn sana goşmak** açyk bolsa we diňe gorag açyk wagty: gorag her gezek başlanda üýtgeýän tötänleýin san (Sazlamalar bölüminde, kompýuterde-de, Android-de-de). Hiç hili salgy ýa-da başga maglumat saklanmaýar.
+- **Onlaýn san**, diňe **Meni onlaýn sana goşmak** açyk bolsa we diňe gorag açyk wagty: gorag her gezek başlanda üýtgeýän tötänleýin san (Sazlamalar bölüminde, kompýuterde-de, Android-de-de). Hiç hili salgy ýa-da başga maglumat saklanmaýar. Programmadaky karta şu sandan düzülýär: häzir her ýurtda we şäherde näçe programma açyk. Ýurt we takmynan şäher diňe programma sanalýan wagty serwerimiziň ýadynda, salgysyz saklanýar, şäherde san bolsa diňe azyndan üç programma açyk bolanda görünýär.
 - **GitHub**, täzelenmeler we petiklenen saýtlaryň sanawy üçin. **Mahabatlary we yzarlaýjylary blokla** açyk bolsa, hepdede bir gezek mahabat we yzarlaýjylar sanawy üçin hem.
 - **Şifrlenen DNS serwerleri** (meselem, Cloudflare, Google we Quad9), **DNS zäherlenmesine garşy gorag** açyk wagty atlary soramak üçin. Ýa-da **DNS serweri** bölüminde saýlan serweriňiz. Ulgamyňyzyň öz DNS-inden diňe olaryň bilmeýän ady soralýar (meselem, intranet ady). Şifrlenen DNS-iň berýän salgylaryna asla ýetip bolmaýan saýt barada hem soralýar, sebäbi onuň ýurduňyzdaky keşine ýetip bolýar; **Diňe şu serwer** saýlananda hiç haçan.
 - **Discord-yň täzelenme serwerleri**, diňe **Discord programmasy** açyk bolsa; Discord-yň özüniň soraýan zadynyň edil özüni soraýar.

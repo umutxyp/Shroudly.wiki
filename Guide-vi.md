@@ -2,6 +2,8 @@
 
 **Shroudly** là ứng dụng miễn phí, mã nguồn mở dành cho Windows, macOS, Linux và Android, giúp mở các trang web và ứng dụng bị chặn do kiểm duyệt internet. Đây không phải là dịch vụ VPN: không có gì đi qua máy chủ trung gian, không cần tài khoản và không phải cấu hình gì. Khi bạn đóng ứng dụng, máy tính hoặc điện thoại của bạn vẫn y nguyên như trước.
 
+![Shroudly](images/app-vi.webp)
+
 ## Shroudly làm gì
 
 Hầu hết các bộ lọc internet quyết định chặn cái gì bằng cách đọc gói tin đầu tiên của mỗi kết nối. Gói tin đó chứa tên trang bạn đang mở (TLS "SNI" hoặc HTTP "Host"). Shroudly chạy một proxy nhỏ ngay trên máy tính của bạn và gửi gói tin đầu tiên đó ở dạng mà bộ lọc không đọc được, trong khi trang thật vẫn nhận được nó nguyên vẹn. Nhiều bộ lọc còn trả lời các truy vấn tên miền (DNS) bằng địa chỉ giả; Shroudly tra cứu tên miền qua DNS mã hóa, nên những câu trả lời giả đó không còn đến được với bạn.
@@ -62,13 +64,13 @@ Shroudly cho Android cần Android 8 trở lên, không cần root. Một tệp 
 
 1. Mở liên kết trên điện thoại và mở tệp `Shroudly-…-Android.apk` vừa tải về.
 2. Ở lần đầu, Android sẽ yêu cầu bạn cho phép cài đặt từ nguồn này (trình duyệt của bạn). Cho phép một lần, quay lại và nhấn **Cài đặt**.
-3. Mở Shroudly và nhấn nút lớn **Bật bảo vệ**.
+3. Mở Shroudly và nhấn nút lớn **Bắt đầu**.
 4. Android hỏi có cho phép Shroudly thiết lập kết nối VPN không. Hãy cho phép: đây là cách duy nhất Android cho một ứng dụng chuyển tiếp kết nối của các ứng dụng khác. VPN này chỉ nằm trong điện thoại; không có gì đi qua máy chủ nào.
 
 - **Mọi ứng dụng đều đi qua Shroudly:** trình duyệt, Discord (cả cuộc gọi thoại), Roblox và các trò chơi khác. Không có chế độ riêng; vẫn là các kỹ thuật tự động và DNS mã hóa như trên máy tính, và các truy vấn DNS không mã hóa mà ứng dụng tự gửi đi cũng được mã hóa.
 - **Ô Cài đặt nhanh:** thêm ô Shroudly vào bảng bạn kéo xuống từ đầu màn hình để bật và tắt bảo vệ mà không cần mở ứng dụng. Nhấn giữ ô để mở Shroudly. **Cài đặt → Ô Cài đặt nhanh** sẽ thêm giúp bạn (chỉ một lần chạm trên Android 13 trở lên).
 - **VPN luôn bật:** trong phần cài đặt VPN của Android, mở Shroudly và bật VPN luôn bật (Always-on VPN); khi đó bảo vệ sẽ tự bật lại sau khi điện thoại khởi động lại.
-- **Cài đặt** (bánh răng ở đầu màn hình chính): **Ngôn ngữ** (ngôn ngữ của điện thoại hoặc một trong 31 ngôn ngữ của Shroudly), **Màu nhấn**, **Ứng dụng không đi qua Shroudly** (hoặc ngược lại: chỉ những ứng dụng bạn chọn đi qua Shroudly), **Ô Cài đặt nhanh**, **Khởi động cùng điện thoại**, **Tính tôi vào tổng số trực tuyến** và **Chặn quảng cáo và trình theo dõi**. Chế độ, kỹ thuật (mặc định tự động), máy chủ DNS, QUIC và IPv6, cùng các ứng dụng tự động hóa nằm trong **Nâng cao**, mục này tự mở khi có gì đó được đặt ở đó.
+- **Cài đặt** (biểu tượng cuối cùng trong menu): **Ngôn ngữ** (ngôn ngữ của điện thoại hoặc một trong 31 ngôn ngữ của Shroudly), **Màu nhấn**, **Ứng dụng không đi qua Shroudly** (hoặc ngược lại: chỉ những ứng dụng bạn chọn đi qua Shroudly), **Ô Cài đặt nhanh**, **Khởi động cùng điện thoại**, **Tính tôi vào tổng số trực tuyến** và **Chặn quảng cáo và trình theo dõi**. Chế độ, kỹ thuật (mặc định tự động), máy chủ DNS, QUIC và IPv6, cùng các ứng dụng tự động hóa nằm trong **Nâng cao**, mục này tự mở khi có gì đó được đặt ở đó.
 - **Chỉ proxy** (Cài đặt → Nâng cao → Chế độ): thay vì VPN, Shroudly chạy như một proxy tại `127.0.0.1:10808` (SOCKS5 và HTTP), để một ứng dụng VPN khác vẫn giữ kết nối. Chỉ các ứng dụng được đặt để dùng nó mới đi qua Shroudly: đặt proxy của mạng Wi-Fi thành thủ công với máy chủ `127.0.0.1` và cổng `10808`, hoặc dùng cài đặt proxy riêng của ứng dụng. Không cần quyền VPN.
 - **Cho phép ứng dụng tự động hóa** (Cài đặt → Nâng cao, mặc định tắt): Tasker, MacroDroid và các ứng dụng tương tự có thể bật và tắt bảo vệ, ví dụ khi mở và đóng một trò chơi. Chúng gửi một broadcast tới gói `me.codeshare.shroudly` với hành động `me.codeshare.shroudly.action.START`, `STOP` hoặc `TOGGLE`. Nếu Android không cho bảo vệ khởi động từ nền, một thông báo sẽ bật nó bằng một lần chạm; khi mức dùng pin của Shroudly không bị hạn chế, nó khởi động mà không cần chạm.
 - **Báo cho bạn khi bảo vệ dừng:** nếu một ứng dụng VPN khác hoặc Android tắt nó, hoặc một lỗi làm nó dừng, sẽ có thông báo cho bạn biết, để bạn biết các ứng dụng đang kết nối trực tiếp.
@@ -78,7 +80,7 @@ Shroudly cho Android cần Android 8 trở lên, không cần root. Một tệp 
 
 ### Android TV và Google TV
 
-Cùng một APK chạy được trên Android TV và Google TV (Android 8 trở lên, từ Shroudly 2.6.50) và bao gồm mọi ứng dụng trên TV: YouTube, trình duyệt, ứng dụng xem phim. Chuyển APK sang TV bằng ứng dụng quản lý tệp hoặc "Send files to TV", mở nó và cho phép cài đặt; sau đó Shroudly nằm trong hàng ứng dụng của TV. Dùng bằng remote: các phím mũi tên đưa khung đến công tắc tròn, OK bật bảo vệ. Android hỏi một lần để cho phép VPN: nhấn xuống, rồi chuyển đến **OK**.
+Cùng một APK chạy được trên Android TV và Google TV (Android 8 trở lên, từ Shroudly 2.6.50) và bao gồm mọi ứng dụng trên TV: YouTube, trình duyệt, ứng dụng xem phim. Chuyển APK sang TV bằng ứng dụng quản lý tệp hoặc "Send files to TV", mở nó và cho phép cài đặt; sau đó Shroudly nằm trong hàng ứng dụng của TV. Dùng bằng remote: các phím mũi tên đưa khung đến **Bắt đầu**, OK bật bảo vệ. Android hỏi một lần để cho phép VPN: nhấn xuống, rồi chuyển đến **OK**.
 
 ### iPhone, iPad, Mac và Apple TV
 
@@ -95,10 +97,10 @@ Shroudly chạy trên iPhone và iPad (iOS 16 trở lên), Mac (macOS 13 trở l
 
 ## Lần đầu sử dụng
 
-1. Mở Shroudly và nhấn **Bật bảo vệ**.
+1. Mở Shroudly và nhấn **Bắt đầu**.
 2. Mở trang từng bị chặn. Lần đầu tiên, Shroudly có thể cần một chút thời gian để tìm ra kỹ thuật mà mạng của bạn cần; sau đó, trang sẽ mở ngay lập tức.
 3. Nếu Shroudly hiện một dòng ngắn về việc nó đã bật hoặc khởi động lại thứ gì đó, thì đó chính là cách khắc phục: bạn không cần làm gì thêm.
-4. Để dừng, nhấn **Tắt bảo vệ**. Mọi thứ sẽ trở lại như cũ.
+4. Để dừng, nhấn **Dừng**. Mọi thứ sẽ trở lại như cũ.
 
 Shroudly vẫn tiếp tục chạy nền khi bạn đóng cửa sổ, với một biểu tượng ở vùng thông báo (thanh menu trên macOS). Ứng dụng ghi nhớ việc bạn có để bảo vệ bật hay không, nên sau khi khởi động lại nó sẽ trở lại đúng trạng thái đó. **Mở khi đăng nhập** sẽ khởi động Shroudly cùng với máy tính của bạn.
 
@@ -178,7 +180,7 @@ Hãy làm lần lượt theo thứ tự; hầu hết các vấn đề sẽ đư�
 
 Shroudly không thu thập dữ liệu cá nhân và không có tài khoản. Những nơi duy nhất ứng dụng kết nối tới là:
 
-- **Bộ đếm trực tuyến**, chỉ khi **Tính tôi vào tổng số trực tuyến** được bật và chỉ trong lúc bảo vệ đang bật: một số ngẫu nhiên thay đổi mỗi lần bảo vệ bắt đầu (trong Cài đặt, trên máy tính và trên Android). Không lưu địa chỉ hay bất kỳ thông tin nào khác.
+- **Bộ đếm trực tuyến**, chỉ khi **Tính tôi vào tổng số trực tuyến** được bật và chỉ trong lúc bảo vệ đang bật: một số ngẫu nhiên thay đổi mỗi lần bảo vệ bắt đầu (trong Cài đặt, trên máy tính và trên Android). Không lưu địa chỉ hay bất kỳ thông tin nào khác. Bản đồ trong ứng dụng được lập từ số đếm này: hiện có bao nhiêu ứng dụng đang mở ở mỗi quốc gia và thành phố. Quốc gia và thành phố gần đúng chỉ nằm trong bộ nhớ máy chủ của chúng tôi khi ứng dụng còn được đếm, không kèm địa chỉ, và một thành phố chỉ hiện số khi có từ ba ứng dụng đang mở trở lên.
 - **GitHub**, để cập nhật và lấy danh sách các trang bị chặn. Khi bật **Chặn quảng cáo và trình theo dõi**, còn có danh sách quảng cáo và trình theo dõi, mỗi tuần một lần.
 - **Máy chủ DNS mã hóa** (như Cloudflare, Google và Quad9) để tra cứu tên miền, khi **Chống đầu độc DNS** đang bật. Hoặc máy chủ bạn chọn trong **Máy chủ DNS**. DNS của chính hệ thống chỉ được hỏi về tên mà các máy chủ này không biết (ví dụ tên trong mạng nội bộ). Nó cũng được hỏi về một trang mà các địa chỉ từ DNS mã hóa hoàn toàn không tới được, vì bộ nhớ đệm của trang đó trong nước bạn có thể tới được; không bao giờ khi bật **Chỉ máy chủ này**.
 - **Máy chủ cập nhật của Discord**, chỉ khi bật **Ứng dụng Discord**; Shroudly gửi đúng những yêu cầu mà chính Discord vẫn gửi.

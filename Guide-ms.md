@@ -2,6 +2,8 @@
 
 **Shroudly** ialah aplikasi percuma dan sumber terbuka untuk Windows, macOS, Linux dan Android yang membuka laman web dan aplikasi yang disekat oleh penapisan internet. Ia bukan perkhidmatan VPN: tiada apa-apa yang melalui pelayan perantara, tiada akaun dan tiada apa-apa yang perlu ditetapkan. Apabila anda menutupnya, komputer atau telefon anda kekal sama seperti sebelumnya.
 
+![Shroudly](images/app-ms.webp)
+
 ## Apa yang Shroudly lakukan
 
 Kebanyakan penapis internet menentukan apa yang hendak disekat dengan membaca paket pertama setiap sambungan. Paket itu membawa nama laman yang anda buka (TLS "SNI" atau HTTP "Host"). Shroudly menjalankan proksi kecil pada komputer anda sendiri dan menghantar paket pertama itu dalam bentuk yang tidak dapat dibaca oleh penapis, manakala laman sebenar menerimanya tanpa sebarang perubahan. Banyak penapis juga menjawab carian nama domain (DNS) dengan alamat palsu; Shroudly mencari nama domain melalui DNS tersulit, jadi jawapan palsu itu tidak lagi sampai kepada anda.
@@ -62,13 +64,13 @@ Shroudly untuk Android memerlukan Android 8 atau lebih baharu, tanpa root. Satu 
 
 1. Buka pautan pada telefon anda, kemudian buka fail `Shroudly-…-Android.apk` yang dimuat turun.
 2. Pada kali pertama, Android meminta anda membenarkan pemasangan daripada sumber ini (pelayar anda). Benarkan sekali, kembali dan ketik **Pasang**.
-3. Buka Shroudly dan ketik butang besar **Mulakan perlindungan**.
+3. Buka Shroudly dan ketik butang besar **Mula**.
 4. Android bertanya sama ada Shroudly dibenarkan menyediakan sambungan VPN. Benarkannya: hanya dengan cara ini Android membenarkan sesebuah aplikasi membawa sambungan aplikasi lain. VPN itu kekal di dalam telefon; tiada apa-apa yang melalui pelayan.
 
 - **Setiap aplikasi melalui Shroudly:** pelayar, Discord (termasuk panggilan suara), Roblox dan permainan lain. Tiada mod berasingan; teknik automatik dan DNS tersulit yang sama seperti di komputer digunakan, dan pertanyaan DNS tidak tersulit yang dibuat oleh aplikasi sendiri turut disulitkan.
 - **Jubin Tetapan Pantas:** tambahkan jubin Shroudly pada panel yang anda tarik dari bahagian atas skrin, untuk menghidupkan dan mematikan perlindungan tanpa membuka aplikasi. Tekan lama jubin untuk membuka Shroudly. **Tetapan → Jubin Tetapan Pantas** menambahkannya untuk anda (dengan satu ketikan pada Android 13 dan lebih baharu).
 - **VPN sentiasa hidup:** dalam tetapan VPN Android, buka Shroudly dan hidupkan VPN sentiasa hidup (Always-on VPN); perlindungan akan kembali sendiri selepas telefon dimulakan semula.
-- **Tetapan** (gear di bahagian atas skrin utama): **Bahasa** (bahasa telefon atau mana-mana daripada 31 bahasa Shroudly), **Warna aksen**, **Aplikasi yang memintas Shroudly** (atau sebaliknya: hanya aplikasi yang anda pilih melalui Shroudly), **Jubin Tetapan Pantas**, **Mula apabila telefon dihidupkan**, **Kira saya dalam jumlah pengguna dalam talian** dan **Sekat iklan dan penjejak**. Mod, teknik (automatik secara lalai), pelayan DNS, QUIC dan IPv6, serta aplikasi automasi berada di bawah **Lanjutan**, yang terbuka sendiri apabila ada sesuatu ditetapkan di situ.
+- **Tetapan** (ikon terakhir dalam menu): **Bahasa** (bahasa telefon atau mana-mana daripada 31 bahasa Shroudly), **Warna aksen**, **Aplikasi yang memintas Shroudly** (atau sebaliknya: hanya aplikasi yang anda pilih melalui Shroudly), **Jubin Tetapan Pantas**, **Mula apabila telefon dihidupkan**, **Kira saya dalam jumlah pengguna dalam talian** dan **Sekat iklan dan penjejak**. Mod, teknik (automatik secara lalai), pelayan DNS, QUIC dan IPv6, serta aplikasi automasi berada di bawah **Lanjutan**, yang terbuka sendiri apabila ada sesuatu ditetapkan di situ.
 - **Proksi sahaja** (Tetapan → Lanjutan → Mod): sebagai ganti VPN, Shroudly berjalan sebagai proksi di `127.0.0.1:10808` (SOCKS5 dan HTTP), supaya aplikasi VPN lain boleh kekal bersambung. Hanya aplikasi yang ditetapkan untuk menggunakannya melalui Shroudly: tetapkan proksi rangkaian Wi-Fi kepada manual dengan hos `127.0.0.1` dan port `10808`, atau gunakan tetapan proksi aplikasi itu sendiri. Kebenaran VPN tidak diminta.
 - **Benarkan aplikasi automasi** (Tetapan → Lanjutan, dimatikan secara lalai): Tasker, MacroDroid dan aplikasi serupa boleh menghidupkan dan mematikan perlindungan, contohnya apabila permainan dibuka dan ditutup. Aplikasi itu menghantar siaran kepada pakej `me.codeshare.shroudly` dengan tindakan `me.codeshare.shroudly.action.START`, `STOP` atau `TOGGLE`. Jika Android tidak membenarkan perlindungan bermula di latar belakang, pemberitahuan menghidupkannya dengan satu ketikan; jika penggunaan bateri Shroudly tidak dihadkan, ia bermula tanpa ketikan.
 - **Ia memberitahu apabila perlindungan berhenti:** jika aplikasi VPN lain atau Android mematikannya, atau ralat menghentikannya, pemberitahuan akan memaklumkannya, supaya anda tahu aplikasi anda sedang bersambung secara terus.
@@ -78,7 +80,7 @@ Shroudly untuk Android memerlukan Android 8 atau lebih baharu, tanpa root. Satu 
 
 ### Android TV dan Google TV
 
-APK yang sama berjalan pada Android TV dan Google TV (Android 8 atau lebih baharu, sejak Shroudly 2.6.50) dan meliputi semua aplikasi pada TV: YouTube, pelayar, aplikasi penstriman. Pindahkan APK ke TV dengan aplikasi pengurus fail atau "Send files to TV", bukanya dan benarkan pemasangan; Shroudly kemudian berada dalam baris aplikasi TV. Gunakan dengan alat kawalan jauh: anak panah menggerakkan bingkai ke suis bulat dan OK menghidupkan perlindungan. Android meminta kebenaran VPN sekali: tekan ke bawah, kemudian pergi ke **OK**.
+APK yang sama berjalan pada Android TV dan Google TV (Android 8 atau lebih baharu, sejak Shroudly 2.6.50) dan meliputi semua aplikasi pada TV: YouTube, pelayar, aplikasi penstriman. Pindahkan APK ke TV dengan aplikasi pengurus fail atau "Send files to TV", bukanya dan benarkan pemasangan; Shroudly kemudian berada dalam baris aplikasi TV. Gunakan dengan alat kawalan jauh: anak panah menggerakkan bingkai ke **Mula** dan OK menghidupkan perlindungan. Android meminta kebenaran VPN sekali: tekan ke bawah, kemudian pergi ke **OK**.
 
 ### iPhone, iPad, Mac dan Apple TV
 
@@ -95,10 +97,10 @@ Shroudly berjalan pada iPhone dan iPad (iOS 16 atau lebih baharu), Mac (macOS 13
 
 ## Penggunaan kali pertama
 
-1. Buka Shroudly dan tekan **Mulakan perlindungan**.
+1. Buka Shroudly dan tekan **Mula**.
 2. Buka laman yang disekat tadi. Pada kali pertama, Shroudly mungkin memerlukan sedikit masa untuk mencari teknik yang diperlukan oleh rangkaian anda; selepas itu, laman itu terbuka serta-merta.
 3. Jika Shroudly menunjukkan satu baris ringkas tentang sesuatu yang dihidupkan atau dimulakan semula olehnya, itulah penyelesaiannya: tiada apa-apa lagi yang perlu dilakukan.
-4. Untuk berhenti, tekan **Hentikan perlindungan**. Semuanya dikembalikan seperti asal.
+4. Untuk berhenti, tekan **Henti**. Semuanya dikembalikan seperti asal.
 
 Shroudly terus berjalan di latar belakang apabila anda menutup tetingkapnya, dengan ikon di kawasan pemberitahuan (bar menu pada macOS). Ia mengingati sama ada anda membiarkan perlindungan dihidupkan, jadi ia kembali dalam keadaan yang sama selepas dimulakan semula. **Mulakan semasa log masuk** memulakannya bersama-sama komputer anda.
 
@@ -178,7 +180,7 @@ Cuba langkah-langkah ini mengikut urutan; kebanyakan masalah selesai pada salah 
 
 Shroudly tidak mengumpul data peribadi dan tidak memerlukan akaun. Satu-satunya pihak yang dihubunginya ialah:
 
-- **Kiraan langsung**, hanya jika **Kira saya dalam jumlah pengguna dalam talian** dihidupkan dan hanya semasa perlindungan dihidupkan: nombor rawak yang berubah setiap kali perlindungan dimulakan (dalam Tetapan, di komputer dan di Android). Tiada alamat atau butiran lain yang disimpan.
+- **Kiraan langsung**, hanya jika **Kira saya dalam jumlah pengguna dalam talian** dihidupkan dan hanya semasa perlindungan dihidupkan: nombor rawak yang berubah setiap kali perlindungan dimulakan (dalam Tetapan, di komputer dan di Android). Tiada alamat atau butiran lain yang disimpan. Peta dalam aplikasi dibuat daripada kiraan ini: berapa aplikasi sedang dibuka di setiap negara dan bandar. Negara dan bandar anggaran hanya disimpan dalam memori pelayan kami selagi aplikasi dikira, tanpa alamat, dan sesebuah bandar hanya memaparkan nombor bermula daripada tiga aplikasi yang dibuka.
 - **GitHub**, untuk kemas kini dan untuk senarai laman yang disekat. Apabila **Sekat iklan dan penjejak** dihidupkan, juga senarai iklan dan penjejak, seminggu sekali.
 - **Pelayan DNS tersulit** (seperti Cloudflare, Google dan Quad9) untuk mencari nama domain, semasa **Anti-keracunan DNS** dihidupkan. Atau pelayan yang anda pilih di bawah **Pelayan DNS**. DNS sistem anda sendiri hanya ditanya tentang nama yang tidak diketahui oleh pelayan ini (contohnya nama intranet). Ia juga ditanya tentang tapak yang alamatnya daripada DNS tersulit langsung tidak sampai, kerana cachenya di dalam negara anda mungkin boleh dicapai; tidak sekali-kali dengan **Hanya pelayan ini**.
 - **Pelayan kemas kini Discord**, hanya apabila **Aplikasi Discord** dihidupkan, dengan bertanyakan perkara yang betul-betul sama seperti yang akan ditanya oleh Discord sendiri.

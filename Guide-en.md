@@ -2,6 +2,8 @@
 
 **Shroudly** is a free, open-source app for Windows, macOS, Linux and Android that opens websites and apps blocked by internet censorship. It is not a VPN service: nothing goes through a server in between, there is no account and nothing to configure. When you close it, your computer or phone is left exactly as it was.
 
+![Shroudly](images/app-en.webp)
+
 ## What Shroudly does
 
 Most internet filters decide what to block by reading the first packet of each connection. That packet carries the name of the site you are opening (the TLS "SNI" or the HTTP "Host"). Shroudly runs a small proxy on your own computer and sends that first packet in a shape the filter cannot read, while the real site receives it unchanged. Many filters also answer name lookups (DNS) with false addresses; Shroudly looks names up over encrypted DNS, so those false answers no longer reach you.
@@ -62,13 +64,13 @@ Shroudly for Android needs Android 8 or newer and no root. One APK of about 1 MB
 
 1. Open the link on your phone and open the downloaded `Shroudly-…-Android.apk`.
 2. The first time, Android asks you to allow installs from this source (your browser). Allow it once, go back and tap **Install**.
-3. Open Shroudly and tap the big **Start protection** button.
+3. Open Shroudly and tap the big **Start** button.
 4. Android asks whether Shroudly may set up a VPN connection. Allow it: this is the only way Android lets an app carry other apps' connections. The VPN stays on the phone; nothing goes through a server.
 
 - **Every app goes through Shroudly:** browsers, Discord (voice too), Roblox and other games. There are no separate modes; the same automatic techniques and encrypted DNS as on the computer are used, and the plain DNS lookups that apps make themselves are encrypted too.
 - **Quick Settings tile:** add the Shroudly tile to the panel you pull down from the top of the screen, to turn protection on and off without opening the app. Press and hold the tile to open Shroudly. **Settings → Quick Settings tile** adds it for you (with one tap on Android 13 and later).
 - **Always-on VPN:** in Android's VPN settings, open Shroudly and turn on Always-on VPN; protection then comes back by itself after the phone restarts.
-- **Settings** (the gear at the top of the main screen): **Language** (the phone's, or any of Shroudly's 31), **Accent colour**, **Apps that skip Shroudly** (or the other way round: only the apps you choose go through Shroudly), **Quick Settings tile**, **Start when the phone starts**, **Count me in the live total** and **Block ads and trackers**. The mode, the technique (automatic by default), the DNS server, QUIC and IPv6, and automation apps are under **Advanced**, which opens by itself when something there is set.
+- **Settings** (the last icon in the menu): **Language** (the phone's, or any of Shroudly's 31), **Accent colour**, **Apps that skip Shroudly** (or the other way round: only the apps you choose go through Shroudly), **Quick Settings tile**, **Start when the phone starts**, **Count me in the live total** and **Block ads and trackers**. The mode, the technique (automatic by default), the DNS server, QUIC and IPv6, and automation apps are under **Advanced**, which opens by itself when something there is set.
 - **Proxy only** (Settings → Advanced → Mode): instead of the VPN, Shroudly runs as a proxy on `127.0.0.1:10808` (SOCKS5 and HTTP), so another VPN app can stay connected. Only apps set to use it go through Shroudly: set the Wi-Fi network's proxy to manual with host `127.0.0.1` and port `10808`, or use an app's own proxy setting. No VPN permission is asked for.
 - **Allow automation apps** (Settings → Advanced, off by default): Tasker, MacroDroid and similar apps can turn protection on and off, for example on when a game opens and off when it closes. They send a broadcast to the package `me.codeshare.shroudly` with the action `me.codeshare.shroudly.action.START`, `STOP` or `TOGGLE`. If Android does not let protection start from the background, a notification turns it on with one tap; with Shroudly's battery use set to unrestricted it starts without the tap.
 - **It tells you when protection stops:** if another VPN app or Android turns it off, or an error stops it, a notification says so, so you know your apps are connecting directly.
@@ -78,7 +80,7 @@ Shroudly for Android needs Android 8 or newer and no root. One APK of about 1 MB
 
 ### Android TV and Google TV
 
-The same APK runs on Android TV and Google TV (Android 8 or newer, from Shroudly 2.6.50) and covers every app on the TV: YouTube, browsers, streaming apps. Put the APK on the TV with a file manager app or "Send files to TV", open it and allow the install; Shroudly is then in the TV's row of apps. Use it with the remote: the arrows move a ring to the round switch and OK turns protection on. Android asks once to allow the VPN: press down, then move to **OK**.
+The same APK runs on Android TV and Google TV (Android 8 or newer, from Shroudly 2.6.50) and covers every app on the TV: YouTube, browsers, streaming apps. Put the APK on the TV with a file manager app or "Send files to TV", open it and allow the install; Shroudly is then in the TV's row of apps. Use it with the remote: the arrows move a ring to **Start** and OK turns protection on. Android asks once to allow the VPN: press down, then move to **OK**.
 
 ### iPhone, iPad, Mac and Apple TV
 
@@ -95,10 +97,10 @@ Shroudly runs on iPhone and iPad (iOS 16 or newer), the Mac (macOS 13 or newer) 
 
 ## First start
 
-1. Open Shroudly and press **Start protection**.
+1. Open Shroudly and press **Start**.
 2. Open the site that was blocked. The first time, Shroudly may need a moment to find the technique your network needs; after that, the site opens at once.
 3. If Shroudly shows a short line about something it turned on or restarted, that was the fix: nothing else to do.
-4. To stop, press **Stop protection**. Everything is put back as it was.
+4. To stop, press **Stop**. Everything is put back as it was.
 
 Shroudly keeps running in the background when you close its window, with an icon in the notification area (the menu bar on macOS). It remembers whether you left protection on, so it comes back the same way after a restart. **Start at sign-in** starts it with your computer.
 
@@ -178,7 +180,7 @@ Go through these in order; most problems end at one of them.
 
 Shroudly does not collect personal data and has no account. The only things it contacts are:
 
-- **The live count**, only if **Count me in the live total** is on and only while protection is on: a random number that changes every time protection starts (in Settings, on a computer and on Android). No address or other detail is stored.
+- **The live count**, only if **Count me in the live total** is on and only while protection is on: a random number that changes every time protection starts (in Settings, on a computer and on Android). No address or other detail is stored. The map in the app is made from this count: how many apps are open right now in each country and city. The country and the approximate city are kept only in our server's memory while the app is counted, without an address, and a city shows a number only from three open apps up.
 - **GitHub**, for updates and for the list of blocked sites. With **Block ads and trackers** on, also the ad and tracker list, once a week.
 - **Encrypted DNS resolvers** (such as Cloudflare, Google and Quad9) to look names up, while **DNS anti-poisoning** is on. Or the server you chose under **DNS server**. Your system's own DNS is asked only about a name these do not know (an intranet name, for example). It is also asked about a site whose addresses from encrypted DNS get nowhere at all, since its cache inside your country may get through; never with **Only this server**.
 - **Discord's update servers**, only with **Discord app** on, asking exactly what Discord itself would ask.

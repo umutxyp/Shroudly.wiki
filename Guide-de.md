@@ -2,6 +2,8 @@
 
 **Shroudly** ist eine kostenlose Open-Source-App für Windows, macOS, Linux und Android, die durch Internetzensur gesperrte Websites und Apps öffnet. Shroudly ist kein VPN-Dienst: Nichts läuft über einen Server dazwischen, es gibt kein Konto und nichts einzurichten. Wenn du Shroudly schließt, ist dein Computer oder Handy genau so wie vorher.
 
+![Shroudly](images/app-de.webp)
+
 ## Was Shroudly macht
 
 Die meisten Internetfilter entscheiden anhand des ersten Pakets jeder Verbindung, was sie sperren. Dieses Paket enthält den Namen der Seite, die du aufrufst (bei TLS die „SNI“, bei HTTP der „Host“). Shroudly startet auf deinem eigenen Computer einen kleinen Proxy und schickt dieses erste Paket in einer Form, die der Filter nicht lesen kann, während es bei der echten Seite unverändert ankommt. Viele Filter beantworten außerdem Namensabfragen (DNS) mit falschen Adressen; Shroudly fragt Namen über verschlüsseltes DNS ab, sodass dich diese falschen Antworten nicht mehr erreichen.
@@ -62,13 +64,13 @@ Shroudly für Android braucht Android 8 oder neuer und kein Root. Eine einzige A
 
 1. Öffne den Link auf deinem Handy und öffne die heruntergeladene Datei `Shroudly-…-Android.apk`.
 2. Beim ersten Mal bittet Android dich, Installationen aus dieser Quelle (deinem Browser) zuzulassen. Erlaube es einmal, geh zurück und tippe auf **Installieren**.
-3. Öffne Shroudly und tippe auf die große Schaltfläche **Schutz starten**.
+3. Öffne Shroudly und tippe auf die große Schaltfläche **Starten**.
 4. Android fragt, ob Shroudly eine VPN-Verbindung einrichten darf. Erlaube es: Nur so lässt Android eine App die Verbindungen anderer Apps übernehmen. Das VPN bleibt auf dem Handy; nichts läuft über einen Server.
 
 - **Jede App läuft über Shroudly:** Browser, Discord (auch Sprachanrufe), Roblox und andere Spiele. Es gibt keine eigenen Modi; es werden dieselben automatischen Techniken und dasselbe verschlüsselte DNS wie auf dem Computer verwendet, und auch die unverschlüsselten DNS-Anfragen, die Apps selbst stellen, werden verschlüsselt.
 - **Kachel in den Schnelleinstellungen:** Füge die Shroudly-Kachel dem Bereich hinzu, den du vom oberen Bildschirmrand herunterziehst; damit schaltest du den Schutz ein und aus, ohne die App zu öffnen. Hältst du die Kachel gedrückt, öffnet sich Shroudly. **Einstellungen → Kachel in den Schnelleinstellungen** fügt sie für dich hinzu (ab Android 13 mit einem Tippen).
 - **Durchgehend aktives VPN:** Öffne in den VPN-Einstellungen von Android Shroudly und schalte „Durchgehend aktives VPN“ ein; dann kommt der Schutz nach einem Neustart des Handys von selbst zurück.
-- **Optionen** (das Zahnrad oben im Hauptfenster): **Sprache** (die des Telefons oder eine der 31 von Shroudly), **Akzentfarbe**, **Apps, die Shroudly umgehen** (oder umgekehrt: nur die gewählten Apps gehen über Shroudly), **Kachel in den Schnelleinstellungen**, **Beim Start des Telefons starten**, **Mich bei der Live-Zahl mitzählen** und **Werbung und Tracker blockieren**. Modus, Technik (standardmäßig automatisch), DNS-Server, QUIC und IPv6 sowie Automatisierungs-Apps liegen unter **Erweitert**; der Bereich öffnet sich von selbst, wenn dort etwas eingestellt ist.
+- **Optionen** (das letzte Symbol im Menü): **Sprache** (die des Telefons oder eine der 31 von Shroudly), **Akzentfarbe**, **Apps, die Shroudly umgehen** (oder umgekehrt: nur die gewählten Apps gehen über Shroudly), **Kachel in den Schnelleinstellungen**, **Beim Start des Telefons starten**, **Mich bei der Live-Zahl mitzählen** und **Werbung und Tracker blockieren**. Modus, Technik (standardmäßig automatisch), DNS-Server, QUIC und IPv6 sowie Automatisierungs-Apps liegen unter **Erweitert**; der Bereich öffnet sich von selbst, wenn dort etwas eingestellt ist.
 - **Nur Proxy** (Optionen → Erweitert → Modus): Statt als VPN läuft Shroudly als Proxy auf `127.0.0.1:10808` (SOCKS5 und HTTP), sodass eine andere VPN-App verbunden bleiben kann. Nur Apps, die ihn nutzen sollen, gehen über Shroudly: Stelle den Proxy des WLANs auf manuell mit Host `127.0.0.1` und Port `10808` oder nutze die Proxy-Einstellung einer App selbst. Eine VPN-Erlaubnis wird nicht verlangt.
 - **Automatisierungs-Apps erlauben** (Optionen → Erweitert, standardmäßig aus): Tasker, MacroDroid und ähnliche Apps können den Schutz ein- und ausschalten, etwa ein, wenn ein Spiel geöffnet wird, und aus, wenn es endet. Sie senden einen Broadcast an das Paket `me.codeshare.shroudly` mit der Aktion `me.codeshare.shroudly.action.START`, `STOP` oder `TOGGLE`. Lässt Android den Schutz nicht im Hintergrund starten, schaltet ihn eine Benachrichtigung mit einem Tippen ein; ist Shroudlys Akkunutzung nicht eingeschränkt, startet er ohne Tippen.
 - **Shroudly sagt dir, wenn der Schutz endet:** Wenn eine andere VPN-App oder Android ihn ausschaltet oder ein Fehler ihn beendet, meldet das eine Benachrichtigung, damit du weißt, dass deine Apps sich direkt verbinden.
@@ -78,7 +80,7 @@ Shroudly für Android braucht Android 8 oder neuer und kein Root. Eine einzige A
 
 ### Android TV und Google TV
 
-Dieselbe APK läuft auf Android TV und Google TV (Android 8 oder neuer, ab Shroudly 2.6.50) und erfasst jede App auf dem Fernseher: YouTube, Browser, Streaming-Apps. Bring die APK mit einer Dateimanager-App oder „Send files to TV“ auf den Fernseher, öffne sie und erlaube die Installation; Shroudly steht dann in der App-Reihe des Fernsehers. Bedient wird es mit der Fernbedienung: Die Pfeile bewegen einen Rahmen zum runden Schalter, OK schaltet den Schutz ein. Android fragt einmal nach der VPN-Erlaubnis: nach unten drücken, dann zu **OK** gehen.
+Dieselbe APK läuft auf Android TV und Google TV (Android 8 oder neuer, ab Shroudly 2.6.50) und erfasst jede App auf dem Fernseher: YouTube, Browser, Streaming-Apps. Bring die APK mit einer Dateimanager-App oder „Send files to TV“ auf den Fernseher, öffne sie und erlaube die Installation; Shroudly steht dann in der App-Reihe des Fernsehers. Bedient wird es mit der Fernbedienung: Die Pfeile bewegen einen Rahmen zu **Starten**, OK schaltet den Schutz ein. Android fragt einmal nach der VPN-Erlaubnis: nach unten drücken, dann zu **OK** gehen.
 
 ### iPhone, iPad, Mac und Apple TV
 
@@ -95,10 +97,10 @@ Shroudly läuft auf iPhone und iPad (iOS 16 oder neuer), auf dem Mac (macOS 13 o
 
 ## Der erste Start
 
-1. Öffne Shroudly und klicke auf **Schutz starten**.
+1. Öffne Shroudly und klicke auf **Starten**.
 2. Öffne die Seite, die gesperrt war. Beim ersten Mal braucht Shroudly eventuell einen Moment, um die Technik zu finden, die dein Netz erfordert; danach öffnet sich die Seite sofort.
 3. Wenn Shroudly eine kurze Zeile zu etwas zeigt, das es eingeschaltet oder neu gestartet hat, war das die Lösung: Du musst nichts weiter tun.
-4. Zum Beenden klickst du auf **Schutz beenden**. Alles wird wieder so, wie es war.
+4. Zum Beenden klickst du auf **Stoppen**. Alles wird wieder so, wie es war.
 
 Wenn du das Fenster schließt, läuft Shroudly im Hintergrund weiter, mit einem Symbol im Infobereich (unter macOS in der Menüleiste). Shroudly merkt sich, ob du den Schutz eingeschaltet gelassen hast, und kommt nach einem Neustart im selben Zustand wieder. Mit **Bei Anmeldung starten** startet es zusammen mit deinem Computer.
 
@@ -178,7 +180,7 @@ Geh diese Punkte der Reihe nach durch; die meisten Probleme sind bei einem davon
 
 Shroudly sammelt keine personenbezogenen Daten, und es gibt kein Konto. Die einzigen Stellen, mit denen Shroudly Verbindung aufnimmt, sind:
 
-- **Die Live-Zahl**, nur wenn **Mich bei der Live-Zahl mitzählen** eingeschaltet ist und nur, solange der Schutz läuft: eine Zufallszahl, die sich bei jedem Start des Schutzes ändert (in den Optionen, am Computer wie auf Android). Weder eine Adresse noch andere Angaben werden gespeichert.
+- **Die Live-Zahl**, nur wenn **Mich bei der Live-Zahl mitzählen** eingeschaltet ist und nur, solange der Schutz läuft: eine Zufallszahl, die sich bei jedem Start des Schutzes ändert (in den Optionen, am Computer wie auf Android). Weder eine Adresse noch andere Angaben werden gespeichert. Die Karte in der App entsteht aus dieser Zahl: wie viele Apps gerade in jedem Land und jeder Stadt offen sind. Das Land und die ungefähre Stadt stehen nur im Arbeitsspeicher unseres Servers, solange die App mitgezählt wird, ohne Adresse, und eine Stadt zeigt erst ab drei offenen Apps eine Zahl.
 - **GitHub**, für Updates und für die Liste der gesperrten Seiten. Mit eingeschaltetem **Werbung und Tracker blockieren** auch für die Liste von Werbung und Trackern, einmal pro Woche.
 - **Verschlüsselte DNS-Resolver** (etwa Cloudflare, Google und Quad9), um Namen abzufragen, solange **Schutz vor DNS-Vergiftung** eingeschaltet ist. Oder der Server, den du unter **DNS-Server** gewählt hast. Das eigene DNS deines Systems wird nur zu Namen gefragt, die diese nicht kennen (etwa ein Intranet-Name). Er wird auch zu einer Website gefragt, deren Adressen aus verschlüsseltem DNS gar nicht erreichbar sind, weil ihr Cache in deinem Land erreichbar sein kann; nie mit **Nur dieser Server**.
 - **Die Update-Server von Discord**, nur wenn **Discord-App** eingeschaltet ist; dabei wird genau das abgefragt, was Discord selbst abfragen würde.

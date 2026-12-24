@@ -2,6 +2,8 @@
 
 **Shroudly** ji bo Windows, macOS, Linux û Android sepaneke belaş û çavkanîvekirî ye ku malper û sepanên ku bi sansûra înternetê hatine astengkirin vedike. Ew ne xizmeteke VPN e: tiştek di ser serverekî navberê re derbas nabe, ne hesab pêwîst e, ne jî tiştek ku were mîhengkirin. Gava tu wê bigirî, komputer an telefona te tam wekî berê dimîne.
 
+![Shroudly](images/app-ku.webp)
+
 ## Shroudly çi dike
 
 Piraniya fîltreyên înternetê bi xwendina pakêta yekem a her girêdanê biryar didin ka dê çi asteng bikin. Ew pakêt navê malpera ku tu vedikî hildigire (TLS "SNI" an HTTP "Host"). Shroudly li ser komputera te bi xwe proksiyeke biçûk dixebitîne û wê pakêta yekem bi şiklekî dişîne ku fîltre nikare bixwîne, lê malpera rastîn wê bê guhertin distîne. Gelek fîltre herwiha bi navnîşanên sexte bersiva lêpirsînên navan (DNS) didin; Shroudly navan bi DNS-a şîfrekirî dipirse, ji ber vê yekê ew bersivên sexte êdî nagihîjin te.
@@ -62,13 +64,13 @@ Shroudly ji bo Android, Android 8 an nûtir hewce dike; root ne pêwîst e. Yek 
 
 1. Lînkê li ser telefona xwe veke û pelê daxistî `Shroudly-…-Android.apk` veke.
 2. Cara yekem Android ji te dixwaze ku tu destûrê bidî sazkirinê ji vê çavkaniyê (geroka te). Carekê destûr bide, vegere û li ser **Saz bike** bitikîne.
-3. Shroudly veke û li ser bişkoka mezin **Parastinê dest pê bike** bitikîne.
+3. Shroudly veke û li ser bişkoka mezin **Dest pê bike** bitikîne.
 4. Android dipirse ka Shroudly dikare girêdaneke VPN saz bike an na. Destûr bide: Android tenê bi vî awayî dihêle ku sepanek girêdanên sepanên din hilgire. VPN di nav telefonê de dimîne; tiştek di ser serverekî re derbas nabe.
 
 - **Hemû sepan di ser Shroudly re derbas dibin:** gerok, Discord (bangên dengî jî), Roblox û lîstikên din. Modên cuda tune ne; heman rêbazên xweber û DNS-a şîfrekirî ya li ser komputerê têne bikaranîn, û pirsînên DNS ên neşîfrekirî yên ku sepan bi xwe dikin jî têne şîfrekirin.
 - **Çarçoveya Mîhengên Bilez:** çarçoveya Shroudly li panela ku tu ji jora ekranê dikişînî jêr zêde bike, da ku tu bêyî vekirina sepanê parastinê vekî û bigirî. Ji bo vekirina Shroudly, li ser çarçoveyê bitikîne û bigire. **Mîheng → Kaşîya Mîhengên Bilez** wê ji bo te zêde dike (li Android 13 û pê de bi yek tikandinê).
 - **VPN-a her tim vekirî:** di mîhengên VPN ên Androidê de Shroudly veke û VPN-a her tim vekirî (Always-on VPN) çalak bike; wê demê piştî ku telefon ji nû ve dest pê dike, parastin bi xwe vedigere.
-- **Mîheng** (çerxa diranî ya li jorê ekrana sereke): **Ziman** (ya telefonê an yek ji 31 zimanên Shroudly), **Rengê sereke**, **Sepanên ku di Shroudly re derbas nabin** (an berevajî: tenê sepanên ku tu hilbijêrî di Shroudly re derbas dibin), **Kaşîya Mîhengên Bilez**, **Dema telefon vedibe dest pê bike**, **Min jî têxe hejmara zindî** û **Reklam û şopîneran asteng bike**. Mod, rêbaz (bi awayê standard xweber), servera DNS, QUIC û IPv6 û sepanên otomasyonê di bin **Pêşketî** de ne; heke tiştek li wir hatibe danîn, bi xwe vedibe.
+- **Mîheng** (îkona dawî ya menuyê): **Ziman** (ya telefonê an yek ji 31 zimanên Shroudly), **Rengê sereke**, **Sepanên ku di Shroudly re derbas nabin** (an berevajî: tenê sepanên ku tu hilbijêrî di Shroudly re derbas dibin), **Kaşîya Mîhengên Bilez**, **Dema telefon vedibe dest pê bike**, **Min jî têxe hejmara zindî** û **Reklam û şopîneran asteng bike**. Mod, rêbaz (bi awayê standard xweber), servera DNS, QUIC û IPv6 û sepanên otomasyonê di bin **Pêşketî** de ne; heke tiştek li wir hatibe danîn, bi xwe vedibe.
 - **Tenê proksî** (Mîheng → Pêşketî → Mod): li şûna VPN-ê, Shroudly wek proksî li `127.0.0.1:10808` dixebite (SOCKS5 û HTTP), da ku sepaneke din a VPN girêdayî bimîne. Tenê sepanên ku ji bo bikaranîna wê hatine mîhengkirin di Shroudly re derbas dibin: di mîhengên tora Wi-Fi de proksiyê bi destan bike, host `127.0.0.1` û port `10808`, an mîhenga proksiyê ya sepanê bi xwe bikar bîne. Destûra VPN nayê xwestin.
 - **Destûrê bide sepanên otomasyonê** (Mîheng → Pêşketî, bi xweber girtî): Tasker, MacroDroid û sepanên wek wan dikarin parastinê veke û bigire, wek nimûne dema lîstikek vedibe û tê girtin. Ew weşanekê ji pakêta `me.codeshare.shroudly` re bi çalakiya `me.codeshare.shroudly.action.START`, `STOP` an `TOGGLE` dişînin. Heke Android nehêle parastin di paşxanê de dest pê bike, agahdariyek wê bi tikandinekê vedike; heke bikaranîna bataryayê ya Shroudly bê sînor be, bê tikandin dest pê dike.
 - **Dema parastin raweste, dibêje:** heke sepaneke din a VPN an Android wê bigire, an xeletiyek wê rawestîne, agahdariyek vê yekê dibêje, da ku tu bizanî sepanên te rasterast girê didin.
@@ -78,7 +80,7 @@ Shroudly ji bo Android, Android 8 an nûtir hewce dike; root ne pêwîst e. Yek 
 
 ### Android TV û Google TV
 
-Heman APK li ser Android TV û Google TV jî dixebite (Android 8 an nûtir, ji Shroudly 2.6.50 ve) û hemû sepanên TV-yê digire: YouTube, gerok, sepanên weşanê. APK-ê bi sepaneke rêveberiya pelan an bi "Send files to TV" bişînin TV-yê, vekin û destûra sazkirinê bidin; paşê Shroudly di rêza sepanên TV-yê de ye. Bi kontrola dûr tê bikaranîn: tîr çarçoveyekê dibin ser bişkoka girover û OK parastinê vedike. Android carekê destûra VPN-ê dixwaze: berjêr bitikînin, paşê herin ser **OK**.
+Heman APK li ser Android TV û Google TV jî dixebite (Android 8 an nûtir, ji Shroudly 2.6.50 ve) û hemû sepanên TV-yê digire: YouTube, gerok, sepanên weşanê. APK-ê bi sepaneke rêveberiya pelan an bi "Send files to TV" bişînin TV-yê, vekin û destûra sazkirinê bidin; paşê Shroudly di rêza sepanên TV-yê de ye. Bi kontrola dûr tê bikaranîn: tîr çarçoveyekê dibin ser **Dest pê bike** û OK parastinê vedike. Android carekê destûra VPN-ê dixwaze: berjêr bitikînin, paşê herin ser **OK**.
 
 ### iPhone, iPad, Mac û Apple TV
 
@@ -95,10 +97,10 @@ Shroudly li ser iPhone û iPad (iOS 16 an nûtir), Mac (macOS 13 an nûtir) û A
 
 ## Destpêka yekem
 
-1. Shroudly veke û li ser **Parastinê dest pê bike** bitikîne.
+1. Shroudly veke û li ser **Dest pê bike** bitikîne.
 2. Malpera ku astengkirî bû veke. Cara yekem dibe ku Shroudly hinekî dem bixwaze da ku rêbaza ku tora te hewce dike bibîne; piştî wê malper yekser vedibe.
 3. Heke Shroudly rêzeke kurt li ser tiştekî ku çalak kir an ji nû ve da destpêkirin nîşan bide, çareserî ew bû: ne hewce ye tu tiştekî din bikî.
-4. Ji bo rawestandinê li ser **Parastinê rawestîne** bitikîne. Her tişt vedigere rewşa xwe ya berê.
+4. Ji bo rawestandinê li ser **Rawestîne** bitikîne. Her tişt vedigere rewşa xwe ya berê.
 
 Gava tu pencereya wê bigirî, Shroudly di paşxanê de dixebite û îkona wê li qada agahdariyan (li ser macOS-ê di darikê menuyê de) dimîne. Ew ji bîr nake ka te parastin vekirî hiştibû an na, ji ber vê yekê piştî ji nû ve destpêkirinê bi heman awayî vedigere. **Bi têketinê re veke** wê digel komputera te dide destpêkirin.
 
@@ -178,7 +180,7 @@ Van gavan bi rêzê biceribîne; piraniya pirsgirêkan bi yek ji wan çareser di
 
 Shroudly daneyên kesane berhev nake û hesab jî tune. Ew tenê bi van re têkilî datîne:
 
-- **Hejmara zindî**, tenê heke **Min jî têxe hejmara zindî** vekirî be û tenê dema parastin vekirî be: hejmareke rasthatî ku her cara parastin dest pê dike diguhere (di Mîheng de, li ser komputerê û li ser Android-ê jî). Ti navnîşan an hûrguliyeke din nayê tomarkirin.
+- **Hejmara zindî**, tenê heke **Min jî têxe hejmara zindî** vekirî be û tenê dema parastin vekirî be: hejmareke rasthatî ku her cara parastin dest pê dike diguhere (di Mîheng de, li ser komputerê û li ser Android-ê jî). Ti navnîşan an hûrguliyeke din nayê tomarkirin. Nexşeya di sepanê de ji vê hejmarê tê çêkirin: niha li her welat û bajarî çend sepan vekirî ne. Welat û bajarê nêzîk tenê di bîra servera me de, heta ku sepan tê hejmartin, bê navnîşan tên girtin, û bajarek tenê ji sê sepanên vekirî û pê ve hejmarê nîşan dide.
 - **GitHub**, ji bo nûvekirinan û lîsteya malperên astengkirî. Dema **Reklam û şopîneran asteng bike** vekirî be, her wiha ji bo lîsteya reklam û şopîneran, hefteyê carekê.
 - **Serverên DNS-a şîfrekirî** (wek Cloudflare, Google û Quad9), ji bo pirsîna navan, dema **Dijî jehrkirina DNS** vekirî be. An jî pêşkêşkara ku te di **Pêşkêşkara DNS** de hilbijart. Ji DNS-a pergala te bi xwe tenê li ser navekî ku ev nizanin tê pirsîn (bo nimûne navekî intranetê). Ew li ser malperekê jî tê pirsîn ku navnîşanên wê yên ji DNS-a şîfrekirî qet nagihîjin tu derê, ji ber ku dibe ku cache-a wê ya li welatê te bigihîje; bi **Tenê ev pêşkêşkar** qet.
 - **Serverên nûvekirinê yên Discordê**, tenê dema **Sepana Discord** vekirî be; tam heman tiştî dipirse ku Discord bi xwe dê bipirsiya.

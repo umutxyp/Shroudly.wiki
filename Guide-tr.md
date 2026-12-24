@@ -2,6 +2,8 @@
 
 **Shroudly**, internet sansürüyle engellenen siteleri ve uygulamaları açan, Windows, macOS, Linux ve Android için ücretsiz ve açık kaynaklı bir uygulamadır. Bir VPN hizmeti değildir: hiçbir şey aradaki bir sunucudan geçmez, hesap açmak ya da bir şey ayarlamak gerekmez. Kapattığında bilgisayarın ya da telefonun tamamen eskisi gibi kalır.
 
+![Shroudly](images/app-tr.webp)
+
 ## Shroudly ne yapar
 
 İnternet filtrelerinin çoğu neyi engelleyeceğine her bağlantının ilk paketine bakarak karar verir. Bu paket, açtığın sitenin adını taşır (TLS "SNI" ya da HTTP "Host"). Shroudly senin bilgisayarında küçük bir proxy çalıştırır ve bu ilk paketi filtrenin okuyamayacağı bir biçimde gönderir; gerçek site ise onu değişmeden alır. Pek çok filtre ayrıca alan adı sorgularına (DNS) sahte adreslerle cevap verir; Shroudly adları şifreli DNS ile sorgular, böylece bu sahte cevaplar sana ulaşmaz.
@@ -62,13 +64,13 @@ Android için Shroudly, Android 8 ve üstünü ister; root gerekmez. Yaklaşık 
 
 1. Bağlantıyı telefonunda aç ve inen `Shroudly-…-Android.apk` dosyasını aç.
 2. İlk seferde Android, bu kaynaktan (tarayıcından) yüklemeye izin vermeni ister. Bir kez izin ver, geri dön ve **Yükle**'ye dokun.
-3. Shroudly'yi aç ve büyük **Korumayı başlat** düğmesine dokun.
+3. Shroudly'yi aç ve büyük **Başlat** düğmesine dokun.
 4. Android, Shroudly'nin bir VPN bağlantısı kurmasına izin verip vermediğini sorar. İzin ver: Android'in bir uygulamanın diğer uygulamaların bağlantılarını taşımasına izin verdiği tek yol budur. VPN telefonun içinde kalır; hiçbir şey bir sunucudan geçmez.
 
 - **Her uygulama Shroudly'den geçer:** tarayıcılar, Discord (sesli görüşmeler de), Roblox ve diğer oyunlar. Ayrı modlar yoktur; bilgisayardakiyle aynı otomatik teknikler ve şifreli DNS kullanılır, uygulamaların kendi yaptığı şifresiz DNS sorguları da şifrelenir.
 - **Hızlı Ayarlar kutucuğu:** ekranın üstünden aşağı çektiğin panele Shroudly kutucuğunu ekle; korumayı uygulamayı açmadan açıp kapatabilirsin. Kutucuğa basılı tutunca Shroudly açılır. **Ayarlar → Hızlı Ayarlar karosu** bunu senin yerine ekler (Android 13 ve sonrasında tek dokunuşla).
 - **Her zaman açık VPN:** Android'in VPN ayarlarında Shroudly'yi aç ve Her zaman açık VPN'i etkinleştir; böylece telefon yeniden başladıktan sonra koruma kendiliğinden geri gelir.
-- **Ayarlar** (ana ekranın üstündeki dişli): **Dil** (telefonun dili ya da Shroudly'nin 31 dilinden biri), **Vurgu rengi**, **Shroudly'yi atlayan uygulamalar** (ya da tersi: yalnızca seçtiğin uygulamalar Shroudly'den geçer), **Hızlı Ayarlar karosu**, **Telefon açılınca başlat**, **Canlı sayıma beni de kat** ve **Reklamları ve izleyicileri engelle**. Mod, teknik (varsayılan olarak otomatik), DNS sunucusu, QUIC ve IPv6 ile otomasyon uygulamaları **Gelişmiş** altında; orada bir şey ayarlıysa kendiliğinden açılır.
+- **Ayarlar** (menüdeki son simge): **Dil** (telefonun dili ya da Shroudly'nin 31 dilinden biri), **Vurgu rengi**, **Shroudly'yi atlayan uygulamalar** (ya da tersi: yalnızca seçtiğin uygulamalar Shroudly'den geçer), **Hızlı Ayarlar karosu**, **Telefon açılınca başlat**, **Canlı sayıma beni de kat** ve **Reklamları ve izleyicileri engelle**. Mod, teknik (varsayılan olarak otomatik), DNS sunucusu, QUIC ve IPv6 ile otomasyon uygulamaları **Gelişmiş** altında; orada bir şey ayarlıysa kendiliğinden açılır.
 - **Yalnızca proxy** (Ayarlar → Gelişmiş → Mod): Shroudly VPN yerine `127.0.0.1:10808` adresinde proxy olarak çalışır (SOCKS5 ve HTTP), böylece başka bir VPN uygulaması bağlı kalabilir. Yalnızca bunu kullanacak şekilde ayarlanan uygulamalar Shroudly'den geçer: Wi-Fi ağının proxy ayarını elle yap, sunucuya `127.0.0.1`, porta `10808` yaz ya da bir uygulamanın kendi proxy ayarını kullan. VPN izni istenmez.
 - **Otomasyon uygulamalarına izin ver** (Ayarlar → Gelişmiş, varsayılan olarak kapalı): Tasker, MacroDroid ve benzeri uygulamalar korumayı açıp kapatabilir; örneğin bir oyun açılınca açar, kapanınca kapatır. `me.codeshare.shroudly` paketine `me.codeshare.shroudly.action.START`, `STOP` ya da `TOGGLE` eylemiyle bir yayın gönderirler. Android korumanın arka planda başlamasına izin vermezse bir bildirim tek dokunuşla açar; Shroudly'nin pil kullanımı kısıtlamasız yapılırsa dokunmaya gerek kalmaz.
 - **Koruma durduğunda haber verir:** başka bir VPN uygulaması ya da Android onu kapatırsa veya bir hata onu durdurursa bir bildirim bunu söyler; böylece uygulamalarının doğrudan bağlandığını bilirsin.
@@ -78,7 +80,7 @@ Android için Shroudly, Android 8 ve üstünü ister; root gerekmez. Yaklaşık 
 
 ### Android TV ve Google TV
 
-Aynı APK Android TV ve Google TV'de de çalışır (Android 8 veya üstü, Shroudly 2.6.50'den itibaren) ve TV'deki her uygulamayı kapsar: YouTube, tarayıcılar, yayın uygulamaları. APK'yı bir dosya yöneticisi uygulamasıyla ya da "Send files to TV" ile TV'ye aktarın, açın ve kuruluma izin verin; Shroudly artık TV'nin uygulama satırındadır. Kumandayla kullanılır: oklar bir çerçeveyi yuvarlak düğmeye taşır, OK korumayı açar. Android bir kez VPN izni ister: aşağı basın, sonra **OK**'e gelin.
+Aynı APK Android TV ve Google TV'de de çalışır (Android 8 veya üstü, Shroudly 2.6.50'den itibaren) ve TV'deki her uygulamayı kapsar: YouTube, tarayıcılar, yayın uygulamaları. APK'yı bir dosya yöneticisi uygulamasıyla ya da "Send files to TV" ile TV'ye aktarın, açın ve kuruluma izin verin; Shroudly artık TV'nin uygulama satırındadır. Kumandayla kullanılır: oklar bir çerçeveyi **Başlat** düğmesine taşır, OK korumayı açar. Android bir kez VPN izni ister: aşağı basın, sonra **OK**'e gelin.
 
 ### iPhone, iPad, Mac ve Apple TV
 
@@ -95,10 +97,10 @@ Shroudly iPhone ve iPad'de (iOS 16 ve üstü), Mac'te (macOS 13 ve üstü) ve Ap
 
 ## İlk açılış
 
-1. Shroudly'yi aç ve **Korumayı başlat**'a bas.
+1. Shroudly'yi aç ve **Başlat**'a bas.
 2. Engelli olan siteyi aç. İlk seferde Shroudly'nin senin ağının gerektirdiği tekniği bulması biraz sürebilir; sonrasında site hemen açılır.
 3. Shroudly açtığı ya da yeniden başlattığı bir şeyle ilgili kısa bir satır gösterirse, çözüm oydu: yapman gereken başka bir şey yok.
-4. Durdurmak için **Korumayı durdur**'a bas. Her şey eski haline döner.
+4. Durdurmak için **Durdur**'a bas. Her şey eski haline döner.
 
 Pencereyi kapattığında Shroudly arka planda çalışmaya devam eder; simgesi bildirim alanında (macOS'ta menü çubuğunda) durur. Korumayı açık bırakıp bırakmadığını hatırlar; böylece yeniden başlatıldığında aynı durumda açılır. **Oturum açılınca başlat** onu bilgisayarınla birlikte başlatır.
 
@@ -178,7 +180,7 @@ Sırayla dene; sorunların çoğu bunlardan birinde çözülür.
 
 Shroudly kişisel veri toplamaz, hesap da yoktur. İletişim kurduğu yerler yalnızca şunlardır:
 
-- **Canlı sayım:** yalnızca **Canlı sayıma beni de kat** açıksa ve yalnızca koruma açıkken; koruma her başladığında değişen rastgele bir sayı (Ayarlar içinde, bilgisayarda da Android'de de). Adres ya da başka bir bilgi saklanmaz.
+- **Canlı sayım:** yalnızca **Canlı sayıma beni de kat** açıksa ve yalnızca koruma açıkken; koruma her başladığında değişen rastgele bir sayı (Ayarlar içinde, bilgisayarda da Android'de de). Adres ya da başka bir bilgi saklanmaz. Uygulamadaki harita bu sayımdan çıkar: şu anda her ülkede ve şehirde kaç uygulamanın açık olduğu. Ülke ve yaklaşık şehir, uygulama sayıldığı sürece yalnızca sunucumuzun belleğinde, adres olmadan durur; bir şehirde sayı ancak en az üç uygulama açıksa görünür.
 - **GitHub:** güncellemeler ve engelli siteler listesi için. **Reklamları ve izleyicileri engelle** açıkken haftada bir reklam ve izleyici listesi için de.
 - **Şifreli DNS sunucuları** (Cloudflare, Google, Quad9 gibi): **DNS zehirlenme koruması** açıkken adları sorgulamak için. Ya da **DNS sunucusu** altında seçtiğin sunucu. Sisteminin kendi DNS'ine yalnızca bunların bilmediği bir ad sorulur (örneğin bir intranet adı). Şifreli DNS'in verdiği adreslere hiç ulaşılamayan bir site için de sorulur, çünkü o sitenin ülkendeki önbelleğine ulaşılabilir; **Yalnızca bu sunucu** seçiliyken asla.
 - **Discord'un güncelleme sunucuları:** yalnızca **Discord uygulaması** açıksa; Discord'un kendisinin soracağı şeyin aynısını sorar.

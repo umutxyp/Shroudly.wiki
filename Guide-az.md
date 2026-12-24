@@ -2,6 +2,8 @@
 
 **Shroudly** internet senzurası ilə bloklanan saytları və tətbiqləri açan, Windows, macOS, Linux və Android üçün pulsuz və açıq mənbəli tətbiqdir. VPN xidməti deyil: heç nə aradakı serverdən keçmir, hesab açmaq və ya nəyisə ayarlamaq lazım deyil. Onu bağlayanda kompüterin və ya telefonun tam əvvəlki vəziyyətində qalır.
 
+![Shroudly](images/app-az.webp)
+
 ## Shroudly nə edir
 
 İnternet filtrlərinin çoxu nəyi bloklayacağına hər bağlantının ilk paketini oxuyaraq qərar verir. Bu paket açdığın saytın adını daşıyır (TLS "SNI" və ya HTTP "Host"). Shroudly sənin öz kompüterində kiçik bir proksi işə salır və həmin ilk paketi filtrin oxuya bilməyəcəyi formada göndərir, real sayt isə onu dəyişməmiş şəkildə alır. Bir çox filtr həm də ad sorğularına (DNS) saxta ünvanlarla cavab verir; Shroudly adları şifrələnmiş DNS vasitəsilə sorğulayır, buna görə də həmin saxta cavablar artıq sənə çatmır.
@@ -62,13 +64,13 @@ Android üçün Shroudly Android 8 və ya daha yeni versiya tələb edir, root l
 
 1. Keçidi telefonunda aç və yüklənmiş `Shroudly-…-Android.apk` faylını aç.
 2. İlk dəfə Android bu mənbədən (brauzerindən) quraşdırmağa icazə verməyini istəyir. Bir dəfə icazə ver, geri qayıt və **Quraşdır** düyməsinə toxun.
-3. Shroudly-ni aç və böyük **Qorumanı başlat** düyməsinə toxun.
+3. Shroudly-ni aç və böyük **Başlat** düyməsinə toxun.
 4. Android Shroudly-nin VPN bağlantısı qurmasına icazə verib-vermədiyini soruşur. İcazə ver: Android bir tətbiqin digər tətbiqlərin bağlantılarını daşımasına yalnız bu yolla imkan verir. VPN telefonun içində qalır; heç nə serverdən keçmir.
 
 - **Bütün tətbiqlər Shroudly-dən keçir:** brauzerlər, Discord (səsli zənglər də), Roblox və digər oyunlar. Ayrıca rejimlər yoxdur; kompüterdəki kimi avtomatik üsullar və şifrələnmiş DNS istifadə olunur, tətbiqlərin özlərinin etdiyi şifrəsiz DNS sorğuları da şifrələnir.
 - **Sürətli Ayarlar plitəsi:** tətbiqi açmadan qorumanı açıb-bağlamaq üçün ekranın yuxarısından aşağı çəkdiyin panelə Shroudly plitəsini əlavə et. Shroudly-ni açmaq üçün plitəyə basıb saxlayın. **Ayarlar → Sürətli Ayarlar plitəsi** onu sənin yerinə əlavə edir (Android 13 və sonrakılarda bir toxunuşla).
 - **Həmişə aktiv VPN:** Android-in VPN ayarlarında Shroudly-ni aç və həmişə aktiv VPN-i (Always-on VPN) yandır; beləliklə telefon yenidən başladıqdan sonra qoruma özü geri qayıdır.
-- **Ayarlar** (əsas ekranın yuxarısındakı dişli çarx): **Dil** (telefonun dili və ya Shroudly-nin 31 dilindən biri), **Vurğu rəngi**, **Shroudly-dən yan keçən tətbiqlər** (və ya əksinə: Shroudly-dən yalnız seçdiyin tətbiqlər keçir), **Sürətli Ayarlar plitəsi**, **Telefon açılanda başlat**, **Məni də canlı saya əlavə et** və **Reklamları və izləyiciləri blokla**. Rejim, texnika (standart olaraq avtomatik), DNS server, QUIC və IPv6, eləcə də avtomatlaşdırma tətbiqləri **Əlavə** bölməsindədir; orada nəsə təyin edilibsə, özü açılır.
+- **Ayarlar** (menyudakı son işarə): **Dil** (telefonun dili və ya Shroudly-nin 31 dilindən biri), **Vurğu rəngi**, **Shroudly-dən yan keçən tətbiqlər** (və ya əksinə: Shroudly-dən yalnız seçdiyin tətbiqlər keçir), **Sürətli Ayarlar plitəsi**, **Telefon açılanda başlat**, **Məni də canlı saya əlavə et** və **Reklamları və izləyiciləri blokla**. Rejim, texnika (standart olaraq avtomatik), DNS server, QUIC və IPv6, eləcə də avtomatlaşdırma tətbiqləri **Əlavə** bölməsindədir; orada nəsə təyin edilibsə, özü açılır.
 - **Yalnız proksi** (Ayarlar → Əlavə → Rejim): VPN əvəzinə Shroudly `127.0.0.1:10808` ünvanında proksi kimi işləyir (SOCKS5 və HTTP), beləliklə başqa VPN tətbiqi qoşulu qala bilər. Yalnız onu istifadə etməyə ayarlanmış tətbiqlər Shroudly-dən keçir: Wi-Fi şəbəkəsinin proksisini əl ilə, host `127.0.0.1` və port `10808` olaraq ayarla, ya da tətbiqin öz proksi ayarından istifadə et. VPN icazəsi istənmir.
 - **Avtomatlaşdırma tətbiqlərinə icazə ver** (Ayarlar → Əlavə, standart olaraq söndürülüb): Tasker, MacroDroid və oxşar tətbiqlər qorumanı açıb-söndürə bilər, məsələn, oyun açılanda açır, bağlananda söndürür. Onlar `me.codeshare.shroudly` paketinə `me.codeshare.shroudly.action.START`, `STOP` və ya `TOGGLE` əməliyyatı ilə yayım göndərir. Android qorumanın arxa fonda başlamasına icazə verməzsə, bildiriş onu bir toxunuşla açır; Shroudly-nin batareya istifadəsi məhdudlaşdırılmasa, toxunmadan başlayır.
 - **Qoruma dayananda xəbər verir:** başqa VPN tətbiqi və ya Android onu söndürsə, yaxud bir xəta onu dayandırsa, bildiriş bunu deyir; beləliklə tətbiqlərinin birbaşa qoşulduğunu bilirsən.
@@ -78,7 +80,7 @@ Android üçün Shroudly Android 8 və ya daha yeni versiya tələb edir, root l
 
 ### Android TV və Google TV
 
-Eyni APK Android TV və Google TV-də də işləyir (Android 8 və ya daha yeni, Shroudly 2.6.50-dən) və televizordakı bütün tətbiqləri əhatə edir: YouTube, brauzerlər, yayım tətbiqləri. APK-nı fayl meneceri tətbiqi və ya "Send files to TV" ilə televizora köçürün, açın və quraşdırmaya icazə verin; bundan sonra Shroudly televizorun tətbiqlər sırasındadır. Pultla istifadə olunur: oxlar çərçivəni dairəvi düyməyə aparır, OK qorumanı yandırır. Android bir dəfə VPN icazəsi istəyir: aşağı basın, sonra **OK**-yə keçin.
+Eyni APK Android TV və Google TV-də də işləyir (Android 8 və ya daha yeni, Shroudly 2.6.50-dən) və televizordakı bütün tətbiqləri əhatə edir: YouTube, brauzerlər, yayım tətbiqləri. APK-nı fayl meneceri tətbiqi və ya "Send files to TV" ilə televizora köçürün, açın və quraşdırmaya icazə verin; bundan sonra Shroudly televizorun tətbiqlər sırasındadır. Pultla istifadə olunur: oxlar çərçivəni **Başlat** düyməsinə aparır, OK qorumanı yandırır. Android bir dəfə VPN icazəsi istəyir: aşağı basın, sonra **OK**-yə keçin.
 
 ### iPhone, iPad, Mac və Apple TV
 
@@ -95,10 +97,10 @@ Shroudly iPhone və iPad-də (iOS 16 və ya daha yeni), Mac-da (macOS 13 və ya 
 
 ## İlk işə salma
 
-1. Shroudly-ni aç və **Qorumanı başlat** düyməsini bas.
+1. Shroudly-ni aç və **Başlat** düyməsini bas.
 2. Bloklanmış saytı aç. İlk dəfə Shroudly-nin şəbəkənə lazım olan üsulu tapması bir az vaxt ala bilər; bundan sonra sayt dərhal açılır.
 3. Shroudly aktiv etdiyi və ya yenidən başlatdığı bir şey haqqında qısa sətir göstərirsə, problem elə bununla həll olunub: başqa heç nə etməyə ehtiyac yoxdur.
-4. Dayandırmaq üçün **Qorumanı dayandır** düyməsini bas. Hər şey əvvəlki vəziyyətinə qayıdır.
+4. Dayandırmaq üçün **Dayandır** düyməsini bas. Hər şey əvvəlki vəziyyətinə qayıdır.
 
 Pəncərəsini bağlayanda Shroudly arxa planda işləməyə davam edir, nişanı isə bildiriş sahəsində (macOS-da menyu zolağında) qalır. Qorumanı açıq qoyub-qoymadığını yadda saxlayır, buna görə də yenidən başladıqdan sonra eyni vəziyyətdə qayıdır. **Girişdə başlat** onu kompüterinlə birlikdə işə salır.
 
@@ -178,7 +180,7 @@ Bunları ardıcıllıqla yoxla; problemlərin çoxu onlardan birində həll olun
 
 Shroudly şəxsi məlumat toplamır, hesab da yoxdur. Onun əlaqə saxladığı yeganə yerlər bunlardır:
 
-- **Canlı say**, yalnız **Məni də canlı saya əlavə et** açıq olduqda və yalnız qoruma açıq olarkən: qoruma hər dəfə başlayanda dəyişən təsadüfi bir ədəd (Ayarlar bölməsində, kompüterdə də, Android-də də). Heç bir ünvan və ya başqa məlumat saxlanılmır.
+- **Canlı say**, yalnız **Məni də canlı saya əlavə et** açıq olduqda və yalnız qoruma açıq olarkən: qoruma hər dəfə başlayanda dəyişən təsadüfi bir ədəd (Ayarlar bölməsində, kompüterdə də, Android-də də). Heç bir ünvan və ya başqa məlumat saxlanılmır. Tətbiqdəki xəritə bu saydan qurulur: hazırda hər ölkədə və şəhərdə neçə tətbiq açıqdır. Ölkə və təxmini şəhər yalnız tətbiq sayıldığı müddətdə serverimizin yaddaşında, ünvansız saxlanılır; şəhərdə say yalnız ən azı üç tətbiq açıq olanda görünür.
 - **GitHub**, yeniləmələr və bloklanmış saytların siyahısı üçün. **Reklamları və izləyiciləri blokla** açıq olanda həftədə bir dəfə reklam və izləyici siyahısı üçün də.
 - **Şifrələnmiş DNS serverləri** (məsələn, Cloudflare, Google və Quad9), **DNS zəhərlənməsindən qoruma** açıq olarkən adları sorğulamaq üçün. Və ya **DNS serveri** bölməsində seçdiyiniz server. Sisteminizin öz DNS-indən yalnız bunların bilmədiyi ad soruşulur (məsələn, intranet adı). Şifrələnmiş DNS-in verdiyi ünvanlarına heç çatmaq olmayan sayt barədə də soruşulur, çünki onun ölkəndəki keşinə çatmaq olar; **Yalnız bu server** seçiləndə heç vaxt.
 - **Discord-un yeniləmə serverləri**, yalnız **Discord tətbiqi** açıq olduqda; Discord-un özünün soruşacağı şeyin eynisini soruşur.

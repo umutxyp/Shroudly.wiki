@@ -2,6 +2,8 @@
 
 **Shroudly** — internet senzurasi tufayli bloklangan saytlar va ilovalarni ochib beradigan, Windows, macOS, Linux va Android uchun bepul va ochiq kodli ilova. U VPN xizmati emas: hech narsa oraliqdagi server orqali oʻtmaydi, hisob ochish ham, biror narsani sozlash ham shart emas. Uni yopganingizda kompyuteringiz yoki telefoningiz aynan avvalgi holatida qoladi.
 
+![Shroudly](images/app-uz.webp)
+
 ## Shroudly nima qiladi
 
 Aksariyat internet filtrlari nimani bloklashni har bir ulanishning birinchi paketini oʻqib hal qiladi. Bu paketda siz ochayotgan saytning nomi boʻladi (TLS "SNI" yoki HTTP "Host"). Shroudly kompyuteringizning oʻzida kichik proksi ishga tushiradi va bu birinchi paketni filtr oʻqiy olmaydigan shaklda yuboradi, haqiqiy sayt esa uni oʻzgarishsiz qabul qiladi. Koʻplab filtrlar nom soʻrovlariga (DNS) ham soxta manzillar bilan javob beradi; Shroudly nom soʻrovlarini shifrlangan DNS orqali yuboradi, shuning uchun bu soxta javoblar endi sizga yetib kelmaydi.
@@ -62,13 +64,13 @@ Android uchun Shroudlyga Android 8 yoki undan yangisi kerak, root talab qilinmay
 
 1. Havolani telefoningizda oching va yuklab olingan `Shroudly-…-Android.apk` faylini oching.
 2. Birinchi marta Android shu manbadan (brauzeringizdan) oʻrnatishga ruxsat berishingizni soʻraydi. Bir marta ruxsat bering, orqaga qayting va **Oʻrnatish** tugmasini bosing.
-3. Shroudlyni oching va katta **Himoyani yoqish** tugmasini bosing.
+3. Shroudlyni oching va katta **Boshlash** tugmasini bosing.
 4. Android Shroudlyga VPN ulanishini sozlashga ruxsat berasizmi, deb soʻraydi. Ruxsat bering: Android bir ilovaga boshqa ilovalarning ulanishlarini oʻtkazishga faqat shu yoʻl bilan imkon beradi. VPN telefon ichida qoladi; hech narsa server orqali oʻtmaydi.
 
 - **Barcha ilovalar Shroudly orqali oʻtadi:** brauzerlar, Discord (ovozli qoʻngʻiroqlar ham), Roblox va boshqa oʻyinlar. Alohida rejimlar yoʻq; kompyuterdagi kabi avtomatik usullar va shifrlangan DNS ishlatiladi, ilovalarning oʻzlari yuboradigan shifrlanmagan DNS soʻrovlari ham shifrlanadi.
 - **Tezkor sozlamalar plitkasi:** ilovani ochmasdan himoyani yoqib-oʻchirish uchun ekranning yuqorisidan pastga tortiladigan panelga Shroudly plitkasini qoʻshing. Shroudly’ni ochish uchun plitkani bosib turing. **Sozlamalar → Tezkor sozlamalar plitkasi** uni siz uchun qo‘shadi (Android 13 va undan keyingilarida bir bosishda).
 - **Doimiy VPN:** Androidning VPN sozlamalarida Shroudlyni oching va doimiy VPNni (Always-on VPN) yoqing; shunda telefon qayta ishga tushgandan keyin himoya oʻz-oʻzidan qaytadi.
-- **Sozlamalar** (asosiy ekran tepasidagi tishli gʻildirak): **Til** (telefon tili yoki Shroudlyning 31 tilidan biri), **Urgʻu rangi**, **Shroudlyʼni chetlab oʻtadigan ilovalar** (yoki aksincha: Shroudly orqali faqat siz tanlagan ilovalar oʻtadi), **Tezkor sozlamalar plitkasi**, **Telefon yonganda ishga tushirish**, **Meni jonli hisobga qoʻshish** va **Reklama va kuzatuvchilarni bloklash**. Rejim, usul (standart holatda avtomatik), DNS server, QUIC va IPv6 hamda avtomatlashtirish ilovalari **Qoʻshimcha** boʻlimida; u yerda biror narsa sozlangan boʻlsa, oʻzi ochiladi.
+- **Sozlamalar** (menyudagi oxirgi belgi): **Til** (telefon tili yoki Shroudlyning 31 tilidan biri), **Urgʻu rangi**, **Shroudlyʼni chetlab oʻtadigan ilovalar** (yoki aksincha: Shroudly orqali faqat siz tanlagan ilovalar oʻtadi), **Tezkor sozlamalar plitkasi**, **Telefon yonganda ishga tushirish**, **Meni jonli hisobga qoʻshish** va **Reklama va kuzatuvchilarni bloklash**. Rejim, usul (standart holatda avtomatik), DNS server, QUIC va IPv6 hamda avtomatlashtirish ilovalari **Qoʻshimcha** boʻlimida; u yerda biror narsa sozlangan boʻlsa, oʻzi ochiladi.
 - **Faqat proksi** (Sozlamalar → Qoʻshimcha → Rejim): VPN oʻrniga Shroudly `127.0.0.1:10808` manzilida proksi sifatida ishlaydi (SOCKS5 va HTTP), shu tufayli boshqa VPN ilovasi ulangan holda qola oladi. Shroudly orqali faqat uni ishlatishga sozlangan ilovalar oʻtadi: Wi-Fi tarmogʻi sozlamalarida proksini qoʻlda, host `127.0.0.1` va port `10808` qilib qoʻying yoki ilovaning oʻz proksi sozlamasidan foydalaning. VPN ruxsati soʻralmaydi.
 - **Avtomatlashtirish ilovalariga ruxsat berish** (Sozlamalar → Qoʻshimcha, standart holatda oʻchiq): Tasker, MacroDroid va shunga oʻxshash ilovalar himoyani yoqib-oʻchira oladi, masalan, oʻyin ochilganda yoqadi, yopilganda oʻchiradi. Ular `me.codeshare.shroudly` paketiga `me.codeshare.shroudly.action.START`, `STOP` yoki `TOGGLE` amali bilan translyatsiya yuboradi. Android himoyaning fonda ishga tushishiga ruxsat bermasa, bildirishnoma uni bir bosishda yoqadi; Shroudly’ning batareya sarfi cheklanmagan boʻlsa, bosmasdan ishga tushadi.
 - **Himoya toʻxtaganda xabar beradi:** boshqa VPN ilovasi yoki Android uni oʻchirsa yoki biror xato uni toʻxtatsa, bildirishnoma bu haqda aytadi, shunda ilovalaringiz toʻgʻridan-toʻgʻri ulanayotganini bilasiz.
@@ -78,7 +80,7 @@ Android uchun Shroudlyga Android 8 yoki undan yangisi kerak, root talab qilinmay
 
 ### Android TV va Google TV
 
-Xuddi shu APK Android TV va Google TV’da ham ishlaydi (Android 8 yoki yangisi, Shroudly 2.6.50 dan boshlab) va televizordagi barcha ilovalarni qamraydi: YouTube, brauzerlar, striming ilovalari. APK’ni fayl menejeri ilovasi yoki "Send files to TV" orqali televizorga o‘tkazing, oching va o‘rnatishga ruxsat bering; shundan so‘ng Shroudly televizorning ilovalar qatorida bo‘ladi. Pult bilan ishlatiladi: o‘qlar ramkani dumaloq tugmaga olib boradi, OK himoyani yoqadi. Android bir marta VPN ruxsatini so‘raydi: pastga bosing, so‘ng **OK** ga o‘ting.
+Xuddi shu APK Android TV va Google TV’da ham ishlaydi (Android 8 yoki yangisi, Shroudly 2.6.50 dan boshlab) va televizordagi barcha ilovalarni qamraydi: YouTube, brauzerlar, striming ilovalari. APK’ni fayl menejeri ilovasi yoki "Send files to TV" orqali televizorga o‘tkazing, oching va o‘rnatishga ruxsat bering; shundan so‘ng Shroudly televizorning ilovalar qatorida bo‘ladi. Pult bilan ishlatiladi: o‘qlar ramkani **Boshlash** tugmasiga olib boradi, OK himoyani yoqadi. Android bir marta VPN ruxsatini so‘raydi: pastga bosing, so‘ng **OK** ga o‘ting.
 
 ### iPhone, iPad, Mac va Apple TV
 
@@ -95,10 +97,10 @@ Shroudly iPhone va iPad'da (iOS 16 yoki yangiroq), Mac'da (macOS 13 yoki yangiro
 
 ## Birinchi ishga tushirish
 
-1. Shroudlyni oching va **Himoyani yoqish** tugmasini bosing.
+1. Shroudlyni oching va **Boshlash** tugmasini bosing.
 2. Bloklangan saytni oching. Birinchi safar Shroudly tarmogʻingiz talab qiladigan usulni topishi uchun biroz vaqt ketishi mumkin; keyin esa sayt darhol ochiladi.
 3. Agar Shroudly nimanidir yoqqani yoki qayta ishga tushirgani haqida qisqa qator koʻrsatsa, muammo shu bilan hal boʻlgan: boshqa hech narsa qilish shart emas.
-4. Toʻxtatish uchun **Himoyani oʻchirish** tugmasini bosing. Hammasi avvalgi holiga qaytadi.
+4. Toʻxtatish uchun **Toʻxtatish** tugmasini bosing. Hammasi avvalgi holiga qaytadi.
 
 Oynasini yopganingizda Shroudly fonda ishlashda davom etadi, uning belgisi esa bildirishnomalar sohasida (macOSda menyu satrida) turadi. Himoyani yoqilgan holda qoldirgan-qoldirmaganingizni eslab qoladi, shuning uchun qayta ishga tushgandan keyin ham xuddi shu holatda qaytadi. **Tizimga kirishda ishga tushirish** uni kompyuteringiz bilan birga ishga tushiradi.
 
@@ -178,7 +180,7 @@ Quyidagilarni tartib bilan bajaring; aksariyat muammolar ulardan birida hal boʻ
 
 Shroudly shaxsiy maʼlumotlarni toʻplamaydi va unda hisob yoʻq. U faqat quyidagilar bilan bogʻlanadi:
 
-- **Jonli hisob** — faqat **Meni jonli hisobga qoʻshish** yoqilgan boʻlsa va faqat himoya yoqilgan paytda: himoya har safar ishga tushganda oʻzgaradigan tasodifiy raqam (Sozlamalar boʻlimida, kompyuterda ham, Androidda ham). Hech qanday manzil yoki boshqa maʼlumot saqlanmaydi.
+- **Jonli hisob** — faqat **Meni jonli hisobga qoʻshish** yoqilgan boʻlsa va faqat himoya yoqilgan paytda: himoya har safar ishga tushganda oʻzgaradigan tasodifiy raqam (Sozlamalar boʻlimida, kompyuterda ham, Androidda ham). Hech qanday manzil yoki boshqa maʼlumot saqlanmaydi. Ilovadagi xarita shu sanoqdan tuziladi: hozir har bir mamlakat va shaharda nechta ilova ochiq. Mamlakat va taxminiy shahar faqat ilova sanalayotgan paytda serverimiz xotirasida, manzilsiz saqlanadi, shaharda esa son kamida uchta ilova ochiq bo‘lgandagina ko‘rinadi.
 - **GitHub** — yangilanishlar va bloklangan saytlar roʻyxati uchun. **Reklama va kuzatuvchilarni bloklash** yoqilgan boʻlsa, haftada bir marta reklama va kuzatuvchilar roʻyxati uchun ham.
 - **Shifrlangan DNS serverlari** (masalan, Cloudflare, Google va Quad9) — **DNS soxtalashtirishdan himoya** yoqilgan paytda nom soʻrovlari uchun. Yoki **DNS server** boʻlimida tanlagan serveringiz. Tizimingizning oʻz DNS’idan faqat bular bilmagan nom soʻraladi (masalan, intranet nomi). Shifrlangan DNS bergan manzillariga umuman yetib bo‘lmaydigan sayt haqida ham so‘raladi, chunki uning mamlakatingizdagi keshiga yetish mumkin; **Faqat shu server** tanlanganda hech qachon.
 - **Discordning yangilanish serverlari** — faqat **Discord ilovasi** yoqilgan boʻlsa; Discordning oʻzi soʻraydigan narsaning aynan oʻzini soʻraydi.
